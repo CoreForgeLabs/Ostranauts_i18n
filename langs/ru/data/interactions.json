@@ -1942,19 +1942,19 @@
   },
   "SOCAskFamilyDeny": {
     "strTitle": "Отказаться говорить об этом.",
-    "strDesc": "[us] [says], что [us-subj] предпочел бы не говорить о [us-pos] семье."
+    "strDesc": "[us] [says], что [us-subj] предпочел бы не говорить о своей семье."
   },
   "SOCAskFamilyAcceptParents1": {
     "strTitle": "Рассказать о родителях.",
-    "strDesc": "[us] [says], что [us-subj] [misses] по [us-pos] родителям, которые живут дома."
+    "strDesc": "[us] [says], что [us-subj] [misses] по своим родителям, которые живут дома."
   },
   "SOCAskFamilyAcceptParents2": {
     "strTitle": "Рассказать об отце.",
-    "strDesc": "[us] [says], что [us-pos] мать умерла, но [us-subj] [remains] теплые отношения с [us-pos] отцом."
+    "strDesc": "[us] [says], что [us-pos] мать умерла, но [us-subj] [remains] теплые отношения с своим отцом."
   },
   "SOCAskFamilyAcceptParents3": {
     "strTitle": "Рассказать о матери.",
-    "strDesc": "[us] [says], что [us-pos] отец умер, но [us-subj] [remains] теплые отношения с [us-pos] матерью."
+    "strDesc": "[us] [says], что [us-pos] отец умер, но [us-subj] [remains] теплые отношения с своей матерью."
   },
   "SOCAskFamilyAcceptParents4": {
     "strTitle": "Рассказать об одиночестве.",
@@ -1962,7 +1962,7 @@
   },
   "SOCAskFamilyAcceptParents5": {
     "strTitle": "Рассказать об одиночестве.",
-    "strDesc": "[us] [says], что [us-subj] никогда не знал [us-pos] родителей."
+    "strDesc": "[us] [says], что [us-subj] никогда не знал своих родителей."
   },
   "SOCAskFamilyAcceptParents6": {
     "strTitle": "Рассказать об одиночестве.",
@@ -2046,7 +2046,7 @@
   },
   "SOCBragToEnemy1": {
     "strTitle": "Похвастаться новым домом",
-    "strDesc": "[us] [says], что [us-subj] заработал на [us-pos] последней работе достаточно, чтобы купить жилье на Тарсисской Посадке. Не то чтобы такой захолустный старьевщик, как [them], знал, где это."
+    "strDesc": "[us] [says], что [us-subj] заработал на своей последней работе достаточно, чтобы купить жилье на Тарсисской Посадке. Не то чтобы такой захолустный старьевщик, как [them], знал, где это."
   },
   "SOCBragToEnemy2": {
     "strTitle": "Похвастаться новой работой",
@@ -2058,7 +2058,7 @@
   },
   "SOCBragToEnemy4": {
     "strTitle": "Похвастаться новым кораблем",
-    "strDesc": "[us] говорит, что [us-contractHas] работал над [us-pos] новым кораблем класса А, и спрашивает, на какой развалюхе [them] [has] болтался."
+    "strDesc": "[us] говорит, что [us-contractHas] работал над своим новым кораблем класса А, и спрашивает, на какой развалюхе [them] [has] болтался."
   },
   "SOCSnubEnemy1": {
     "strTitle": "Отшить",
@@ -4784,7 +4784,7 @@
   },
   "PLOT_MessengerTechnical_OfferReply": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [explains] сложную техническую проблему, которая тормозит один из [us-pos] проектов, и [asks] [them] поговорить с [3rd], чтобы помочь [us-obj]."
+    "strDesc": "[us] [explains] сложную техническую проблему, которая тормозит один из своих проектов, и [asks] [them] поговорить с [3rd], чтобы помочь [us-obj]."
   },
   "PLOT_MessengerTechnical_OfferReply01": {
     "strTitle": "Предложение",
@@ -5381,11 +5381,11 @@
   },
   "SOCPortAuthorityFinisherAskForBreakResist": {
     "strTitle": "Сопротивляться: Попросить поблажку",
-    "strDesc": "[us] [says], что если бы они делали поблажки каждому комику здесь, [us-subj] лишился бы [us-pos] работы. [us] [asks] [them] оплатить счет, если они хотят покинуть станцию."
+    "strDesc": "[us] [says], что если бы они делали поблажки каждому комику здесь, [us-subj] лишился бы своей работы. [us] [asks] [them] оплатить счет, если они хотят покинуть станцию."
   },
   "SOCPortAuthorityFinisherPromise": {
     "strTitle": "Пообещать заплатить позже",
-    "strDesc": "[us] [asks] [them] отменить плату за стыковку, чтобы [us-subj] мог заняться [us-pos] срочной миссией. [us] [promises], что [us-subj] заплатит за стыковку в следующий раз."
+    "strDesc": "[us] [asks] [them] отменить плату за стыковку, чтобы [us-subj] мог заняться своей срочной миссией. [us] [promises], что [us-subj] заплатит за стыковку в следующий раз."
   },
   "SOCPortAuthorityFinisherPromiseSuccumb": {
     "strTitle": "Поддаться: Попросить поблажку",
@@ -6958,7 +6958,7 @@
   },
   "JOBViolentHeavy1SetupClient": {
     "strTitle": "СИЛОВОЕ ДАВЛЕНИЕ",
-    "strDesc": "[us] хочет показать [them], насколько серьезно [us-subj] [is] после того, как [them] [txt1]\n\n\n - Высадиться на [them-shipfriendly]\n - Найти и сильно избить [them], не убивая [them-obj]\n - Передать [them], что [us] шлет [us-pos] привет \n - Вернуться к киоску заданий и сдать заказ"
+    "strDesc": "[us] хочет показать [them], насколько серьезно [us-subj] [is] после того, как [them] [txt1]\n\n\n - Высадиться на [them-shipfriendly]\n - Найти и сильно избить [them], не убивая [them-obj]\n - Передать [them], что [us] шлет свой привет \n - Вернуться к киоску заданий и сдать заказ"
   },
   "JOBMVPHoneypotSetupClient01": {
     "strTitle": "МЕДОВАЯ ЛОВУШКА",
@@ -8387,7 +8387,7 @@
   },
   "PLOT_ScavFetch03_StartTrigger": {
     "strTitle": "Событие начала следующего этапа сбора утильсырья",
-    "strDesc": "[them] [alerts] [us], что у [them-subj] есть еще одно задание, которое поможет [them-pos] исследовательскому проекту. Спросите [them-obj] об этом для получения подробностей."
+    "strDesc": "[them] [alerts] [us], что у [them-subj] есть еще одно задание, которое поможет своему исследовательскому проекту. Спросите [them-obj] об этом для получения подробностей."
   },
   "PLOT_ScavFetch03_Offer": {
     "strTitle": "Спросить о нуждах исследовательского проекта",
@@ -11674,7 +11674,7 @@
   },
   "SOCSeekVENCVisaLocalSponsor": {
     "strTitle": "Искать спонсорство визы в ВЕНК",
-    "strDesc": "[us] [asks] [them], согласится ли [them-subj] спонсировать [us-pos] заявление на статус постоянного жителя Энкантадо."
+    "strDesc": "[us] [asks] [them], согласится ли [them-subj] спонсировать своё заявление на статус постоянного жителя Энкантадо."
   },
   "SOCSeekVENCVisaLocalSponsorReply": {
     "strTitle": "Предоставить спонсорство визы в ВЕНК",
@@ -11682,7 +11682,7 @@
   },
   "SOCSeekVNCAVisaLocalSponsor": {
     "strTitle": "Искать спонсорство визы в ВНА",
-    "strDesc": "[us] [asks] [them], согласится ли [them-subj] спонсировать [us-pos] заявление на статус постоянного жителя Ньюкала."
+    "strDesc": "[us] [asks] [them], согласится ли [them-subj] спонсировать своё заявление на статус постоянного жителя Ньюкала."
   },
   "SOCSeekVNCAVisaLocalSponsorReply": {
     "strTitle": "Предоставить спонсорство визы в ВНА",
@@ -11690,7 +11690,7 @@
   },
   "SOCSeekVENCVisaAuthoritySponsorOKLG": {
     "strTitle": "Искать спонсорство властей для визы в ВЕНК",
-    "strDesc": "[us] [asks] [them], согласится ли [them-subj] спонсировать [us-pos] заявление на статус постоянного жителя Энкантадо."
+    "strDesc": "[us] [asks] [them], согласится ли [them-subj] спонсировать своё заявление на статус постоянного жителя Энкантадо."
   },
   "SOCSeekVENCVisaAuthoritySponsorAgree": {
     "strTitle": "Предоставить спонсорство визы",
@@ -11698,7 +11698,7 @@
   },
   "SOCSeekVNCAVisaAuthoritySponsorOKLG": {
     "strTitle": "Искать спонсорство властей для визы в ВНА",
-    "strDesc": "[us] [asks] [them], согласится ли [them-subj] спонсировать [us-pos] заявление на статус постоянного жителя Ньюкала."
+    "strDesc": "[us] [asks] [them], согласится ли [them-subj] спонсировать своё заявление на статус постоянного жителя Ньюкала."
   },
   "SOCSeekVNCAVisaAuthoritySponsorAgree": {
     "strTitle": "Предоставить спонсорство визы",
@@ -11962,7 +11962,7 @@
   },
   "PLGAI_NewOKLGFixer_SolicitPlayerDo01": {
     "strTitle": "Намекнуть о замене фиксера",
-    "strDesc": "[us] [tells] [them] найти [us-pos] приятеля [3rd]. [3rd-contractIs] хорошо связан и может помочь."
+    "strDesc": "[us] [tells] [them] найти своего приятеля [3rd]. [3rd-contractIs] хорошо связан и может помочь."
   },
   "Plot_NewOKLGFixer_SolicitPlayerDo01Agree": {
     "strTitle": "Согласиться поговорить с контактом",
@@ -12049,7 +12049,7 @@
   },
   "PLOT_ScavFetch02_StartTrigger": {
     "strTitle": "Начало продолжения сюжета с добычей мусорщика",
-    "strDesc": "[them] [alerts] [us], что [them-subj] не помешала бы дополнительная помощь в [them-pos] инженерном исследовательском проекте. Спросите [them-obj] об этом для дальнейших подробностей."
+    "strDesc": "[them] [alerts] [us], что [them-subj] не помешала бы дополнительная помощь в своём инженерном исследовательском проекте. Спросите [them-obj] об этом для дальнейших подробностей."
   },
   "PLOT_ScavFetch02_Offer": {
     "strTitle": "Спросить о потребностях исследовательского проекта",
@@ -12211,7 +12211,7 @@
   },
   "ACTStudySkillAllow": {
     "strTitle": "Подготовка к изучению",
-    "strDesc": "[us] готовится к занятиям с [them], размышляя о том, что [us] уже узнал(а) и как это связано с [us-pos] опытом."
+    "strDesc": "[us] готовится к занятиям с [them], размышляя о том, что [us] уже узнал(а) и как это связано со своим опытом."
   },
   "ACTStudySkillAllowCont": {
     "strTitle": "Продолжение изучения",
@@ -13962,7 +13962,7 @@
   },
   "SOCTradeFixerConvoStartBusy": {
     "strTitle": "Занятое обращение",
-    "strDesc": "[us] [tells] [them], что [us-subj] [is] сейчас слишком занят, чтобы иметь дело с кем-либо, кроме [us-pos] постоянных клиентов."
+    "strDesc": "[us] [tells] [them], что [us-subj] [is] сейчас слишком занят, чтобы иметь дело с кем-либо, кроме своих постоянных клиентов."
   },
   "SOCTradeFixerConvoStartCooldown": {
     "strTitle": "Отшить их",
@@ -14002,15 +14002,15 @@
   },
   "SOCTradeFixerConvoCharmSuccumbMan": {
     "strTitle": "Поддаться очарованию",
-    "strDesc": "[us] [puts] суровое выражение лица, но видно, что [us-subj] [is] краснеет. [us-subj] [keeps] [us-pos] собственную руку там, где она есть, и [tells] [them], что черный рынок открыт для [them-obj], когда [them-subj] [needs] в нем нужду."
+    "strDesc": "[us] [puts] суровое выражение лица, но видно, что [us-subj] [is] краснеет. [us-subj] [keeps] свою собственную руку там, где она есть, и [tells] [them], что черный рынок открыт для [them-obj], когда [them-subj] [needs] в нем нужду."
   },
   "SOCTradeFixerConvoCharmSuccumbWoman": {
     "strTitle": "Поддаться очарованию",
-    "strDesc": "[us] [puts] суровое выражение лица, но видно, что [us-subj] [is] краснеет. [us-subj] [keeps] [us-pos] собственную руку там, где она есть, и [tells] [them], что черный рынок открыт для [them-obj], когда [them-subj] [needs] в нем нужду."
+    "strDesc": "[us] [puts] суровое выражение лица, но видно, что [us-subj] [is] краснеет. [us-subj] [keeps] свою собственную руку там, где она есть, и [tells] [them], что черный рынок открыт для [them-obj], когда [them-subj] [needs] в нем нужду."
   },
   "SOCTradeFixerConvoCharmSuccumbNB": {
     "strTitle": "Поддаться очарованию",
-    "strDesc": "[us] [puts] суровое выражение лица, но видно, что [us-subj] [is] краснеет. [us-subj] [keeps] [us-pos] собственную руку там, где она есть, и [tells] [them], что черный рынок открыт для [them-obj], когда [them-subj] [needs] в нем нужду."
+    "strDesc": "[us] [puts] суровое выражение лица, но видно, что [us-subj] [is] краснеет. [us-subj] [keeps] свою собственную руку там, где она есть, и [tells] [them], что черный рынок открыт для [them-obj], когда [them-subj] [needs] в нем нужду."
   },
   "SOCTradeFixerConvoPrivacyFail": {
     "strTitle": "Послать их подальше",
@@ -14026,7 +14026,7 @@
   },
   "SOCTradeFixerConvoNameDropCrimAllow": {
     "strTitle": "Реакция на упоминание криминального контакта",
-    "strDesc": "[us] долго [stares] на [them], прежде чем широко улыбнуться. [us] [says], что любой, кто достаточно сумасшедший, чтобы тусоваться с [3rd], должно быть, хороший человек. [us] [says], что [them-subj] может смотреть [us-pos] товары в любое время, пока [them-subj] [knows], как держать рот на замке."
+    "strDesc": "[us] долго [stares] на [them], прежде чем широко улыбнуться. [us] [says], что любой, кто достаточно сумасшедший, чтобы тусоваться с [3rd], должно быть, хороший человек. [us] [says], что [them-subj] может смотреть свои товары в любое время, пока [them-subj] [knows], как держать рот на замке."
   },
   "SOCTradeFixerConvoNameDropManager": {
     "strTitle": "Упомянуть своего менеджера ОКЛГ",
@@ -14668,7 +14668,7 @@
   },
   "Plot_Whodunnit_AccuseMurderEnoughManager": {
     "strTitle": "Ой, да ладно",
-    "strDesc": "[us] [asks] [them-acc], [realizes] ли [them-subj], с кем [them-contractIs] говорит, а затем [warns] [them-acc] следить за своими словами. Кто поверит диким обвинениям, а не слову человека, занимающего [us-pos] уважаемый пост?"
+    "strDesc": "[us] [asks] [them-acc], [realizes] ли [them-subj], с кем [them-contractIs] говорит, а затем [warns] [them-acc] следить за своими словами. Кто поверит диким обвинениям, а не слову человека, занимающего свой уважаемый пост?"
   },
   "Plot_Whodunnit_AccuseMurderOther": {
     "strTitle": "Обвинить другого",
@@ -15278,7 +15278,7 @@
   },
   "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi": {
     "strTitle": "Ответить алиби",
-    "strDesc": "[us] [says], что [us-subj] [was] в хлам пьян с [us-pos] приятелями, празднуя [us-pos] недавнюю третью подряд победу на Grande Prêmio do Encantado."
+    "strDesc": "[us] [says], что [us-subj] [was] в хлам пьян с своими приятелями, празднуя свою недавнюю третью подряд победу на Grande Prêmio do Encantado."
   },
   "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Threat": {
     "strTitle": "Допросить с угрозами",
@@ -15322,7 +15322,7 @@
   },
   "PLOT_Merga_SignsDiscussed02_Superfan_Alibi_Charm_Fail": {
     "strTitle": "Сопротивляться обаянию",
-    "strDesc": "[us] [says], что [us-contractHas] никогда не видел вас в комментариях, а затем достает [us-pos] КПК. Видео представляет собой монтаж дрожащих кадров под веселую поп-музыку. Один кадр выделяется: [3rd] покидает Энкантадо в ночь [3rd-pos] последней победы на Grande Prêmio. [3rd-subj] [steps] трезвым в [3rd-pos] гоночный корабль, отстыковывается и ловко устремляется в пустоту."
+    "strDesc": "[us] [says], что [us-contractHas] никогда не видел вас в комментариях, а затем достает свой КПК. Видео представляет собой монтаж дрожащих кадров под веселую поп-музыку. Один кадр выделяется: [3rd] покидает Энкантадо в ночь [3rd-pos] последней победы на Grande Prêmio. [3rd-subj] [steps] трезвым в [3rd-pos] гоночный корабль, отстыковывается и ловко устремляется в пустоту."
   },
   "PLOT_Merga_SignsDiscussed03_Superfan_Alibi_SeeVid_Threat": {
     "strTitle": "Запугать, чтобы показали видео",
@@ -15334,7 +15334,7 @@
   },
   "PLOT_Merga_SignsDiscussed02_Superfan_Alibi_Threat_Fail": {
     "strTitle": "Сопротивляться угрозе",
-    "strDesc": "[us] [says], что [us-subj] так просто не напугать, но всегда рад новому фанату. [us-subj] [shows] монтаж дрожащих кадров под веселую поп-музыку. Один кадр выделяется: [3rd] покидает Энкантадо в ночь [3rd-pos] последней победы на Grande Prêmio. [3rd-subj] [steps] трезвым в [3rd-pos] гоночный корабль, [undocks] и ловко [darts] в пустоту."
+    "strDesc": "[us] [says], что [us-subj] [doesn't] пугается так просто, но всегда рад новому фанату. [us-subj] [shows] монтаж дрожащих кадров под веселую поп-музыку. Один кадр выделяется: [3rd] покидает Энкантадо в ночь [3rd-pos] последней победы на Grande Prêmio. [3rd-subj] [steps] трезвым в [3rd-pos] гоночный корабль, [undocks] и ловко [darts] в пустоту."
   },
   "PLOT_Merga_SignsDiscussed04": {
     "strTitle": "Спросить об алиби",
@@ -15342,7 +15342,7 @@
   },
   "PLOT_Merga_SignsDiscussed04_Mogul_Alibi": {
     "strTitle": "Ответить алиби",
-    "strDesc": "[us] [says], что [us-subj] [was] на ужине с [us-pos] главным юрисконсультом в известном ресторане НьюКала той ночью."
+    "strDesc": "[us] [says], что [us-subj] [was] на ужине с своим главным юрисконсультом в известном ресторане НьюКала той ночью."
   },
   "PLOT_Merga_SignsDiscussed05": {
     "strTitle": "Спросить об алиби",
@@ -15374,7 +15374,7 @@
   },
   "PLOT_Merga_SD_Trader_ReplyNegative3": {
     "strTitle": "Отрицательный ответ о шопинге 3",
-    "strDesc": "[us] [appears] раздраженным из-за вторжения и [says], что [us-subj] [is] абсолютно уверен, что тот человек не заходил в [us-pos] магазин в тот день."
+    "strDesc": "[us] [appears] раздраженным из-за вторжения и [says], что [us-subj] [is] абсолютно уверен, что тот человек не заходил в свой магазин в тот день."
   },
   "PLOT_Merga_SD_Trader_ReplyRenbao": {
     "strTitle": "Ответ о шопинге Рэнбао",
@@ -21030,7 +21030,7 @@
   },
   "SOCQuitSecurityFail": {
     "strTitle": "Уволиться окончательно (Безопасность)",
-    "strDesc": "[us] [says], что [us-subj] [doesn't] хочет проводить [us-pos] последние минуты на этом корабле. [us-subj] [quits], и это решение окончательное."
+    "strDesc": "[us] [says], что [us-subj] [doesn't] хочет проводить свои последние минуты на этом корабле. [us-subj] [quits], и это решение окончательное."
   },
   "SOCQuitAutonomyFail": {
     "strTitle": "Уволиться окончательно (Автономия)",
@@ -22842,7 +22842,7 @@
   },
   "SOCPoliceShakedownShowPoster": {
     "strTitle": "Показать плакат по технике безопасности",
-    "strDesc": "[us] [says], что [us-subj] [has] [us-pos] плакат по технике безопасности Огисо на видном месте в зоне с высокой проходимостью, как того требуют местные правила."
+    "strDesc": "[us] [says], что [us-subj] [has] свой плакат по технике безопасности Огисо на видном месте в зоне с высокой проходимостью, как того требуют местные правила."
   },
   "SOCPoliceShakedownAdmitInfractionOgisoPosterAffirmative": {
     "strTitle": "Подтвердить проведение выборочной инспекции Огисо",
@@ -23027,7 +23027,7 @@
   },
   "SOCPoliceShakedownCredentialsAllowLegit": {
     "strTitle": "Показать документы",
-    "strDesc": "[us] [promises], что [us-subj] составит отчёт об инциденте со стыковкой по возвращении на [us-pos] крейсер."
+    "strDesc": "[us] [promises], что [us-subj] составит отчёт об инциденте со стыковкой по возвращении на свой крейсер."
   },
   "SOCPoliceShakedownCredentialsAllowFake": {
     "strTitle": "Показать документы",

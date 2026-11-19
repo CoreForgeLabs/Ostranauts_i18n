@@ -14506,5 +14506,447 @@
     "gender": "f",
     "animate": false,
     "plural": false
+  },
+  "ItmCanisterN2Big": {
+    "forms": {
+      "nom": "Бак N2",
+      "gen": "Бака N2",
+      "dat": "Баку N2",
+      "acc": "Бак N2",
+      "ins": "Баком N2",
+      "prep": "Баке N2"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCanisterN2BigLoose": {
+    "forms": {
+      "nom": "Баллон N2",
+      "gen": "Баллона N2",
+      "dat": "Баллону N2",
+      "acc": "Баллон N2",
+      "ins": "Баллоном N2",
+      "prep": "Баллоне N2"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster02": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster02Dmg": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster02DmgLoose": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster02Loose": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster02Off": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster03": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster03Dmg": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster03DmgLoose": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster03Loose": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster03Off": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster04": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster04Dmg": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster04DmgLoose": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster04Loose": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRCSCluster04Off": {
+    "forms": {
+      "nom": "Двигатель",
+      "gen": "Двигателя",
+      "dat": "Двигателю",
+      "acc": "Двигатель",
+      "ins": "Двигателем",
+      "prep": "Двигателе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRTG01": {
+    "forms": {
+      "nom": "РИТЭГ",
+      "gen": "РИТЭГа",
+      "dat": "РИТЭГу",
+      "acc": "РИТЭГ",
+      "ins": "РИТЭГом",
+      "prep": "РИТЭГе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRTG01Dmg": {
+    "forms": {
+      "nom": "РИТЭГ",
+      "gen": "РИТЭГа",
+      "dat": "РИТЭГу",
+      "acc": "РИТЭГ",
+      "ins": "РИТЭГом",
+      "prep": "РИТЭГе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRTG01DmgLoose": {
+    "forms": {
+      "nom": "РИТЭГ",
+      "gen": "РИТЭГа",
+      "dat": "РИТЭГу",
+      "acc": "РИТЭГ",
+      "ins": "РИТЭГом",
+      "prep": "РИТЭГе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmRTG01Loose": {
+    "forms": {
+      "nom": "РИТЭГ",
+      "gen": "РИТЭГа",
+      "dat": "РИТЭГу",
+      "acc": "РИТЭГ",
+      "ins": "РИТЭГом",
+      "prep": "РИТЭГе"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "OutfitEVA01A": {
+    "forms": {
+      "nom": "Скафандр ВКД",
+      "gen": "Скафандра ВКД",
+      "dat": "Скафандру ВКД",
+      "acc": "Скафандр ВКД",
+      "ins": "Скафандром ВКД",
+      "prep": "Скафандре ВКД"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "OutfitEVA01ADmg": {
+    "forms": {
+      "nom": "Скафандр ВКД",
+      "gen": "Скафандра ВКД",
+      "dat": "Скафандру ВКД",
+      "acc": "Скафандр ВКД",
+      "ins": "Скафандром ВКД",
+      "prep": "Скафандре ВКД"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "OutfitEVA01AOff": {
+    "forms": {
+      "nom": "Скафандр ВКД",
+      "gen": "Скафандра ВКД",
+      "dat": "Скафандру ВКД",
+      "acc": "Скафандр ВКД",
+      "ins": "Скафандром ВКД",
+      "prep": "Скафандре ВКД"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "OutfitEVA11": {
+    "forms": {
+      "nom": "Скафандр ВКД",
+      "gen": "Скафандра ВКД",
+      "dat": "Скафандру ВКД",
+      "acc": "Скафандр ВКД",
+      "ins": "Скафандром ВКД",
+      "prep": "Скафандре ВКД"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "OutfitEVA11Dmg": {
+    "forms": {
+      "nom": "Скафандр ВКД",
+      "gen": "Скафандра ВКД",
+      "dat": "Скафандру ВКД",
+      "acc": "Скафандр ВКД",
+      "ins": "Скафандром ВКД",
+      "prep": "Скафандре ВКД"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "OutfitEVA11Off": {
+    "forms": {
+      "nom": "Скафандр ВКД",
+      "gen": "Скафандра ВКД",
+      "dat": "Скафандру ВКД",
+      "acc": "Скафандр ВКД",
+      "ins": "Скафандром ВКД",
+      "prep": "Скафандре ВКД"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "OutfitPS03": {
+    "forms": {
+      "nom": "Респираторный скафандр",
+      "gen": "Респираторного скафандра",
+      "dat": "Респираторному скафандру",
+      "acc": "Респираторный скафандр",
+      "ins": "Респираторным скафандром",
+      "prep": "Респираторном скафандре"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "OutfitPS03Dmg": {
+    "forms": {
+      "nom": "Респираторный скафандр",
+      "gen": "Респираторного скафандра",
+      "dat": "Респираторному скафандру",
+      "acc": "Респираторный скафандр",
+      "ins": "Респираторным скафандром",
+      "prep": "Респираторном скафандре"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "OutfitPS05": {
+    "forms": {
+      "nom": "Респираторный скафандр",
+      "gen": "Респираторного скафандра",
+      "dat": "Респираторному скафандру",
+      "acc": "Респираторный скафандр",
+      "ins": "Респираторным скафандром",
+      "prep": "Респираторном скафандре"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "OutfitPS05Dmg": {
+    "forms": {
+      "nom": "Респираторный скафандр",
+      "gen": "Респираторного скафандра",
+      "dat": "Респираторному скафандру",
+      "acc": "Респираторный скафандр",
+      "ins": "Респираторным скафандром",
+      "prep": "Респираторном скафандре"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "OutfitPS05Off": {
+    "forms": {
+      "nom": "Респираторный скафандр",
+      "gen": "Респираторного скафандра",
+      "dat": "Респираторному скафандру",
+      "acc": "Респираторный скафандр",
+      "ins": "Респираторным скафандром",
+      "prep": "Респираторном скафандре"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "PocketBattDisp01": {
+    "forms": {
+      "nom": "Отсек для батареи",
+      "gen": "Отсека для батареи",
+      "dat": "Отсеку для батареи",
+      "acc": "Отсек для батареи",
+      "ins": "Отсеком для батареи",
+      "prep": "Отсеке для батареи"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "PocketClipPoint02": {
+    "forms": {
+      "nom": "Точка крепления",
+      "gen": "Точки крепления",
+      "dat": "Точке крепления",
+      "acc": "Точку крепления",
+      "ins": "Точкой крепления",
+      "prep": "Точке крепления"
+    },
+    "gender": "f",
+    "animate": false,
+    "plural": false
   }
 }

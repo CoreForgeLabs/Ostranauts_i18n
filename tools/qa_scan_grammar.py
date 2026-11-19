@@ -24,6 +24,20 @@ EN_DIR = os.path.join(ROOT, "langs", "en", "data")
 RU_DIR = os.path.join(ROOT, "langs", "ru", "data")
 VERBS = os.path.join(ROOT, "langs", "ru", "verbs.json")
 OUT = os.path.join(ROOT, "docs", "qa_grammar_report.json")
+# POS_TOKEN-исключения: находки, где личное притяжательное верно по-русски
+# (обладатель сам является подлежащим своей клаузы, либо идиома). Список
+# собран ручным разбором всех находок, см. docs/qa_pos_allowlist.json.
+ALLOW_POS = os.path.join(ROOT, "tools", "qa_pos_allowlist.json")
+ALLOW_POS_LEGACY = os.path.join(ROOT, "docs", "qa_pos_allowlist.json")
+
+def _pos_allowlist():
+    for path in (ALLOW_POS, ALLOW_POS_LEGACY):
+        try:
+            with io.open(path, encoding="utf-8-sig") as f:
+                return set(json.load(f).get("allow", {}).keys())
+        except Exception:
+            continue
+    return set()
 
 TOKEN_RE = re.compile(r"\[([^\[\]]+)\]")
 CYR_RE = re.compile(r"[А-Яа-яЁё]")
@@ -183,11 +197,17 @@ def main():
     for n in names:
         if n.endswith(".json") and not n.endswith("_translated.json"):
             all_f.extend(scan_file(n))
+    allow = _pos_allowlist()
+    exempt = [f for f in all_f if f["kind"] == "POS_TOKEN" and f.get("id") in allow]
+    if exempt:
+        all_f = [f for f in all_f if not (f["kind"] == "POS_TOKEN" and f.get("id") in allow)]
     by_kind = collections.Counter(f["kind"] for f in all_f)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with io.open(OUT, "w", encoding="utf-8") as f:
         json.dump({"summary": dict(by_kind), "findings": all_f}, f, ensure_ascii=False, indent=2)
     print("находок:", len(all_f))
+    if exempt:
+        print("  POS_TOKEN снято по allowlist (обладатель = подлежащее / идиома):", len(exempt))
     order = ["VERB_SWAPPED", "FROZEN_AUX", "FROZEN_VERB", "BAD_TOKEN",
              "POSSESSIVE_LOST", "POS_TOKEN", "UNTRANSLATED"]
     for k in order:
