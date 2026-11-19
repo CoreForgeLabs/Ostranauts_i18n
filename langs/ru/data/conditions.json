@@ -1810,15 +1810,15 @@
   },
   "IsPlastic": {
     "strNameFriendly": "Пластик",
-    "strDesc": "[us] [is] пластик."
+    "strDesc": "[us] — пластик."
   },
   "IsPlayer": {
     "strNameFriendly": "Игрок",
-    "strDesc": "[us] [is] аватар игрока."
+    "strDesc": "[us] — аватар игрока."
   },
   "IsPlayerCrew": {
     "strNameFriendly": "Экипаж игрока",
-    "strDesc": "[us] [is] часть экипажа игрока."
+    "strDesc": "[us] — часть экипажа игрока."
   },
   "IsPlayingGame": {
     "strNameFriendly": "Играет в игру",
@@ -1830,7 +1830,7 @@
   },
   "IsPlotGate": {
     "strNameFriendly": "Сюжетный переключатель",
-    "strDesc": "[us] [is] переключатель для изменения состояний сюжета."
+    "strDesc": "[us] — переключатель для изменения состояний сюжета."
   },
   "IsPocketable": {
     "strNameFriendly": "Карманный размер",
@@ -1842,27 +1842,27 @@
   },
   "IsPolaris": {
     "strNameFriendly": "Polaris",
-    "strDesc": "[us] [is] предмет бренда Polaris."
+    "strDesc": "[us] — предмет бренда Polaris."
   },
   "IsPolarisNavManual": {
     "strNameFriendly": "Руководство по навигации Polaris",
-    "strDesc": "[us] [is] руководство к навигационной консоли Polaris."
+    "strDesc": "[us] — руководство к навигационной консоли Polaris."
   },
   "IsPopZero": {
     "strNameFriendly": "PopZero",
-    "strDesc": "[us] [is] комната, в которой никого нет."
+    "strDesc": "[us] — комната, в которой никого нет."
   },
   "IsPortalLaunch": {
     "strNameFriendly": "Запуск портала",
-    "strDesc": "[us] [is] специальный портал для запуска начала игры."
+    "strDesc": "[us] — специальный портал для запуска начала игры."
   },
   "IsPortal": {
     "strNameFriendly": "Портал",
-    "strDesc": "[us] [is] портал, который можно открывать и закрывать."
+    "strDesc": "[us] — портал, который можно открывать и закрывать."
   },
   "IsPortalStuck": {
     "strNameFriendly": "Заклинивший портал",
-    "strDesc": "[us] [is] портал, который [is] заклинило в закрытом состоянии."
+    "strDesc": "[us] — портал, который [is] заклинило в закрытом состоянии."
   },
   "IsPortAuthority": {
     "strNameFriendly": "Работает на администрацию порта",
@@ -1870,11 +1870,11 @@
   },
   "IsPowerConduit": {
     "strNameFriendly": "Силовой кабель",
-    "strDesc": "[us] [is] кабель питания."
+    "strDesc": "[us] — кабель питания."
   },
   "IsPowerPath": {
     "strNameFriendly": "Энергопуть",
-    "strDesc": "[us] [is] тайл, проводящий энергию."
+    "strDesc": "[us] — тайл, проводящий энергию."
   },
   "IsPowered": {
     "strNameFriendly": "Под питанием",
@@ -1882,11 +1882,11 @@
   },
   "IsPowerJack": {
     "strNameFriendly": "Разъем питания",
-    "strDesc": "[us] [is] тайл, на котором [has] разъем питания."
+    "strDesc": "[us] — тайл, на котором [has] разъем питания."
   },
   "IsPowerGen": {
     "strNameFriendly": "Генератор энергии",
-    "strDesc": "[us] [is] генератор энергии."
+    "strDesc": "[us] — генератор энергии."
   },
   "IsPowerInputIgnore": {
     "strNameFriendly": "Игнорировать ввод энергии",
@@ -1906,15 +1906,15 @@
   },
   "IsPowerStorage": {
     "strNameFriendly": "Хранит энергию",
-    "strDesc": "[us] [is] накопитель энергии."
+    "strDesc": "[us] — накопитель энергии."
   },
   "IsPowerSwitch": {
     "strNameFriendly": "Выключатель питания",
-    "strDesc": "[us] [is] выключатель питания."
+    "strDesc": "[us] — выключатель питания."
   },
   "IsPrescription": {
     "strNameFriendly": "Рецептурный",
-    "strDesc": "[us] [is] рецептурный препарат."
+    "strDesc": "[us] — рецептурный препарат."
   },
   "IsPreserved": {
     "strNameFriendly": "Законсервированный",
@@ -1930,7 +1930,7 @@
   },
   "IsPSHelmet": {
     "strNameFriendly": "Шлем скафандра",
-    "strDesc": "[us] [is] шлем скафандра."
+    "strDesc": "[us] — шлем скафандра."
   },
   "IsPSHUD": {
     "strNameFriendly": "ИЛС скафандра",
@@ -1938,7 +1938,7 @@
   },
   "IsPSSuit": {
     "strNameFriendly": "Скафандр",
-    "strDesc": "[us] [is] скафандр."
+    "strDesc": "[us] — скафандр."
   },
   "IsPunchStrongBlocked": {
     "strNameFriendly": "Сильный удар заблокирован",
@@ -1950,31 +1950,31 @@
   },
   "IsQuality": {
     "strNameFriendly": "Высокое качество",
-    "strDesc": "[us] [is] высокого качества."
+    "strDesc": "[us] — высокого качества."
   },
   "IsRacingLicensePoint": {
     "strNameFriendly": "Очки лицензии",
-    "strDesc": "[us] [is] очко гоночной лицензии."
+    "strDesc": "[us] — очко гоночной лицензии."
   },
   "IsRacingBronzeLicense": {
     "strNameFriendly": "Бронзовая лицензия",
-    "strDesc": "[us] [is] бронзовая гоночная лицензия."
+    "strDesc": "[us] — бронзовая гоночная лицензия."
   },
   "IsRacingSilverLicense": {
     "strNameFriendly": "Серебряная лицензия",
-    "strDesc": "[us] [is] серебряная гоночная лицензия."
+    "strDesc": "[us] — серебряная гоночная лицензия."
   },
   "IsRacingGoldLicense": {
     "strNameFriendly": "Золотая лицензия",
-    "strDesc": "[us] [is] золотая гоночная лицензия."
+    "strDesc": "[us] — золотая гоночная лицензия."
   },
   "IsRacingDiamondLicense": {
     "strNameFriendly": "Алмазная лицензия",
-    "strDesc": "[us] [is] алмазная гоночная лицензия."
+    "strDesc": "[us] — алмазная гоночная лицензия."
   },
   "IsRacingKiosk": {
     "strNameFriendly": "Гоночный киоск",
-    "strDesc": "[us] [is] гоночный киоск."
+    "strDesc": "[us] — гоночный киоск."
   },
   "IsRaceLeagueOffered": {
     "strNameFriendly": "Предлагает гоночные лиги",
@@ -1998,35 +1998,35 @@
   },
   "IsRack": {
     "strNameFriendly": "Стеллаж",
-    "strDesc": "[us] [is] стеллаж для хранения."
+    "strDesc": "[us] — стеллаж для хранения."
   },
   "IsRack1x1": {
     "strNameFriendly": "Стеллаж 0,33 м",
-    "strDesc": "[us] [is] узкий стеллаж для хранения."
+    "strDesc": "[us] — узкий стеллаж для хранения."
   },
   "IsRack1x1Dorm": {
     "strNameFriendly": "Стеллаж 0,33 м",
-    "strDesc": "[us] [is] узкий стеллаж для хранения."
+    "strDesc": "[us] — узкий стеллаж для хранения."
   },
   "IsRack1x2": {
     "strNameFriendly": "Стеллаж 0,66 м",
-    "strDesc": "[us] [is] стеллаж для хранения."
+    "strDesc": "[us] — стеллаж для хранения."
   },
   "IsRack1x3": {
     "strNameFriendly": "Стеллаж 1 м",
-    "strDesc": "[us] [is] стеллаж для хранения."
+    "strDesc": "[us] — стеллаж для хранения."
   },
   "IsRack1x4": {
     "strNameFriendly": "Стеллаж 1,33 м",
-    "strDesc": "[us] [is] длинный стеллаж для хранения."
+    "strDesc": "[us] — длинный стеллаж для хранения."
   },
   "IsRack2x2C": {
     "strNameFriendly": "Угловой стеллаж",
-    "strDesc": "[us] [is] угловой стеллаж для хранения."
+    "strDesc": "[us] — угловой стеллаж для хранения."
   },
   "IsRackUnder": {
     "strNameFriendly": "Подпольный отсек",
-    "strDesc": "[us] [is] подпольный отсек для хранения."
+    "strDesc": "[us] — подпольный отсек для хранения."
   },
   "IsRadioactive": {
     "strNameFriendly": "Радиоактивный",
@@ -2034,39 +2034,39 @@
   },
   "IsRakow": {
     "strNameFriendly": "Rakow",
-    "strDesc": "[us] [is] предмет бренда Rakow."
+    "strDesc": "[us] — предмет бренда Rakow."
   },
   "IsRaw": {
     "strNameFriendly": "Сырой",
-    "strDesc": "[us] [is] сырой/неприготовленный."
+    "strDesc": "[us] — сырой/неприготовленный."
   },
   "IsRawMaterial": {
     "strNameFriendly": "Сырье",
-    "strDesc": "[us] [is] необработанное промышленное сырье."
+    "strDesc": "[us] — необработанное промышленное сырье."
   },
   "IsRCSCluster": {
     "strNameFriendly": "Блок РСУ",
-    "strDesc": "[us] [is] группа двигателей РСУ."
+    "strDesc": "[us] — группа двигателей РСУ."
   },
   "IsRCSReg": {
     "strNameFriendly": "Регулятор РСУ",
-    "strDesc": "[us] [is] впускной регулятор РСУ."
+    "strDesc": "[us] — впускной регулятор РСУ."
   },
   "IsRechargingContainer": {
     "strNameFriendly": "Заряжающий контейнер",
-    "strDesc": "[us] [is] контейнер, который может заряжать свое содержимое."
+    "strDesc": "[us] — контейнер, который может заряжать свое содержимое."
   },
   "IsReactorIC": {
     "strNameFriendly": "Термоядерный реактор ИУ",
-    "strDesc": "[us] [is] термоядерный реактор с инерциальным удержанием."
+    "strDesc": "[us] — термоядерный реактор с инерциальным удержанием."
   },
   "IsReactorIC02": {
     "strNameFriendly": "Термоядерный реактор ИУ",
-    "strDesc": "[us] [is] термоядерный реактор с инерциальным удержанием для использования на станциях и других стационарных объектах."
+    "strDesc": "[us] — термоядерный реактор с инерциальным удержанием для использования на станциях и других стационарных объектах."
   },
   "IsReactorIC03": {
     "strNameFriendly": "ReactorIC03",
-    "strDesc": "[us] [is] термоядерный реактор с инерциальным удержанием типа 03."
+    "strDesc": "[us] — термоядерный реактор с инерциальным удержанием типа 03."
   },
   "IsReadable": {
     "strNameFriendly": "Читаемый",
@@ -2114,7 +2114,7 @@
   },
   "IsRecVidGame": {
     "strNameFriendly": "Развлекательная игра",
-    "strDesc": "[us] [is] развлекательный мультимедийный игровой предмет."
+    "strDesc": "[us] — развлекательный мультимедийный игровой предмет."
   },
   "IsRecVidGame01": {
     "strNameFriendly": "Прорыв 2К79",
@@ -2130,7 +2130,7 @@
   },
   "IsRefuelKiosk": {
     "strNameFriendly": "Киоск дозаправки",
-    "strDesc": "[us] [is] киоск станционных услуг."
+    "strDesc": "[us] — киоск станционных услуг."
   },
   "IsReserved": {
     "strNameFriendly": "Зарезервировано",
@@ -2146,19 +2146,19 @@
   },
   "IsRobberRobbing": {
     "strNameFriendly": "Грабящий бандит",
-    "strDesc": "[us] [is] бандит, который в данный момент пытается ограбить цель."
+    "strDesc": "[us] — бандит, который в данный момент пытается ограбить цель."
   },
   "IsRobot": {
     "strNameFriendly": "Дрон",
-    "strDesc": "[us] [is] роботизированный дрон."
+    "strDesc": "[us] — роботизированный дрон."
   },
   "IsRobotOS": {
     "strNameFriendly": "ОС дрона",
-    "strDesc": "[us] [is] операционная система дрона."
+    "strDesc": "[us] — операционная система дрона."
   },
   "IsRoom": {
     "strNameFriendly": "Комната",
-    "strDesc": "[us] [is] комната."
+    "strDesc": "[us] — комната."
   },
   "IsRoomStat": {
     "strNameFriendly": "Параметр комнаты",
@@ -2166,11 +2166,11 @@
   },
   "IsRTA": {
     "strNameFriendly": "RTA",
-    "strDesc": "[us] [is] блок перезарядного бака."
+    "strDesc": "[us] — блок перезарядного бака."
   },
   "IsRYO": {
     "strNameFriendly": "Ryokka",
-    "strDesc": "[us] [is] предмет бренда Ryokka."
+    "strDesc": "[us] — предмет бренда Ryokka."
   },
   "IsSalvageValueHigh": {
     "strNameFriendly": "Ценный лом",
@@ -2178,27 +2178,27 @@
   },
   "IsSanDiegoTrader": {
     "strNameFriendly": "Торговец Сан-Диего",
-    "strDesc": "[us] [is] торговец на Сан-Диего"
+    "strDesc": "[us] — торговец на Сан-Диего"
   },
   "IsSanDiegoTraderBingham": {
     "strNameFriendly": "Торговец Бингэма Сан-Диего",
-    "strDesc": "[us] [is] торговец Бингэма Сан-Диего"
+    "strDesc": "[us] — торговец Бингэма Сан-Диего"
   },
   "IsSanDiegoTraderPolaris": {
     "strNameFriendly": "Торговец Polaris Сан-Диего",
-    "strDesc": "[us] [is] торговец Polaris Сан-Диего"
+    "strDesc": "[us] — торговец Polaris Сан-Диего"
   },
   "IsSanDiegoTraderRenbao": {
     "strNameFriendly": "Торговец Renbao Сан-Диего",
-    "strDesc": "[us] [is] торговец Renbao Сан-Диего"
+    "strDesc": "[us] — торговец Renbao Сан-Диего"
   },
   "IsSanDiegoTraderGEC": {
     "strNameFriendly": "Торговец GEC Сан-Диего",
-    "strDesc": "[us] [is] торговец GEC Сан-Диего"
+    "strDesc": "[us] — торговец GEC Сан-Диего"
   },
   "IsSanDiegoTraderClothes": {
     "strNameFriendly": "Торговец одеждой Сан-Диего",
-    "strDesc": "[us] [is] торговец одеждой Сан-Диего"
+    "strDesc": "[us] — торговец одеждой Сан-Диего"
   },
   "IsSanDiegoClothes": {
     "strNameFriendly": "Одежда Сан-Диего",
@@ -2206,7 +2206,7 @@
   },
   "IsSanDiegoTraderShoes": {
     "strNameFriendly": "Торговец обувью Сан-Диего",
-    "strDesc": "[us] [is] торговец обувью Сан-Диего"
+    "strDesc": "[us] — торговец обувью Сан-Диего"
   },
   "IsSanDiegoShoes": {
     "strNameFriendly": "Обувь Сан-Диего",
@@ -2214,71 +2214,71 @@
   },
   "IsSanDiegoTraderCollectiveElectric": {
     "strNameFriendly": "Торговец Collective Electric Сан-Диего",
-    "strDesc": "[us] [is] торговец Collective Electric Сан-Диего"
+    "strDesc": "[us] — торговец Collective Electric Сан-Диего"
   },
   "IsSanDiegoTraderRakow": {
     "strNameFriendly": "Торговец Rakow Сан-Диего",
-    "strDesc": "[us] [is] торговец Rakow Сан-Диего"
+    "strDesc": "[us] — торговец Rakow Сан-Диего"
   },
   "IsSanDiegoTraderKang": {
     "strNameFriendly": "Торговец Kang Сан-Диего",
-    "strDesc": "[us] [is] торговец Kang Сан-Диего"
+    "strDesc": "[us] — торговец Kang Сан-Диего"
   },
   "IsSanDiegoTraderSulaiman": {
     "strNameFriendly": "Торговец Sulaiman Сан-Диего",
-    "strDesc": "[us] [is] торговец Sulaiman Сан-Диего"
+    "strDesc": "[us] — торговец Sulaiman Сан-Диего"
   },
   "IsSanDiegoTraderWeber": {
     "strNameFriendly": "Торговец Weber Сан-Диего",
-    "strDesc": "[us] [is] торговец Weber Сан-Диего"
+    "strDesc": "[us] — торговец Weber Сан-Диего"
   },
   "IsSanDiegoTraderHorang": {
     "strNameFriendly": "Торговец Horang Сан-Диего",
-    "strDesc": "[us] [is] торговец Horang Сан-Диего"
+    "strDesc": "[us] — торговец Horang Сан-Диего"
   },
   "IsSanDiegoTraderHalvorson": {
     "strNameFriendly": "Торговец Halvorson Сан-Диего",
-    "strDesc": "[us] [is] торговец Halvorson Сан-Диего"
+    "strDesc": "[us] — торговец Halvorson Сан-Диего"
   },
   "IsSanDiegoTraderBlackWing": {
     "strNameFriendly": "Торговец BlackWing Сан-Диего",
-    "strDesc": "[us] [is] торговец BlackWing Сан-Диего"
+    "strDesc": "[us] — торговец BlackWing Сан-Диего"
   },
   "IsSanDiegoTraderFutureFoods": {
     "strNameFriendly": "Торговец Future Foods Сан-Диего",
-    "strDesc": "[us] [is] торговец Future Foods Сан-Диего"
+    "strDesc": "[us] — торговец Future Foods Сан-Диего"
   },
   "IsSanDiegoTraderGott": {
     "strNameFriendly": "Торговец Gott Сан-Диего",
-    "strDesc": "[us] [is] торговец Gott Сан-Диего"
+    "strDesc": "[us] — торговец Gott Сан-Диего"
   },
   "IsScrap": {
     "strNameFriendly": "Лом",
-    "strDesc": "[us] [is] отработанный лом."
+    "strDesc": "[us] — отработанный лом."
   },
   "IsScreen": {
     "strNameFriendly": "Экран",
-    "strDesc": "[us] [is] экран."
+    "strDesc": "[us] — экран."
   },
   "IsSealTemp": {
     "strNameFriendly": "Временная герметизация",
-    "strDesc": "[us] [is] предмет с временной герметизацией."
+    "strDesc": "[us] — предмет с временной герметизацией."
   },
   "IsShaft": {
     "strNameFriendly": "Вал",
-    "strDesc": "[us] [is] вал."
+    "strDesc": "[us] — вал."
   },
   "IsSharpEdge": {
     "strNameFriendly": "Острый край",
-    "strDesc": "[us] [is] острый край."
+    "strDesc": "[us] — острый край."
   },
   "IsSharpPoint": {
     "strNameFriendly": "Острый кончик",
-    "strDesc": "[us] [is] острый кончик."
+    "strDesc": "[us] — острый кончик."
   },
   "IsSheet": {
     "strNameFriendly": "Лист",
-    "strDesc": "[us] [is] плоский лист."
+    "strDesc": "[us] — плоский лист."
   },
   "IsShiftFree": {
     "strNameFriendly": "Свободная смена",
@@ -2294,15 +2294,15 @@
   },
   "IsShip": {
     "strNameFriendly": "Корабль",
-    "strDesc": "[us] [is] корабль"
+    "strDesc": "[us] — корабль"
   },
   "IsShipSpecialItem": {
     "strNameFriendly": "Особый корабельный предмет",
-    "strDesc": "[us] [is] особый предмет, за которым кораблям нужно следить. Например, для неглубокой загрузки"
+    "strDesc": "[us] — особый предмет, за которым кораблям нужно следить. Например, для неглубокой загрузки"
   },
   "IsShoe": {
     "strNameFriendly": "Обувь",
-    "strDesc": "[us] [is] предмет обуви"
+    "strDesc": "[us] — предмет обуви"
   },
   "IsShuttingDown": {
     "strNameFriendly": "Выключение",
@@ -2310,11 +2310,11 @@
   },
   "IsSignNeon": {
     "strNameFriendly": "Неоновая вывеска",
-    "strDesc": "[us] [is] неоновая вывеска."
+    "strDesc": "[us] — неоновая вывеска."
   },
   "IsSink": {
     "strNameFriendly": "Раковина",
-    "strDesc": "[us] [is] раковина."
+    "strDesc": "[us] — раковина."
   },
   "IsSlotted": {
     "strNameFriendly": "В слоте",
@@ -2326,90 +2326,90 @@
   },
   "IsSmartlink": {
     "strNameFriendly": "Smartlink",
-    "strDesc": "[us] [is] продукт бренда Smartlink."
+    "strDesc": "[us] — продукт бренда Smartlink."
   },
   "IsSocial": {
     "strNameFriendly": "Социальный",
-    "strDesc": "[us] [is] социальная сущность с отношениями."
+    "strDesc": "[us] — социальная сущность с отношениями."
   },
   "IsSocialItem": {
     "strNameFriendly": "Социальный предмет",
-    "strDesc": "[us] [is] социальный предмет."
+    "strDesc": "[us] — социальный предмет."
   },
   "IsSocialDarkJoke": {
     "strNameFriendly": "Черная шутка",
-    "strDesc": "[us] [is] черная шутка."
+    "strDesc": "[us] — черная шутка."
   },
   "IsSocialDefy": {
     "strNameFriendly": "Неповиновение",
-    "strDesc": "[us] [is] неповиновение."
+    "strDesc": "[us] — неповиновение."
   },
   "IsSocialEncourage": {
     "strNameFriendly": "Поощрение",
-    "strDesc": "[us] [is] поощрение."
+    "strDesc": "[us] — поощрение."
   },
   "IsSocialFishCompliment": {
     "strNameFriendly": "Выпрашивание комплимента",
-    "strDesc": "[us] [is] выпрашивание комплимента."
+    "strDesc": "[us] — выпрашивание комплимента."
   },
   "IsSocialNameDropCrim": {
     "strNameFriendly": "Упомянуть вашего криминального контакта",
-    "strDesc": "[us] [is] криминальный контакт, которого игрок может упомянуть в разговоре."
+    "strDesc": "[us] — криминальный контакт, которого игрок может упомянуть в разговоре."
   },
   "IsSocialNameDropLEO": {
     "strNameFriendly": "Упомянуть вашего контакта из правоохранительных органов",
-    "strDesc": "[us] [is] контакт из правоохранительных органов, которого игрок может упомянуть в разговоре."
+    "strDesc": "[us] — контакт из правоохранительных органов, которого игрок может упомянуть в разговоре."
   },
   "IsSocialNameDropManager": {
     "strNameFriendly": "Упомянуть вашего корпоративного контакта",
-    "strDesc": "[us] [is] контакт из корпоративного руководства, которого игрок может упомянуть в разговоре."
+    "strDesc": "[us] — контакт из корпоративного руководства, которого игрок может упомянуть в разговоре."
   },
   "IsSocialInsult": {
     "strNameFriendly": "Оскорбление",
-    "strDesc": "[us] [is] оскорбление."
+    "strDesc": "[us] — оскорбление."
   },
   "IsSocialInspirePurpose": {
     "strNameFriendly": "Вдохновить целью",
-    "strDesc": "[us] [is] вдохновение с целью."
+    "strDesc": "[us] — вдохновение с целью."
   },
   "IsSocialInviteDrink": {
     "strNameFriendly": "Пригласить выпить",
-    "strDesc": "[us] [is] приглашение выпить."
+    "strDesc": "[us] — приглашение выпить."
   },
   "IsSocialOfferSmoke": {
     "strNameFriendly": "Предложить покурить",
-    "strDesc": "[us] [is] предложение покурить."
+    "strDesc": "[us] — предложение покурить."
   },
   "IsSocialPretendCatch": {
     "strNameFriendly": "Притвориться, что поймал",
-    "strDesc": "[us] [is] притворный лов."
+    "strDesc": "[us] — притворный лов."
   },
   "IsSocialPretendFumble": {
     "strNameFriendly": "Притвориться, что выронил.",
-    "strDesc": "[us] [is] притворная неловкость."
+    "strDesc": "[us] — притворная неловкость."
   },
   "IsSocialReassure": {
     "strNameFriendly": "Успокоить",
-    "strDesc": "[us] [is] успокоение."
+    "strDesc": "[us] — успокоение."
   },
   "IsSocialReminisce": {
     "strNameFriendly": "Воспоминания",
-    "strDesc": "[us] [is] воспоминание."
+    "strDesc": "[us] — воспоминание."
   },
   "IsSocialShareAnotherStory": {
     "strNameFriendly": "Поделиться другой историей",
-    "strDesc": "[us] [is] рассказ другой истории."
+    "strDesc": "[us] — рассказ другой истории."
   },
   "IsSocialShootersSuck": {
     "strNameFriendly": "Стрелки отстой. Да здравствуют Воины!",
-    "strDesc": "[us] [is] «стрелки отстой»."
+    "strDesc": "[us] — «стрелки отстой»."
   },
   "IsSocialThrowPass": {
     "strNameFriendly": "Бросить пас",
-    "strDesc": "[us] [is] пас броском."
+    "strDesc": "[us] — пас броском."
   },
   "IsBlue": {
-    "strDesc": "[us] [is] синего цвета.",
+    "strDesc": "[us] — синего цвета.",
     "strNameFriendly": "Синий"
   },
   "IsBoarding": {
@@ -2422,7 +2422,7 @@
   },
   "IsBodyPart": {
     "strNameFriendly": "Часть тела",
-    "strDesc": "[us] [is] часть тела существа, например, рука или нога."
+    "strDesc": "[us] — часть тела существа, например, рука или нога."
   },
   "IsBodySet": {
     "strDesc": "Игрок использовал [us] для настройки внешности.",
@@ -2430,15 +2430,15 @@
   },
   "IsBOFan": {
     "strNameFriendly": "Фанат Лиги Breakout",
-    "strDesc": "[us] [is] фанат Лиги Breakout."
+    "strDesc": "[us] — фанат Лиги Breakout."
   },
   "IsBoneDensityMed": {
     "strNameFriendly": "Препарат для плотности костей и от атрофии",
-    "strDesc": "[us] [is] рецептурный препарат для укрепления костей и мышц."
+    "strDesc": "[us] — рецептурный препарат для укрепления костей и мышц."
   },
   "IsBow": {
     "strNameFriendly": "Лук",
-    "strDesc": "[us] [is] оружие — лук."
+    "strDesc": "[us] — оружие — лук."
   },
   "IsBrush": {
     "strNameFriendly": "Щетка",
@@ -2450,7 +2450,7 @@
   },
   "IsBrown": {
     "strNameFriendly": "Коричневый",
-    "strDesc": "[us] [is] коричневого цвета."
+    "strDesc": "[us] — коричневого цвета."
   },
   "IsBurnable": {
     "strNameFriendly": "Горючий",
@@ -2458,11 +2458,11 @@
   },
   "IsCargoPod": {
     "strNameFriendly": "Грузовой отсек",
-    "strDesc": "[us] [is] снаряжение грузового отсека."
+    "strDesc": "[us] — снаряжение грузового отсека."
   },
   "IsCargo": {
     "strNameFriendly": "Груз",
-    "strDesc": "[us] [is] предмет массового груза."
+    "strDesc": "[us] — предмет массового груза."
   },
   "IsCargoBasic": {
     "strNameFriendly": "Стандартный грузовой отсек",
@@ -2482,119 +2482,119 @@
   },
   "IsCargoWeb": {
     "strNameFriendly": "Грузовая сеть",
-    "strDesc": "[us] [is] грузовая сеть."
+    "strDesc": "[us] — грузовая сеть."
   },
   "IsCategoryConsumerGoods": {
     "strNameFriendly": "Категория: Потребительские товары",
-    "strDesc": "[us] [is] предмет потребительских товаров."
+    "strDesc": "[us] — предмет потребительских товаров."
   },
   "IsCategoryControlSystems": {
     "strNameFriendly": "Категория: Системы управления",
-    "strDesc": "[us] [is] элемент системы управления."
+    "strDesc": "[us] — элемент системы управления."
   },
   "IsCategoryD2O": {
     "strNameFriendly": "Категория: D2O",
-    "strDesc": "[us] [is] топливо D2O."
+    "strDesc": "[us] — топливо D2O."
   },
   "IsCategoryElectronics": {
     "strNameFriendly": "Категория: Электроника",
-    "strDesc": "[us] [is] электронный компонент."
+    "strDesc": "[us] — электронный компонент."
   },
   "IsCategoryFood": {
     "strNameFriendly": "Категория: Еда",
-    "strDesc": "[us] [is] продукт питания."
+    "strDesc": "[us] — продукт питания."
   },
   "IsCategoryFurniture": {
     "strNameFriendly": "Категория: Мебель",
-    "strDesc": "[us] [is] предмет мебели."
+    "strDesc": "[us] — предмет мебели."
   },
   "IsCategoryFusionParts": {
     "strNameFriendly": "Категория: Детали термоядерного синтеза",
-    "strDesc": "[us] [is] деталь термоядерного реактора."
+    "strDesc": "[us] — деталь термоядерного реактора."
   },
   "IsCategoryHe3": {
     "strNameFriendly": "Категория: He-3",
-    "strDesc": "[us] [is] топливо гелий-3."
+    "strDesc": "[us] — топливо гелий-3."
   },
   "IsCategoryHull": {
     "strNameFriendly": "Категория: Корпус",
-    "strDesc": "[us] [is] элемент корпуса."
+    "strDesc": "[us] — элемент корпуса."
   },
   "IsCategoryHVAC": {
     "strNameFriendly": "Категория: ОВК",
-    "strDesc": "[us] [is] оборудование для систем ОВК."
+    "strDesc": "[us] — оборудование для систем ОВК."
   },
   "IsCategoryIndustrialProducts": {
     "strNameFriendly": "Категория: Промышленные товары",
-    "strDesc": "[us] [is] продукт промышленного производства или деталь оборудования."
+    "strDesc": "[us] — продукт промышленного производства или деталь оборудования."
   },
   "IsCategoryIntoxicants": {
     "strNameFriendly": "Категория: Опьяняющие вещества",
-    "strDesc": "[us] [is] употребляемое опьяняющее вещество."
+    "strDesc": "[us] — употребляемое опьяняющее вещество."
   },
   "IsCategoryLifeSupport": {
     "strNameFriendly": "Категория: Жизнеобеспечение",
-    "strDesc": "[us] [is] предмет, используемый в системах жизнеобеспечения."
+    "strDesc": "[us] — предмет, используемый в системах жизнеобеспечения."
   },
   "IsCategoryLuxuryGoods": {
     "strNameFriendly": "Категория: Предметы роскоши",
-    "strDesc": "[us] [is] предмет роскоши."
+    "strDesc": "[us] — предмет роскоши."
   },
   "IsCategoryMedia": {
     "strNameFriendly": "Категория: Медиа",
-    "strDesc": "[us] [is] предмет медиа, культуры или развлечений."
+    "strDesc": "[us] — предмет медиа, культуры или развлечений."
   },
   "IsCategoryMedical": {
     "strNameFriendly": "Категория: Медицина",
-    "strDesc": "[us] [is] медицинский предмет."
+    "strDesc": "[us] — медицинский предмет."
   },
   "IsCategoryMetals": {
     "strNameFriendly": "Категория: Металлы",
-    "strDesc": "[us] [is] металл."
+    "strDesc": "[us] — металл."
   },
   "IsCategoryMisc": {
     "strNameFriendly": "Категория: Разное",
-    "strDesc": "[us] [is] прочий предмет."
+    "strDesc": "[us] — прочий предмет."
   },
   "IsCategoryStorage": {
     "strNameFriendly": "Категория: Хранилища",
-    "strDesc": "[us] [is] предмет для хранения."
+    "strDesc": "[us] — предмет для хранения."
   },
   "IsCategoryOre": {
     "strNameFriendly": "Категория: Руда",
-    "strDesc": "[us] [is] руда."
+    "strDesc": "[us] — руда."
   },
   "IsCategoryPlastics": {
     "strNameFriendly": "Категория: Пластмассы",
-    "strDesc": "[us] [is] предмет из пластика."
+    "strDesc": "[us] — предмет из пластика."
   },
   "IsCategorySensors": {
     "strNameFriendly": "Категория: Датчики",
-    "strDesc": "[us] [is] сенсорный элемент."
+    "strDesc": "[us] — сенсорный элемент."
   },
   "IsCategoryScience": {
     "strNameFriendly": "Категория: Наука",
-    "strDesc": "[us] [is] научные данные, образцы или оборудование."
+    "strDesc": "[us] — научные данные, образцы или оборудование."
   },
   "IsCategorySpaceSuits": {
     "strNameFriendly": "Категория: Скафандры",
-    "strDesc": "[us] [is] элемент скафандра."
+    "strDesc": "[us] — элемент скафандра."
   },
   "IsCategorySpareParts": {
     "strNameFriendly": "Категория: Запчасти",
-    "strDesc": "[us] [is] запасная часть."
+    "strDesc": "[us] — запасная часть."
   },
   "IsCategoryTextiles": {
     "strNameFriendly": "Категория: Текстиль",
-    "strDesc": "[us] [is] текстильное изделие или предмет одежды."
+    "strDesc": "[us] — текстильное изделие или предмет одежды."
   },
   "IsCategoryTools": {
     "strNameFriendly": "Категория: Инструменты",
-    "strDesc": "[us] [is] инструмент."
+    "strDesc": "[us] — инструмент."
   },
   "IsCategoryTrash": {
     "strNameFriendly": "Категория: Мусор",
-    "strDesc": "[us] [is] мусор."
+    "strDesc": "[us] — мусор."
   },
   "IsCategoryVolatiles": {
     "strNameFriendly": "Категория: Летучие вещества",
@@ -2602,11 +2602,11 @@
   },
   "IsCategoryWater": {
     "strNameFriendly": "Категория: Вода",
-    "strDesc": "[us] [is] питьевая вода."
+    "strDesc": "[us] — питьевая вода."
   },
   "IsCategoryWeapons": {
     "strNameFriendly": "Категория: Оружие",
-    "strDesc": "[us] [is] оружие."
+    "strDesc": "[us] — оружие."
   },
   "IsCaffeine": {
     "strNameFriendly": "Кофеин",
@@ -2618,7 +2618,7 @@
   },
   "IsCareerKiosk": {
     "strNameFriendly": "Карьерный киоск",
-    "strDesc": "[us] [is] карьерный киоск."
+    "strDesc": "[us] — карьерный киоск."
   },
   "IsCareerSet": {
     "strDesc": "Игрок использовал [us] для выбора карьеры.",
@@ -2630,23 +2630,23 @@
   },
   "IsCathcartNorth": {
     "strNameFriendly": "Северный Кэткарт",
-    "strDesc": "[us] [is] продукт бренда Cathcart North."
+    "strDesc": "[us] — продукт бренда Cathcart North."
   },
   "IsCAYL": {
     "strNameFriendly": "Caylon",
-    "strDesc": "[us] [is] предмет бренда Caylon."
+    "strDesc": "[us] — предмет бренда Caylon."
   },
   "IsCCTV": {
     "strNameFriendly": "ТВ с субтитрами",
-    "strDesc": "[us] [is] телевизор с эффектом скрытых субтитров."
+    "strDesc": "[us] — телевизор с эффектом скрытых субтитров."
   },
   "IsCCTVDrama": {
     "strNameFriendly": "Драма на CCTV",
-    "strDesc": "[us] [is] телевизор с эффектом скрытых субтитров, транслирующий драматическую передачу."
+    "strDesc": "[us] — телевизор с эффектом скрытых субтитров, транслирующий драматическую передачу."
   },
   "IsCeiling": {
     "strNameFriendly": "Потолок",
-    "strDesc": "[us] [is] потолочный объект."
+    "strDesc": "[us] — потолочный объект."
   },
   "IsInChargen": {
     "strNameFriendly": "В создании персонажа",
@@ -2658,7 +2658,7 @@
   },
   "IsChair": {
     "strNameFriendly": "Сиденье",
-    "strDesc": "[us] [is] сиденье, на котором можно сидеть."
+    "strDesc": "[us] — сиденье, на котором можно сидеть."
   },
   "IsChambered45": {
     "strNameFriendly": "Под патроны .45 ACP",
@@ -2686,23 +2686,23 @@
   },
   "IsChargerDrill01": {
     "strNameFriendly": "Зарядное устройство Gott",
-    "strDesc": "[us] [is] зарядное устройство для аккумуляторов дрели Gott."
+    "strDesc": "[us] — зарядное устройство для аккумуляторов дрели Gott."
   },
   "IsChargerEVA": {
     "strNameFriendly": "Зарядное устройство для ВКД",
-    "strDesc": "[us] [is] зарядное устройство для аккумуляторов скафандров ВКД Bingham-12."
+    "strDesc": "[us] — зарядное устройство для аккумуляторов скафандров ВКД Bingham-12."
   },
   "IsCharger04": {
     "strNameFriendly": "Зарядное устройство для лазера",
-    "strDesc": "[us] [is] зарядное устройство для аккумуляторов лазерной горелки Weber."
+    "strDesc": "[us] — зарядное устройство для аккумуляторов лазерной горелки Weber."
   },
   "IsChargerWelder01": {
     "strNameFriendly": "Зарядное устройство Halvorson",
-    "strDesc": "[us] [is] зарядное устройство для аккумуляторов сварочного аппарата трения Halvorson."
+    "strDesc": "[us] — зарядное устройство для аккумуляторов сварочного аппарата трения Halvorson."
   },
   "IsCigarette": {
     "strNameFriendly": "Сигарета",
-    "strDesc": "[us] [is] сигарета."
+    "strDesc": "[us] — сигарета."
   },
   "IsClear": {
     "strNameFriendly": "Прозрачный",
@@ -2714,15 +2714,15 @@
   },
   "IsClue": {
     "strNameFriendly": "Улика",
-    "strDesc": "[us] [is] улика, ведущая к эзотерическим истинам. Ищите другие, чтобы постичь реальность."
+    "strDesc": "[us] — улика, ведущая к эзотерическим истинам. Ищите другие, чтобы постичь реальность."
   },
   "IsCoffeeMachine": {
     "strNameFriendly": "Кофемашина",
-    "strDesc": "[us] [is] кофемашина."
+    "strDesc": "[us] — кофемашина."
   },
   "IsCollectiveElectric": {
     "strNameFriendly": "Электрический коллектив",
-    "strDesc": "[us] [is] продукт бренда Collective Electric."
+    "strDesc": "[us] — продукт бренда Collective Electric."
   },
   "IsCombatActive": {
     "strNameFriendly": "Активен в бою",
@@ -2738,11 +2738,11 @@
   },
   "IsCommsKiosk": {
     "strNameFriendly": "Киоск связи",
-    "strDesc": "[us] [is] киоск связи."
+    "strDesc": "[us] — киоск связи."
   },
   "IsEmbassyKiosk": {
     "strNameFriendly": "Киоск посольства",
-    "strDesc": "[us] [is] киоск посольства."
+    "strDesc": "[us] — киоск посольства."
   },
   "IsOKLG": {
     "strNameFriendly": "Связано с ОКЛГ",
@@ -2778,47 +2778,47 @@
   },
   "IsComponent": {
     "strNameFriendly": "Компонент",
-    "strDesc": "[us] [is] компонент более крупных устройств."
+    "strDesc": "[us] — компонент более крупных устройств."
   },
   "IsComputer": {
     "strNameFriendly": "Компьютер",
-    "strDesc": "[us] [is] компьютер."
+    "strDesc": "[us] — компьютер."
   },
   "IsContainer": {
     "strNameFriendly": "Контейнер",
-    "strDesc": "[us] [is] контейнер."
+    "strDesc": "[us] — контейнер."
   },
   "IsControlPanel": {
     "strNameFriendly": "Панель управления",
-    "strDesc": "[us] [is] панель управления."
+    "strDesc": "[us] — панель управления."
   },
   "IsCooler": {
     "strNameFriendly": "Охладитель",
-    "strDesc": "[us] [is] охладитель."
+    "strDesc": "[us] — охладитель."
   },
   "IsCrate": {
     "strNameFriendly": "Ящик",
-    "strDesc": "[us] [is] грузовой ящик."
+    "strDesc": "[us] — грузовой ящик."
   },
   "IsCrewArmLLamp": {
     "strNameFriendly": "Лампа на левой руке экипажа",
-    "strDesc": "[us] [is] лампа на левой руке члена экипажа."
+    "strDesc": "[us] — лампа на левой руке члена экипажа."
   },
   "IsCrewArmRLamp": {
     "strNameFriendly": "Лампа на правой руке экипажа",
-    "strDesc": "[us] [is] лампа на правой руке члена экипажа."
+    "strDesc": "[us] — лампа на правой руке члена экипажа."
   },
   "IsCrewHandLLamp": {
     "strNameFriendly": "Лампа на левой кисти экипажа",
-    "strDesc": "[us] [is] лампа на левой кисти члена экипажа."
+    "strDesc": "[us] — лампа на левой кисти члена экипажа."
   },
   "IsCrewHandRLamp": {
     "strNameFriendly": "Лампа на правой кисти экипажа",
-    "strDesc": "[us] [is] лампа на правой кисти члена экипажа."
+    "strDesc": "[us] — лампа на правой кисти члена экипажа."
   },
   "IsCrewHeadLamp": {
     "strNameFriendly": "Налобная лампа экипажа",
-    "strDesc": "[us] [is] налобная лампа члена экипажа."
+    "strDesc": "[us] — налобная лампа члена экипажа."
   },
   "IsCrooked": {
     "strNameFriendly": "Продажный",
@@ -2830,11 +2830,11 @@
   },
   "IsCurio": {
     "strNameFriendly": "Диковинка",
-    "strDesc": "[us] [is] диковинный предмет."
+    "strDesc": "[us] — диковинный предмет."
   },
   "IsCursedMariner": {
     "strNameFriendly": "Проклятие моряка",
-    "strDesc": "[us] [is] проклятый предмет моряка."
+    "strDesc": "[us] — проклятый предмет моряка."
   },
   "IsCushion": {
     "strNameFriendly": "Амортизатор",
@@ -2842,27 +2842,27 @@
   },
   "IsCustomizableWallLight1x0": {
     "strNameFriendly": "Настраиваемый настенный светильник",
-    "strDesc": "[us] [is] настенный светильник с настраиваемым цветом."
+    "strDesc": "[us] — настенный светильник с настраиваемым цветом."
   },
   "IsLitWall1x0WhiteCoolCustom": {
     "strNameFriendly": "Установлен на синий",
-    "strDesc": "[us] [is] синий настенный светильник 1x0, цвет можно настроить."
+    "strDesc": "[us] — синий настенный светильник 1x0, цвет можно настроить."
   },
   "IsLitWall1x0WhiteWarmCustom": {
     "strNameFriendly": "Установлен на оранжевый",
-    "strDesc": "[us] [is] оранжевый настенный светильник 1x0, цвет можно настроить."
+    "strDesc": "[us] — оранжевый настенный светильник 1x0, цвет можно настроить."
   },
   "IsLitWall1x0VibrantGreenCustom": {
     "strNameFriendly": "Установлен на зеленый",
-    "strDesc": "[us] [is] зеленый настенный светильник 1x0, цвет можно настроить."
+    "strDesc": "[us] — зеленый настенный светильник 1x0, цвет можно настроить."
   },
   "IsLitWall1x0VibrantPurpleCustom": {
     "strNameFriendly": "Установлен на фиолетовый",
-    "strDesc": "[us] [is] фиолетовый настенный светильник 1x0, цвет можно настроить."
+    "strDesc": "[us] — фиолетовый настенный светильник 1x0, цвет можно настроить."
   },
   "IsLitWall1x0VibrantRedCustom": {
     "strNameFriendly": "Установлен на красный",
-    "strDesc": "[us] [is] красный настенный светильник 1x0, цвет можно настроить."
+    "strDesc": "[us] — красный настенный светильник 1x0, цвет можно настроить."
   },
   "IsDamageable": {
     "strNameFriendly": "Уязвимый",
@@ -2874,47 +2874,47 @@
   },
   "IsDataCard": {
     "strNameFriendly": "Карта данных",
-    "strDesc": "[us] [is] карта данных."
+    "strDesc": "[us] — карта данных."
   },
   "IsDataBIN": {
     "strNameFriendly": "Бинарный файл",
-    "strDesc": "[us] [is] бинарный файл."
+    "strDesc": "[us] — бинарный файл."
   },
   "IsDataBINNAV": {
     "strNameFriendly": "Файл данных NAV",
-    "strDesc": "[us] [is] файл данных NAV для стандартных навигационных консолей Polaris."
+    "strDesc": "[us] — файл данных NAV для стандартных навигационных консолей Polaris."
   },
   "IsDataIMG": {
     "strNameFriendly": "Файл изображения",
-    "strDesc": "[us] [is] файл изображения."
+    "strDesc": "[us] — файл изображения."
   },
   "IsDataSND": {
     "strNameFriendly": "Аудиофайл",
-    "strDesc": "[us] [is] аудиофайл."
+    "strDesc": "[us] — аудиофайл."
   },
   "IsDataTXT": {
     "strNameFriendly": "Текстовый файл",
-    "strDesc": "[us] [is] текстовый файл."
+    "strDesc": "[us] — текстовый файл."
   },
   "IsDataVID": {
     "strNameFriendly": "Видеофайл",
-    "strDesc": "[us] [is] видеофайл."
+    "strDesc": "[us] — видеофайл."
   },
   "IsDataItem": {
     "strNameFriendly": "Элемент данных",
-    "strDesc": "[us] [is] цифровой объект данных, такой как файл или программное обеспечение."
+    "strDesc": "[us] — цифровой объект данных, такой как файл или программное обеспечение."
   },
   "IsDataPDACracker": {
     "strNameFriendly": "R3N-B00",
-    "strDesc": "[us] [is] программа для взлома КПК Renbao."
+    "strDesc": "[us] — программа для взлома КПК Renbao."
   },
   "IsDataRobotCracker": {
     "strNameFriendly": "B43-B-G0N3",
-    "strDesc": "[us] [is] программа для взлома ОС дронов Beydat."
+    "strDesc": "[us] — программа для взлома ОС дронов Beydat."
   },
   "IsDebugHaulerBangFixed": {
     "strNameFriendly": "Исправлен баг с ударами тягача",
-    "strDesc": "[us] [is] тягач, у которого исправлен баг с ударами по станции."
+    "strDesc": "[us] — тягач, у которого исправлен баг с ударами по станции."
   },
   "IsDebugMovWorkPenaltyFixed": {
     "strDesc": "В этом сохранении исправлен баг с некорректными штрафами за движение/работу из версий 0.14.0.15 и более ранних",
@@ -2926,55 +2926,55 @@
   },
   "IsDecor": {
     "strNameFriendly": "Декор",
-    "strDesc": "[us] [is] декоративный предмет."
+    "strDesc": "[us] — декоративный предмет."
   },
   "IsDecorPoster": {
     "strNameFriendly": "Плакат",
-    "strDesc": "[us] [is] декоративный плакат."
+    "strDesc": "[us] — декоративный плакат."
   },
   "IsDecorPoster00": {
     "strNameFriendly": "Плакат 00",
-    "strDesc": "[us] [is] декоративный плакат 00."
+    "strDesc": "[us] — декоративный плакат 00."
   },
   "IsDecorPoster01": {
     "strNameFriendly": "Плакат 01",
-    "strDesc": "[us] [is] декоративный плакат 01."
+    "strDesc": "[us] — декоративный плакат 01."
   },
   "IsDecorPoster02": {
     "strNameFriendly": "Плакат 02",
-    "strDesc": "[us] [is] декоративный плакат 02."
+    "strDesc": "[us] — декоративный плакат 02."
   },
   "IsDecorPoster03": {
     "strNameFriendly": "Плакат 03",
-    "strDesc": "[us] [is] декоративный плакат 03."
+    "strDesc": "[us] — декоративный плакат 03."
   },
   "IsDecorPoster04": {
     "strNameFriendly": "Плакат 04",
-    "strDesc": "[us] [is] декоративный плакат 04."
+    "strDesc": "[us] — декоративный плакат 04."
   },
   "IsDecorPoster05": {
     "strNameFriendly": "Плакат 05",
-    "strDesc": "[us] [is] декоративный плакат 05."
+    "strDesc": "[us] — декоративный плакат 05."
   },
   "IsDecorPoster06": {
     "strNameFriendly": "Плакат 06",
-    "strDesc": "[us] [is] декоративный плакат 06."
+    "strDesc": "[us] — декоративный плакат 06."
   },
   "IsDecorPoster09": {
     "strNameFriendly": "Плакат 09",
-    "strDesc": "[us] [is] декоративный плакат 09."
+    "strDesc": "[us] — декоративный плакат 09."
   },
   "IsDecorPoster10": {
     "strNameFriendly": "Плакат 10",
-    "strDesc": "[us] [is] декоративный плакат 10."
+    "strDesc": "[us] — декоративный плакат 10."
   },
   "IsDecorPoster11": {
     "strNameFriendly": "Плакат 11",
-    "strDesc": "[us] [is] декоративный плакат 11."
+    "strDesc": "[us] — декоративный плакат 11."
   },
   "IsDecorPoster12": {
     "strNameFriendly": "Плакат 12",
-    "strDesc": "[us] [is] декоративный плакат 12."
+    "strDesc": "[us] — декоративный плакат 12."
   },
   "IsDead": {
     "strNameFriendly": "Мертв",
@@ -2982,7 +2982,7 @@
   },
   "IsDeltec": {
     "strNameFriendly": "Deltec",
-    "strDesc": "[us] [is] продукт бренда Deltec."
+    "strDesc": "[us] — продукт бренда Deltec."
   },
   "IsDerelictVictim": {
     "strNameFriendly": "Жертва на заброшенном корабле",
@@ -2990,7 +2990,7 @@
   },
   "IsDestructable": {
     "strNameFriendly": "Разрушаемый",
-    "strDesc": "[us] [is] разрушаемый предмет."
+    "strDesc": "[us] — разрушаемый предмет."
   },
   "IsDirty": {
     "strNameFriendly": "Грязный",
@@ -3002,7 +3002,7 @@
   },
   "IsDisinfectant": {
     "strNameFriendly": "Дезинфицирующее средство",
-    "strDesc": "[us] [is] дезинфицирующее средство."
+    "strDesc": "[us] — дезинфицирующее средство."
   },
   "IsDmgHUD": {
     "strNameFriendly": "Поврежденный HUD",
@@ -3010,7 +3010,7 @@
   },
   "IsDNDGroup": {
     "strNameFriendly": "Группа DND",
-    "strDesc": "[us] [is] продукт бренда DND Group."
+    "strDesc": "[us] — продукт бренда DND Group."
   },
   "IsHomeSuzhou": {
     "strDesc": "[us] родом с орбитальной станции Сучжоу.",
@@ -3110,7 +3110,7 @@
   },
   "IsHorang": {
     "strNameFriendly": "Хоранг",
-    "strDesc": "[us] [is] предметом бренда Хоранг."
+    "strDesc": "[us] — предмет бренда Хоранг."
   },
   "IsHoursLeft": {
     "strNameFriendly": "Осталось часов",
@@ -3118,15 +3118,15 @@
   },
   "IsHullPatch": {
     "strNameFriendly": "Заплатка для корпуса",
-    "strDesc": "[us] [is] заплаткой, способной заделать пробоину в корпусе."
+    "strDesc": "[us] — заплаткой, способной заделать пробоину в корпусе."
   },
   "IsHuman": {
     "strNameFriendly": "Человек",
-    "strDesc": "[us] [is] человеком."
+    "strDesc": "[us] — человеком."
   },
   "IsHydrator": {
     "strNameFriendly": "Гидратор",
-    "strDesc": "[us] [is] гидратором."
+    "strDesc": "[us] — гидратором."
   },
   "IsIdentified": {
     "strNameFriendly": "Опознано",
@@ -3134,7 +3134,7 @@
   },
   "IsIgniter": {
     "strNameFriendly": "Воспламенитель",
-    "strDesc": "[us] [is] искра или источник огня."
+    "strDesc": "[us] — искра или источник огня."
   },
   "IsImmuneCaffeine2": {
     "strNameFriendly": "Иммунитет к кофеину",
@@ -3194,7 +3194,7 @@
   },
   "IsIntelligentBeing": {
     "strNameFriendly": "Разумное существо",
-    "strDesc": "[us] [is] разумным существом и может понимать назначение инструментов, намерения и т. д. То есть не животное, насекомое и т. п. Используется в ИИ боя."
+    "strDesc": "[us] — разумным существом и может понимать назначение инструментов, намерения и т. д. То есть не животное, насекомое и т. п. Используется в ИИ боя."
   },
   "IsInUse": {
     "strNameFriendly": "Используется",
@@ -3206,79 +3206,79 @@
   },
   "IsJOBMVPCourierTestAgent": {
     "strNameFriendly": "Агент-курьер",
-    "strDesc": "[us] [is] агентом, выполняющим задание курьера."
+    "strDesc": "[us] — агент, выполняющим задание курьера."
   },
   "IsJOBMVPTestAgent": {
     "strNameFriendly": "Агент-разведчик",
-    "strDesc": "[us] [is] агентом, выполняющим задание разведки."
+    "strDesc": "[us] — агент, выполняющим задание разведки."
   },
   "IsJOBMVPTestTarget": {
     "strNameFriendly": "Цель разведки",
-    "strDesc": "[us] [is] целью задания разведки."
+    "strDesc": "[us] — цель задания разведки."
   },
   "IsJOBHeavy1Target": {
     "strNameFriendly": "Тяжелая цель",
-    "strDesc": "[us] [is] целью тяжелого задания."
+    "strDesc": "[us] — цель тяжелого задания."
   },
   "IsJOBHeavy1Agent": {
     "strNameFriendly": "Тяжелый агент",
-    "strDesc": "[us] [is] агентом тяжелого задания."
+    "strDesc": "[us] — агент тяжелого задания."
   },
   "IsJOBDeadBody1Target": {
     "strNameFriendly": "Цель: труп",
-    "strDesc": "[us] [is] целью задания с трупом."
+    "strDesc": "[us] — цель задания с трупом."
   },
   "IsJOBDeadBody1Agent": {
     "strNameFriendly": "Агент по трупам",
-    "strDesc": "[us] [is] агентом, выполняющим задание с трупом."
+    "strDesc": "[us] — агент, выполняющим задание с трупом."
   },
   "IsJOBMVPHoneypotTarget": {
     "strNameFriendly": "Цель: приманка",
-    "strDesc": "[us] [is] целью задания-приманки."
+    "strDesc": "[us] — цель задания-приманки."
   },
   "IsJOBMVPHoneypotAgent": {
     "strNameFriendly": "Агент-приманка",
-    "strDesc": "[us] [is] агентом, выполняющим задание-приманку."
+    "strDesc": "[us] — агент, выполняющим задание-приманку."
   },
   "IsJOBMVPPowerItemTarget": {
     "strNameFriendly": "Цель: энергетический предмет",
-    "strDesc": "[us] [is] целью задания с энергетическим предметом."
+    "strDesc": "[us] — цель задания с энергетическим предметом."
   },
   "IsJOBMVPPowerItemAgent": {
     "strNameFriendly": "Агент по энергетическим предметам",
-    "strDesc": "[us] [is] агентом, выполняющим задание с энергетическим предметом."
+    "strDesc": "[us] — агент, выполняющим задание с энергетическим предметом."
   },
   "IsJobsKiosk": {
     "strNameFriendly": "Киоск заданий",
-    "strDesc": "[us] [is] киоском заданий."
+    "strDesc": "[us] — киоск заданий."
   },
   "IsJumperJack": {
     "strNameFriendly": "Джампер-Джек",
-    "strDesc": "[us] [is] продуктом бренда Джампер-Джек."
+    "strDesc": "[us] — продуктом бренда Джампер-Джек."
   },
   "IsJumpsuit": {
     "strNameFriendly": "Комбинезон",
-    "strDesc": "[us] [is] комбинезоном."
+    "strDesc": "[us] — комбинезоном."
   },
   "IsJunction": {
     "strNameFriendly": "Соединение",
-    "strDesc": "[us] [is] соединением."
+    "strDesc": "[us] — соединением."
   },
   "IsKang": {
     "strNameFriendly": "Канг",
-    "strDesc": "[us] [is] предметом бренда Канг."
+    "strDesc": "[us] — предмет бренда Канг."
   },
   "IsKiosk": {
     "strNameFriendly": "Киоск",
-    "strDesc": "[us] [is] киоском для торговли предметами."
+    "strDesc": "[us] — киоск для торговли предметами."
   },
   "IsKioskNPC": {
     "strNameFriendly": "Киоск NPC",
-    "strDesc": "[us] [is] киоском, который неигровые персонажи могут просматривать в общем порядке."
+    "strDesc": "[us] — киоск, который неигровые персонажи могут просматривать в общем порядке."
   },
   "IsKioskVote": {
     "strNameFriendly": "Киоск для голосования",
-    "strDesc": "[us] [is] киоском для голосования."
+    "strDesc": "[us] — киоск для голосования."
   },
   "IsLaunchSet": {
     "strDesc": "Игрок использовал [us] для запуска игры.",
@@ -3286,31 +3286,31 @@
   },
   "IsLDPH": {
     "strNameFriendly": "Лэнгдон-Филлипс",
-    "strDesc": "[us] [is] предметом бренда Лэнгдон-Филлипс."
+    "strDesc": "[us] — предмет бренда Лэнгдон-Филлипс."
   },
   "IsLightSource": {
     "strNameFriendly": "Источник света",
-    "strDesc": "[us] [is] источником света."
+    "strDesc": "[us] — источником света."
   },
   "IsLitWall1x0WhiteCool": {
     "strNameFriendly": "Синий настенный светильник",
-    "strDesc": "[us] [is] синим настенным светильником 1×0."
+    "strDesc": "[us] — синим настенным светильником 1×0."
   },
   "IsLitWall1x0WhiteWarm": {
     "strNameFriendly": "Оранжевый настенный светильник",
-    "strDesc": "[us] [is] оранжевым настенным светильником 1×0."
+    "strDesc": "[us] — оранжевым настенным светильником 1×0."
   },
   "IsLitWall1x0VibrantGreen": {
     "strNameFriendly": "Зеленый настенный светильник",
-    "strDesc": "[us] [is] зеленым настенным светильником 1×0."
+    "strDesc": "[us] — зеленым настенным светильником 1×0."
   },
   "IsLitWall1x0VibrantPurple": {
     "strNameFriendly": "Фиолетовый настенный светильник",
-    "strDesc": "[us] [is] фиолетовым настенным светильником 1×0."
+    "strDesc": "[us] — фиолетовым настенным светильником 1×0."
   },
   "IsLitWall1x0VibrantRed": {
     "strNameFriendly": "Красный настенный светильник",
-    "strDesc": "[us] [is] красным настенным светильником 1×0."
+    "strDesc": "[us] — красным настенным светильником 1×0."
   },
   "IsLiquid": {
     "strNameFriendly": "Жидкость",
@@ -3318,11 +3318,11 @@
   },
   "IsLiquor": {
     "strNameFriendly": "Крепкий алкоголь",
-    "strDesc": "[us] [is] крепким алкогольным напитком."
+    "strDesc": "[us] — крепким алкогольным напитком."
   },
   "IsLockCombo": {
     "strNameFriendly": "Кодовый замок",
-    "strDesc": "[us] [is] замком с механическим кодовым механизмом."
+    "strDesc": "[us] — замком с механическим кодовым механизмом."
   },
   "IsLocked": {
     "strNameFriendly": "Заперто",
@@ -3330,27 +3330,27 @@
   },
   "IsLockKey": {
     "strNameFriendly": "Ключевой замок",
-    "strDesc": "[us] [is] механическим замком, требующим ключа."
+    "strDesc": "[us] — механическим замком, требующим ключа."
   },
   "IsLockPIN": {
     "strNameFriendly": "ПИН-замок",
-    "strDesc": "[us] [is] замком с электронным ПИН-кодом."
+    "strDesc": "[us] — замком с электронным ПИН-кодом."
   },
   "IsLockQKD": {
     "strNameFriendly": "Q-замок",
-    "strDesc": "[us] [is] замком с валидатором квантового распределения ключей."
+    "strDesc": "[us] — замком с валидатором квантового распределения ключей."
   },
   "IsLockRFID": {
     "strNameFriendly": "RFID-замок",
-    "strDesc": "[us] [is] замком со считывателем РФИД-чипов."
+    "strDesc": "[us] — замком со считывателем РФИД-чипов."
   },
   "IsLong": {
     "strNameFriendly": "Длинный",
-    "strDesc": "[us] [is] предметом длиной 1 м или более, что затрудняет хранение в некоторых контейнерах."
+    "strDesc": "[us] — предмет длиной 1 м или более, что затрудняет хранение в некоторых контейнерах."
   },
   "IsLootSpawner": {
     "strNameFriendly": "Спавнер лута",
-    "strDesc": "[us] [is] спавнером лута."
+    "strDesc": "[us] — спавнером лута."
   },
   "IsOversized": {
     "strNameFriendly": "Негабаритный",
@@ -3362,7 +3362,7 @@
   },
   "IsMarketActor": {
     "strNameFriendly": "Субъект рынка",
-    "strDesc": "[us] [is] сущностью, входящей в состав рыночной системы."
+    "strDesc": "[us] — сущностью, входящей в состав рыночной системы."
   },
   "IsMeat": {
     "strNameFriendly": "Мясо",
@@ -3374,7 +3374,7 @@
   },
   "IsMediaPlayer": {
     "strNameFriendly": "Медиаплеер",
-    "strDesc": "[us] [is] экранным устройством для воспроизведения электронных медиа."
+    "strDesc": "[us] — экранным устройством для воспроизведения электронных медиа."
   },
   "IsBCER": {
     "strNameFriendly": "Относится к BCER",
@@ -3434,23 +3434,23 @@
   },
   "IsMSHG": {
     "strNameFriendly": "Миньшэн",
-    "strDesc": "[us] [is] предметом бренда Миньшэн."
+    "strDesc": "[us] — предмет бренда Миньшэн."
   },
   "IsMiura": {
     "strNameFriendly": "Миура",
-    "strDesc": "[us] [is] предметом бренда Миура."
+    "strDesc": "[us] — предмет бренда Миура."
   },
   "IsMobo": {
     "strNameFriendly": "Материнская плата",
-    "strDesc": "[us] [is] компонентом материнской платы."
+    "strDesc": "[us] — компонент материнской платы."
   },
   "IsMotor": {
     "strNameFriendly": "Мотор",
-    "strDesc": "[us] [is] компонентом мотора."
+    "strDesc": "[us] — компонент мотора."
   },
   "IsMSS": {
     "strNameFriendly": "Мобильные космические системы",
-    "strDesc": "[us] [is] предмет бренда «Мобильные космические системы»."
+    "strDesc": "[us] — предмет бренда «Мобильные космические системы»."
   },
   "IsMusicPlayer": {
     "strNameFriendly": "Музыкальный плеер",
@@ -3458,7 +3458,7 @@
   },
   "IsNavStation": {
     "strNameFriendly": "Навигационная станция",
-    "strDesc": "[us] [is] навигационной станцией."
+    "strDesc": "[us] — навигационной станцией."
   },
   "IsNavStationUsed": {
     "strNameFriendly": "Навигационная станция использована",
@@ -3470,7 +3470,7 @@
   },
   "IsNewPlayer": {
     "strNameFriendly": "Новый игрок",
-    "strDesc": "[us] [is] игроком, впервые запустившим игру."
+    "strDesc": "[us] — игроком, впервые запустившим игру."
   },
   "IsNotValidDrop": {
     "strDesc": "Брошенные в зоне предметы не должны попадать в [us].",
@@ -3486,7 +3486,7 @@
   },
   "IsObstruction": {
     "strNameFriendly": "Препятствие",
-    "strDesc": "[us] [is] препятствием."
+    "strDesc": "[us] — препятствием."
   },
   "IsOff": {
     "strNameFriendly": "Выключено",
@@ -3494,7 +3494,7 @@
   },
   "IsOgisoPoster": {
     "strNameFriendly": "Постер Огисо",
-    "strDesc": "[us] [is] плакат «Регистр Огисо»."
+    "strDesc": "[us] — плакат «Регистр Огисо»."
   },
   "IsOpen": {
     "strNameFriendly": "Открыто",
@@ -3502,31 +3502,31 @@
   },
   "IsOpticalZoom": {
     "strNameFriendly": "Оптический зум",
-    "strDesc": "[us] [is] устройством оптического зума."
+    "strDesc": "[us] — устройство оптического зума."
   },
   "IsOpening1cmDn": {
     "strNameFriendly": "Отверстие менее 1 см",
-    "strDesc": "[us] [is] чем-то с отверстием диаметром менее 1 см."
+    "strDesc": "[us] — нечто с отверстием диаметром менее 1 см."
   },
   "IsOpening1cmUp": {
     "strNameFriendly": "Отверстие более 1 см",
-    "strDesc": "[us] [is] чем-то с отверстием диаметром более 1 см."
+    "strDesc": "[us] — нечто с отверстием диаметром более 1 см."
   },
   "IsOpening10cmDn": {
     "strNameFriendly": "Отверстие менее 10 см",
-    "strDesc": "[us] [is] чем-то с отверстием диаметром менее 10 см."
+    "strDesc": "[us] — нечто с отверстием диаметром менее 10 см."
   },
   "IsOpening10cmUp": {
     "strNameFriendly": "Отверстие более 10 см",
-    "strDesc": "[us] [is] чем-то с отверстием диаметром более 10 см."
+    "strDesc": "[us] — нечто с отверстием диаметром более 10 см."
   },
   "IsOpening100cmDn": {
     "strNameFriendly": "Отверстие менее 100 см",
-    "strDesc": "[us] [is] чем-то с отверстием диаметром менее 100 см."
+    "strDesc": "[us] — нечто с отверстием диаметром менее 100 см."
   },
   "IsOpening100cmUp": {
     "strNameFriendly": "Отверстие более 100 см",
-    "strDesc": "[us] [is] чем-то с отверстием диаметром более 100 см."
+    "strDesc": "[us] — нечто с отверстием диаметром более 100 см."
   },
   "IsOrange": {
     "strNameFriendly": "Оранжевый",
@@ -3534,19 +3534,19 @@
   },
   "IsOrganization": {
     "strNameFriendly": "Организация",
-    "strDesc": "[us] [is] организацией."
+    "strDesc": "[us] — организацией."
   },
   "IsPainkiller": {
     "strNameFriendly": "Обезболивающее",
-    "strDesc": "[us] [is] обезболивающим средством."
+    "strDesc": "[us] — обезболивающим средством."
   },
   "IsPairable": {
     "strNameFriendly": "С поддержкой сопряжения",
-    "strDesc": "[us] [is] устройством, с которым можно выполнить сопряжение."
+    "strDesc": "[us] — устройство, с которым можно выполнить сопряжение."
   },
   "IsParasaurolofillion": {
     "strNameFriendly": "Паразауролофиллион",
-    "strDesc": "[us] [is] динозавром паразавролофиллионом."
+    "strDesc": "[us] — динозавром паразавролофиллионом."
   },
   "IsParts": {
     "strNameFriendly": "Детали",
@@ -3554,7 +3554,7 @@
   },
   "IsPartsSmall": {
     "strNameFriendly": "Мелкие детали",
-    "strDesc": "[us] [is] набором мелких деталей, каждая из которых может пройти через отверстие 1-2 см."
+    "strDesc": "[us] — набором мелких деталей, каждая из которых может пройти через отверстие 1-2 см."
   },
   "IsPassiveRewarmer": {
     "strNameFriendly": "Пассивный подогреватель",
@@ -3562,7 +3562,7 @@
   },
   "IsPastel": {
     "strNameFriendly": "Пастельный",
-    "strDesc": "[us] [is] пастельной расцветкой."
+    "strDesc": "[us] — пастельной расцветкой."
   },
   "IsPatched": {
     "strNameFriendly": "Залатан",
@@ -3578,55 +3578,55 @@
   },
   "IsPDA": {
     "strNameFriendly": "КПК",
-    "strDesc": "[us] [is] устройством персонального цифрового помощника."
+    "strDesc": "[us] — устройство персонального цифрового помощника."
   },
   "IsPDACartContainer": {
     "strNameFriendly": "Контейнер для картриджей КПК",
-    "strDesc": "[us] [is] контейнером для картриджей КПК."
+    "strDesc": "[us] — контейнером для картриджей КПК."
   },
   "IsPDAVizReset": {
     "strNameFriendly": "Сброс визуализации КПК",
-    "strDesc": "[us] [is] объектом, для которого нужен сброс пользовательского интерфейса визуализации КПК."
+    "strDesc": "[us] — объект, для которого нужен сброс пользовательского интерфейса визуализации КПК."
   },
   "IsPearson": {
     "strNameFriendly": "Пирсон",
-    "strDesc": "[us] [is] предметом бренда Пирсон."
+    "strDesc": "[us] — предмет бренда Пирсон."
   },
   "IsPermitOKLGSalvage": {
     "strNameFriendly": "Лицензия на утилизацию ОКЛГ",
-    "strDesc": "[us] [is] лицензией на утилизацию заброшенных объектов на ОКЛГ."
+    "strDesc": "[us] — лицензией на утилизацию заброшенных объектов на ОКЛГ."
   },
   "IsPermitOKLGSalvageKiosk": {
     "strNameFriendly": "Киоск лицензий на утилизацию ОКЛГ",
-    "strDesc": "[us] [is] киоском, для которого нужна лицензия на утилизацию ОКЛГ."
+    "strDesc": "[us] — киоск, для которого нужна лицензия на утилизацию ОКЛГ."
   },
   "IsPharmaCon": {
     "strNameFriendly": "ФармаКон",
-    "strDesc": "[us] [is] предметом бренда ФармаКон."
+    "strDesc": "[us] — предмет бренда ФармаКон."
   },
   "IsPhoebus": {
     "strNameFriendly": "Феб",
-    "strDesc": "[us] [is] предметом бренда Феб."
+    "strDesc": "[us] — предмет бренда Феб."
   },
   "IsPlaceholder": {
     "strNameFriendly": "Заполнитель",
-    "strDesc": "[us] [is] объектом-заполнителем."
+    "strDesc": "[us] — объектом-заполнителем."
   },
   "IsDockSys": {
     "strNameFriendly": "Стыковочная система",
-    "strDesc": "[us] [is] стыковочная система."
+    "strDesc": "[us] — стыковочная система."
   },
   "IsDolly": {
     "strNameFriendly": "Тележка",
-    "strDesc": "[us] [is] тележка или ручная тележка."
+    "strDesc": "[us] — тележка или ручная тележка."
   },
   "IsDoor01": {
     "strNameFriendly": "Внутренний шлюз",
-    "strDesc": "[us] [is] внутренний шлюз."
+    "strDesc": "[us] — внутренний шлюз."
   },
   "IsDoorInt": {
     "strNameFriendly": "Внутренняя дверь",
-    "strDesc": "[us] [is] внутренняя дверь."
+    "strDesc": "[us] — внутренняя дверь."
   },
   "IsDrafted": {
     "strNameFriendly": "Призван",
@@ -3634,15 +3634,15 @@
   },
   "IsDroneDecoy01": {
     "strNameFriendly": "Дрон-приманка",
-    "strDesc": "[us] [is] дрон-приманка."
+    "strDesc": "[us] — дрон-приманка."
   },
   "IsDroneDecoy01Active": {
     "strNameFriendly": "Привлекает дронов",
-    "strDesc": "[us] [is] активный дрон-приманка, привлекающий внимание дронов."
+    "strDesc": "[us] — активный дрон-приманка, привлекающий внимание дронов."
   },
   "IsDrug": {
     "strNameFriendly": "Наркотик",
-    "strDesc": "[us] [is] наркотик."
+    "strDesc": "[us] — наркотик."
   },
   "IsDueBonusDerelict": {
     "strNameFriendly": "Ожидается бонусный заброшенный корабль",
@@ -3666,7 +3666,7 @@
   },
   "IsElectronic": {
     "strNameFriendly": "Электронный",
-    "strDesc": "[us] [is] электронного происхождения."
+    "strDesc": "[us] — электронного происхождения."
   },
   "IsEmbarkCommand": {
     "strNameFriendly": "Команда на посадку",
@@ -3674,7 +3674,7 @@
   },
   "IsEmergencyO2": {
     "strNameFriendly": "Аварийный кислород",
-    "strDesc": "[us] [is] источник аварийного кислорода."
+    "strDesc": "[us] — источник аварийного кислорода."
   },
   "IsEmpty": {
     "strNameFriendly": "Пусто",
@@ -3798,47 +3798,47 @@
   },
   "IsEnvManual": {
     "strNameFriendly": "Руководство по сертификации систем жизнеобеспечения",
-    "strDesc": "[us] [is] руководство по сертификации систем контроля окружающей среды."
+    "strDesc": "[us] — руководство по сертификации систем контроля окружающей среды."
   },
   "IsStudyMaterialAdmin": {
     "strNameFriendly": "Учебные материалы по бизнес-администрированию",
-    "strDesc": "[us] [is] учебный материал по бизнес-администрированию."
+    "strDesc": "[us] — учебный материал по бизнес-администрированию."
   },
   "IsStudyMaterialEngConstruction": {
     "strNameFriendly": "Учебные материалы по строительству",
-    "strDesc": "[us] [is] учебный материал по строительству."
+    "strDesc": "[us] — учебный материал по строительству."
   },
   "IsStudyMaterialEngCivil": {
     "strNameFriendly": "Учебные материалы по гражданскому строительству",
-    "strDesc": "[us] [is] учебный материал по гражданскому строительству."
+    "strDesc": "[us] — учебный материал по гражданскому строительству."
   },
   "IsStudyMaterialEngCombat": {
     "strNameFriendly": "Учебные материалы по инженерному обеспечению боя",
-    "strDesc": "[us] [is] учебный материал по инженерному обеспечению боя."
+    "strDesc": "[us] — учебный материал по инженерному обеспечению боя."
   },
   "IsStudyMaterialEngElectronic": {
     "strNameFriendly": "Учебные материалы по электронной инженерии",
-    "strDesc": "[us] [is] учебный материал по электронной инженерии."
+    "strDesc": "[us] — учебный материал по электронной инженерии."
   },
   "IsStudyMaterialEngMechanical": {
     "strNameFriendly": "Учебные материалы по механической инженерии",
-    "strDesc": "[us] [is] учебный материал по механической инженерии."
+    "strDesc": "[us] — учебный материал по механической инженерии."
   },
   "IsStudyMaterialEngRobotics": {
     "strNameFriendly": "Учебные материалы по робототехнике",
-    "strDesc": "[us] [is] учебный материал по робототехнике."
+    "strDesc": "[us] — учебный материал по робототехнике."
   },
   "IsStudyMaterialEngSoftware": {
     "strNameFriendly": "Учебные материалы по разработке ПО",
-    "strDesc": "[us] [is] учебный материал по разработке ПО."
+    "strDesc": "[us] — учебный материал по разработке ПО."
   },
   "IsStudyMaterialEngSpaceship": {
     "strNameFriendly": "Учебные материалы по космической инженерии",
-    "strDesc": "[us] [is] учебный материал по космической инженерии."
+    "strDesc": "[us] — учебный материал по космической инженерии."
   },
   "IsStudyMaterialHacking": {
     "strNameFriendly": "Учебные материалы по взлому",
-    "strDesc": "[us] [is] учебный материал по взлому."
+    "strDesc": "[us] — учебный материал по взлому."
   },
   "IsEquipmentTowing": {
     "strNameFriendly": "Буксировочное оборудование",
@@ -3850,7 +3850,7 @@
   },
   "IsEVAHelmet": {
     "strNameFriendly": "Шлем для ВКД",
-    "strDesc": "[us] [is] шлем для ВКД."
+    "strDesc": "[us] — шлем для ВКД."
   },
   "IsEVAHUD": {
     "strNameFriendly": "HUD для ВКД",
@@ -3858,15 +3858,15 @@
   },
   "IsEVASuit": {
     "strNameFriendly": "Скафандр для ВКД",
-    "strDesc": "[us] [is] скафандр для ВКД."
+    "strDesc": "[us] — скафандр для ВКД."
   },
   "IsEVATile": {
     "strNameFriendly": "Тайл для ВКД",
-    "strDesc": "[us] [is] тайл, до которого можно добраться с помощью ВКД."
+    "strDesc": "[us] — тайл, до которого можно добраться с помощью ВКД."
   },
   "IsExerciseGear": {
     "strNameFriendly": "Спортивный инвентарь",
-    "strDesc": "[us] [is] инвентарь для тренировок."
+    "strDesc": "[us] — инвентарь для тренировок."
   },
   "IsFallingAway": {
     "strNameFriendly": "Падает",
@@ -3874,7 +3874,7 @@
   },
   "IsFan3FC": {
     "strNameFriendly": "Фанат 3FC",
-    "strDesc": "[us] [is] фанат спортивного чемпионата Freefall Fighting Championship."
+    "strDesc": "[us] — фанат спортивного чемпионата Freefall Fighting Championship."
   },
   "IsFanDamaskRose": {
     "strNameFriendly": "Любит Damask Rose",
@@ -3886,7 +3886,7 @@
   },
   "IsFemale": {
     "strNameFriendly": "Женщина",
-    "strDesc": "[us] [is] женщина."
+    "strDesc": "[us] — женщина."
   },
   "IsFerryCancelled": {
     "strNameFriendly": "Отменил использование парома",
@@ -3898,15 +3898,15 @@
   },
   "IsFerryKiosk": {
     "strNameFriendly": "Киоск парома",
-    "strDesc": "[us] [is] киоск услуг парома."
+    "strDesc": "[us] — киоск услуг парома."
   },
   "IsFilterCO2": {
     "strNameFriendly": "Фильтр CO2",
-    "strDesc": "[us] [is] фильтр CO2."
+    "strDesc": "[us] — фильтр CO2."
   },
   "IsFirearm": {
     "strNameFriendly": "Огнестрельное оружие",
-    "strDesc": "[us] [is] метательное огнестрельное оружие."
+    "strDesc": "[us] — метательное огнестрельное оружие."
   },
   "IsReligionBantu": {
     "strNameFriendly": "Банту",
@@ -3930,7 +3930,7 @@
   },
   "IsRenbao": {
     "strNameFriendly": "Renbao",
-    "strDesc": "[us] [is] предмет бренда Renbao."
+    "strDesc": "[us] — предмет бренда Renbao."
   },
   "IsFinanceChecked": {
     "strNameFriendly": "Финансы проверены",
@@ -3942,7 +3942,7 @@
   },
   "IsFixture": {
     "strNameFriendly": "Оборудование",
-    "strDesc": "[us] [is] стационарное оборудование корабля."
+    "strDesc": "[us] — стационарное оборудование корабля."
   },
   "IsFlammable": {
     "strNameFriendly": "Легковоспламеняющийся",
@@ -3954,39 +3954,39 @@
   },
   "IsFloor": {
     "strNameFriendly": "Пол",
-    "strDesc": "[us] [is] напольный тайл."
+    "strDesc": "[us] — напольный тайл."
   },
   "IsFloorBG": {
     "strNameFriendly": "ФонПола",
-    "strDesc": "[us] [is] фоновый напольный тайл."
+    "strDesc": "[us] — фоновый напольный тайл."
   },
   "IsFloorFlex": {
     "strNameFriendly": "Гибкий пол",
-    "strDesc": "[us] [is] внешний напольный тайл, который может удерживать предметы, но не установки."
+    "strDesc": "[us] — внешний напольный тайл, который может удерживать предметы, но не установки."
   },
   "IsFloorGrate": {
     "strNameFriendly": "Пол",
-    "strDesc": "[us] [is] напольный предмет."
+    "strDesc": "[us] — напольный предмет."
   },
   "IsFloorLabel": {
     "strNameFriendly": "Напольная метка",
-    "strDesc": "[us] [is] напольная метка."
+    "strDesc": "[us] — напольная метка."
   },
   "IsFloorLabelDormInstall": {
     "strNameFriendly": "НапольнаяМеткаУстановкаКаюта",
-    "strDesc": "[us] [is] напольная метка установки в каюте."
+    "strDesc": "[us] — напольная метка установки в каюте."
   },
   "IsFloorSealed": {
     "strNameFriendly": "Пол загерметизирован",
-    "strDesc": "[us] [is] загерметизированный напольный тайл, предотвращающий утечку воздуха."
+    "strDesc": "[us] — загерметизированный напольный тайл, предотвращающий утечку воздуха."
   },
   "IsFlotillaBroker": {
     "strNameFriendly": "Брокер Флотилии",
-    "strDesc": "[us] [is] брокер Флотилии."
+    "strDesc": "[us] — брокер Флотилии."
   },
   "IsFlotillaOrganizer": {
     "strNameFriendly": "Организатор Флотилии",
-    "strDesc": "[us] [is] организатор Флотилии."
+    "strDesc": "[us] — организатор Флотилии."
   },
   "IsFollowCommand": {
     "strNameFriendly": "Команда следовать",
@@ -3994,11 +3994,11 @@
   },
   "IsFood": {
     "strNameFriendly": "Еда",
-    "strDesc": "[us] [is] питательная."
+    "strDesc": "[us] — питательная."
   },
   "IsFoodCart": {
     "strNameFriendly": "Торговец едой",
-    "strDesc": "[us] [is] автоматический торговец едой."
+    "strDesc": "[us] — автоматический торговец едой."
   },
   "IsFoodPrepared": {
     "strNameFriendly": "Приготовленная еда",
@@ -4010,79 +4010,79 @@
   },
   "IsFurnishingsKiosk": {
     "strNameFriendly": "Киоск мебели",
-    "strDesc": "[us] [is] киоск мебели."
+    "strDesc": "[us] — киоск мебели."
   },
   "IsFusionManual": {
     "strNameFriendly": "Руководство по термоядерному реактору",
-    "strDesc": "[us] [is] руководство по сертификации термоядерного реактора."
+    "strDesc": "[us] — руководство по сертификации термоядерного реактора."
   },
   "IsFusionReactorCore": {
     "strNameFriendly": "Активная зона термоядерного реактора",
-    "strDesc": "[us] [is] активная зона термоядерного реактора с инерциальным удержанием."
+    "strDesc": "[us] — активная зона термоядерного реактора с инерциальным удержанием."
   },
   "IsFusionReactorCoreFixture": {
     "strNameFriendly": "Тайл оборудования активной зоны термоядерного реактора",
-    "strDesc": "[us] [is] тайл внутри активной зоны термоядерного реактора с инерциальным удержанием."
+    "strDesc": "[us] — тайл внутри активной зоны термоядерного реактора с инерциальным удержанием."
   },
   "IsFusionReactorPartFixture": {
     "strNameFriendly": "Тайл оборудования детали термоядерного реактора",
-    "strDesc": "[us] [is] тайл термоядерного компонента внутри активной зоны термоядерного реактора с инерциальным удержанием."
+    "strDesc": "[us] — тайл термоядерного компонента внутри активной зоны термоядерного реактора с инерциальным удержанием."
   },
   "IsFusionABLWall": {
     "strNameFriendly": "Абляционный вкладыш активной зоны термоядерного реактора",
-    "strDesc": "[us] [is] абляционный вкладыш активной зоны термоядерного реактора."
+    "strDesc": "[us] — абляционный вкладыш активной зоны термоядерного реактора."
   },
   "IsFusionCapacitor": {
     "strNameFriendly": "Термоядерный конденсатор",
-    "strDesc": "[us] [is] термоядерный конденсатор."
+    "strDesc": "[us] — термоядерный конденсатор."
   },
   "IsFusionCapacitorFixture": {
     "strNameFriendly": "Тайл оборудования конденсатора",
-    "strDesc": "[us] [is] тайл внутри конденсатора."
+    "strDesc": "[us] — тайл внутри конденсатора."
   },
   "IsFusionCorePump": {
     "strNameFriendly": "Насос активной зоны",
-    "strDesc": "[us] [is] насос активной зоны термоядерного класса для вакуумных камер."
+    "strDesc": "[us] — насос активной зоны термоядерного класса для вакуумных камер."
   },
   "IsFusionCryoPump": {
     "strNameFriendly": "Криогенный насос",
-    "strDesc": "[us] [is] криогенная распределительная система термоядерного класса."
+    "strDesc": "[us] — криогенная распределительная система термоядерного класса."
   },
   "IsFusionFieldCoils": {
     "strNameFriendly": "Катушки поля",
-    "strDesc": "[us] [is] сборка катушек поля термоядерного класса."
+    "strDesc": "[us] — сборка катушек поля термоядерного класса."
   },
   "IsFusionFieldCoilsFixture": {
     "strNameFriendly": "Тайл оборудования катушек поля термоядерного реактора",
-    "strDesc": "[us] [is] тайл внутри зоны катушек поля термоядерного реактора."
+    "strDesc": "[us] — тайл внутри зоны катушек поля термоядерного реактора."
   },
   "IsFusionFuelRegulator": {
     "strNameFriendly": "Регулятор топлива",
-    "strDesc": "[us] [is] регулятор термоядерного топлива."
+    "strDesc": "[us] — регулятор термоядерного топлива."
   },
   "IsFusionFuelRegFixture": {
     "strNameFriendly": "Тайл оборудования регулятора топлива",
-    "strDesc": "[us] [is] тайл внутри регулятора термоядерного топлива."
+    "strDesc": "[us] — тайл внутри регулятора термоядерного топлива."
   },
   "IsFusionLaserArray": {
     "strNameFriendly": "Лазерный массив",
-    "strDesc": "[us] [is] лазерный массив термоядерного класса."
+    "strDesc": "[us] — лазерный массив термоядерного класса."
   },
   "IsFusionMHDGenerator": {
     "strNameFriendly": "МГД-генератор",
-    "strDesc": "[us] [is] магнитогидродинамический генератор термоядерного класса."
+    "strDesc": "[us] — магнитогидродинамический генератор термоядерного класса."
   },
   "IsFusionCoreModule": {
     "strNameFriendly": "Модуль активной зоны термоядерного реактора",
-    "strDesc": "[us] [is] модуль, который должен быть подключен к активной зоне термоядерного реактора."
+    "strDesc": "[us] — модуль, который должен быть подключен к активной зоне термоядерного реактора."
   },
   "IsFusionPelletFeeder": {
     "strNameFriendly": "Подаватель гранул",
-    "strDesc": "[us] [is] подаватель гранул реагента термоядерного класса."
+    "strDesc": "[us] — подаватель гранул реагента термоядерного класса."
   },
   "IsFutureFoods": {
     "strNameFriendly": "FutureFoods",
-    "strDesc": "[us] [is] предмет бренда Future Foods."
+    "strDesc": "[us] — предмет бренда Future Foods."
   },
   "IsGasMolChanged": {
     "strDesc": "Моли газа [us-pos] изменились, и нам нужно обновить характеристики.",
@@ -4094,11 +4094,11 @@
   },
   "IsGigNexus": {
     "strNameFriendly": "Гиг-нексус",
-    "strDesc": "[us] [is] киоск gig neXus."
+    "strDesc": "[us] — киоск gig neXus."
   },
   "IsGoatAltar": {
     "strNameFriendly": "Алтарь",
-    "strDesc": "[us] [is] алтарь в козьей тематике."
+    "strDesc": "[us] — алтарь в козьей тематике."
   },
   "IsGoatEye": {
     "strNameFriendly": "Глаз",
@@ -4114,15 +4114,15 @@
   },
   "IsGold": {
     "strNameFriendly": "Золото",
-    "strDesc": "[us] [is] золото."
+    "strDesc": "[us] — золото."
   },
   "IsGott": {
     "strNameFriendly": "Gott",
-    "strDesc": "[us] [is] предмет бренда Gott."
+    "strDesc": "[us] — предмет бренда Gott."
   },
   "IsGEC": {
     "strNameFriendly": "Компания «Зелёная энергия»",
-    "strDesc": "[us] [is] предмет бренда Green Energy Company."
+    "strDesc": "[us] — предмет бренда Green Energy Company."
   },
   "IsGray": {
     "strNameFriendly": "Серый",
@@ -4138,7 +4138,7 @@
   },
   "IsHalvorson": {
     "strNameFriendly": "Halvorson",
-    "strDesc": "[us] [is] предмет бренда Halvorson."
+    "strDesc": "[us] — предмет бренда Halvorson."
   },
   "IsHandheld": {
     "strNameFriendly": "Ручной",
@@ -4154,19 +4154,19 @@
   },
   "IsHatch": {
     "strNameFriendly": "Люк",
-    "strDesc": "[us] [is] небольшой люк с ручным доступом."
+    "strDesc": "[us] — небольшой люк с ручным доступом."
   },
   "IsHealthKiosk": {
     "strNameFriendly": "Медицинский киоск",
-    "strDesc": "[us] [is] медицинский киоск."
+    "strDesc": "[us] — медицинский киоск."
   },
   "IsHeatSink": {
     "strNameFriendly": "Теплоотвод",
-    "strDesc": "[us] [is] компонент теплоотвода."
+    "strDesc": "[us] — компонент теплоотвода."
   },
   "IsHeater": {
     "strNameFriendly": "Обогреватель",
-    "strDesc": "[us] [is] обогреватель."
+    "strDesc": "[us] — обогреватель."
   },
   "IsHiddenInv": {
     "strNameFriendly": "Скрытый инв.",
@@ -4816,15 +4816,15 @@
   },
   "IsSocialWarriorsSuck": {
     "strNameFriendly": "Воины — отстой. Да здравствуют Стрелки!",
-    "strDesc": "[us] [is] \"воины отстой\"."
+    "strDesc": "[us] — \"воины отстой\"."
   },
   "IsSokol": {
     "strNameFriendly": "Сокол",
-    "strDesc": "[us] [is] предмет бренда \"Сокол\"."
+    "strDesc": "[us] — предмет бренда \"Сокол\"."
   },
   "IsSolid": {
     "strNameFriendly": "Твердое",
-    "strDesc": "[us] [is] твердое тело (не жидкость, газ или идея)."
+    "strDesc": "[us] — твердое тело (не жидкость, газ или идея)."
   },
   "IsSpaced": {
     "strNameFriendly": "На связи",
@@ -4836,15 +4836,15 @@
   },
   "IsSpriteSheetAffect": {
     "strNameFriendly": "Влияет на спрайт-листы",
-    "strDesc": "[us] [is] спрайт-лист или может изменять окружающие объекты спрайт-листов."
+    "strDesc": "[us] — спрайт-лист или может изменять окружающие объекты спрайт-листов."
   },
   "IsStabilizerActive": {
     "strNameFriendly": "Стабилизатор",
-    "strDesc": "[us] [is] стабилизатор."
+    "strDesc": "[us] — стабилизатор."
   },
   "IsStacking": {
     "strNameFriendly": "Штабелируемое",
-    "strDesc": "[us] [is] штабелируемый объект."
+    "strDesc": "[us] — штабелируемый объект."
   },
   "IsStaunched": {
     "strNameFriendly": "Перевязано",
@@ -4852,179 +4852,179 @@
   },
   "IsSteel": {
     "strNameFriendly": "Сталь",
-    "strDesc": "[us] [is] сталь."
+    "strDesc": "[us] — сталь."
   },
   "IsStorageBin": {
     "strNameFriendly": "Контейнер для хранения",
-    "strDesc": "[us] [is] контейнер для хранения."
+    "strDesc": "[us] — контейнер для хранения."
   },
   "IsStorageBin1x1": {
     "strNameFriendly": "Контейнер 0.33м",
-    "strDesc": "[us] [is] узкий переборочный контейнер."
+    "strDesc": "[us] — узкий переборочный контейнер."
   },
   "IsStorageBin2x1": {
     "strNameFriendly": "Контейнер 0.66м",
-    "strDesc": "[us] [is] переборочный контейнер."
+    "strDesc": "[us] — переборочный контейнер."
   },
   "IsStorageBin3x1": {
     "strNameFriendly": "Контейнер 1м",
-    "strDesc": "[us] [is] переборочный контейнер."
+    "strDesc": "[us] — переборочный контейнер."
   },
   "IsStorageBinFloor1x1": {
     "strNameFriendly": "Подпольный контейнер",
-    "strDesc": "[us] [is] подпольный контейнер."
+    "strDesc": "[us] — подпольный контейнер."
   },
   "IsStorageBin2x2C": {
     "strNameFriendly": "Угловой контейнер",
-    "strDesc": "[us] [is] угловой переборочный контейнер."
+    "strDesc": "[us] — угловой переборочный контейнер."
   },
   "IsStorageFurniture": {
     "strNameFriendly": "Мебель для хранения",
-    "strDesc": "[us] [is] мебель для хранения других предметов."
+    "strDesc": "[us] — мебель для хранения других предметов."
   },
   "IsStrataCitizen": {
     "strNameFriendly": "Гражданин",
-    "strDesc": "[us] [is] гражданин."
+    "strDesc": "[us] — гражданин."
   },
   "IsStrataAtlantisCitizen": {
     "strNameFriendly": "Гражданин Атлантиды",
-    "strDesc": "[us] [is] гражданин Атлантиды."
+    "strDesc": "[us] — гражданин Атлантиды."
   },
   "IsStrataAtlantisIllegal": {
     "strNameFriendly": "Нелегал Атлантиды",
-    "strDesc": "[us] [is] нелегальный мигрант в Атлантиде."
+    "strDesc": "[us] — нелегальный мигрант в Атлантиде."
   },
   "IsStrataAtlantisPermRes": {
     "strNameFriendly": "Постоянный житель Атлантиды",
-    "strDesc": "[us] [is] легальный постоянный житель Атлантиды."
+    "strDesc": "[us] — легальный постоянный житель Атлантиды."
   },
   "IsStrataCCRECitizen": {
     "strNameFriendly": "Гражданин CCRE",
-    "strDesc": "[us] [is] гражданин CCRE."
+    "strDesc": "[us] — гражданин CCRE."
   },
   "IsStrataCCREIllegal": {
     "strNameFriendly": "Нелегал CCRE",
-    "strDesc": "[us] [is] нелегальный мигрант в CCRE."
+    "strDesc": "[us] — нелегальный мигрант в CCRE."
   },
   "IsStrataCCREResident": {
     "strNameFriendly": "Житель CCRE",
-    "strDesc": "[us] [is] легальный постоянный житель CCRE."
+    "strDesc": "[us] — легальный постоянный житель CCRE."
   },
   "IsStrataChineseCitizen": {
     "strNameFriendly": "Гражданин Старого Китая",
-    "strDesc": "[us] [is] гражданин Старого Китая."
+    "strDesc": "[us] — гражданин Старого Китая."
   },
   "IsStrataCloudbreakIllegal": {
     "strNameFriendly": "Нелегал Клоудбрейка",
-    "strDesc": "[us] [is] нелегальный мигрант на аэростате Клоудбрейк."
+    "strDesc": "[us] — нелегальный мигрант на аэростате Клоудбрейк."
   },
   "IsStrataCloudbreakPermRes": {
     "strNameFriendly": "Постоянный житель Клоудбрейка",
-    "strDesc": "[us] [is] легальный постоянный житель аэростата Клоудбрейк."
+    "strDesc": "[us] — легальный постоянный житель аэростата Клоудбрейк."
   },
   "IsStrataGalConfedCitizen": {
     "strNameFriendly": "Гражданин Галилеевой Конфедерации",
-    "strDesc": "[us] [is] гражданин Галилеевой Конфедерации."
+    "strDesc": "[us] — гражданин Галилеевой Конфедерации."
   },
   "IsStrataGalConfedPermRes": {
     "strNameFriendly": "Житель Галилеевой Конфедерации",
-    "strDesc": "[us] [is] легальный постоянный житель Галилеевой Конфедерации."
+    "strDesc": "[us] — легальный постоянный житель Галилеевой Конфедерации."
   },
   "IsStrataGalConfedIllegal": {
     "strNameFriendly": "Нелегал Галилеевой Конфедерации",
-    "strDesc": "[us] [is] нелегальный мигрант в Галилеевой Конфедерации."
+    "strDesc": "[us] — нелегальный мигрант в Галилеевой Конфедерации."
   },
   "IsStrataHangzhouCitizen": {
     "strNameFriendly": "Гражданин Ханчжоу",
-    "strDesc": "[us] [is] гражданин станции Ханчжоу."
+    "strDesc": "[us] — гражданин станции Ханчжоу."
   },
   "IsStrataHangzhouE2B": {
     "strNameFriendly": "Обладатель визы E2B Ханчжоу",
-    "strDesc": "[us] [is] обладатель визы E2B на станции Ханчжоу."
+    "strDesc": "[us] — обладатель визы E2B на станции Ханчжоу."
   },
   "IsStrataHangzhouIllegal": {
     "strNameFriendly": "Нелегал Ханчжоу",
-    "strDesc": "[us] [is] нелегальный мигрант на станции Ханчжоу."
+    "strDesc": "[us] — нелегальный мигрант на станции Ханчжоу."
   },
   "IsStrataKLegIllegal": {
     "strNameFriendly": "Нелегал К-Лег",
-    "strDesc": "[us] [is] нелегальный мигрант на К-Лег."
+    "strDesc": "[us] — нелегальный мигрант на К-Лег."
   },
   "IsStrataKLegPermRes": {
     "strNameFriendly": "Постоянный житель К-Лег",
-    "strDesc": "[us] [is] легальный постоянный житель К-Лег."
+    "strDesc": "[us] — легальный постоянный житель К-Лег."
   },
   "IsStrataLunaSquatter": {
     "strNameFriendly": "Сквоттер Луны",
-    "strDesc": "[us] [is] нелегальный сквоттер на Луне."
+    "strDesc": "[us] — нелегальный сквоттер на Луне."
   },
   "IsStrataNewcalCitizen": {
     "strNameFriendly": "Гражданин Ньюкала",
-    "strDesc": "[us] [is] гражданин аэростата Ньюкал."
+    "strDesc": "[us] — гражданин аэростата Ньюкал."
   },
   "IsStrataNewcalIllegal": {
     "strNameFriendly": "Нелегал Ньюкала",
-    "strDesc": "[us] [is] нелегальный мигрант на аэростате Ньюкал."
+    "strDesc": "[us] — нелегальный мигрант на аэростате Ньюкал."
   },
   "IsStrataNewcalPermRes": {
     "strNameFriendly": "Житель Ньюкала",
-    "strDesc": "[us] [is] легальный постоянный житель аэростата Ньюкал."
+    "strDesc": "[us] — легальный постоянный житель аэростата Ньюкал."
   },
   "IsStrataProkofievPermRes": {
     "strNameFriendly": "Житель Прокофьева",
-    "strDesc": "[us] [is] легальный постоянный житель станции Прокофьев."
+    "strDesc": "[us] — легальный постоянный житель станции Прокофьев."
   },
   "IsStrataSuzhouCitizen": {
     "strNameFriendly": "Гражданин Сучжоу",
-    "strDesc": "[us] [is] гражданин станции Сучжоу."
+    "strDesc": "[us] — гражданин станции Сучжоу."
   },
   "IsStrataSuzhouE2B": {
     "strNameFriendly": "Обладатель визы E2B Сучжоу",
-    "strDesc": "[us] [is] обладатель визы E2B на станции Сучжоу."
+    "strDesc": "[us] — обладатель визы E2B на станции Сучжоу."
   },
   "IsStrataSuzhouIllegal": {
     "strNameFriendly": "Нелегал Сучжоу",
-    "strDesc": "[us] [is] нелегальный мигрант на станции Сучжоу."
+    "strDesc": "[us] — нелегальный мигрант на станции Сучжоу."
   },
   "IsStrataUSCitizen": {
     "strNameFriendly": "Гражданин США",
-    "strDesc": "[us] [is] гражданин Соединенных Штатов."
+    "strDesc": "[us] — гражданин Соединенных Штатов."
   },
   "IsStrataUSIllegal": {
     "strNameFriendly": "Нелегал США",
-    "strDesc": "[us] [is] нелегальный мигрант в Соединенных Штатах."
+    "strDesc": "[us] — нелегальный мигрант в Соединенных Штатах."
   },
   "IsStrataUSPermRes": {
     "strNameFriendly": "Житель США",
-    "strDesc": "[us] [is] легальный постоянный житель Соединенных Штатов."
+    "strDesc": "[us] — легальный постоянный житель Соединенных Штатов."
   },
   "IsStrataVoltaireCitizen": {
     "strNameFriendly": "Гражданин Вольтера",
-    "strDesc": "[us] [is] гражданин Вольтера."
+    "strDesc": "[us] — гражданин Вольтера."
   },
   "IsStrataVoltaireIllegal": {
     "strNameFriendly": "Нелегал Вольтера",
-    "strDesc": "[us] [is] нелегальный мигрант на Вольтере."
+    "strDesc": "[us] — нелегальный мигрант на Вольтере."
   },
   "IsStrataVoltairePermRes": {
     "strNameFriendly": "Житель Вольтера",
-    "strDesc": "[us] [is] легальный постоянный житель Вольтера."
+    "strDesc": "[us] — легальный постоянный житель Вольтера."
   },
   "IsStrataXinhuaCitizen": {
     "strNameFriendly": "Гражданин Синьхуа",
-    "strDesc": "[us] [is] гражданин Синьхуа."
+    "strDesc": "[us] — гражданин Синьхуа."
   },
   "IsStrataXinhuaIllegal": {
     "strNameFriendly": "Нелегал Синьхуа",
-    "strDesc": "[us] [is] нелегальный мигрант в Синьхуа."
+    "strDesc": "[us] — нелегальный мигрант в Синьхуа."
   },
   "IsStrataXinhuaPermRes": {
     "strNameFriendly": "Житель Синьхуа",
-    "strDesc": "[us] [is] легальный постоянный житель Синьхуа."
+    "strDesc": "[us] — легальный постоянный житель Синьхуа."
   },
   "IsStrut": {
     "strNameFriendly": "Распорка",
-    "strDesc": "[us] [is] распорка."
+    "strDesc": "[us] — распорка."
   },
   "IsStudyMaterial": {
     "strNameFriendly": "Учебный материал",
@@ -5032,11 +5032,11 @@
   },
   "IsSubTile": {
     "strNameFriendly": "Подплитка",
-    "strDesc": "[us] [is] приспособление, выступающее под полом."
+    "strDesc": "[us] — приспособление, выступающее под полом."
   },
   "IsSulaiman": {
     "strNameFriendly": "Сулейман",
-    "strDesc": "[us] [is] предмет бренда \"Сулейман\"."
+    "strDesc": "[us] — предмет бренда \"Сулейман\"."
   },
   "IsSupplySet": {
     "strDesc": "Игрок использовал [us] для покупки стартового снаряжения.",
@@ -5044,15 +5044,15 @@
   },
   "IsSystem": {
     "strNameFriendly": "Система",
-    "strDesc": "[us] [is] системный объект (например, GUI)."
+    "strDesc": "[us] — системный объект (например, GUI)."
   },
   "IsTable": {
     "strNameFriendly": "Стол",
-    "strDesc": "[us] [is] стол."
+    "strDesc": "[us] — стол."
   },
   "IsTelecomRelay": {
     "strNameFriendly": "Телеком-ретранслятор",
-    "strDesc": "[us] [is] телеком-ретранслятор для дальней связи и сетей."
+    "strDesc": "[us] — телеком-ретранслятор для дальней связи и сетей."
   },
   "IsTempInsulator": {
     "strNameFriendly": "Термоизолятор",
@@ -5064,55 +5064,55 @@
   },
   "IsTile": {
     "strNameFriendly": "Плитка",
-    "strDesc": "[us] [is] плитка корабля."
+    "strDesc": "[us] — плитка корабля."
   },
   "IsToilet01": {
     "strNameFriendly": "Туалет",
-    "strDesc": "[us] [is] туалет."
+    "strDesc": "[us] — туалет."
   },
   "IsToolBox": {
     "strNameFriendly": "Ящик для инструментов",
-    "strDesc": "[us] [is] ящик для инструментов."
+    "strDesc": "[us] — ящик для инструментов."
   },
   "IsToolBoring": {
     "strNameFriendly": "Бурильный инструмент",
-    "strDesc": "[us] [is] инструмент для бурения отверстий."
+    "strDesc": "[us] — инструмент для бурения отверстий."
   },
   "IsToolBuffing": {
     "strNameFriendly": "Полировочный инструмент",
-    "strDesc": "[us] [is] инструмент для полировки, шлифовки или заточки."
+    "strDesc": "[us] — инструмент для полировки, шлифовки или заточки."
   },
   "IsToolFlathead": {
     "strNameFriendly": "Плоская отвертка",
-    "strDesc": "[us] [is] плоская отвертка."
+    "strDesc": "[us] — плоская отвертка."
   },
   "IsToolMortorq": {
     "strNameFriendly": "Отвертка Mortorq",
-    "strDesc": "[us] [is] отвертка с наконечником Mortorq."
+    "strDesc": "[us] — отвертка с наконечником Mortorq."
   },
   "IsToolPhilips": {
     "strNameFriendly": "Крестовая отвертка",
-    "strDesc": "[us] [is] крестовая отвертка."
+    "strDesc": "[us] — крестовая отвертка."
   },
   "IsToolPliers": {
     "strNameFriendly": "Плоскогубцы",
-    "strDesc": "[us] [is] рычажный захват или плоскогубцы."
+    "strDesc": "[us] — рычажный захват или плоскогубцы."
   },
   "IsToolSoldering": {
     "strNameFriendly": "Инструмент для пайки",
-    "strDesc": "[us] [is] инструмент для пайки."
+    "strDesc": "[us] — инструмент для пайки."
   },
   "IsToolStructureCutter": {
     "strNameFriendly": "Резак конструкций",
-    "strDesc": "[us] [is] резак для конструкций."
+    "strDesc": "[us] — резак для конструкций."
   },
   "IsToolWelding": {
     "strNameFriendly": "Инструмент для сварки",
-    "strDesc": "[us] [is] инструмент для сварки."
+    "strDesc": "[us] — инструмент для сварки."
   },
   "IsToolWireCutter": {
     "strNameFriendly": "Кусачки",
-    "strDesc": "[us] [is] кусачки."
+    "strDesc": "[us] — кусачки."
   },
   "IsTorchDrive": {
     "strNameFriendly": "Факельный двигатель",
@@ -5120,7 +5120,7 @@
   },
   "IsToy": {
     "strNameFriendly": "Игрушка",
-    "strDesc": "[us] [is] игрушка или другой игровой предмет."
+    "strDesc": "[us] — игрушка или другой игровой предмет."
   },
   "IsTrackAlarm": {
     "strNameFriendly": "Сигнализация слежения",
@@ -5128,75 +5128,75 @@
   },
   "IsTraderNPC": {
     "strNameFriendly": "Торговец",
-    "strDesc": "[us] [is] NPC, который может торговать."
+    "strDesc": "[us] — NPC, который может торговать."
   },
   "IsTrash": {
     "strNameFriendly": "Мусор",
-    "strDesc": "[us] [is] мусор малой ценности."
+    "strDesc": "[us] — мусор малой ценности."
   },
   "IsTransit": {
     "strNameFriendly": "Транзит",
-    "strDesc": "[us] [is] терминал транзитной системы."
+    "strDesc": "[us] — терминал транзитной системы."
   },
   "IsTransitLift": {
     "strNameFriendly": "Транзитный лифт",
-    "strDesc": "[us] [is] лифт транзитной системы."
+    "strDesc": "[us] — лифт транзитной системы."
   },
   "IsTransponder": {
     "strNameFriendly": "Транспондер",
-    "strDesc": "[us] [is] предмет-транспондер."
+    "strDesc": "[us] — предмет-транспондер."
   },
   "IsAntennaXPDR": {
     "strNameFriendly": "Антенна транспондера",
-    "strDesc": "[us] [is] приемо-передатчик транспондера."
+    "strDesc": "[us] — приемо-передатчик транспондера."
   },
   "IsTerminal": {
     "strNameFriendly": "Терминал",
-    "strDesc": "[us] [is] обычный терминал."
+    "strDesc": "[us] — обычный терминал."
   },
   "IsTechnology": {
     "strNameFriendly": "Технология",
-    "strDesc": "[us] [is] технологический предмет."
+    "strDesc": "[us] — технологический предмет."
   },
   "IsTSDO": {
     "strNameFriendly": "Тестудо",
-    "strDesc": "[us] [is] предмет бренда \"Тестудо\"."
+    "strDesc": "[us] — предмет бренда \"Тестудо\"."
   },
   "IsTudykosaurusTex": {
     "strNameFriendly": "Тудикозавр Тех",
-    "strDesc": "[us] [is] динозавр Тудикозавр Тех."
+    "strDesc": "[us] — динозавр Тудикозавр Тех."
   },
   "IsTutorialDerelict": {
     "strNameFriendly": "Учебный корабль",
-    "strDesc": "[us] [is] учебный корабль."
+    "strDesc": "[us] — учебный корабль."
   },
   "IsTutorialDerelictHidden": {
     "strNameFriendly": "Учебный корабль",
-    "strDesc": "[us] [is] скрытый учебный корабль."
+    "strDesc": "[us] — скрытый учебный корабль."
   },
   "IsTutorialHallwayConduit": {
     "strNameFriendly": "Кабель-канал коридора",
-    "strDesc": "[us] [is] учебный кабель-канал в коридоре ОКЛГ."
+    "strDesc": "[us] — учебный кабель-канал в коридоре ОКЛГ."
   },
   "IsTutorialDormSwitch": {
     "strNameFriendly": "Выключатель в общежитии",
-    "strDesc": "[us] [is] выключатель в общежитии стартового персонажа на ОКЛГ."
+    "strDesc": "[us] — выключатель в общежитии стартового персонажа на ОКЛГ."
   },
   "IsTutorialHallwaySwitch": {
     "strNameFriendly": "Выключатель в коридоре",
-    "strDesc": "[us] [is] учебный выключатель в коридоре ОКЛГ."
+    "strDesc": "[us] — учебный выключатель в коридоре ОКЛГ."
   },
   "IsTutorialHallwayCrowbar": {
     "strNameFriendly": "Лом в коридоре",
-    "strDesc": "[us] [is] скрытый лом в нише коридора ОКЛГ."
+    "strDesc": "[us] — скрытый лом в нише коридора ОКЛГ."
   },
   "IsTutorialHallwayRack": {
     "strNameFriendly": "Стеллаж в коридоре",
-    "strDesc": "[us] [is] стеллаж в нише у коридора ОКЛГ."
+    "strDesc": "[us] — стеллаж в нише у коридора ОКЛГ."
   },
   "IsTutorialDormRack": {
     "strNameFriendly": "Учебный стеллаж",
-    "strDesc": "[us] [is] стеллаж в вашем общежитии на ОКЛГ."
+    "strDesc": "[us] — стеллаж в вашем общежитии на ОКЛГ."
   },
   "IsTwoHanded": {
     "strNameFriendly": "Двуручное",
@@ -5204,51 +5204,51 @@
   },
   "IsTypeA": {
     "strNameFriendly": "Тип A",
-    "strDesc": "[us] [is] вариант типа A."
+    "strDesc": "[us] — вариант типа A."
   },
   "IsTypeB": {
     "strNameFriendly": "Тип B",
-    "strDesc": "[us] [is] вариант типа B."
+    "strDesc": "[us] — вариант типа B."
   },
   "IsTypeC": {
     "strNameFriendly": "Тип C",
-    "strDesc": "[us] [is] вариант типа C."
+    "strDesc": "[us] — вариант типа C."
   },
   "IsTypeD": {
     "strNameFriendly": "Тип D",
-    "strDesc": "[us] [is] вариант типа D."
+    "strDesc": "[us] — вариант типа D."
   },
   "IsTypeE": {
     "strNameFriendly": "Тип E",
-    "strDesc": "[us] [is] вариант типа E."
+    "strDesc": "[us] — вариант типа E."
   },
   "IsTypeF": {
     "strNameFriendly": "Тип F",
-    "strDesc": "[us] [is] вариант типа F."
+    "strDesc": "[us] — вариант типа F."
   },
   "IsTypeG": {
     "strNameFriendly": "Тип G",
-    "strDesc": "[us] [is] вариант типа G."
+    "strDesc": "[us] — вариант типа G."
   },
   "IsTypeH": {
     "strNameFriendly": "Тип H",
-    "strDesc": "[us] [is] вариант типа H."
+    "strDesc": "[us] — вариант типа H."
   },
   "IsTypeI": {
     "strNameFriendly": "Тип I",
-    "strDesc": "[us] [is] вариант типа I."
+    "strDesc": "[us] — вариант типа I."
   },
   "IsTypeJ": {
     "strNameFriendly": "Тип J",
-    "strDesc": "[us] [is] вариант типа J."
+    "strDesc": "[us] — вариант типа J."
   },
   "IsTypeK": {
     "strNameFriendly": "Тип K",
-    "strDesc": "[us] [is] вариант типа K."
+    "strDesc": "[us] — вариант типа K."
   },
   "IsTypeX": {
     "strNameFriendly": "Тип X",
-    "strDesc": "[us] [is] вариант типа X."
+    "strDesc": "[us] — вариант типа X."
   },
   "IsUsed": {
     "strNameFriendly": "Б/у",
@@ -5256,7 +5256,7 @@
   },
   "IsUbiq": {
     "strNameFriendly": "Ubiq",
-    "strDesc": "[us] [is] предмет бренда Ubiq."
+    "strDesc": "[us] — предмет бренда Ubiq."
   },
   "IsUnDamageable": {
     "strNameFriendly": "Неразрушимое",
@@ -5268,95 +5268,95 @@
   },
   "IsVendorShip": {
     "strNameFriendly": "Торговый корабль",
-    "strDesc": "[us] [is] торговый корабль."
+    "strDesc": "[us] — торговый корабль."
   },
   "IsVessel01": {
     "strNameFriendly": "Емкость 01",
-    "strDesc": "[us] [is] емкость 01."
+    "strDesc": "[us] — емкость 01."
   },
   "IsVesselH2": {
     "strNameFriendly": "Емкость H2",
-    "strDesc": "[us] [is] емкость H2."
+    "strDesc": "[us] — емкость H2."
   },
   "IsVesselHe": {
     "strNameFriendly": "Емкость He",
-    "strDesc": "[us] [is] емкость He."
+    "strDesc": "[us] — емкость He."
   },
   "IsVesselHe3": {
     "strNameFriendly": "Емкость He3",
-    "strDesc": "[us] [is] емкость He3."
+    "strDesc": "[us] — емкость He3."
   },
   "IsVesselCO2": {
     "strNameFriendly": "Емкость CO2",
-    "strDesc": "[us] [is] емкость CO2."
+    "strDesc": "[us] — емкость CO2."
   },
   "IsVesselO2": {
     "strNameFriendly": "Емкость O2",
-    "strDesc": "[us] [is] емкость O2."
+    "strDesc": "[us] — емкость O2."
   },
   "IsVesselN2": {
     "strNameFriendly": "Емкость N2",
-    "strDesc": "[us] [is] емкость N2."
+    "strDesc": "[us] — емкость N2."
   },
   "IsVB": {
     "strNameFriendly": "Ван Бюрен",
-    "strDesc": "[us] [is] предмет бренда \"Ван Бюрен\"."
+    "strDesc": "[us] — предмет бренда \"Ван Бюрен\"."
   },
   "IsVH": {
     "strNameFriendly": "Ван Хаммел",
-    "strDesc": "[us] [is] предмет бренда \"Ван Хаммел\"."
+    "strDesc": "[us] — предмет бренда \"Ван Хаммел\"."
   },
   "IsWall": {
     "strNameFriendly": "Стена",
-    "strDesc": "[us] [is] стена."
+    "strDesc": "[us] — стена."
   },
   "IsWallThin": {
     "strNameFriendly": "Каркас Уиппла",
-    "strDesc": "[us] [is] каркас Уиппла."
+    "strDesc": "[us] — каркас Уиппла."
   },
   "IsWall1x1": {
     "strNameFriendly": "Стена 1x1",
-    "strDesc": "[us] [is] стена 1x1."
+    "strDesc": "[us] — стена 1x1."
   },
   "IsWallAero1x1": {
     "strNameFriendly": "Аэродинамическая стена 1x1",
-    "strDesc": "[us] [is] аэродинамическая стена 1x1."
+    "strDesc": "[us] — аэродинамическая стена 1x1."
   },
   "IsWallAero1x1Slant": {
     "strNameFriendly": "Наклонная аэродинамическая стена 1x1",
-    "strDesc": "[us] [is] наклонная аэродинамическая стена 1x1."
+    "strDesc": "[us] — наклонная аэродинамическая стена 1x1."
   },
   "IsWallAero1x2Slant": {
     "strNameFriendly": "Наклонная аэродинамическая стена 1x2",
-    "strDesc": "[us] [is] наклонная аэродинамическая стена 1x2."
+    "strDesc": "[us] — наклонная аэродинамическая стена 1x2."
   },
   "IsWallAero1x3Slant": {
     "strNameFriendly": "Наклонная аэродинамическая стена 1x3",
-    "strDesc": "[us] [is] наклонная аэродинамическая стена 1x3."
+    "strDesc": "[us] — наклонная аэродинамическая стена 1x3."
   },
   "IsWallDeco": {
     "strNameFriendly": "Настенный декор",
-    "strDesc": "[us] [is] настенное украшение."
+    "strDesc": "[us] — настенное украшение."
   },
   "IsWallPlastic1x1": {
     "strNameFriendly": "Пластиковая стена 1x1",
-    "strDesc": "[us] [is] пластиковая стена 1x1."
+    "strDesc": "[us] — пластиковая стена 1x1."
   },
   "IsWallThin1x1": {
     "strNameFriendly": "Каркас Уиппла 1x1",
-    "strDesc": "[us] [is] каркас Уиппла 1x1."
+    "strDesc": "[us] — каркас Уиппла 1x1."
   },
   "IsWallWindow1x1": {
     "strNameFriendly": "Стена с окном 1x1",
-    "strDesc": "[us] [is] стена с окном 1x1."
+    "strDesc": "[us] — стена с окном 1x1."
   },
   "IsWallWindow1x1Slant": {
     "strNameFriendly": "Наклонная стена с окном 1x1",
-    "strDesc": "[us] [is] наклонная стена с окном 1x1."
+    "strDesc": "[us] — наклонная стена с окном 1x1."
   },
   "IsWater": {
     "strNameFriendly": "Вода",
-    "strDesc": "[us] [is] вода."
+    "strDesc": "[us] — вода."
   },
   "IsWaterproof": {
     "strNameFriendly": "Водонепроницаемое",
@@ -5364,27 +5364,27 @@
   },
   "IsWeapon": {
     "strNameFriendly": "Оружие",
-    "strDesc": "[us] [is] оружие."
+    "strDesc": "[us] — оружие."
   },
   "IsWeaponEnergy": {
     "strNameFriendly": "Энергетическое оружие",
-    "strDesc": "[us] [is] энергетическое оружие."
+    "strDesc": "[us] — энергетическое оружие."
   },
   "IsWeaponMelee": {
     "strNameFriendly": "Оружие ближнего боя",
-    "strDesc": "[us] [is] оружие, предназначенное для ближнего боя."
+    "strDesc": "[us] — оружие, предназначенное для ближнего боя."
   },
   "IsWeaponRanged": {
     "strNameFriendly": "Оружие дальнего боя",
-    "strDesc": "[us] [is] оружие, предназначенное для использования на расстоянии."
+    "strDesc": "[us] — оружие, предназначенное для использования на расстоянии."
   },
   "IsWeaponSpread": {
     "strNameFriendly": "Оружие с разбросом",
-    "strDesc": "[us] [is] оружие, стреляющее с разбросом."
+    "strDesc": "[us] — оружие, стреляющее с разбросом."
   },
   "IsWeaponStun": {
     "strNameFriendly": "Оглушающее оружие",
-    "strDesc": "[us] [is] оружие, выводящее цели из строя."
+    "strDesc": "[us] — оружие, выводящее цели из строя."
   },
   "IsWearingSuitCooled": {
     "strNameFriendly": "В охлаждаемом костюме",
@@ -5392,11 +5392,11 @@
   },
   "IsWeber": {
     "strNameFriendly": "Вебер",
-    "strDesc": "[us] [is] предмет бренда \"Вебер\"."
+    "strDesc": "[us] — предмет бренда \"Вебер\"."
   },
   "IsWedge": {
     "strNameFriendly": "Клин",
-    "strDesc": "[us] [is] клин."
+    "strDesc": "[us] — клин."
   },
   "IsWet": {
     "strNameFriendly": "Мокрое",
@@ -5686,11 +5686,11 @@
     "strNameFriendly": "Обвинение в незаконном сборе утильсырья"
   },
   "IsAccusingStolenShip": {
-    "strDesc": "[us] [is] — правоохранитель, обвиняющий цель в пилотировании угнанного корабля",
+    "strDesc": "[us] — правоохранитель, обвиняющий цель в пилотировании угнанного корабля",
     "strNameFriendly": "Обвинение в угоне корабля"
   },
   "IsAccusingTransponder": {
-    "strDesc": "[us] [is] — правоохранитель, обвиняющий цель в полете без действующего транспондера",
+    "strDesc": "[us] — правоохранитель, обвиняющий цель в полете без действующего транспондера",
     "strNameFriendly": "Обвинение в отсутствии транспондера"
   },
   "IsAgliophobic": {
@@ -5992,11 +5992,11 @@
     "strNameFriendly": "Чувствует общительность"
   },
   "IsHealerFast": {
-    "strDesc": "[us] [is] быстро заживает.",
+    "strDesc": "[us] — быстро заживает.",
     "strNameFriendly": "Быстрое заживление"
   },
   "IsHealerSlow": {
-    "strDesc": "[us] [is] медленно заживает.",
+    "strDesc": "[us] — медленно заживает.",
     "strNameFriendly": "Медленное заживление"
   },
   "IsHeartbeat": {
@@ -6161,7 +6161,7 @@
     "strDesc": "[us-pos] текущее состояние асфиксии."
   },
   "IsLEOArrestingCancelScan": {
-    "strDesc": "[us] [is] LEO, в данный момент сканирующий пространство в поисках потерянной цели.",
+    "strDesc": "[us] — LEO, в данный момент сканирующий пространство в поисках потерянной цели.",
     "strNameFriendly": "Сканирующий LEO"
   },
   "TutorialNoPlotsCooldown": {
@@ -6406,23 +6406,23 @@
   },
   "IsAeroParts": {
     "strNameFriendly": "Деталь аэростата",
-    "strDesc": "[us] [is] деталь для аэростата."
+    "strDesc": "[us] — деталь для аэростата."
   },
   "IsHeavyLiftRotor": {
     "strNameFriendly": "Ротор",
-    "strDesc": "[us] [is] ротор."
+    "strDesc": "[us] — ротор."
   },
   "IsAICargo": {
     "strNameFriendly": "ИИ-груз",
-    "strDesc": "[us] [is] предмет ИИ-груза."
+    "strDesc": "[us] — предмет ИИ-груза."
   },
   "IsAirPump": {
     "strNameFriendly": "Воздушный насос",
-    "strDesc": "[us] [is] воздушный насос."
+    "strDesc": "[us] — воздушный насос."
   },
   "IsAirVent": {
     "strNameFriendly": "Воздушный клапан",
-    "strDesc": "[us] [is] воздушный клапан."
+    "strDesc": "[us] — воздушный клапан."
   },
   "IsAirtight": {
     "strNameFriendly": "Герметичный",
@@ -6434,71 +6434,71 @@
   },
   "IsAlarmContaminants": {
     "strNameFriendly": "Сигнализация загрязнений",
-    "strDesc": "[us] [is] сигнализация загрязнений."
+    "strDesc": "[us] — сигнализация загрязнений."
   },
   "IsAlarmCO2": {
     "strNameFriendly": "Сигнализация CO2",
-    "strDesc": "[us] [is] сигнализация N2."
+    "strDesc": "[us] — сигнализация N2."
   },
   "IsAlarmN2": {
     "strNameFriendly": "Сигнализация N2",
-    "strDesc": "[us] [is] сигнализация N2."
+    "strDesc": "[us] — сигнализация N2."
   },
   "IsAlarmO2": {
     "strNameFriendly": "Сигнализация O2",
-    "strDesc": "[us] [is] сигнализация O2."
+    "strDesc": "[us] — сигнализация O2."
   },
   "IsAlarmTemp": {
     "strNameFriendly": "Сигнализация температуры",
-    "strDesc": "[us] [is] сигнализация температуры."
+    "strDesc": "[us] — сигнализация температуры."
   },
   "IsAlarm2": {
     "strNameFriendly": "Сигнализация 2",
-    "strDesc": "[us] [is] сигнализация с двумя индикаторами."
+    "strDesc": "[us] — сигнализация с двумя индикаторами."
   },
   "IsAluminum": {
     "strNameFriendly": "Алюминий",
-    "strDesc": "[us] [is] алюминий."
+    "strDesc": "[us] — алюминий."
   },
   "IsAmmo": {
     "strNameFriendly": "Боеприпасы",
-    "strDesc": "[us] [is] боеприпасы."
+    "strDesc": "[us] — боеприпасы."
   },
   "IsAmmo12Gauge": {
     "strNameFriendly": "Боеприпасы 12 калибра",
-    "strDesc": "[us] [is] боеприпасы 12 калибра для дробовика."
+    "strDesc": "[us] — боеприпасы 12 калибра для дробовика."
   },
   "IsAmmo38": {
     "strNameFriendly": "Боеприпасы .38",
-    "strDesc": "[us] [is] боеприпасы .38."
+    "strDesc": "[us] — боеприпасы .38."
   },
   "IsAmmo45": {
     "strNameFriendly": "Боеприпасы .45 ACP",
-    "strDesc": "[us] [is] боеприпасы .45 ACP."
+    "strDesc": "[us] — боеприпасы .45 ACP."
   },
   "IsAmmo556": {
     "strNameFriendly": "Боеприпасы 5.56",
-    "strDesc": "[us] [is] боеприпасы 5.56 мм."
+    "strDesc": "[us] — боеприпасы 5.56 мм."
   },
   "IsAmmo55602": {
     "strNameFriendly": "Специальные боеприпасы 5.56",
-    "strDesc": "[us] [is] специальные боеприпасы 5.56 мм."
+    "strDesc": "[us] — специальные боеприпасы 5.56 мм."
   },
   "IsAmmo9mm": {
     "strNameFriendly": "Боеприпасы 9 мм",
-    "strDesc": "[us] [is] боеприпасы 9 мм."
+    "strDesc": "[us] — боеприпасы 9 мм."
   },
   "IsAmmoBolt": {
     "strNameFriendly": "Болты",
-    "strDesc": "[us] [is] болты для арбалета."
+    "strDesc": "[us] — болты для арбалета."
   },
   "IsAmmoCasings": {
     "strNameFriendly": "Гильзы",
-    "strDesc": "[us] [is] гильза."
+    "strDesc": "[us] — гильза."
   },
   "IsAmmoPowerCell": {
     "strNameFriendly": "Энергоячейка для оружия",
-    "strDesc": "[us] [is] энергоячейка для энергетического оружия."
+    "strDesc": "[us] — энергоячейка для энергетического оружия."
   },
   "IsAngry": {
     "strNameFriendly": "Злой",
@@ -6506,27 +6506,27 @@
   },
   "IsAntibiotic": {
     "strNameFriendly": "Антибиотик",
-    "strDesc": "[us] [is] антибиотик."
+    "strDesc": "[us] — антибиотик."
   },
   "IsAntiGravMed": {
     "strNameFriendly": "Инъекционный стимулятор гравузина",
-    "strDesc": "[us] [is] кратковременный усилитель устойчивости к высоким перегрузкам."
+    "strDesc": "[us] — кратковременный усилитель устойчивости к высоким перегрузкам."
   },
   "IsAntiNausea": {
     "strNameFriendly": "Противорвотное",
-    "strDesc": "[us] [is] противорвотное средство."
+    "strDesc": "[us] — противорвотное средство."
   },
   "IsAntiRadMed": {
     "strNameFriendly": "Противоизлучательное лекарство",
-    "strDesc": "[us] [is] средство широкого спектра против радиации."
+    "strDesc": "[us] — средство широкого спектра против радиации."
   },
   "IsAtmoScrubber": {
     "strNameFriendly": "Атмосферный скруббер",
-    "strDesc": "[us] [is] устройство для очистки атмосферы."
+    "strDesc": "[us] — устройство для очистки атмосферы."
   },
   "IsAtmoScrubber02": {
     "strNameFriendly": "Скруббер загрязнений",
-    "strDesc": "[us] [is] устройство для очистки атмосферы от загрязнений."
+    "strDesc": "[us] — устройство для очистки атмосферы от загрязнений."
   },
   "IsAttackable": {
     "strNameFriendly": "Можно атаковать",
@@ -6546,7 +6546,7 @@
   },
   "IsAyotimiwa": {
     "strNameFriendly": "Айотимива",
-    "strDesc": "[us] [is] предмет бренда Айотимива."
+    "strDesc": "[us] — предмет бренда Айотимива."
   },
   "IsAwkward": {
     "strNameFriendly": "Неудобный",
@@ -6554,55 +6554,55 @@
   },
   "IsBackpack": {
     "strNameFriendly": "Рюкзак",
-    "strDesc": "[us] [is] рюкзак."
+    "strDesc": "[us] — рюкзак."
   },
   "IsBartop02": {
     "strNameFriendly": "Bartop02",
-    "strDesc": "[us] [is] bartop02."
+    "strDesc": "[us] — bartop02."
   },
   "IsBartop03": {
     "strNameFriendly": "Bartop03",
-    "strDesc": "[us] [is] bartop02."
+    "strDesc": "[us] — bartop02."
   },
   "IsBattery01": {
     "strNameFriendly": "Батарея",
-    "strDesc": "[us] [is] корабельная батарея."
+    "strDesc": "[us] — корабельная батарея."
   },
   "IsBatteryDisp01": {
     "strNameFriendly": "Батарея BB",
-    "strDesc": "[us] [is] батарея размера BB."
+    "strDesc": "[us] — батарея размера BB."
   },
   "IsBatteryDrill01": {
     "strNameFriendly": "Батарея Gott",
-    "strDesc": "[us] [is] батарея для инструментов Gott."
+    "strDesc": "[us] — батарея для инструментов Gott."
   },
   "IsBatteryEVA": {
     "strNameFriendly": "Батарея EVA",
-    "strDesc": "[us] [is] батарея для EVA."
+    "strDesc": "[us] — батарея для EVA."
   },
   "IsBattery04": {
     "strNameFriendly": "Лазерная батарея",
-    "strDesc": "[us] [is] батарея для лазера."
+    "strDesc": "[us] — батарея для лазера."
   },
   "IsBatteryWelder01": {
     "strNameFriendly": "Батарея Halvorson",
-    "strDesc": "[us] [is] батарея для инструментов Halvorson."
+    "strDesc": "[us] — батарея для инструментов Halvorson."
   },
   "IsBed01": {
     "strNameFriendly": "Койка",
-    "strDesc": "[us] [is] койка в нише для личного сна."
+    "strDesc": "[us] — койка в нише для личного сна."
   },
   "IsBed02": {
     "strNameFriendly": "Раскладная кровать",
-    "strDesc": "[us] [is] раскладная кровать для микрогравитации."
+    "strDesc": "[us] — раскладная кровать для микрогравитации."
   },
   "IsBedMedical": {
     "strNameFriendly": "Медицинская кровать",
-    "strDesc": "[us] [is] кровать, предназначенная для медицинского лечения и восстановления."
+    "strDesc": "[us] — кровать, предназначенная для медицинского лечения и восстановления."
   },
   "IsBingham": {
     "strNameFriendly": "Bingham",
-    "strDesc": "[us] [is] предмет бренда Bingham."
+    "strDesc": "[us] — предмет бренда Bingham."
   },
   "IsBiohazard": {
     "strNameFriendly": "Биологическая опасность",
@@ -6610,7 +6610,7 @@
   },
   "IsBismertnaya": {
     "strNameFriendly": "Бисмертная",
-    "strDesc": "[us] [is] бренда «Бисмертная»."
+    "strDesc": "[us] — бренда «Бисмертная»."
   },
   "IsBlack": {
     "strNameFriendly": "Черный",
@@ -6618,19 +6618,19 @@
   },
   "IsBlackBull": {
     "strNameFriendly": "Чёрный бык",
-    "strDesc": "[us] [is] продукт бренда Black Bull."
+    "strDesc": "[us] — продукт бренда Black Bull."
   },
   "IsBlackWing": {
     "strNameFriendly": "Чёрное крыло",
-    "strDesc": "[us] [is] предмет бренда Black Wing."
+    "strDesc": "[us] — предмет бренда Black Wing."
   },
   "IsBlade": {
     "strNameFriendly": "Лезвие",
-    "strDesc": "[us] [is] заточенное лезвие."
+    "strDesc": "[us] — заточенное лезвие."
   },
   "IsBlood": {
     "strNameFriendly": "Кровь",
-    "strDesc": "[us] [is] кровь."
+    "strDesc": "[us] — кровь."
   },
   "StatTimerMax": {
     "strNameFriendly": "StatTimerMax",
@@ -6678,15 +6678,15 @@
   },
   "IsOKLGFixer": {
     "strNameFriendly": "Фиксер ОКЛГ",
-    "strDesc": "[us] [is] фиксер ОКЛГ"
+    "strDesc": "[us] — фиксер ОКЛГ"
   },
   "IsOKLGPirate": {
     "strNameFriendly": "Пират ОКЛГ",
-    "strDesc": "[us] [is] пират ОКЛГ"
+    "strDesc": "[us] — пират ОКЛГ"
   },
   "IsVenusPirate": {
     "strNameFriendly": "Пират Венеры",
-    "strDesc": "[us] [is] пират VNCA"
+    "strDesc": "[us] — пират VNCA"
   },
   "OKLGFixerAccess": {
     "strNameFriendly": "Доступ фиксера ОКЛГ",
@@ -6706,11 +6706,11 @@
   },
   "IsTreadmill": {
     "strNameFriendly": "Беговая дорожка",
-    "strDesc": "[us] [is] — беговая дорожка для кардиотренировок."
+    "strDesc": "[us] — беговая дорожка для кардиотренировок."
   },
   "IsStrengthTrainer": {
     "strNameFriendly": "Силовой тренажер",
-    "strDesc": "[us] [is] — силовой тренажер с сопротивлением для условий микрогравитации."
+    "strDesc": "[us] — силовой тренажер с сопротивлением для условий микрогравитации."
   },
   "TutorialCareerShow": {
     "strNameFriendly": "Показ обучения: Карьера",
@@ -6810,7 +6810,7 @@
   },
   "TutorialJumperJackTarget": {
     "strNameFriendly": "Цель обучения: JumperJack",
-    "strDesc": "[us] [is] цель обучения по JumperJack."
+    "strDesc": "[us] — цель обучения по JumperJack."
   },
   "TutorialJumperJackWaiting": {
     "strNameFriendly": "Ожидание обучения: JumperJack",
@@ -6830,7 +6830,7 @@
   },
   "TutorialLockerTarget": {
     "strNameFriendly": "Цель обучения: Шкафчик",
-    "strDesc": "[us] [is] цель обучения по шкафчику."
+    "strDesc": "[us] — цель обучения по шкафчику."
   },
   "TutorialLockerWaiting": {
     "strNameFriendly": "Ожидание обучения: Шкафчик",
@@ -7046,7 +7046,7 @@
   },
   "TutorialPowerVizTarget": {
     "strNameFriendly": "Цель обучения: PowerViz",
-    "strDesc": "[us] [is] цель обучения по PowerViz."
+    "strDesc": "[us] — цель обучения по PowerViz."
   },
   "TutorialPowerVizWaiting": {
     "strNameFriendly": "Ожидание обучения: PowerViz",
@@ -7202,15 +7202,15 @@
   },
   "IsNicotine": {
     "strNameFriendly": "Никотин",
-    "strDesc": "[us] [is] предмет с никотином."
+    "strDesc": "[us] — предмет с никотином."
   },
   "IsCannabis": {
     "strNameFriendly": "Каннабис",
-    "strDesc": "[us] [is] предмет с каннабисом."
+    "strDesc": "[us] — предмет с каннабисом."
   },
   "IsViceroy": {
     "strNameFriendly": "Viceroy",
-    "strDesc": "[us] [is] предмет марки Viceroy."
+    "strDesc": "[us] — предмет марки Viceroy."
   },
   "IsUnfiltered": {
     "strNameFriendly": "Без фильтра",
@@ -7218,19 +7218,19 @@
   },
   "IsMenthol": {
     "strNameFriendly": "Ментол",
-    "strDesc": "[us] [is] предмет с ментоловым вкусом."
+    "strDesc": "[us] — предмет с ментоловым вкусом."
   },
   "IsDamaskRose": {
     "strNameFriendly": "Дамасская роза",
-    "strDesc": "[us] [is] предмет марки «Дамасская роза»."
+    "strDesc": "[us] — предмет марки «Дамасская роза»."
   },
   "IsUnicornDream": {
     "strNameFriendly": "Мечта единорога",
-    "strDesc": "[us] [is] предмет марки «Мечта единорога»."
+    "strDesc": "[us] — предмет марки «Мечта единорога»."
   },
   "IsLit": {
     "strNameFriendly": "Зажжена",
-    "strDesc": "[us] [is] зажженная сигарета."
+    "strDesc": "[us] — зажженная сигарета."
   },
   "StatNicotineUsedMax": {
     "strDesc": "Максимальное количество никотина, которое [us] [can] потребить до срабатывания Destructable.",
@@ -7838,7 +7838,7 @@
   },
   "IsWound": {
     "strNameFriendly": "Рана",
-    "strDesc": "[us] [is] объект раны."
+    "strDesc": "[us] — объект раны."
   },
   "IsWoundable": {
     "strNameFriendly": "Ранимый",
@@ -7846,15 +7846,15 @@
   },
   "IsWorkLamp01": {
     "strNameFriendly": "Рабочая лампа",
-    "strDesc": "[us] [is] рабочая лампа."
+    "strDesc": "[us] — рабочая лампа."
   },
   "IsZoneBarter": {
     "strNameFriendly": "Зона: Бартер",
-    "strDesc": "[us] [is] тайл с предметами для бартера."
+    "strDesc": "[us] — тайл с предметами для бартера."
   },
   "IsZoneStockpile": {
     "strNameFriendly": "Склад",
-    "strDesc": "[us] [is] тайл, где можно хранить предметы."
+    "strDesc": "[us] — тайл, где можно хранить предметы."
   },
   "IsZoneForbid": {
     "strDesc": "Проход по этому тайлу запрещен игроком.",
@@ -7874,7 +7874,7 @@
   },
   "TriggerPOI": {
     "strNameFriendly": "Триггер POI",
-    "strDesc": "[us] [is] точка интереса."
+    "strDesc": "[us] — точка интереса."
   },
   "TriggerTutorialDoor": {
     "strNameFriendly": "Триггер двери обучения",
@@ -7914,31 +7914,31 @@
   },
   "RELBioChild": {
     "strNameFriendly": "Биологический ребенок",
-    "strDesc": "[us] [is] чей-то биологический ребенок."
+    "strDesc": "[us] — чей-то биологический ребенок."
   },
   "RELBioFather": {
     "strNameFriendly": "Биологический отец",
-    "strDesc": "[us] [is] чей-то биологический отец."
+    "strDesc": "[us] — чей-то биологический отец."
   },
   "RELBioMother": {
     "strNameFriendly": "Биологическая мать",
-    "strDesc": "[us] [is] чья-то биологическая мать."
+    "strDesc": "[us] — чья-то биологическая мать."
   },
   "RELBioSibling": {
     "strNameFriendly": "Биологический брат или сестра",
-    "strDesc": "[us] [is] чей-то биологический брат или сестра."
+    "strDesc": "[us] — чей-то биологический брат или сестра."
   },
   "RELCaptain": {
     "strNameFriendly": "Капитан",
-    "strDesc": "[us] [is] чей-то капитан."
+    "strDesc": "[us] — чей-то капитан."
   },
   "RELContact": {
     "strNameFriendly": "Контакт",
-    "strDesc": "[us] [is] чей-то надежный контакт."
+    "strDesc": "[us] — чей-то надежный контакт."
   },
   "RELCrew": {
     "strNameFriendly": "Член экипажа",
-    "strDesc": "[us] [is] член экипажа кого-то."
+    "strDesc": "[us] — член экипажа кого-то."
   },
   "RELEnemy": {
     "strNameFriendly": "Враг",
@@ -7946,7 +7946,7 @@
   },
   "RELFriend": {
     "strNameFriendly": "Друг",
-    "strDesc": "[us] [is] чей-то близкий друг."
+    "strDesc": "[us] — чей-то близкий друг."
   },
   "RELLover": {
     "strNameFriendly": "Предмет обожания",
@@ -7970,7 +7970,7 @@
   },
   "RELStranger": {
     "strNameFriendly": "Незнакомец",
-    "strDesc": "[us] [is] для кого-то полный незнакомец."
+    "strDesc": "[us] — для кого-то полный незнакомец."
   },
   "RELInvestigationVictim": {
     "strNameFriendly": "Жертва расследования",
@@ -8002,7 +8002,7 @@
   },
   "SkillDance": {
     "strNameFriendly": "Навык: Танцы",
-    "strDesc": "[us] [is] искусный танцор."
+    "strDesc": "[us] — искусный танцор."
   },
   "SkillEngJeweler": {
     "strNameFriendly": "Навык: Ювелирное дело",
@@ -8485,11 +8485,11 @@
     "strNameFriendly": "Лидер"
   },
   "IsLEOArresting": {
-    "strDesc": "[us] [is] сотрудник LEO, в данный момент пытающийся арестовать цель.",
+    "strDesc": "[us] — сотрудник LEO, в данный момент пытающийся арестовать цель.",
     "strNameFriendly": "Арестовывающий LEO"
   },
   "IsLEOAttacking": {
-    "strDesc": "[us] [is] сотрудник LEO, в данный момент пытающийся атаковать цель.",
+    "strDesc": "[us] — сотрудник LEO, в данный момент пытающийся атаковать цель.",
     "strNameFriendly": "Атакующий LEO"
   },
   "IsLiar": {
@@ -8637,7 +8637,7 @@
     "strNameFriendly": "Готов к сбросу транспондера"
   },
   "IsRecentHire": {
-    "strDesc": "[us] [is] недавно нанятый сотрудник.",
+    "strDesc": "[us] — недавно нанятый сотрудник.",
     "strNameFriendly": "Недавний найм"
   },
   "IsRecentMaintenanceRequestCooldown": {
@@ -8713,11 +8713,11 @@
     "strNameFriendly": "Чувствует застенчивость"
   },
   "IsSleeperHeavy": {
-    "strDesc": "[us] [is] крепко спит.",
+    "strDesc": "[us] — крепко спит.",
     "strNameFriendly": "Крепкий сон"
   },
   "IsSleeperLight": {
-    "strDesc": "[us] [is] чутко спит.",
+    "strDesc": "[us] — чутко спит.",
     "strNameFriendly": "Чуткий сон"
   },
   "IsSlovenly": {
@@ -8789,7 +8789,7 @@
     "strNameFriendly": "Чувствует подозрительность"
   },
   "IsTableTalkCont": {
-    "strDesc": "[us] [is] стол, за которым уже тусуются люди.",
+    "strDesc": "[us] — стол, за которым уже тусуются люди.",
     "strNameFriendly": "Разговор за столом"
   },
   "IsTempDrafted": {
@@ -8953,7 +8953,7 @@
     "strNameFriendly": "Случайная возрастная хроника"
   },
   "Simple": {
-    "strDesc": "[us] [is] простое условие, такое как 'IsRed'."
+    "strDesc": "[us] — простое условие, такое как 'IsRed'."
   },
   "SkillEngCivil": {
     "strDesc": "[us] [is] опытен в проектировании, строительстве и обслуживании естественной и искусственной инфраструктуры.",
@@ -9042,7 +9042,7 @@
   },
   "IsStub": {
     "strNameFriendly": "Окурок",
-    "strDesc": "[us] [is] окурок."
+    "strDesc": "[us] — окурок."
   },
   "IsHygieneItem": {
     "strNameFriendly": "Предмет гигиены",
@@ -9150,11 +9150,11 @@
   },
   "IsBNW": {
     "strNameFriendly": "Дивный новый мир",
-    "strDesc": "[us] [is] предметом бренда «Дивный новый мир»."
+    "strDesc": "[us] — предмет бренда «Дивный новый мир»."
   },
   "IsCeramic": {
     "strNameFriendly": "Керамика",
-    "strDesc": "[us] [is] керамический предмет из силикатов."
+    "strDesc": "[us] — керамический предмет из силикатов."
   },
   "IsChambered556HG": {
     "strNameFriendly": "Под патроны 5.56 мм HG",
@@ -9174,7 +9174,7 @@
   },
   "IsBCRSVisaLocalSponsored": {
     "strNameFriendly": "Спонсируется местным отделением CCRE",
-    "strDesc": "[us] [is] объектом спонсорства местного отделения ССРЕ."
+    "strDesc": "[us] — объект спонсорства местного отделения ССРЕ."
   },
   "IsCustomizableCeilingLight1x0": {
     "strNameFriendly": "Настраиваемый потолочный светильник",
@@ -9366,7 +9366,7 @@
   },
   "IsNASA": {
     "strNameFriendly": "NASA",
-    "strDesc": "[us] [is] предметом, произведенным Командованием дальнего космоса НАСА."
+    "strDesc": "[us] — предмет, произведенным Командованием дальнего космоса НАСА."
   },
   "IsNavMod": {
     "strNameFriendly": "Навигационный модуль",
@@ -9378,7 +9378,7 @@
   },
   "IsPPC": {
     "strNameFriendly": "Прокофьев",
-    "strDesc": "[us] [is] предметом бренда «Исправительная колония Прокофьева, ООО»."
+    "strDesc": "[us] — предмет бренда «Исправительная колония Прокофьева, ООО»."
   },
   "IsOKLGProspector": {
     "strDesc": "[us] — старатель, добывающий золото",
@@ -9501,7 +9501,7 @@
     "strNameFriendly": "Пусковая установка ловушек"
   },
   "IsShipWeaponMissileLauncher": {
-    "strDesc": "[us] [is] пусковой установкой для ракет.",
+    "strDesc": "[us] — пусковой установкой для ракет.",
     "strNameFriendly": "Пусковая установка ракет"
   },
   "IsShipWeaponMassThrower": {
@@ -9590,14 +9590,14 @@
   },
   "IsSoyuzneft": {
     "strNameFriendly": "Союзнефть",
-    "strDesc": "[us] [is] предметом бренда «Союзнефть»."
+    "strDesc": "[us] — предмет бренда «Союзнефть»."
   },
   "IsCCRE": {
     "strDesc": "[us] связан с CCRE",
     "strNameFriendly": "Связан с CCRE"
   },
   "IsStrataPermRes": {
-    "strDesc": "[us] [is] постоянным резидентом или владельцем рабочей визы где-то.",
+    "strDesc": "[us] — постоянным резидентом или владельцем рабочей визы где-то.",
     "strNameFriendly": "ПМЖ"
   },
   "IsStrataEncantadoCitizen": {
@@ -9622,7 +9622,7 @@
   },
   "IsTitanShipyards": {
     "strNameFriendly": "Верфи Титана",
-    "strDesc": "[us] [is] предметом от Верфей Титана."
+    "strDesc": "[us] — предмет от Верфей Титана."
   },
   "IsToolFireExtinguisher": {
     "strNameFriendly": "Огнетушитель",
@@ -10706,11 +10706,11 @@
     "strDesc": "Завершено: ChoongMilitary"
   },
   "IsBountyTarget": {
-    "strDesc": "[us] [is] целью для охотников за головами.",
+    "strDesc": "[us] — цель для охотников за головами.",
     "strNameFriendly": "Цель для охотников за головами"
   },
   "IsBountyClaim": {
-    "strDesc": "[us] [is] заявкой на получение награды.",
+    "strDesc": "[us] — заявкой на получение награды.",
     "strNameFriendly": "Награда получена"
   },
   "IsBountyWantedAlive": {
@@ -10766,15 +10766,15 @@
     "strNameFriendly": "Ордер на арест за незаконное проникновение в ТАРС"
   },
   "IsDockSysInUse": {
-    "strDesc": "[us] [is] используемой стыковочной системой.",
+    "strDesc": "[us] — используемой стыковочной системой.",
     "strNameFriendly": "Стыковочная система используется"
   },
   "EnvironmentMapID": {
-    "strDesc": "[us] [is] идентификатором карты окружения.",
+    "strDesc": "[us] — идентификатором карты окружения.",
     "strNameFriendly": "EnvironmentMapID"
   },
   "IsEnvironmentEntity": {
-    "strDesc": "[us] [is] объектом окружения.",
+    "strDesc": "[us] — объект окружения.",
     "strNameFriendly": "EnvironmentEntity"
   },
   "StatCrimeEJDRArrestWarning": {
@@ -14070,7 +14070,7 @@
   },
   "IsZhuangzi": {
     "strNameFriendly": "Чжуан-цзы",
-    "strDesc": "[us] [is] предметом бренда Чжуан-цзы."
+    "strDesc": "[us] — предмет бренда Чжуан-цзы."
   },
   "StatMiningProgress": {
     "strDesc": "Процент выполнения работ по добыче.",
@@ -14405,7 +14405,7 @@
     "strNameFriendly": "Обучение завершено: Паром"
   },
   "StationHasGrav": {
-    "strDesc": "[us] [is] станцией, которая всегда должна использовать гравитацию близлежащих планет.",
+    "strDesc": "[us] — станцией, которая всегда должна использовать гравитацию близлежащих планет.",
     "strNameFriendly": "Станция имеет гравитацию"
   },
   "StationSpawnsBlockade": {
@@ -14802,7 +14802,7 @@
     "strDesc": "Скорость заживления ран [us] в час."
   },
   "TaskBusy": {
-    "strDesc": "Сейчас [us] [is] чем-то занят."
+    "strDesc": "Сейчас [us] — нечто занят."
   },
   "UniqueID": {
     "strDesc": "Уникальный ID, используемый для отслеживания CondOwners."

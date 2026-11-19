@@ -144,7 +144,11 @@ def scan_file(name):
                       if t in VERB_KEYS and t not in ru_tokens]
         if ru_has_verb:
             lost_verbs = [t for t in lost_verbs if t not in AUX]
-        if lost_verbs and RU_VERB3_RE.search(strip_tokens(ru_val)):
+        # Именное сказуемое через тире ("[us] — предмет бренда X") -- законный
+        # русский перевод английской связки, а не застывший глагол. Без этой
+        # оговорки RU_VERB3_RE ловит существительные на "-ет" ("предмет", "билет").
+        nominal_predicate = re.search(r"\]\s*—\s", ru_val) is not None
+        if lost_verbs and RU_VERB3_RE.search(strip_tokens(ru_val)) and not nominal_predicate:
             add("FROZEN_VERB", "потерян глагольный токен %s; глагол вписан текстом"
                 % ", ".join("[%s]" % t for t in sorted(set(lost_verbs))[:3]))
 
