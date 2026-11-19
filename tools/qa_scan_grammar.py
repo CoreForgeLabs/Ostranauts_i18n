@@ -43,6 +43,8 @@ TOKEN_RE = re.compile(r"\[([^\[\]]+)\]")
 CYR_RE = re.compile(r"[А-Яа-яЁё]")
 # Спрягаемое русское слово, вписанное намертво вместо токена.
 RU_VERB3_RE = re.compile(r"\b\w+(?:ет|ёт|ит|ает|яет|ует|ются|ется|ается|аются)\b")
+# прошедшее время: им закрывается английский перфект ("[us] has taken" -> "[us] принял")
+RU_PAST_RE = re.compile(r"\b\w+(?:л|ла|ло|ли|лся|лась|лось|лись)\b")
 AUX_FROZEN_RE = re.compile(r"\bсобира(?:ется|ются|ешься|юсь|емся|етесь)\b")
 
 def load(p):
@@ -130,8 +132,18 @@ def scan_file(name):
             add("FROZEN_AUX", "[is] + вписанное 'собирается' -> нужен токен [is.aux]")
 
         # 2. Глагольный токен EN потерян, а в RU на его месте спрягаемый глагол.
+        # Служебные английские глаголы (связка и вспомогательные) в русском
+        # выражаются не токеном, а самим смысловым глаголом: "[us] is feeling"
+        # -> "[us] [feels]", "[us] has taken" -> "[us] принял". Поэтому их потеря
+        # дефектом не считается, если перевод всё же содержит глагольный токен
+        # или прошедшее время.
+        AUX = {"is", "is.cop", "is.aux", "was", "has", "had", "does", "will",
+               "isn't", "doesn't", "hasn't", "hasn't"}
+        ru_has_verb = any(t in VERB_KEYS for t in ru_tokens) or RU_PAST_RE.search(strip_tokens(ru_val))
         lost_verbs = [t for t in en_tokens
                       if t in VERB_KEYS and t not in ru_tokens]
+        if ru_has_verb:
+            lost_verbs = [t for t in lost_verbs if t not in AUX]
         if lost_verbs and RU_VERB3_RE.search(strip_tokens(ru_val)):
             add("FROZEN_VERB", "потерян глагольный токен %s; глагол вписан текстом"
                 % ", ".join("[%s]" % t for t in sorted(set(lost_verbs))[:3]))
@@ -174,6 +186,13 @@ def scan_file(name):
         # Законные замены: английское "is going to" по-русски передаётся
         # вспомогательным [is.aux] ("собирается"), а не связкой.
         if swapped_out == {"is"} and swapped_in <= {"is.aux", "is.cop"}:
+            swapped_in = swapped_out = set()
+        # Вторая законная замена: в оригинале только связка/вспомогательный
+        # глагол, а по-русски обязателен смысловой ("[us] is skilled at ..." ->
+        # "[us] [can] ..."). Английской связке в настоящем времени соответствует
+        # пустая строка, поэтому без смыслового глагола русское предложение
+        # осталось бы без сказуемого.
+        if swapped_out and swapped_out <= {"is", "is.cop", "has", "was", "will", "does"}:
             swapped_in = swapped_out = set()
         if swapped_in and swapped_out:
             add("VERB_SWAPPED", "в оригинале %s, в переводе %s"

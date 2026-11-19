@@ -1,4 +1,4 @@
-{
+﻿{
   "ResMLAB01": {
     "origin": "$TEMPLATE",
     "designation": "Жилой астероид"
@@ -141,12 +141,12 @@
     "model": "TU-76a",
     "make": "Ryokka",
     "description": "Спасательная капсула с койкой и санузлом, созданная для более продолжительных спасательных работ. Имела ограниченный успех, поскольку вскоре после выпуска этой модели была представлена TU-77a. В стандартную комплектацию входят четыре большие батареи.",
-    "designation": "Спасательный буксир  "
+    "designation": "Спасательный буксир "
   },
   "SalvagePodEnduranceTut": {
     "origin": "$TEMPLATE",
     "description": "Спасательная капсула с койкой и санузлом, созданная для более продолжительных спасательных работ. Имела ограниченный успех, поскольку вскоре после выпуска этой модели была представлена TU-77a. В стандартную комплектацию входят четыре большие батареи.",
-    "designation": "Спасательный буксир  ",
+    "designation": "Спасательный буксир ",
     "model": "TU-76a",
     "make": "Ryokka"
   },
@@ -1021,42 +1021,42 @@
   "FuelDepot": {
     "designation": "Спутник",
     "model": "Буй периметра 01",
-    "origin": "K-Leg",
+    "origin": "К-Лег",
     "make": "ASC"
   },
   "ATC 01": {
     "designation": "Орбитальный",
     "model": "Н/Д",
-    "origin": "K-Leg",
+    "origin": "К-Лег",
     "make": "ASC"
   },
   "ATC 02": {
     "designation": "Орбитальный",
     "model": "Н/Д",
-    "origin": "K-Leg",
+    "origin": "К-Лег",
     "make": "ASC"
   },
   "MaintenanceDock": {
     "designation": "Ремонтный док",
     "model": "MD523",
-    "origin": "K-Leg",
+    "origin": "К-Лег",
     "make": "ASC"
   },
   "Mooring Buoy": {
     "designation": "Стыковочная платформа",
     "model": "Швартовный буй 01",
-    "origin": "K-Leg",
+    "origin": "К-Лег",
     "make": "ASC"
   },
   "Nav Buoy": {
     "designation": "Спутник",
     "model": "Буй периметра 01",
-    "origin": "K-Leg",
+    "origin": "К-Лег",
     "make": "ASC"
   },
   "OKLG Bureaus": {
     "designation": "Наземная станция",
-    "origin": "K-Leg"
+    "origin": "К-Лег"
   },
   "RockClusterC01": {
     "designation": "Астероид",
@@ -1088,15 +1088,15 @@
   },
   "OKLG Entrance": {
     "designation": "Наземная станция",
-    "origin": "K-Leg"
+    "origin": "К-Лег"
   },
   "OKLG Mescaform": {
     "designation": "Наземная станция",
-    "origin": "K-Leg"
+    "origin": "К-Лег"
   },
   "OKLG_RES": {
     "designation": "Наземная станция",
-    "origin": "K-Leg"
+    "origin": "К-Лег"
   },
   "Station_SVIR": {
     "designation": "Орбитальная станция",
@@ -1114,7 +1114,7 @@
     "designation": "Орбитальный",
     "model": "Н/Д",
     "make": "ASC",
-    "origin": "K-Leg"
+    "origin": "К-Лег"
   },
   "Station_VENC_Port": {
     "designation": "Порт Энкантадо",
@@ -1152,7 +1152,7 @@
     "origin": "Венера"
   },
   "_explosion_test": {
-    "origin": "K-Leg"
+    "origin": "К-Лег"
   },
   "Baleen Mk II": {
     "make": "Лэнгдон-Филлипс",

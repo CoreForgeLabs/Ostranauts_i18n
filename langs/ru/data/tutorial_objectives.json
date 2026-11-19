@@ -1,4 +1,4 @@
-{
+﻿{
   "Unpause World": "Снять мир с паузы",
   "World unpaused.": "Мир снят с паузы.",
   "Highlight Interactables & Hotkeys": "Подсветить интерактивные объекты и горячие клавиши",
@@ -36,7 +36,7 @@
   "Cheat Sheet Dismissed": "Памятка закрыта.",
   "Adjust the NAV Station Zoom": "Настроить масштаб навигационной станции",
   "Zoom level adjusted.": "Масштаб настроен.",
-  "Target K-Leg Station": "Выбрать станцию K-Leg целью",
+  "Target K-Leg Station": "Выбрать станцию К-Лег целью",
   "Target OKLG": "Выбрать OKLG целью",
   "Targeted OKLG.": "OKLG выбрана целью.",
   "Target OKLG again": "Снова выбрать OKLG целью",
@@ -189,7 +189,7 @@
   "\"Investigate Further\"": "\"Исследовать дальше\"",
   "\"Investigate Hallway Switch\"": "\"Осмотреть выключатель в коридоре\"",
   "\"It's somewhere in the dark ...\"": "\"Это где-то в темноте...\"",
-  "\"K-Leg Station Targeted\"": "Станция K-Leg выбрана целью",
+  "\"K-Leg Station Targeted\"": "Станция К-Лег выбрана целью",
   "\"Leave the nav station, open inventory, remove your jumpsuit and shoes, and put on your pressure suit and helmet.\"": "Покиньте навигационную станцию, откройте инвентарь, снимите комбинезон и ботинки, а затем наденьте гермокостюм и шлем.",
   "\"Left Thrust Calibrated.\"": "Левая тяга откалибрована.",
   "\"Lights On.\"": "Освещение включено.",
@@ -276,7 +276,7 @@
   "\"Take The Goods\"": "\"Забрать груз\"",
   "\"Tap the \\\"\" + InputManager.GetGlyphString(\"Turn CCW\") + \"\\\" until it is spinning counter-clockwise.\"": "\"Нажимайте \\\"\" + InputManager.GetGlyphString(\"Turn CCW\") + \"\\\", пока корабль не начнёт вращаться против часовой стрелки.\"",
   "\"Tap the \\\"\" + InputManager.GetGlyphString(\"Turn CW\") + \"\\\" key to rotate your ship clockwise.\"": "\"Нажмите клавишу \\\"\" + InputManager.GetGlyphString(\"Turn CW\") + \"\\\", чтобы повернуть корабль по часовой стрелке.\"",
-  "\"Target K-Leg Station\"": "\"Взять в цель станцию K-Leg\"",
+  "\"Target K-Leg Station\"": "\"Взять в цель станцию К-Лег\"",
   "\"Target the closest Derelict\"": "\"Взять в цель ближайший остов\"",
   "\"That was an instructive diversion. You've learned much. Continue onwards to your ship at the dock.\"": "\"Это был поучительный манёвр. Вы многому научились. Продолжайте путь к своему кораблю в доке.\"",
   "\"That's the one.\"": "\"Это то, что нужно.\"",
