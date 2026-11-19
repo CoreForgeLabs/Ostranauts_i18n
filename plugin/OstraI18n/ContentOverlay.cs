@@ -81,6 +81,10 @@ namespace OstraI18n
         public static int Applied;
         public static int Orphans;
 
+        // Имена сирот: без них "сирот 14" - это счётчик, по которому нельзя ничего
+        // починить. Логируем целиком (их единицы), чтобы каждая была видна.
+        private static readonly List<string> _orphanNames = new List<string>();
+
         private static string _pluginDir;
         private static string _langCode;
 
@@ -200,6 +204,7 @@ namespace OstraI18n
                 _langCode = langCode;
                 Applied = 0;
                 Orphans = 0;
+                _orphanNames.Clear();
                 Apply(pluginDir, langCode);
             }
             catch (Exception ex)
@@ -230,6 +235,8 @@ namespace OstraI18n
             RebuildInflections();
 
             Plugin.Log.LogInfo("[i18n] контент-оверлей: применено полей " + Applied + ", сирот " + Orphans);
+            if (_orphanNames.Count > 0)
+                Plugin.Log.LogWarning("[i18n] оверлей-сироты (" + _orphanNames.Count + "): " + string.Join(", ", _orphanNames));
 
             CheckBaseline(pluginDir, langCode);
         }
@@ -362,6 +369,7 @@ namespace OstraI18n
                 if (!dictObj.Contains(strName))
                 {
                     Orphans++;
+                    _orphanNames.Add(category + "/" + strName);
                     continue;
                 }
                 var target = dictObj[strName];

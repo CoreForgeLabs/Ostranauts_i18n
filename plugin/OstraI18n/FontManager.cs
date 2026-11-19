@@ -16,6 +16,10 @@ namespace OstraI18n
     {
         private static readonly Dictionary<string, TMP_FontAsset> _loadedPackFonts = new Dictionary<string, TMP_FontAsset>(StringComparer.OrdinalIgnoreCase);
         public static TMP_FontAsset ActiveFontAsset { get; private set; }
+
+        // Жирный инстанс того же семейства: им подменяются тексты, чей игровой шрифт
+        // полужирный, чтобы подмена не превращала заголовок в тонкую строку.
+        public static TMP_FontAsset BoldFontAsset { get; private set; }
         private static bool _initialized;
 
         /// <summary>
@@ -33,6 +37,10 @@ namespace OstraI18n
                     var packDir = Path.Combine(Plugin.DataDir.Value, "langs", LangPack.Code);
                     LoadFontsForLanguage(LangPack.Code, packDir);
                 }
+
+                // Патч покрытия: тексты, чей игровой шрифт не содержит части кириллицы,
+                // переводим на шрифт пака ЦЕЛИКОМ, чтобы слово не собиралось из двух гарнитур.
+                FontCoverage.Init(new HarmonyLib.Harmony(Plugin.GUID + ".fontcoverage"));
             }
             catch (Exception ex)
             {
@@ -57,34 +65,57 @@ namespace OstraI18n
                 if (_loadedPackFonts.TryGetValue(langCode, out var cached) && cached != null)
                 {
                     fontAsset = cached;
+                    _loadedPackFonts.TryGetValue(langCode + "#bold", out var cachedBold);
+                    BoldFontAsset = cachedBold;
                 }
                 else if (Directory.Exists(fontsDir))
                 {
                     var fontFiles = Directory.GetFiles(fontsDir, "*.*", SearchOption.TopDirectoryOnly);
-                    string bestFile = null;
+                    string regularFile = null, boldFile = null;
 
-                    // Prioritize Jura, RobotoCondensed, or any TTF/OTF
+                    // Выбор файла ДЕТЕРМИНИРОВАН: Regular - основа, Bold - парный для жирных
+                    // контекстов. Переменные (*Variable*) отбрасываем: TMP инстанцирует их в
+                    // дефолтной оси, а у Jura дефолт - Light (300), из-за чего кириллица
+                    // выходила тоньше латиницы того же шрифта. Раньше здесь был "первый файл,
+                    // в имени которого есть jura или bold", то есть выбор зависел от порядка
+                    // перечисления файлов в папке.
                     foreach (var f in fontFiles)
                     {
                         var ext = Path.GetExtension(f).ToLowerInvariant();
                         if (ext != ".ttf" && ext != ".otf") continue;
 
                         var name = Path.GetFileNameWithoutExtension(f).ToLowerInvariant();
-                        if (name.Contains("jura") || name.Contains("bold"))
+                        if (name.Contains("variable")) continue;
+                        if (name.Contains("bold") || name.Contains("black") || name.Contains("heavy"))
                         {
-                            bestFile = f;
-                            break;
+                            if (boldFile == null) boldFile = f;
+                            continue;
                         }
-                        if (bestFile == null) bestFile = f;
+                        if (name.Contains("regular") || name.Contains("condensed") || name == "notosans")
+                        {
+                            if (regularFile == null) regularFile = f;
+                            continue;
+                        }
+                        if (regularFile == null) regularFile = f;
                     }
 
-                    if (bestFile != null)
+                    if (regularFile != null)
                     {
-                        fontAsset = CreateFontAssetFromFile(bestFile, langCode);
+                        fontAsset = CreateFontAssetFromFile(regularFile, langCode);
                         if (fontAsset != null)
                         {
                             _loadedPackFonts[langCode] = fontAsset;
-                            Plugin.Log.LogInfo($"[i18n] Loaded modular font for [{langCode}]: {Path.GetFileName(bestFile)}");
+                            Plugin.Log.LogInfo($"[i18n] Loaded modular font for [{langCode}]: {Path.GetFileName(regularFile)}");
+                        }
+                    }
+                    if (boldFile != null)
+                    {
+                        var boldAsset = CreateFontAssetFromFile(boldFile, langCode + "#bold");
+                        if (boldAsset != null)
+                        {
+                            BoldFontAsset = boldAsset;
+                            _loadedPackFonts[langCode + "#bold"] = boldAsset;
+                            Plugin.Log.LogInfo($"[i18n] Loaded modular BOLD font for [{langCode}]: {Path.GetFileName(boldFile)}");
                         }
                     }
                 }

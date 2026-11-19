@@ -95,6 +95,11 @@ namespace OstraI18n
             th.Start();
         }
 
+        private void Update()
+        {
+            try { FontDiag.Tick(); } catch { }
+        }
+
         private void Start()
         {
             try { File.WriteAllText(Path.Combine(DataDir.Value, "start_marker.txt"), "Start() ok " + DateTime.Now.ToString("HH:mm:ss")); }

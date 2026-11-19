@@ -1,0 +1,141 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text;
+using BepInEx;
+using TMPro;
+using UnityEngine;
+
+namespace OstraI18n
+{
+    // Диагностика шрифтов: пишет в лог, какими TMP_FontAsset реально отрисован русский
+    // текст и откуда берутся кириллические глифы. Нужна, чтобы отвечать на жалобы вида
+    // "буквы разной толщины" фактами, а не догадками.
+    //
+    // Включается файлом BepInEx/plugins/i18n_fontdiag.flag (создать/удалить), поэтому
+    // в обычном запуске молчит. Дамп делается три раза с интервалом, чтобы попасть и в
+    // меню, и в загруженную игру.
+    internal static class FontDiag
+    {
+        private static bool _enabled;
+        private static bool _checkedFlag;
+        private static float _next;
+        private static int _dumps;
+        private const int MaxDumps = 3;
+
+        internal static void Tick()
+        {
+            if (_dumps >= MaxDumps) return;
+            if (!_checkedFlag || _dumps == 0)
+            {
+                _checkedFlag = true;
+                _enabled = File.Exists(Path.Combine(Paths.PluginPath, "i18n_fontdiag.flag"));
+            }
+            if (!_enabled) return;
+            if (Time.unscaledTime < _next) return;
+            _next = Time.unscaledTime + 25f;
+            _dumps++;
+            try { Dump(_dumps); }
+            catch (Exception ex) { Plugin.Log.LogWarning("[i18n] fontdiag failed: " + ex.Message); }
+        }
+
+        private static bool HasCyrillic(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return false;
+            for (int i = 0; i < s.Length; i++)
+            {
+                char c = s[i];
+                if (c >= '\u0400' && c <= '\u04FF') return true;
+            }
+            return false;
+        }
+
+        private static void Dump(int pass)
+        {
+            var sb = new StringBuilder();
+            sb.Append("[i18n] fontdiag #").Append(pass)
+              .Append(" active=").Append(FontManager.ActiveFontAsset != null ? FontManager.ActiveFontAsset.name : "<none>");
+
+            var def = TMP_Settings.defaultFontAsset;
+            sb.Append(" default=").Append(def != null ? def.name : "<none>");
+            var fb = TMP_Settings.fallbackFontAssets;
+            sb.Append(" globalFallbacks=[");
+            if (fb != null)
+            {
+                for (int i = 0; i < fb.Count; i++)
+                {
+                    if (i > 0) sb.Append(", ");
+                    sb.Append(fb[i] != null ? fb[i].name : "<null>");
+                }
+            }
+            sb.Append("]");
+            Plugin.Log.LogInfo(sb.ToString());
+
+            var all = Resources.FindObjectsOfTypeAll<TMP_Text>();
+            var byFont = new Dictionary<string, int>(StringComparer.Ordinal);
+            var sample = new Dictionary<string, string>(StringComparer.Ordinal);
+            int cyrTexts = 0, total = 0;
+            foreach (var t in all)
+            {
+                if (t == null) continue;
+                if (!t.gameObject.scene.IsValid()) continue;   // skip prefab assets
+                if (!t.isActiveAndEnabled) continue;
+                total++;
+                var txt = t.text;
+                if (!HasCyrillic(txt)) continue;
+                cyrTexts++;
+                var fname = t.font != null ? t.font.name : "<null font>";
+                byFont.TryGetValue(fname, out var n);
+                byFont[fname] = n + 1;
+                if (!sample.ContainsKey(fname))
+                {
+                    var flat = (txt ?? "").Replace("\n", " ");
+                    if (flat.Length > 48) flat = flat.Substring(0, 48);
+                    sample[fname] = flat;
+                }
+            }
+            Plugin.Log.LogInfo("[i18n] fontdiag #" + pass + " TMP_Text активных=" + total + ", с кириллицей=" + cyrTexts
+                + ", разных шрифтов=" + byFont.Count + ", подменено на шрифт пака=" + FontCoverage.Swapped);
+            foreach (var kv in byFont.OrderByDescending(x => x.Value).Take(8))
+            {
+                var fa = FindFontAsset(kv.Key);
+                string info = "";
+                if (fa != null)
+                {
+                    const string RU = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя";
+                    var missing = new StringBuilder();
+                    int have = 0;
+                    if (fa.atlasPopulationMode == AtlasPopulationMode.Static)
+                    {
+                        foreach (var ch in RU)
+                        {
+                            bool ok = false;
+                            try { ok = fa.HasCharacter(ch); } catch { }
+                            if (ok) have++; else missing.Append(ch);
+                        }
+                    }
+                    info = " atlas=" + fa.atlasPopulationMode
+                         + (fa.atlasPopulationMode == AtlasPopulationMode.Static
+                             ? " ru=" + have + "/66" + (missing.Length > 0 ? " нет=\"" + missing + "\"" : " нет=-")
+                             : "")
+                         + " fallbacks=[" + string.Join(", ", (fa.fallbackFontAssetTable ?? new List<TMP_FontAsset>())
+                                .Where(x => x != null).Select(x => x.name).ToArray()) + "]";
+                }
+                Plugin.Log.LogInfo("[i18n] fontdiag #" + pass + "   " + kv.Value + "x '" + kv.Key + "'" + info
+                    + "  пример=\"" + (sample.TryGetValue(kv.Key, out var s2) ? s2 : "") + "\"");
+            }
+        }
+
+        private static TMP_FontAsset FindFontAsset(string name)
+        {
+            if (string.IsNullOrEmpty(name)) return null;
+            if (FontManager.ActiveFontAsset != null && FontManager.ActiveFontAsset.name == name) return FontManager.ActiveFontAsset;
+            foreach (var fa in Resources.FindObjectsOfTypeAll<TMP_FontAsset>())
+            {
+                if (fa != null && fa.name == name) return fa;
+            }
+            return null;
+        }
+    }
+}

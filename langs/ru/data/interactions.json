@@ -1,4 +1,4 @@
-{
+﻿{
   "ACTAddConnection": {
     "strTitle": "Добавить соединение",
     "strDesc": "[us] [adds] соединение с [them]"
@@ -21176,7 +21176,7 @@
   },
   "PLGAIReportCrimeMTRSArrestAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении <gen>[them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them]."
   },
   "PLGAIReportCrimeMTRSArrestDone": {
     "strTitle": "Сообщение о преступлении завершено",
@@ -21188,7 +21188,7 @@
   },
   "PLGAIReportCrimeMTRSTrespassAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении <gen>[them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them]."
   },
   "PLGAIReportCrimeMTRSTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
@@ -22495,7 +22495,7 @@
   },
   "SOCDebugTankALT": {
     "strTitle": "Прокачать ALT",
-    "strDesc": "[us] обрушивает показатель Альтруизма у <gen>[them-gen]."
+    "strDesc": "[us] обрушивает показатель Альтруизма у [them-gen]."
   },
   "STKShipSurrender_PlayerOffer_Intro_Deny_Violated": {
     "strTitle": "Отказ из-за нарушения",
@@ -23431,39 +23431,39 @@
   },
   "SOCDebugTankAUT": {
     "strTitle": "Обрушить Автономию",
-    "strDesc": "[us] обрушивает показатель Автономии у <gen>[them-gen]."
+    "strDesc": "[us] обрушивает показатель Автономии у [them-gen]."
   },
   "SOCDebugTankCON": {
     "strTitle": "Обрушить Контакт",
-    "strDesc": "[us] обрушивает показатель Контакта у <gen>[them-gen]."
+    "strDesc": "[us] обрушивает показатель Контакта у [them-gen]."
   },
   "SOCDebugTankEST": {
     "strTitle": "Обрушить Уважение",
-    "strDesc": "[us] обрушивает показатель Уважения у <gen>[them-gen]."
+    "strDesc": "[us] обрушивает показатель Уважения у [them-gen]."
   },
   "SOCDebugTankFAM": {
     "strTitle": "Обрушить Семью",
-    "strDesc": "[us] обрушивает показатель Семьи у <gen>[them-gen]."
+    "strDesc": "[us] обрушивает показатель Семьи у [them-gen]."
   },
   "SOCDebugTankINT": {
     "strTitle": "Обрушить Близость",
-    "strDesc": "[us] обрушивает показатель Близости у <gen>[them-gen]."
+    "strDesc": "[us] обрушивает показатель Близости у [them-gen]."
   },
   "SOCDebugTankMEA": {
     "strTitle": "Обрушить Смысл",
-    "strDesc": "[us] обрушает показатель Смысла у <gen>[them-gen]."
+    "strDesc": "[us] обрушает показатель Смысла у [them-gen]."
   },
   "SOCDebugTankPRI": {
     "strTitle": "Обрушить Приватность",
-    "strDesc": "[us] обрушает показатель Приватности у <gen>[them-gen]."
+    "strDesc": "[us] обрушает показатель Приватности у [them-gen]."
   },
   "SOCDebugTankSEC": {
     "strTitle": "Обрушить Безопасность",
-    "strDesc": "[us] обрушает показатель Безопасности у <gen>[them-gen]."
+    "strDesc": "[us] обрушает показатель Безопасности у [them-gen]."
   },
   "SOCDebugTankSEL": {
     "strTitle": "Обрушить Самоуважение",
-    "strDesc": "[us] обрушает показатель Самоуважения у <gen>[them-gen]."
+    "strDesc": "[us] обрушает показатель Самоуважения у [them-gen]."
   },
   "ENCEmbassyServicesOKLGKioskTut": {
     "strTitle": "Осведомиться о визах на К-Ногу, 1036-Ганимед",

@@ -76,3 +76,4 @@ langs/ru/data/*_translated.json
 langs/ru/data/retry_queue*.json
 langs/ru/data/test_interactions*.json
 сообщество/
+.dsh/
