@@ -48,10 +48,10 @@
 
 Огромное спасибо парням за поддержку проекта:
 
-- **Шейх:** Сергей Шумов, Сергей Коршунов
+- **Шейх:** Сергей Коршунов
 - **Адмиралы:** Миша Аверин, Towland, Игорь Мирошниченко, Nevermid
-- **Капитаны:** Gundyar, Сергей Бирин, Zurics Game, Сергей Примаков, Sergei Mikhaylevskii
-- **Юнга:** GreyViS, Pavel Bezik, LunarGoat, jard, languin, Я Я, Анна Плагиатор, Kscipii, Alisser, Красноармеец
+- **Капитаны:** Gundyar, Сергей Примаков, Zurics Game, Sergei Mikhaylevskii
+- **Юнга:** GreyViS, Pavel Bezik, LunarGoat, jard, languin, Анна Плагиатор, Kscipii, Alisser, Красноармеец
 
 ---
 

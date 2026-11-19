@@ -6,14 +6,12 @@
       "label": "Шейх",
       "label_credits": "ШЕЙХ",
       "members": [
-        "Сергей Шумов",
         "Сергей Коршунов"
       ]
     },
     {
       "label": "Адмиралы",
-      "label_bbcode": "Адмиралы",
-      "label_credits": "АДМИРАЛ",
+      "label_credits": "АДМИРАЛЫ",
       "members": [
         "Миша Аверин",
         "Towland",
@@ -23,27 +21,24 @@
     },
     {
       "label": "Капитаны",
-      "label_bbcode": "Капитаны",
-      "label_credits": "КАПИТАН",
+      "label_credits": "КАПИТАНЫ",
       "members": [
         "Gundyar",
-        "Сергей Бирин",
-        "Zurics Game",
         "Сергей Примаков",
+        "Zurics Game",
         "Sergei Mikhaylevskii"
       ]
     },
     {
       "label": "Юнга",
       "label_bbcode": "Юнги",
-      "label_credits": "МАТРОС",
+      "label_credits": "ЮНГИ",
       "members": [
         "GreyViS",
         "Pavel Bezik",
         "LunarGoat",
         "jard",
         "languin",
-        "Я Я",
         "Анна Плагиатор",
         "Kscipii",
         "Alisser",
