@@ -1,4 +1,4 @@
-﻿{
+{
   "ItmKioskTestudo01EJDR": {
     "strNameShort": "Киоск",
     "strDesc": "Киоск корпорации Testudo, предлагающий головокружительный ассортимент разнообразных потребительских товаров, охватывающий весь спектр брендовой продукции, производимой этой вездесущей мегакорпорацией.",
@@ -10,64 +10,64 @@
     "strNameShort": "Киоск"
   },
   "ItmFloorLDPH04": {
-    "strNameFriendly": "Палуба A: Langdon-Phillips \"Capitol\""
+    "strNameFriendly": "Палуба A: Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04Dmg": {
-    "strNameFriendly": "Палуба A (повреждена): Langdon-Phillips \"Capitol\""
+    "strNameFriendly": "Палуба A (повреждена): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04Patch": {
-    "strNameFriendly": "Палуба A (залатана): Langdon-Phillips \"Capitol\""
+    "strNameFriendly": "Палуба A (залатана): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04Loose": {
-    "strNameFriendly": "Палуба A (не закреплена): Langdon-Phillips \"Capitol\""
+    "strNameFriendly": "Палуба A (не закреплена): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04B": {
-    "strNameFriendly": "Палуба B: Langdon-Phillips \"Capitol\""
+    "strNameFriendly": "Палуба B: Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04bDmg": {
-    "strNameFriendly": "Палуба B (повреждена): Langdon-Phillips \"Capitol\""
+    "strNameFriendly": "Палуба B (повреждена): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04bPatch": {
-    "strNameFriendly": "Палуба B (залатана): Langdon-Phillips \"Capitol\""
+    "strNameFriendly": "Палуба B (залатана): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04bLoose": {
-    "strNameFriendly": "Палуба B (не закреплена): Langdon-Phillips \"Capitol\""
+    "strNameFriendly": "Палуба B (не закреплена): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04C": {
-    "strNameFriendly": "Палуба C: Langdon-Phillips \"Capitol\""
+    "strNameFriendly": "Палуба C: Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04cDmg": {
-    "strNameFriendly": "Палуба C (повреждена): Langdon-Phillips \"Capitol\""
+    "strNameFriendly": "Палуба C (повреждена): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04cPatch": {
-    "strNameFriendly": "Палуба C (залатана): Langdon-Phillips \"Capitol\""
+    "strNameFriendly": "Палуба C (залатана): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04cLoose": {
-    "strNameFriendly": "Палуба C (не закреплена): Langdon-Phillips \"Capitol\""
+    "strNameFriendly": "Палуба C (не закреплена): Langdon-Phillips «Capitol»"
   },
   "ItmFloorMSSWindow03": {
-    "strNameFriendly": "Палуба A-2: Mobile Space Systems \"Panorama\""
+    "strNameFriendly": "Палуба A-2: Mobile Space Systems «Panorama»"
   },
   "ItmFloorMSSWindow03Dmg": {
-    "strNameFriendly": "Палуба A-2 (повреждена): Mobile Space Systems \"Panorama\""
+    "strNameFriendly": "Палуба A-2 (повреждена): Mobile Space Systems «Panorama»"
   },
   "ItmFloorMSSWindow03Patch": {
-    "strNameFriendly": "Палуба A-2 (залатана): Mobile Space Systems \"Panorama\""
+    "strNameFriendly": "Палуба A-2 (залатана): Mobile Space Systems «Panorama»"
   },
   "ItmFloorMSSWindow03Loose": {
-    "strNameFriendly": "Палуба A-2 (не закреплена): Mobile Space Systems \"Panorama\""
+    "strNameFriendly": "Палуба A-2 (не закреплена): Mobile Space Systems «Panorama»"
   },
   "ItmFloorMSSWindow04": {
-    "strNameFriendly": "Палуба B-2: Mobile Space Systems \"Iris\""
+    "strNameFriendly": "Палуба B-2: Mobile Space Systems «Iris»"
   },
   "ItmFloorMSSWindow04Dmg": {
-    "strNameFriendly": "Палуба B-2 (повреждена): Mobile Space Systems \"Iris\""
+    "strNameFriendly": "Палуба B-2 (повреждена): Mobile Space Systems «Iris»"
   },
   "ItmFloorMSSWindow04Patch": {
-    "strNameFriendly": "Палуба B-2 (залатана): Mobile Space Systems \"Iris\""
+    "strNameFriendly": "Палуба B-2 (залатана): Mobile Space Systems «Iris»"
   },
   "ItmFloorMSSWindow04Loose": {
-    "strNameFriendly": "Палуба B-2 (не закреплена): Mobile Space Systems \"Iris\""
+    "strNameFriendly": "Палуба B-2 (не закреплена): Mobile Space Systems «Iris»"
   },
   "ItmFactionKiosk01BCRSWin": {
     "strNameFriendly": "Киоск фракции (победа CCRE)",
@@ -90,12 +90,12 @@
     "strNameShort": "Киоск: посольство Вольтера"
   },
   "ItmNavModFire2x2": {
-    "strDesc": "Быстросъемный модуль управления для \"Стандартной навигационной консоли\" (СНК) от Polaris.\n\nНовейшая версия СНК от Polaris позволяет пользователю настраивать компоновку с помощью их запатентованной системы модулей. Модули можно устанавливать различными способами, изменяя конфигурацию системы для решения разнообразных задач по мониторингу и управлению кораблем.",
+    "strDesc": "Быстросъемный модуль управления для «Стандартной навигационной консоли» (СНК) от Polaris.\n\nНовейшая версия СНК от Polaris позволяет пользователю настраивать компоновку с помощью их запатентованной системы модулей. Модули можно устанавливать различными способами, изменяя конфигурацию системы для решения разнообразных задач по мониторингу и управлению кораблем.",
     "strNameFriendly": "Навигационный модуль огневых групп Polaris",
     "strNameShort": "Огневые группы"
   },
   "ItmNavModFire2x2Dmg": {
-    "strDesc": "Быстросъемный модуль управления для \"Стандартной навигационной консоли\" (СНК) от Polaris.\n\nНовейшая версия СНК от Polaris позволяет пользователю настраивать компоновку с помощью их запатентованной системы модулей. Модули можно устанавливать различными способами, изменяя конфигурацию системы для решения разнообразных задач по мониторингу и управлению кораблем.",
+    "strDesc": "Быстросъемный модуль управления для «Стандартной навигационной консоли» (СНК) от Polaris.\n\nНовейшая версия СНК от Polaris позволяет пользователю настраивать компоновку с помощью их запатентованной системы модулей. Модули можно устанавливать различными способами, изменяя конфигурацию системы для решения разнообразных задач по мониторингу и управлению кораблем.",
     "strNameFriendly": "Навигационный модуль огневых групп Polaris (Поврежден)",
     "strNameShort": "Огневые группы (Повр.)"
   },
@@ -241,268 +241,268 @@
     "strNameShort": "Киоск"
   },
   "ItmWallAERO01": {
-    "strNameFriendly": "Стена: Testudo \"Серия Aero\""
+    "strNameFriendly": "Стена: Testudo «Серия Aero»"
   },
   "ItmWallAERO01Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Testudo \"Серия Aero\""
+    "strNameFriendly": "Стена (Повреждена): Testudo «Серия Aero»"
   },
   "ItmWallAERO01Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Testudo \"Серия Aero\""
+    "strNameFriendly": "Стена (Не закреплена): Testudo «Серия Aero»"
   },
   "ItmWallAERO01Patch": {
-    "strNameFriendly": "Стена (Залатана): Testudo \"Серия Aero\""
+    "strNameFriendly": "Стена (Залатана): Testudo «Серия Aero»"
   },
   "ItmWallAERO01b": {
-    "strNameFriendly": "Стена: Testudo \"Серия Aero II\""
+    "strNameFriendly": "Стена: Testudo «Серия Aero II»"
   },
   "ItmWallAERO01bDmg": {
-    "strNameFriendly": "Стена (Повреждена): Testudo \"Серия Aero II\""
+    "strNameFriendly": "Стена (Повреждена): Testudo «Серия Aero II»"
   },
   "ItmWallAERO01bLoose": {
-    "strNameFriendly": "Стена (Не закреплена): Testudo \"Серия Aero II\""
+    "strNameFriendly": "Стена (Не закреплена): Testudo «Серия Aero II»"
   },
   "ItmWallAERO01bPatch": {
-    "strNameFriendly": "Стена (Залатана): Testudo \"Серия Aero II\""
+    "strNameFriendly": "Стена (Залатана): Testudo «Серия Aero II»"
   },
   "ItmWallAERO02": {
-    "strNameFriendly": "Стена: Testudo \"Серия LA\""
+    "strNameFriendly": "Стена: Testudo «Серия LA»"
   },
   "ItmWallAERO02Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Testudo \"Серия LA\""
+    "strNameFriendly": "Стена (Повреждена): Testudo «Серия LA»"
   },
   "ItmWallAERO02Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Testudo \"Серия LA\""
+    "strNameFriendly": "Стена (Не закреплена): Testudo «Серия LA»"
   },
   "ItmWallAERO02Patch": {
-    "strNameFriendly": "Стена (Залатана): Testudo \"Серия LA\""
+    "strNameFriendly": "Стена (Залатана): Testudo «Серия LA»"
   },
   "ItmWallCAYL02": {
-    "strNameFriendly": "Стена: Caylon \"Интерьерная зеленая серия DuraWal\""
+    "strNameFriendly": "Стена: Caylon «Интерьерная зеленая серия DuraWal»"
   },
   "ItmWallCAYL02Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Caylon \"Интерьерная зеленая серия DuraWal\""
+    "strNameFriendly": "Стена (Повреждена): Caylon «Интерьерная зеленая серия DuraWal»"
   },
   "ItmWallCAYL02Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Caylon \"Интерьерная зеленая серия DuraWal\""
+    "strNameFriendly": "Стена (Не закреплена): Caylon «Интерьерная зеленая серия DuraWal»"
   },
   "ItmWallCAYL02Patch": {
-    "strNameFriendly": "Стена (Залатана): Caylon \"Интерьерная зеленая серия DuraWal\""
+    "strNameFriendly": "Стена (Залатана): Caylon «Интерьерная зеленая серия DuraWal»"
   },
   "ItmWallCAYL03": {
-    "strNameFriendly": "Стена: Caylon \"Интерьерная оранжевая серия DuraWal\""
+    "strNameFriendly": "Стена: Caylon «Интерьерная оранжевая серия DuraWal»"
   },
   "ItmWallCAYL03Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Caylon \"Интерьерная оранжевая серия DuraWal\""
+    "strNameFriendly": "Стена (Повреждена): Caylon «Интерьерная оранжевая серия DuraWal»"
   },
   "ItmWallCAYL03Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Caylon \"Интерьерная оранжевая серия DuraWal\""
+    "strNameFriendly": "Стена (Не закреплена): Caylon «Интерьерная оранжевая серия DuraWal»"
   },
   "ItmWallCAYL03Patch": {
-    "strNameFriendly": "Стена (Залатана): Caylon \"Интерьерная оранжевая серия DuraWal\""
+    "strNameFriendly": "Стена (Залатана): Caylon «Интерьерная оранжевая серия DuraWal»"
   },
   "ItmWallCAYL04": {
-    "strNameFriendly": "Стена: Caylon \"Интерьерная красная серия DuraWal\""
+    "strNameFriendly": "Стена: Caylon «Интерьерная красная серия DuraWal»"
   },
   "ItmWallCAYL04Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Caylon \"Интерьерная красная серия DuraWal\""
+    "strNameFriendly": "Стена (Повреждена): Caylon «Интерьерная красная серия DuraWal»"
   },
   "ItmWallCAYL04Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Caylon \"Интерьерная красная серия DuraWal\""
+    "strNameFriendly": "Стена (Не закреплена): Caylon «Интерьерная красная серия DuraWal»"
   },
   "ItmWallCAYL04Patch": {
-    "strNameFriendly": "Стена (Залатана): Caylon \"Внешняя серия DuraWal\""
+    "strNameFriendly": "Стена (Залатана): Caylon «Внешняя серия DuraWal»"
   },
   "ItmWallCAYL05": {
-    "strNameFriendly": "Стена: Caylon \"Внешняя серия DuraWal\""
+    "strNameFriendly": "Стена: Caylon «Внешняя серия DuraWal»"
   },
   "ItmWallCAYL05Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Caylon \"Внешняя серия DuraWal\""
+    "strNameFriendly": "Стена (Повреждена): Caylon «Внешняя серия DuraWal»"
   },
   "ItmWallCAYL05Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Caylon \"Внешняя серия DuraWal\""
+    "strNameFriendly": "Стена (Не закреплена): Caylon «Внешняя серия DuraWal»"
   },
   "ItmWallCAYL05Patch": {
-    "strNameFriendly": "Стена (Залатана): Caylon \"Внешняя серия DuraWal\""
+    "strNameFriendly": "Стена (Залатана): Caylon «Внешняя серия DuraWal»"
   },
   "ItmWallLDPH01": {
-    "strNameFriendly": "Стена: Langdon-Phillips \"Серия Glory\""
+    "strNameFriendly": "Стена: Langdon-Phillips «Серия Glory»"
   },
   "ItmWallLDPH01Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Langdon-Phillips \"Серия Glory\""
+    "strNameFriendly": "Стена (Повреждена): Langdon-Phillips «Серия Glory»"
   },
   "ItmWallLDPH01Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Langdon-Phillips \"Серия Glory\""
+    "strNameFriendly": "Стена (Не закреплена): Langdon-Phillips «Серия Glory»"
   },
   "ItmWallLDPH01Patch": {
-    "strNameFriendly": "Стена (Залатана): Langdon-Phillips \"Серия Glory\""
+    "strNameFriendly": "Стена (Залатана): Langdon-Phillips «Серия Glory»"
   },
   "ItmWallMSHG01": {
-    "strNameFriendly": "Стена: Minsheng \"Серия 和平\""
+    "strNameFriendly": "Стена: Minsheng «Серия 和平»"
   },
   "ItmWallMSHG01Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Minsheng \"Серия 和平\""
+    "strNameFriendly": "Стена (Повреждена): Minsheng «Серия 和平»"
   },
   "ItmWallMSHG01Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Minsheng \"Серия 和平\""
+    "strNameFriendly": "Стена (Не закреплена): Minsheng «Серия 和平»"
   },
   "ItmWallMSHG01Patch": {
-    "strNameFriendly": "Стена (Залатана): Minsheng \"Серия 和平\""
+    "strNameFriendly": "Стена (Залатана): Minsheng «Серия 和平»"
   },
   "ItmWallMSHG02": {
-    "strNameFriendly": "Стена: Minsheng \"Серия 昌盛\""
+    "strNameFriendly": "Стена: Minsheng «Серия 昌盛»"
   },
   "ItmWallMSHG02Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Minsheng \"Серия 昌盛\""
+    "strNameFriendly": "Стена (Повреждена): Minsheng «Серия 昌盛»"
   },
   "ItmWallMSHG02Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Minsheng \"Серия 昌盛\""
+    "strNameFriendly": "Стена (Не закреплена): Minsheng «Серия 昌盛»"
   },
   "ItmWallMSHG02Patch": {
-    "strNameFriendly": "Стена (Залатана): Minsheng \"Серия 昌盛\""
+    "strNameFriendly": "Стена (Залатана): Minsheng «Серия 昌盛»"
   },
   "ItmWallMSHG03": {
-    "strNameFriendly": "Стена: Minsheng \"Серия 神仙\""
+    "strNameFriendly": "Стена: Minsheng «Серия 神仙»"
   },
   "ItmWallMSHG03Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Minsheng \"Серия 神仙\""
+    "strNameFriendly": "Стена (Повреждена): Minsheng «Серия 神仙»"
   },
   "ItmWallMSHG03Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Minsheng \"Серия 神仙\""
+    "strNameFriendly": "Стена (Не закреплена): Minsheng «Серия 神仙»"
   },
   "ItmWallMSHG03Patch": {
-    "strNameFriendly": "Стена (Залатана): Minsheng \"Серия 神仙\""
+    "strNameFriendly": "Стена (Залатана): Minsheng «Серия 神仙»"
   },
   "ItmWallMSHG04": {
-    "strNameFriendly": "Стена: Minsheng \"Серия 纯度\""
+    "strNameFriendly": "Стена: Minsheng «Серия 纯度»"
   },
   "ItmWallMSHG04Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Minsheng \"Серия 纯度\""
+    "strNameFriendly": "Стена (Повреждена): Minsheng «Серия 纯度»"
   },
   "ItmWallMSHG04Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Minsheng \"Серия 纯度\""
+    "strNameFriendly": "Стена (Не закреплена): Minsheng «Серия 纯度»"
   },
   "ItmWallMSHG04Patch": {
-    "strNameFriendly": "Стена (Залатана): Minsheng \"Серия 纯度\""
+    "strNameFriendly": "Стена (Залатана): Minsheng «Серия 纯度»"
   },
   "ItmWallMSSLFWhite": {
-    "strNameFriendly": "Стена: Mobile Space Systems \"Облегченный каркас\""
+    "strNameFriendly": "Стена: Mobile Space Systems «Облегченный каркас»"
   },
   "ItmWallMSSLFWhiteDmg": {
-    "strNameFriendly": "Стена (Повреждена): Mobile Space Systems \"Облегченный каркас\""
+    "strNameFriendly": "Стена (Повреждена): Mobile Space Systems «Облегченный каркас»"
   },
   "ItmWallMSSLFWhiteLoose": {
-    "strNameFriendly": "Стена (Не закреплена): Mobile Space Systems \"Облегченный каркас\""
+    "strNameFriendly": "Стена (Не закреплена): Mobile Space Systems «Облегченный каркас»"
   },
   "ItmWallMSSLFWhitePatch": {
-    "strNameFriendly": "Стена (Залатана): Mobile Space Systems \"Облегченный каркас\""
+    "strNameFriendly": "Стена (Залатана): Mobile Space Systems «Облегченный каркас»"
   },
   "ItmWallRYOB01": {
-    "strNameFriendly": "Стена: Ryokka \"B-01\""
+    "strNameFriendly": "Стена: Ryokka «B-01»"
   },
   "ItmWallRYOB01Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Ryokka \"B-01\""
+    "strNameFriendly": "Стена (Повреждена): Ryokka «B-01»"
   },
   "ItmWallRYOB01Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Ryokka \"B-01\""
+    "strNameFriendly": "Стена (Не закреплена): Ryokka «B-01»"
   },
   "ItmWallRYOB01Patch": {
-    "strNameFriendly": "Стена (Залатана): Ryokka \"B-01\""
+    "strNameFriendly": "Стена (Залатана): Ryokka «B-01»"
   },
   "ItmWallRYOB02": {
-    "strNameFriendly": "Стена: Ryokka \"B-02\""
+    "strNameFriendly": "Стена: Ryokka «B-02»"
   },
   "ItmWallRYOB02Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Ryokka \"B-02\""
+    "strNameFriendly": "Стена (Повреждена): Ryokka «B-02»"
   },
   "ItmWallRYOB02Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Ryokka \"B-02\""
+    "strNameFriendly": "Стена (Не закреплена): Ryokka «B-02»"
   },
   "ItmWallRYOB02Patch": {
-    "strNameFriendly": "Стена (Залатана): Ryokka \"B-02\""
+    "strNameFriendly": "Стена (Залатана): Ryokka «B-02»"
   },
   "ItmWallTSDO01": {
-    "strNameFriendly": "Стена: Testudo \"Серия 55\""
+    "strNameFriendly": "Стена: Testudo «Серия 55»"
   },
   "ItmWallTSDO01Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Testudo \"Серия 55\""
+    "strNameFriendly": "Стена (Повреждена): Testudo «Серия 55»"
   },
   "ItmWallTSDO01Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Testudo \"Серия 55\""
+    "strNameFriendly": "Стена (Не закреплена): Testudo «Серия 55»"
   },
   "ItmWallTSDO01Patch": {
-    "strNameFriendly": "Стена (Залатана): Testudo \"Серия 55\""
+    "strNameFriendly": "Стена (Залатана): Testudo «Серия 55»"
   },
   "ItmWallTSDO44": {
-    "strNameFriendly": "Стена: Testudo \"Серия 44\""
+    "strNameFriendly": "Стена: Testudo «Серия 44»"
   },
   "ItmWallTSDO44Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Testudo \"Серия 44\""
+    "strNameFriendly": "Стена (Повреждена): Testudo «Серия 44»"
   },
   "ItmWallTSDO44Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Testudo \"Серия 44\""
+    "strNameFriendly": "Стена (Не закреплена): Testudo «Серия 44»"
   },
   "ItmWallTSDO44Patch": {
-    "strNameFriendly": "Стена (Залатана): Testudo \"Серия 44\""
+    "strNameFriendly": "Стена (Залатана): Testudo «Серия 44»"
   },
   "ItmWallVHRB": {
-    "strNameFriendly": "Стена: Van Hummel \"Banner\""
+    "strNameFriendly": "Стена: Van Hummel «Banner»"
   },
   "ItmWallVHRBDmg": {
-    "strNameFriendly": "Стена (Повреждена): Van Hummel \"Banner\""
+    "strNameFriendly": "Стена (Повреждена): Van Hummel «Banner»"
   },
   "ItmWallVHRBLoose": {
-    "strNameFriendly": "Стена (Не закреплена): Van Hummel \"Banner\""
+    "strNameFriendly": "Стена (Не закреплена): Van Hummel «Banner»"
   },
   "ItmWallVHRBPatch": {
-    "strNameFriendly": "Стена (Залатана): Van Hummel \"Banner\""
+    "strNameFriendly": "Стена (Залатана): Van Hummel «Banner»"
   },
   "ItmWallThin1x102": {
-    "strNameFriendly": "Каркас Уиппла: Testudo \"Серия Grass\""
+    "strNameFriendly": "Каркас Уиппла: Testudo «Серия Grass»"
   },
   "ItmWallThin1x102Loose": {
-    "strNameFriendly": "Каркас Уиппла (Не закреплен): Testudo \"Серия Grass\""
+    "strNameFriendly": "Каркас Уиппла (Не закреплен): Testudo «Серия Grass»"
   },
   "ItmWallThin1x103": {
-    "strNameFriendly": "Каркас Уиппла: Testudo \"Серия Sand\""
+    "strNameFriendly": "Каркас Уиппла: Testudo «Серия Sand»"
   },
   "ItmWallThin1x103Loose": {
-    "strNameFriendly": "Каркас Уиппла (Не закреплен): Testudo \"Серия Sand\""
+    "strNameFriendly": "Каркас Уиппла (Не закреплен): Testudo «Серия Sand»"
   },
   "ItmWallThin1x104": {
-    "strNameFriendly": "Каркас Уиппла: Testudo \"Серия Fire\""
+    "strNameFriendly": "Каркас Уиппла: Testudo «Серия Fire»"
   },
   "ItmWallThin1x104Loose": {
-    "strNameFriendly": "Каркас Уиппла (Не закреплен): Testudo \"Серия Fire\""
+    "strNameFriendly": "Каркас Уиппла (Не закреплен): Testudo «Серия Fire»"
   },
   "ItmWallThin1x105": {
-    "strNameFriendly": "Каркас Уиппла: Testudo \"Серия Sun\""
+    "strNameFriendly": "Каркас Уиппла: Testudo «Серия Sun»"
   },
   "ItmWallThin1x105Loose": {
-    "strNameFriendly": "Каркас Уиппла (Не закреплен): Testudo \"Серия Sun\""
+    "strNameFriendly": "Каркас Уиппла (Не закреплен): Testudo «Серия Sun»"
   },
   "ItmWallThin1x106": {
-    "strNameFriendly": "Каркас Уиппла: Testudo \"Серия Gunmetal\""
+    "strNameFriendly": "Каркас Уиппла: Testudo «Серия Gunmetal»"
   },
   "ItmWallThin1x106Loose": {
-    "strNameFriendly": "Каркас Уиппла (Не закреплен): Testudo \"Серия Gunmetal\""
+    "strNameFriendly": "Каркас Уиппла (Не закреплен): Testudo «Серия Gunmetal»"
   },
   "ItmWallThin1x107": {
-    "strNameFriendly": "Каркас Уиппла: Testudo \"Серия Caution\""
+    "strNameFriendly": "Каркас Уиппла: Testudo «Серия Caution»"
   },
   "ItmWallThin1x107Loose": {
-    "strNameFriendly": "Каркас Уиппла (Не закреплен): Testudo \"Серия Caution\""
+    "strNameFriendly": "Каркас Уиппла (Не закреплен): Testudo «Серия Caution»"
   },
   "ItmWallMSHG05": {
-    "strNameFriendly": "Стена: Minsheng \"Серия 神仙\""
+    "strNameFriendly": "Стена: Minsheng «Серия 神仙»"
   },
   "ItmWallMSHG05Dmg": {
-    "strNameFriendly": "Стена (Повреждена): Minsheng \"Серия 神仙\""
+    "strNameFriendly": "Стена (Повреждена): Minsheng «Серия 神仙»"
   },
   "ItmWallMSHG05Loose": {
-    "strNameFriendly": "Стена (Не закреплена): Minsheng \"Серия 神仙\""
+    "strNameFriendly": "Стена (Не закреплена): Minsheng «Серия 神仙»"
   },
   "ItmWallMSHG05Patch": {
-    "strNameFriendly": "Стена (Залатана): Minsheng \"Серия 神仙\""
+    "strNameFriendly": "Стена (Залатана): Minsheng «Серия 神仙»"
   },
   "ItmKioskMHNGShipBroker01": {
     "strNameShort": "Киоск",
@@ -1050,211 +1050,211 @@
   },
   "ItmChair03": {
     "strDesc": "Сиденье, рассчитанное на ностальгирующую клиентуру Титана, отличающееся прочной конструкцией и простым, но культовым дизайном спинки с веретенообразными планками.",
-    "strNameFriendly": "Сиденье: Testudo \"Saloon Series\""
+    "strNameFriendly": "Сиденье: Testudo «Saloon Series»"
   },
   "ItmChair03Loose": {
     "strDesc": "Сиденье, рассчитанное на ностальгирующую клиентуру Титана, отличающееся прочной конструкцией и простым, но культовым дизайном спинки с веретенообразными планками.",
-    "strNameFriendly": "Сиденье (Откручено): Testudo \"Saloon Series\""
+    "strNameFriendly": "Сиденье (Откручено): Testudo «Saloon Series»"
   },
   "ItmChair03Dmg": {
     "strDesc": "Сиденье, рассчитанное на ностальгирующую клиентуру Титана, отличающееся прочной конструкцией и простым, но культовым дизайном спинки с веретенообразными планками.",
-    "strNameFriendly": "Сиденье (Повреждено): Testudo \"Saloon Series\""
+    "strNameFriendly": "Сиденье (Повреждено): Testudo «Saloon Series»"
   },
   "ItmChair03DmgLoose": {
     "strDesc": "Сиденье, рассчитанное на ностальгирующую клиентуру Титана, отличающееся прочной конструкцией и простым, но культовым дизайном спинки с веретенообразными планками.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo \"Saloon Series\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo «Saloon Series»"
   },
   "ItmChair04": {
     "strDesc": "Синьхуанский шезлонг с изогнутой спинкой, делающий акцент на простоте, элегантности и эргономичном дизайне, призванный подчеркнуть мастерство и красоту синтетических материалов.",
-    "strNameFriendly": "Сиденье: Minsheng \"红运\""
+    "strNameFriendly": "Сиденье: Minsheng «红运»"
   },
   "ItmChair04Loose": {
     "strDesc": "Синьхуанский шезлонг с изогнутой спинкой, делающий акцент на простоте, элегантности и эргономичном дизайне, призванный подчеркнуть мастерство и красоту синтетических материалов.",
-    "strNameFriendly": "Сиденье (Откручено): Minsheng \"红运\""
+    "strNameFriendly": "Сиденье (Откручено): Minsheng «红运»"
   },
   "ItmChair04Dmg": {
     "strDesc": "Синьхуанский шезлонг с изогнутой спинкой, делающий акцент на простоте, элегантности и эргономичном дизайне, призванный подчеркнуть мастерство и красоту синтетических материалов.",
-    "strNameFriendly": "Сиденье (Повреждено): Minsheng \"红运\""
+    "strNameFriendly": "Сиденье (Повреждено): Minsheng «红运»"
   },
   "ItmChair04DmgLoose": {
     "strDesc": "Синьхуанский шезлонг с изогнутой спинкой, делающий акцент на простоте, элегантности и эргономичном дизайне, призванный подчеркнуть мастерство и красоту синтетических материалов.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Minsheng \"红运\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Minsheng «红运»"
   },
   "ItmChairCube01a": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье: Testudo \"Concourse Series 1-A\""
+    "strNameFriendly": "Сиденье: Testudo «Concourse Series 1-A»"
   },
   "ItmChairCube01aLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Откручено): Testudo \"Concourse Series 1-A\""
+    "strNameFriendly": "Сиденье (Откручено): Testudo «Concourse Series 1-A»"
   },
   "ItmChairCube01aDmg": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено): Testudo \"Concourse Series 1-A\""
+    "strNameFriendly": "Сиденье (Повреждено): Testudo «Concourse Series 1-A»"
   },
   "ItmChairCube01aDmgLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo \"Concourse Series 1-A\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo «Concourse Series 1-A»"
   },
   "ItmChairCube01c": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье: Testudo \"Concourse Series 1-C\""
+    "strNameFriendly": "Сиденье: Testudo «Concourse Series 1-C»"
   },
   "ItmChairCube01cLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Откручено): Testudo \"Concourse Series 1-C\""
+    "strNameFriendly": "Сиденье (Откручено): Testudo «Concourse Series 1-C»"
   },
   "ItmChairCube01cDmg": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено): Testudo \"Concourse Series 1-C\""
+    "strNameFriendly": "Сиденье (Повреждено): Testudo «Concourse Series 1-C»"
   },
   "ItmChairCube01cDmgLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo \"Concourse Series 1-C\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo «Concourse Series 1-C»"
   },
   "ItmChairCube02a": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье: Testudo \"Concourse Series 2-A\""
+    "strNameFriendly": "Сиденье: Testudo «Concourse Series 2-A»"
   },
   "ItmChairCube02aLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Откручено): Testudo \"Concourse Series 2-A\""
+    "strNameFriendly": "Сиденье (Откручено): Testudo «Concourse Series 2-A»"
   },
   "ItmChairCube02aDmg": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено): Testudo \"Concourse Series 2-A\""
+    "strNameFriendly": "Сиденье (Повреждено): Testudo «Concourse Series 2-A»"
   },
   "ItmChairCube02aDmgLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo \"Concourse Series 2-A\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo «Concourse Series 2-A»"
   },
   "ItmChairCube02b": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье: Testudo \"Concourse Series 2-B\""
+    "strNameFriendly": "Сиденье: Testudo «Concourse Series 2-B»"
   },
   "ItmChairCube02bLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Откручено): Testudo \"Concourse Series 2-B\""
+    "strNameFriendly": "Сиденье (Откручено): Testudo «Concourse Series 2-B»"
   },
   "ItmChairCube02bDmg": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено): Testudo \"Concourse Series 2-B\""
+    "strNameFriendly": "Сиденье (Повреждено): Testudo «Concourse Series 2-B»"
   },
   "ItmChairCube02bDmgLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo \"Concourse Series 2-B\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo «Concourse Series 2-B»"
   },
   "ItmChairCube02c": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье: Testudo \"Concourse Series 2-C\""
+    "strNameFriendly": "Сиденье: Testudo «Concourse Series 2-C»"
   },
   "ItmChairCube02cLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Откручено): Testudo \"Concourse Series 2-C\""
+    "strNameFriendly": "Сиденье (Откручено): Testudo «Concourse Series 2-C»"
   },
   "ItmChairCube02cDmg": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено): Testudo \"Concourse Series 2-C\""
+    "strNameFriendly": "Сиденье (Повреждено): Testudo «Concourse Series 2-C»"
   },
   "ItmChairCube02cDmgLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo \"Concourse Series 2-C\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo «Concourse Series 2-C»"
   },
   "ItmChairCube03a": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье: Testudo \"Concourse Series 3-A\""
+    "strNameFriendly": "Сиденье: Testudo «Concourse Series 3-A»"
   },
   "ItmChairCube03aLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Откручено): Testudo \"Concourse Series 3-A\""
+    "strNameFriendly": "Сиденье (Откручено): Testudo «Concourse Series 3-A»"
   },
   "ItmChairCube03aDmg": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено): Testudo \"Concourse Series 3-A\""
+    "strNameFriendly": "Сиденье (Повреждено): Testudo «Concourse Series 3-A»"
   },
   "ItmChairCube03aDmgLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo \"Concourse Series 3-A\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo «Concourse Series 3-A»"
   },
   "ItmChairCube03b": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье: Testudo \"Concourse Series 3-B\""
+    "strNameFriendly": "Сиденье: Testudo «Concourse Series 3-B»"
   },
   "ItmChairCube03bLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Откручено): Testudo \"Concourse Series 3-B\""
+    "strNameFriendly": "Сиденье (Откручено): Testudo «Concourse Series 3-B»"
   },
   "ItmChairCube03bDmg": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено): Testudo \"Concourse Series 3-B\""
+    "strNameFriendly": "Сиденье (Повреждено): Testudo «Concourse Series 3-B»"
   },
   "ItmChairCube03bDmgLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo \"Concourse Series 3-B\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo «Concourse Series 3-B»"
   },
   "ItmChairCube03c": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье: Testudo \"Concourse Series 3-C\""
+    "strNameFriendly": "Сиденье: Testudo «Concourse Series 3-C»"
   },
   "ItmChairCube03cLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Откручено): Testudo \"Concourse Series 3-C\""
+    "strNameFriendly": "Сиденье (Откручено): Testudo «Concourse Series 3-C»"
   },
   "ItmChairCube03cDmg": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено): Testudo \"Concourse Series 3-C\""
+    "strNameFriendly": "Сиденье (Повреждено): Testudo «Concourse Series 3-C»"
   },
   "ItmChairCube03cDmgLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo \"Concourse Series 3-C\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo «Concourse Series 3-C»"
   },
   "ItmChairCube04a": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье: Testudo \"Concourse Series 4-A\""
+    "strNameFriendly": "Сиденье: Testudo «Concourse Series 4-A»"
   },
   "ItmChairCube04aLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Откручено): Testudo \"Concourse Series 4-A\""
+    "strNameFriendly": "Сиденье (Откручено): Testudo «Concourse Series 4-A»"
   },
   "ItmChairCube04aDmg": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено): Testudo \"Concourse Series 4-A\""
+    "strNameFriendly": "Сиденье (Повреждено): Testudo «Concourse Series 4-A»"
   },
   "ItmChairCube04aDmgLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo \"Concourse Series 4-A\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo «Concourse Series 4-A»"
   },
   "ItmChairCube04b": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье: Testudo \"Concourse Series 4-B\""
+    "strNameFriendly": "Сиденье: Testudo «Concourse Series 4-B»"
   },
   "ItmChairCube04bLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Откручено): Testudo \"Concourse Series 4-B\""
+    "strNameFriendly": "Сиденье (Откручено): Testudo «Concourse Series 4-B»"
   },
   "ItmChairCube04bDmg": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено): Testudo \"Concourse Series 4-B\""
+    "strNameFriendly": "Сиденье (Повреждено): Testudo «Concourse Series 4-B»"
   },
   "ItmChairCube04bDmgLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo \"Concourse Series 4-B\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo «Concourse Series 4-B»"
   },
   "ItmChairCube04c": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье: Testudo \"Concourse Series 4-C\""
+    "strNameFriendly": "Сиденье: Testudo «Concourse Series 4-C»"
   },
   "ItmChairCube04cLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Откручено): Testudo \"Concourse Series 4-C\""
+    "strNameFriendly": "Сиденье (Откручено): Testudo «Concourse Series 4-C»"
   },
   "ItmChairCube04cDmg": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено): Testudo \"Concourse Series 4-C\""
+    "strNameFriendly": "Сиденье (Повреждено): Testudo «Concourse Series 4-C»"
   },
   "ItmChairCube04cDmgLoose": {
     "strDesc": "Разработанное для второй Кольцевой станции CCRE в сотрудничестве с самим архитектором Гидеоном Прюиттом, это великолепное модульное основное сиденье для корпоративных вестибюлей помогло Testudo заработать состояние.",
-    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo \"Concourse Series 4-C\""
+    "strNameFriendly": "Сиденье (Повреждено, Откручено): Testudo «Concourse Series 4-C»"
   },
   "ItmDoor04Closed": {
     "strNameFriendly": "Дверь (Закрыта, Выкл.)"
@@ -1340,106 +1340,106 @@
     "strNameFriendly": "Конференц-стол (Откручен)"
   },
   "ItmFloorAERO01": {
-    "strNameFriendly": "Пол A: Testudo \"Aero-Break\""
+    "strNameFriendly": "Пол A: Testudo «Aero-Break»"
   },
   "ItmFloorAERO01Dmg": {
-    "strNameFriendly": "Пол A (Поврежден): Testudo \"Aero-Break\""
+    "strNameFriendly": "Пол A (Поврежден): Testudo «Aero-Break»"
   },
   "ItmFloorAERO01Patch": {
-    "strNameFriendly": "Пол A (Залатан): Testudo \"Aero-Break\""
+    "strNameFriendly": "Пол A (Залатан): Testudo «Aero-Break»"
   },
   "ItmFloorAERO01Loose": {
-    "strNameFriendly": "Пол A (Откручен): Testudo \"Aero-Break\""
+    "strNameFriendly": "Пол A (Откручен): Testudo «Aero-Break»"
   },
   "ItmFloorAERO02": {
-    "strNameFriendly": "Пол B: Testudo \"Aero-Frame\""
+    "strNameFriendly": "Пол B: Testudo «Aero-Frame»"
   },
   "ItmFloorAERO02Dmg": {
-    "strNameFriendly": "Пол B (Поврежден): Testudo \"Aero-Frame\""
+    "strNameFriendly": "Пол B (Поврежден): Testudo «Aero-Frame»"
   },
   "ItmFloorAERO02Patch": {
-    "strNameFriendly": "Пол B (Залатан): Testudo \"Aero-Frame\""
+    "strNameFriendly": "Пол B (Залатан): Testudo «Aero-Frame»"
   },
   "ItmFloorAERO02Loose": {
-    "strNameFriendly": "Пол B (Откручен): Testudo \"Aero-Frame\""
+    "strNameFriendly": "Пол B (Откручен): Testudo «Aero-Frame»"
   },
   "ItmFloorAERO03": {
-    "strNameFriendly": "Пол C: Testudo \"Aero-Grate\""
+    "strNameFriendly": "Пол C: Testudo «Aero-Grate»"
   },
   "ItmFloorAERO03Dmg": {
-    "strNameFriendly": "Пол C (Поврежден): Testudo \"Aero-Grate\""
+    "strNameFriendly": "Пол C (Поврежден): Testudo «Aero-Grate»"
   },
   "ItmFloorAERO03Patch": {
-    "strNameFriendly": "Пол C (Залатан): Testudo \"Aero-Grate\""
+    "strNameFriendly": "Пол C (Залатан): Testudo «Aero-Grate»"
   },
   "ItmFloorAERO03Loose": {
-    "strNameFriendly": "Пол C (Откручен): Testudo \"Aero-Grate\""
+    "strNameFriendly": "Пол C (Откручен): Testudo «Aero-Grate»"
   },
   "ItmFloorAERO04": {
-    "strNameFriendly": "Пол D: Testudo \"Aero-Lift\""
+    "strNameFriendly": "Пол D: Testudo «Aero-Lift»"
   },
   "ItmFloorAERO04Dmg": {
-    "strNameFriendly": "Пол D (Поврежден): Testudo \"Aero-Lift\""
+    "strNameFriendly": "Пол D (Поврежден): Testudo «Aero-Lift»"
   },
   "ItmFloorAERO04Patch": {
-    "strNameFriendly": "Пол D (Залатан): Testudo \"Aero-Lift\""
+    "strNameFriendly": "Пол D (Залатан): Testudo «Aero-Lift»"
   },
   "ItmFloorAERO04Loose": {
-    "strNameFriendly": "Пол D (Откручен): Testudo \"Aero-Lift\""
+    "strNameFriendly": "Пол D (Откручен): Testudo «Aero-Lift»"
   },
   "ItmFloorAERO05": {
-    "strNameFriendly": "Пол E: Testudo \"Aero-Pad\""
+    "strNameFriendly": "Пол E: Testudo «Aero-Pad»"
   },
   "ItmFloorAERO05Dmg": {
-    "strNameFriendly": "Пол E (Поврежден): Testudo \"Aero-Pad\""
+    "strNameFriendly": "Пол E (Поврежден): Testudo «Aero-Pad»"
   },
   "ItmFloorAERO05Patch": {
-    "strNameFriendly": "Пол E (Залатан): Testudo \"Aero-Pad\""
+    "strNameFriendly": "Пол E (Залатан): Testudo «Aero-Pad»"
   },
   "ItmFloorAERO05Loose": {
-    "strNameFriendly": "Пол E (Откручен): Testudo \"Aero-Pad\""
+    "strNameFriendly": "Пол E (Откручен): Testudo «Aero-Pad»"
   },
   "ItmFloorAERO06": {
-    "strNameFriendly": "Пол F: Testudo \"Aero-Block\""
+    "strNameFriendly": "Пол F: Testudo «Aero-Block»"
   },
   "ItmFloorAERO06Dmg": {
-    "strNameFriendly": "Пол F (Поврежден): Testudo \"Aero-Block\""
+    "strNameFriendly": "Пол F (Поврежден): Testudo «Aero-Block»"
   },
   "ItmFloorAERO06Patch": {
-    "strNameFriendly": "Пол F (Залатан): Testudo \"Aero-Block\""
+    "strNameFriendly": "Пол F (Залатан): Testudo «Aero-Block»"
   },
   "ItmFloorAERO06Loose": {
-    "strNameFriendly": "Пол F (Откручен): Testudo \"Aero-Block\""
+    "strNameFriendly": "Пол F (Откручен): Testudo «Aero-Block»"
   },
   "ItmFloorAERO07": {
-    "strNameFriendly": "Пол G: Testudo \"Aero-Grip\""
+    "strNameFriendly": "Пол G: Testudo «Aero-Grip»"
   },
   "ItmFloorAERO07Dmg": {
-    "strNameFriendly": "Пол G (Поврежден): Testudo \"Aero-Grip\""
+    "strNameFriendly": "Пол G (Поврежден): Testudo «Aero-Grip»"
   },
   "ItmFloorAERO07Patch": {
-    "strNameFriendly": "Пол G (Залатан): Testudo \"Aero-Grip\""
+    "strNameFriendly": "Пол G (Залатан): Testudo «Aero-Grip»"
   },
   "ItmFloorAERO07Loose": {
-    "strNameFriendly": "Пол G (Откручен): Testudo \"Aero-Grip\""
+    "strNameFriendly": "Пол G (Откручен): Testudo «Aero-Grip»"
   },
   "ItmFloorAERO08": {
-    "strNameFriendly": "Пол H: Testudo \"Promenade\""
+    "strNameFriendly": "Пол H: Testudo «Promenade»"
   },
   "ItmFloorAERO08Dmg": {
-    "strNameFriendly": "Пол H (Поврежден): Testudo \"Promenade\""
+    "strNameFriendly": "Пол H (Поврежден): Testudo «Promenade»"
   },
   "ItmFloorAERO08Patch": {
-    "strNameFriendly": "Пол H (Залатан): Testudo \"Promenade\""
+    "strNameFriendly": "Пол H (Залатан): Testudo «Promenade»"
   },
   "ItmFloorAERO08Loose": {
-    "strNameFriendly": "Пол H (Откручен): Testudo \"Promenade\""
+    "strNameFriendly": "Пол H (Откручен): Testudo «Promenade»"
   },
   "ItmFloorAERO09": {
-    "strNameFriendly": "Пол I: Testudo \"Promenade In\""
+    "strNameFriendly": "Пол I: Testudo «Promenade In»"
   },
   "ItmFloorAERO09Dmg": {
-    "strNameFriendly": "Пол I (Поврежден): Testudo \"Promenade In\""
+    "strNameFriendly": "Пол I (Поврежден): Testudo «Promenade In»"
   },
   "ItmAirPump01Dmg": {
     "strDesc": "Газовый насос серии «Сокол Т», обычно устанавливаемый на кораблях в составе системы жизнеобеспечения. Забирает газ из любого закрытого контейнера или помещения и нагнетает его в целевую зону. Может подключаться к соответствующим датчикам тревоги для поддержания безопасного давления в кабине.",
@@ -1540,16 +1540,16 @@
     "strNameShort": "Учебник по хакингу"
   },
   "ItmConduit01": {
-    "strNameFriendly": "Кабель-канал: Collective Electric \"Albrite\" EMT"
+    "strNameFriendly": "Кабель-канал: Collective Electric «Albrite» EMT"
   },
   "ItmConduit01Dmg": {
-    "strNameFriendly": "Кабель-канал (поврежден): Collective Electric \"Albrite\" EMT"
+    "strNameFriendly": "Кабель-канал (поврежден): Collective Electric «Albrite» EMT"
   },
   "ItmConduit01Loose": {
-    "strNameFriendly": "Кабель-канал (не закреплен): Collective Electric \"Albrite\" EMT"
+    "strNameFriendly": "Кабель-канал (не закреплен): Collective Electric «Albrite» EMT"
   },
   "ItmConduit01DmgLoose": {
-    "strNameFriendly": "Кабель-канал (не закреплен, поврежден): Collective Electric \"Albrite\" EMT"
+    "strNameFriendly": "Кабель-канал (не закреплен, поврежден): Collective Electric «Albrite» EMT"
   },
   "ItmConduit04": {
     "strNameFriendly": "Кабель-канал: Аварийный кабель Jumper-Jack"
@@ -1580,11 +1580,11 @@
     "strNameFriendly": "Плакат: Путешествие в Атлантиду (не закреплен)"
   },
   "ItmDecorPoster04": {
-    "strDesc": "Рекламный плакат с фирменным красным кроликом, талисманом сигарет Sungura Viceroy.\n\"Перекур! Приказ вице-короля.\"",
+    "strDesc": "Рекламный плакат с фирменным красным кроликом, талисманом сигарет Sungura Viceroy.\n«Перекур! Приказ вице-короля.»",
     "strNameFriendly": "Плакат: Реклама Viceroy"
   },
   "ItmDecorPoster04Loose": {
-    "strDesc": "Рекламный плакат с фирменным красным кроликом, талисманом сигарет Sungura Viceroy.\n\"Перекур! Приказ вице-короля.\"",
+    "strDesc": "Рекламный плакат с фирменным красным кроликом, талисманом сигарет Sungura Viceroy.\n«Перекур! Приказ вице-короля.»",
     "strNameFriendly": "Плакат: Реклама Viceroy (не закреплен)"
   },
   "ItmDecorPoster05": {
@@ -1604,11 +1604,11 @@
     "strNameFriendly": "Плакат: Лаки говорит УСТУПИ (не закреплен)"
   },
   "ItmDecorPoster09": {
-    "strDesc": "Рекламный плакат, воспевающий агрессивную интенсивность единственного в системе 100% Капенг Барако, отличающегося ярко выраженным крепким, дымным вкусом и цветочным ароматом кофейных зерен пинойской либерики. \"Этот удар черного быка отправит вас в полет.\"",
+    "strDesc": "Рекламный плакат, воспевающий агрессивную интенсивность единственного в системе 100% Капенг Барако, отличающегося ярко выраженным крепким, дымным вкусом и цветочным ароматом кофейных зерен пинойской либерики. «Этот удар черного быка отправит вас в полет.»",
     "strNameFriendly": "Плакат: Black Bull Kape"
   },
   "ItmDecorPoster09Loose": {
-    "strDesc": "Рекламный плакат, воспевающий агрессивную интенсивность единственного в системе 100% Капенг Барако, отличающегося ярко выраженным крепким, дымным вкусом и цветочным ароматом кофейных зерен пинойской либерики. \"Этот удар черного быка отправит вас в полет.\"",
+    "strDesc": "Рекламный плакат, воспевающий агрессивную интенсивность единственного в системе 100% Капенг Барако, отличающегося ярко выраженным крепким, дымным вкусом и цветочным ароматом кофейных зерен пинойской либерики. «Этот удар черного быка отправит вас в полет.»",
     "strNameFriendly": "Плакат: Black Bull Kape (не закреплен)"
   },
   "ItmDecorPoster10": {
@@ -1628,11 +1628,11 @@
     "strNameFriendly": "Плакат: Водка «Бисмертная» Классическая (не закреплен)"
   },
   "ItmDecorPoster12": {
-    "strDesc": "Рекламный плакат с лимитированным дизайном «Закат Психеи», посвященный нефтяной компанией «Союзнефть» предполагаемому Железному Гиганту среди астероидов и олицетворяющий стойкое, пьющее до дна человечество во всей системе.\n\n\"Для каждого бессмертного, забытого момента есть «Бисмертная».\"",
+    "strDesc": "Рекламный плакат с лимитированным дизайном «Закат Психеи», посвященный нефтяной компанией «Союзнефть» предполагаемому Железному Гиганту среди астероидов и олицетворяющий стойкое, пьющее до дна человечество во всей системе.\n\n«Для каждого бессмертного, забытого момента есть «Бисмертная».»",
     "strNameFriendly": "Плакат: Водка «Бисмертная» Психея"
   },
   "ItmDecorPoster12Loose": {
-    "strDesc": "Рекламный плакат с лимитированным дизайном «Закат Психеи», посвященный нефтяной компанией «Союзнефть» предполагаемому Железному Гиганту среди астероидов и олицетворяющий стойкое, пьющее до дна человечество во всей системе.\n\n\"Для каждого бессмертного, забытого момента есть «Бисмертная».\"",
+    "strDesc": "Рекламный плакат с лимитированным дизайном «Закат Психеи», посвященный нефтяной компанией «Союзнефть» предполагаемому Железному Гиганту среди астероидов и олицетворяющий стойкое, пьющее до дна человечество во всей системе.\n\n«Для каждого бессмертного, забытого момента есть «Бисмертная».»",
     "strNameFriendly": "Плакат: Водка «Бисмертная» Психея (не закреплен)"
   },
   "ItmDocumentPermitOKLG01Used": {
@@ -2147,904 +2147,904 @@
     "strNameFriendly": "Штаны с креплениями: Подсолнух"
   },
   "ItmFloorAERO09Patch": {
-    "strNameFriendly": "Пол I (латаный): Testudo \"Promenade In\""
+    "strNameFriendly": "Пол I (латаный): Testudo «Promenade In»"
   },
   "ItmFloorAERO09Loose": {
-    "strNameFriendly": "Пол I (незакрепленный): Testudo \"Promenade In\""
+    "strNameFriendly": "Пол I (незакрепленный): Testudo «Promenade In»"
   },
   "ItmFloorAERO10": {
-    "strNameFriendly": "Пол J: Testudo \"Promenade Out\""
+    "strNameFriendly": "Пол J: Testudo «Promenade Out»"
   },
   "ItmFloorAERO10Dmg": {
-    "strNameFriendly": "Пол J (поврежденный): Testudo \"Promenade Out\""
+    "strNameFriendly": "Пол J (поврежденный): Testudo «Promenade Out»"
   },
   "ItmFloorAERO10Patch": {
-    "strNameFriendly": "Пол J (латаный): Testudo \"Promenade Out\""
+    "strNameFriendly": "Пол J (латаный): Testudo «Promenade Out»"
   },
   "ItmFloorAERO10Loose": {
-    "strNameFriendly": "Пол J (незакрепленный): Testudo \"Promenade Out\""
+    "strNameFriendly": "Пол J (незакрепленный): Testudo «Promenade Out»"
   },
   "ItmFloorAERO11": {
-    "strNameFriendly": "Пол K: Testudo \"Full Promenade\""
+    "strNameFriendly": "Пол K: Testudo «Full Promenade»"
   },
   "ItmFloorAERO11Dmg": {
-    "strNameFriendly": "Пол K (поврежденный): Testudo \"Full Promenade\""
+    "strNameFriendly": "Пол K (поврежденный): Testudo «Full Promenade»"
   },
   "ItmFloorAERO11Patch": {
-    "strNameFriendly": "Пол K (латаный): Testudo \"Full Promenade\""
+    "strNameFriendly": "Пол K (латаный): Testudo «Full Promenade»"
   },
   "ItmFloorAERO11Loose": {
-    "strNameFriendly": "Пол K (незакрепленный): Testudo \"Full Promenade\""
+    "strNameFriendly": "Пол K (незакрепленный): Testudo «Full Promenade»"
   },
   "ItmFloorCAYL01": {
-    "strNameFriendly": "Пол A: Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол A: Caylon «DuraFlor»"
   },
   "ItmFloorCAYL01Dmg": {
-    "strNameFriendly": "Пол A (поврежденный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол A (поврежденный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL01Patch": {
-    "strNameFriendly": "Пол A (латаный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол A (латаный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL01Loose": {
-    "strNameFriendly": "Пол A (незакрепленный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол A (незакрепленный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL02": {
-    "strNameFriendly": "Пол B: Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол B: Caylon «DuraFlor»"
   },
   "ItmFloorCAYL02Dmg": {
-    "strNameFriendly": "Пол B (поврежденный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол B (поврежденный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL02Patch": {
-    "strNameFriendly": "Пол B (латаный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол B (латаный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL02Loose": {
-    "strNameFriendly": "Пол B (незакрепленный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол B (незакрепленный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL03": {
-    "strNameFriendly": "Пол C: Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол C: Caylon «DuraFlor»"
   },
   "ItmFloorCAYL03Dmg": {
-    "strNameFriendly": "Пол C (поврежденный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол C (поврежденный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL03Patch": {
-    "strNameFriendly": "Пол C (латаный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол C (латаный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL03Loose": {
-    "strNameFriendly": "Пол C (незакрепленный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол C (незакрепленный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL04": {
-    "strNameFriendly": "Пол D: Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол D: Caylon «DuraFlor»"
   },
   "ItmFloorCAYL04Dmg": {
-    "strNameFriendly": "Пол D (поврежденный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол D (поврежденный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL04Patch": {
-    "strNameFriendly": "Пол D (латаный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол D (латаный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL04Loose": {
-    "strNameFriendly": "Пол D (незакрепленный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол D (незакрепленный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL05": {
-    "strNameFriendly": "Пол E: Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол E: Caylon «DuraFlor»"
   },
   "ItmFloorCAYL05Dmg": {
-    "strNameFriendly": "Пол E (поврежденный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол E (поврежденный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL05Patch": {
-    "strNameFriendly": "Пол E (латаный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол E (латаный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL05Loose": {
-    "strNameFriendly": "Пол E (незакрепленный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол E (незакрепленный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL06": {
-    "strNameFriendly": "Пол F: Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол F: Caylon «DuraFlor»"
   },
   "ItmFloorCAYL06Dmg": {
-    "strNameFriendly": "Пол F (поврежденный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол F (поврежденный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL06Patch": {
-    "strNameFriendly": "Пол F (латаный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол F (латаный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL06Loose": {
-    "strNameFriendly": "Пол F (незакрепленный): Caylon \"DuraFlor\""
+    "strNameFriendly": "Пол F (незакрепленный): Caylon «DuraFlor»"
   },
   "ItmFloorCAYL07": {
-    "strNameFriendly": "Пол G: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07Dmg": {
-    "strNameFriendly": "Пол G (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07Patch": {
-    "strNameFriendly": "Пол G (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07Loose": {
-    "strNameFriendly": "Пол G (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07A": {
-    "strNameFriendly": "Пол G-A: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G-A: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07ADmg": {
-    "strNameFriendly": "Пол G-A (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G-A (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07APatch": {
-    "strNameFriendly": "Пол G-A (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G-A (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07ALoose": {
-    "strNameFriendly": "Пол G-A (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G-A (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07B": {
-    "strNameFriendly": "Пол G-B: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G-B: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07BDmg": {
-    "strNameFriendly": "Пол G-B (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G-B (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07BPatch": {
-    "strNameFriendly": "Пол G-B (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G-B (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07BLoose": {
-    "strNameFriendly": "Пол G-B (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G-B (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07C": {
-    "strNameFriendly": "Пол G-C: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G-C: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07CDmg": {
-    "strNameFriendly": "Пол G-C (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G-C (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07CPatch": {
-    "strNameFriendly": "Пол G-C (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G-C (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL07CLoose": {
-    "strNameFriendly": "Пол G-C (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол G-C (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08": {
-    "strNameFriendly": "Пол H: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08Dmg": {
-    "strNameFriendly": "Пол H (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08Patch": {
-    "strNameFriendly": "Пол H (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08Loose": {
-    "strNameFriendly": "Пол H (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08A": {
-    "strNameFriendly": "Пол H-A: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H-A: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08ADmg": {
-    "strNameFriendly": "Пол H-A (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H-A (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08APatch": {
-    "strNameFriendly": "Пол H-A (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H-A (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08ALoose": {
-    "strNameFriendly": "Пол H-A (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H-A (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08B": {
-    "strNameFriendly": "Пол H-B: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H-B: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08BDmg": {
-    "strNameFriendly": "Пол H-B (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H-B (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08BPatch": {
-    "strNameFriendly": "Пол H-B (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H-B (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08BLoose": {
-    "strNameFriendly": "Пол H-B (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H-B (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08C": {
-    "strNameFriendly": "Пол H-C: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H-C: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08CDmg": {
-    "strNameFriendly": "Пол H-C (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H-C (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08CPatch": {
-    "strNameFriendly": "Пол H-C (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H-C (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL08CLoose": {
-    "strNameFriendly": "Пол H-C (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол H-C (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09": {
-    "strNameFriendly": "Пол I: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09Dmg": {
-    "strNameFriendly": "Пол I (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09Patch": {
-    "strNameFriendly": "Пол I (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09Loose": {
-    "strNameFriendly": "Пол I (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09A": {
-    "strNameFriendly": "Пол I-A: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I-A: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09ADmg": {
-    "strNameFriendly": "Пол I-A (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I-A (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09APatch": {
-    "strNameFriendly": "Пол I-A (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I-A (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09ALoose": {
-    "strNameFriendly": "Пол I-A (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I-A (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09B": {
-    "strNameFriendly": "Пол I-B: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I-B: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09BDmg": {
-    "strNameFriendly": "Пол I-B (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I-B (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09BPatch": {
-    "strNameFriendly": "Пол I-B (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I-B (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09BLoose": {
-    "strNameFriendly": "Пол I-B (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I-B (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09C": {
-    "strNameFriendly": "Пол I-C: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I-C: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09CDmg": {
-    "strNameFriendly": "Пол I-C (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I-C (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09CPatch": {
-    "strNameFriendly": "Пол I-C (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I-C (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL09CLoose": {
-    "strNameFriendly": "Пол I-C (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол I-C (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10": {
-    "strNameFriendly": "Пол J: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10Dmg": {
-    "strNameFriendly": "Пол J (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10Patch": {
-    "strNameFriendly": "Пол J (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10Loose": {
-    "strNameFriendly": "Пол J (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10A": {
-    "strNameFriendly": "Пол J-A: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J-A: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10ADmg": {
-    "strNameFriendly": "Пол J-A (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J-A (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10APatch": {
-    "strNameFriendly": "Пол J-A (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J-A (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10ALoose": {
-    "strNameFriendly": "Пол J-A (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J-A (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10B": {
-    "strNameFriendly": "Пол J-B: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J-B: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10BDmg": {
-    "strNameFriendly": "Пол J-B (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J-B (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10BPatch": {
-    "strNameFriendly": "Пол J-B (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J-B (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10BLoose": {
-    "strNameFriendly": "Пол J-B (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J-B (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10C": {
-    "strNameFriendly": "Пол J-C: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J-C: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10CDmg": {
-    "strNameFriendly": "Пол J-C (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J-C (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10CPatch": {
-    "strNameFriendly": "Пол J-C (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J-C (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL10CLoose": {
-    "strNameFriendly": "Пол J-C (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол J-C (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11": {
-    "strNameFriendly": "Пол K: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11Dmg": {
-    "strNameFriendly": "Пол K (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11Patch": {
-    "strNameFriendly": "Пол K (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11Loose": {
-    "strNameFriendly": "Пол K (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11A": {
-    "strNameFriendly": "Пол K-A: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K-A: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11ADmg": {
-    "strNameFriendly": "Пол K-A (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K-A (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11APatch": {
-    "strNameFriendly": "Пол K-A (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K-A (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11ALoose": {
-    "strNameFriendly": "Пол K-A (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K-A (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11B": {
-    "strNameFriendly": "Пол K-B: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K-B: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11BDmg": {
-    "strNameFriendly": "Пол K-B (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K-B (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11BPatch": {
-    "strNameFriendly": "Пол K-B (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K-B (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11BLoose": {
-    "strNameFriendly": "Пол K-B (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K-B (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11C": {
-    "strNameFriendly": "Пол K-C: Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K-C: Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11CDmg": {
-    "strNameFriendly": "Пол K-C (поврежденный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K-C (поврежденный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11CPatch": {
-    "strNameFriendly": "Пол K-C (латаный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K-C (латаный): Caylon «DuraFlor Int»"
   },
   "ItmFloorCAYL11CLoose": {
-    "strNameFriendly": "Пол K-C (незакрепленный): Caylon \"DuraFlor Int\""
+    "strNameFriendly": "Пол K-C (незакрепленный): Caylon «DuraFlor Int»"
   },
   "ItmFloorLDPH01": {
-    "strNameFriendly": "Пол A: Langdon-Phillips \"Liberty\""
+    "strNameFriendly": "Пол A: Langdon-Phillips «Liberty»"
   },
   "ItmFloorLDPH01Dmg": {
-    "strNameFriendly": "Пол A (поврежденный): Langdon-Phillips \"Liberty\""
+    "strNameFriendly": "Пол A (поврежденный): Langdon-Phillips «Liberty»"
   },
   "ItmFloorLDPH01Patch": {
-    "strNameFriendly": "Пол A (латаный): Langdon-Phillips \"Liberty\""
+    "strNameFriendly": "Пол A (латаный): Langdon-Phillips «Liberty»"
   },
   "ItmFloorLDPH01Loose": {
-    "strNameFriendly": "Пол A (незакрепленный): Langdon-Phillips \"Liberty\""
+    "strNameFriendly": "Пол A (незакрепленный): Langdon-Phillips «Liberty»"
   },
   "ItmFloorLDPH02": {
-    "strNameFriendly": "Пол B: Langdon-Phillips \"Palatine\""
+    "strNameFriendly": "Пол B: Langdon-Phillips «Palatine»"
   },
   "ItmFloorLDPH02Dmg": {
-    "strNameFriendly": "Пол B (поврежденный): Langdon-Phillips \"Palatine\""
+    "strNameFriendly": "Пол B (поврежденный): Langdon-Phillips «Palatine»"
   },
   "ItmFloorLDPH02Patch": {
-    "strNameFriendly": "Пол B (латаный): Langdon-Phillips \"Palatine\""
+    "strNameFriendly": "Пол B (латаный): Langdon-Phillips «Palatine»"
   },
   "ItmFloorLDPH02Loose": {
-    "strNameFriendly": "Пол B (незакрепленный): Langdon-Phillips \"Palatine\""
+    "strNameFriendly": "Пол B (незакрепленный): Langdon-Phillips «Palatine»"
   },
   "ItmFloorCross01": {
-    "strNameFriendly": "Пол A: Minsheng \"Inheritance\""
+    "strNameFriendly": "Пол A: Minsheng «Inheritance»"
   },
   "ItmFloorCross01Dmg": {
-    "strNameFriendly": "Пол A (поврежденный): Minsheng \"Inheritance\""
+    "strNameFriendly": "Пол A (поврежденный): Minsheng «Inheritance»"
   },
   "ItmFloorCross01Patch": {
-    "strNameFriendly": "Пол A (латаный): Minsheng \"Inheritance\""
+    "strNameFriendly": "Пол A (латаный): Minsheng «Inheritance»"
   },
   "ItmFloorCross01Loose": {
-    "strNameFriendly": "Пол A (незакрепленный): Minsheng \"Inheritance\""
+    "strNameFriendly": "Пол A (незакрепленный): Minsheng «Inheritance»"
   },
   "ItmFloorCross02": {
-    "strNameFriendly": "Пол B: Minsheng \"Harmony\""
+    "strNameFriendly": "Пол B: Minsheng «Harmony»"
   },
   "ItmFloorCross02Dmg": {
-    "strNameFriendly": "Пол B (поврежденный): Minsheng \"Harmony\""
+    "strNameFriendly": "Пол B (поврежденный): Minsheng «Harmony»"
   },
   "ItmFloorCross02Patch": {
-    "strNameFriendly": "Пол B (латаный): Minsheng \"Harmony\""
+    "strNameFriendly": "Пол B (латаный): Minsheng «Harmony»"
   },
   "ItmFloorCross02Loose": {
-    "strNameFriendly": "Пол B (незакрепленный): Minsheng \"Harmony\""
+    "strNameFriendly": "Пол B (незакрепленный): Minsheng «Harmony»"
   },
   "ItmFloorCross03": {
-    "strNameFriendly": "Пол C: Minsheng \"Quietus\""
+    "strNameFriendly": "Пол C: Minsheng «Quietus»"
   },
   "ItmFloorCross03Dmg": {
-    "strNameFriendly": "Пол C (поврежденный): Minsheng \"Quietus\""
+    "strNameFriendly": "Пол C (поврежденный): Minsheng «Quietus»"
   },
   "ItmFloorCross03Patch": {
-    "strNameFriendly": "Пол C (латаный): Minsheng \"Quietus\""
+    "strNameFriendly": "Пол C (латаный): Minsheng «Quietus»"
   },
   "ItmFloorCross03Loose": {
-    "strNameFriendly": "Пол C (незакрепленный): Minsheng \"Quietus\""
+    "strNameFriendly": "Пол C (незакрепленный): Minsheng «Quietus»"
   },
   "ItmFloorCross04": {
-    "strNameFriendly": "Пол D: Minsheng \"Mettle\""
+    "strNameFriendly": "Пол D: Minsheng «Mettle»"
   },
   "ItmFloorCross04Dmg": {
-    "strNameFriendly": "Пол D (поврежденный): Minsheng \"Mettle\""
+    "strNameFriendly": "Пол D (поврежденный): Minsheng «Mettle»"
   },
   "ItmFloorCross04Patch": {
-    "strNameFriendly": "Пол D (латаный): Minsheng \"Mettle\""
+    "strNameFriendly": "Пол D (латаный): Minsheng «Mettle»"
   },
   "ItmFloorCross04Loose": {
-    "strNameFriendly": "Пол D (незакрепленный): Minsheng \"Mettle\""
+    "strNameFriendly": "Пол D (незакрепленный): Minsheng «Mettle»"
   },
   "ItmFloorCross05": {
-    "strNameFriendly": "Пол E: Minsheng \"Perseverance\""
+    "strNameFriendly": "Пол E: Minsheng «Perseverance»"
   },
   "ItmFloorCross05Dmg": {
-    "strNameFriendly": "Пол E (поврежденный): Minsheng \"Perseverance\""
+    "strNameFriendly": "Пол E (поврежденный): Minsheng «Perseverance»"
   },
   "ItmFloorCross05Patch": {
-    "strNameFriendly": "Пол E (латаный): Minsheng \"Perseverance\""
+    "strNameFriendly": "Пол E (латаный): Minsheng «Perseverance»"
   },
   "ItmFloorCross05Loose": {
-    "strNameFriendly": "Пол E (незакрепленный): Minsheng \"Perseverance\""
+    "strNameFriendly": "Пол E (незакрепленный): Minsheng «Perseverance»"
   },
   "ItmFloorCross06": {
-    "strNameFriendly": "Пол F: Minsheng \"Prosperity\""
+    "strNameFriendly": "Пол F: Minsheng «Prosperity»"
   },
   "ItmFloorCross06Dmg": {
-    "strNameFriendly": "Пол F (поврежденный): Minsheng \"Prosperity\""
+    "strNameFriendly": "Пол F (поврежденный): Minsheng «Prosperity»"
   },
   "ItmFloorCross06Patch": {
-    "strNameFriendly": "Пол F (латаный): Minsheng \"Prosperity\""
+    "strNameFriendly": "Пол F (латаный): Minsheng «Prosperity»"
   },
   "ItmFloorCross06Loose": {
-    "strNameFriendly": "Пол F (незакрепленный): Minsheng \"Prosperity\""
+    "strNameFriendly": "Пол F (незакрепленный): Minsheng «Prosperity»"
   },
   "ItmFloorCross07": {
-    "strNameFriendly": "Пол G: Minsheng \"Celebration\""
+    "strNameFriendly": "Пол G: Minsheng «Celebration»"
   },
   "ItmFloorCross07Dmg": {
-    "strNameFriendly": "Пол G (поврежденный): Minsheng \"Celebration\""
+    "strNameFriendly": "Пол G (поврежденный): Minsheng «Celebration»"
   },
   "ItmFloorCross07Patch": {
-    "strNameFriendly": "Пол G (латаный): Minsheng \"Celebration\""
+    "strNameFriendly": "Пол G (латаный): Minsheng «Celebration»"
   },
   "ItmFloorCross07Loose": {
-    "strNameFriendly": "Пол G (незакрепленный): Minsheng \"Celebration\""
+    "strNameFriendly": "Пол G (незакрепленный): Minsheng «Celebration»"
   },
   "ItmFloorMSSLFWhite01": {
-    "strNameFriendly": "Пол A: Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол A: Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite01Dmg": {
-    "strNameFriendly": "Пол A (поврежденный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол A (поврежденный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite01Patch": {
-    "strNameFriendly": "Пол A (латаный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол A (латаный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite01Loose": {
-    "strNameFriendly": "Пол A (незакрепленный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол A (незакрепленный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite02": {
-    "strNameFriendly": "Пол B: Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол B: Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite02Dmg": {
-    "strNameFriendly": "Пол B (поврежденный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол B (поврежденный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite02Patch": {
-    "strNameFriendly": "Пол B (латаный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол B (латаный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite02Loose": {
-    "strNameFriendly": "Пол B (незакрепленный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол B (незакрепленный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite03": {
-    "strNameFriendly": "Пол C: Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол C: Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite03Dmg": {
-    "strNameFriendly": "Пол C (поврежденный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол C (поврежденный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite03Patch": {
-    "strNameFriendly": "Пол C (латаный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол C (латаный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite03Loose": {
-    "strNameFriendly": "Пол C (незакрепленный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол C (незакрепленный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite04": {
-    "strNameFriendly": "Пол D: Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол D: Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite04Dmg": {
-    "strNameFriendly": "Пол D (поврежденный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол D (поврежденный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite04Patch": {
-    "strNameFriendly": "Пол D (латаный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол D (латаный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite04Loose": {
-    "strNameFriendly": "Пол D (незакрепленный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол D (незакрепленный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite05": {
-    "strNameFriendly": "Пол E: Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол E: Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite05Dmg": {
-    "strNameFriendly": "Пол E (поврежденный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол E (поврежденный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite05Patch": {
-    "strNameFriendly": "Пол E (латаный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол E (латаный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSLFWhite05Loose": {
-    "strNameFriendly": "Пол E (незакрепленный): Mobile Space Systems \"Light Framework\""
+    "strNameFriendly": "Пол E (незакрепленный): Mobile Space Systems «Light Framework»"
   },
   "ItmFloorMSSOW01": {
-    "strNameFriendly": "Пол A: Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол A: Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW01Dmg": {
-    "strNameFriendly": "Пол A (поврежденный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол A (поврежденный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW01Patch": {
-    "strNameFriendly": "Пол A (латаный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол A (латаный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW01Loose": {
-    "strNameFriendly": "Пол A (незакрепленный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол A (незакрепленный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW02": {
-    "strNameFriendly": "Пол B: Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол B: Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW02Dmg": {
-    "strNameFriendly": "Пол B (поврежденный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол B (поврежденный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW02Patch": {
-    "strNameFriendly": "Пол B (латаный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол B (латаный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW02Loose": {
-    "strNameFriendly": "Пол B (незакрепленный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол B (незакрепленный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW03": {
-    "strNameFriendly": "Пол C: Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол C: Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW03Dmg": {
-    "strNameFriendly": "Пол C (поврежденный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол C (поврежденный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW03Patch": {
-    "strNameFriendly": "Пол C (латаный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол C (латаный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW03Loose": {
-    "strNameFriendly": "Пол C (незакрепленный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол C (незакрепленный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW04": {
-    "strNameFriendly": "Пол D: Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол D: Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW04Dmg": {
-    "strNameFriendly": "Пол D (поврежденный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол D (поврежденный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW04Patch": {
-    "strNameFriendly": "Пол D (латаный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол D (латаный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW04Loose": {
-    "strNameFriendly": "Пол D (незакрепленный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол D (незакрепленный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW05": {
-    "strNameFriendly": "Пол E: Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол E: Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW05Dmg": {
-    "strNameFriendly": "Пол E (поврежденный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол E (поврежденный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW05Patch": {
-    "strNameFriendly": "Пол E (латаный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол E (латаный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorMSSOW05Loose": {
-    "strNameFriendly": "Пол E (незакрепленный): Mobile Space Systems \"Orange Way\""
+    "strNameFriendly": "Пол E (незакрепленный): Mobile Space Systems «Orange Way»"
   },
   "ItmFloorRYOF01": {
-    "strNameFriendly": "Пол: Ryokka \"F-01\""
+    "strNameFriendly": "Пол: Ryokka «F-01»"
   },
   "ItmFloorRYOF01Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Ryokka \"F-01\""
+    "strNameFriendly": "Пол (поврежденный): Ryokka «F-01»"
   },
   "ItmFloorRYOF01Patch": {
-    "strNameFriendly": "Пол (латаный): Ryokka \"F-01\""
+    "strNameFriendly": "Пол (латаный): Ryokka «F-01»"
   },
   "ItmFloorRYOF01Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Ryokka \"F-01\""
+    "strNameFriendly": "Пол (незакрепленный): Ryokka «F-01»"
   },
   "ItmFloorRYOF02": {
-    "strNameFriendly": "Пол: Ryokka \"F-02\""
+    "strNameFriendly": "Пол: Ryokka «F-02»"
   },
   "ItmFloorRYOF02Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Ryokka \"F-02\""
+    "strNameFriendly": "Пол (поврежденный): Ryokka «F-02»"
   },
   "ItmFloorRYOF02Patch": {
-    "strNameFriendly": "Пол (латаный): Ryokka \"F-02\""
+    "strNameFriendly": "Пол (латаный): Ryokka «F-02»"
   },
   "ItmFloorRYOF02Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Ryokka \"F-02\""
+    "strNameFriendly": "Пол (незакрепленный): Ryokka «F-02»"
   },
   "ItmFloorRYOF03": {
-    "strNameFriendly": "Пол: Ryokka \"F-03\""
+    "strNameFriendly": "Пол: Ryokka «F-03»"
   },
   "ItmFloorRYOF03Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Ryokka \"F-03\""
+    "strNameFriendly": "Пол (поврежденный): Ryokka «F-03»"
   },
   "ItmFloorRYOF03Patch": {
-    "strNameFriendly": "Пол (латаный): Ryokka \"F-03\""
+    "strNameFriendly": "Пол (латаный): Ryokka «F-03»"
   },
   "ItmFloorRYOF03Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Ryokka \"F-03\""
+    "strNameFriendly": "Пол (незакрепленный): Ryokka «F-03»"
   },
   "ItmFloorRYOF04": {
-    "strNameFriendly": "Пол: Ryokka \"F-04\""
+    "strNameFriendly": "Пол: Ryokka «F-04»"
   },
   "ItmFloorRYOF04Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Ryokka \"F-04\""
+    "strNameFriendly": "Пол (поврежденный): Ryokka «F-04»"
   },
   "ItmFloorRYOF04Patch": {
-    "strNameFriendly": "Пол (латаный): Ryokka \"F-04\""
+    "strNameFriendly": "Пол (латаный): Ryokka «F-04»"
   },
   "ItmFloorRYOF04Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Ryokka \"F-04\""
+    "strNameFriendly": "Пол (незакрепленный): Ryokka «F-04»"
   },
   "ItmFloorRYOF05": {
-    "strNameFriendly": "Пол: Ryokka \"F-05\""
+    "strNameFriendly": "Пол: Ryokka «F-05»"
   },
   "ItmFloorRYOF05Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Ryokka \"F-05\""
+    "strNameFriendly": "Пол (поврежденный): Ryokka «F-05»"
   },
   "ItmFloorRYOF05Patch": {
-    "strNameFriendly": "Пол (латаный): Ryokka \"F-05\""
+    "strNameFriendly": "Пол (латаный): Ryokka «F-05»"
   },
   "ItmFloorRYOF05Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Ryokka \"F-05\""
+    "strNameFriendly": "Пол (незакрепленный): Ryokka «F-05»"
   },
   "ItmFloorTSDO01": {
-    "strNameFriendly": "Пол: Testudo \"96 Series\""
+    "strNameFriendly": "Пол: Testudo «96 Series»"
   },
   "ItmFloorTSDO01Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"96 Series\""
+    "strNameFriendly": "Пол (поврежденный): Testudo «96 Series»"
   },
   "ItmFloorTSDO01Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"96 Series\""
+    "strNameFriendly": "Пол (латаный): Testudo «96 Series»"
   },
   "ItmFloorTSDO01Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"96 Series\""
+    "strNameFriendly": "Пол (незакрепленный): Testudo «96 Series»"
   },
   "ItmFloorTSDO02": {
-    "strNameFriendly": "Пол: Testudo \"97 Series\""
+    "strNameFriendly": "Пол: Testudo «97 Series»"
   },
   "ItmFloorTSDO02Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"97 Series\""
+    "strNameFriendly": "Пол (поврежденный): Testudo «97 Series»"
   },
   "ItmFloorTSDO02Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"97 Series\""
+    "strNameFriendly": "Пол (латаный): Testudo «97 Series»"
   },
   "ItmFloorTSDO02Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"97 Series\""
+    "strNameFriendly": "Пол (незакрепленный): Testudo «97 Series»"
   },
   "ItmFloorTSDO03": {
-    "strNameFriendly": "Пол: Testudo \"98 Series\""
+    "strNameFriendly": "Пол: Testudo «98 Series»"
   },
   "ItmFloorTSDO03Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"98 Series\""
+    "strNameFriendly": "Пол (поврежденный): Testudo «98 Series»"
   },
   "ItmFloorTSDO03Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"98 Series\""
+    "strNameFriendly": "Пол (латаный): Testudo «98 Series»"
   },
   "ItmFloorTSDO03Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"98 Series\""
+    "strNameFriendly": "Пол (незакрепленный): Testudo «98 Series»"
   },
   "ItmFloorTSDO04": {
-    "strNameFriendly": "Пол: Testudo \"99 Series\""
+    "strNameFriendly": "Пол: Testudo «99 Series»"
   },
   "ItmFloorTSDO04Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"99 Series\""
+    "strNameFriendly": "Пол (поврежденный): Testudo «99 Series»"
   },
   "ItmFloorTSDO04Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"99 Series\""
+    "strNameFriendly": "Пол (латаный): Testudo «99 Series»"
   },
   "ItmFloorTSDO04Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"99 Series\""
+    "strNameFriendly": "Пол (незакрепленный): Testudo «99 Series»"
   },
   "ItmFloorTSDO05": {
-    "strNameFriendly": "Пол: Testudo \"100 Series\""
+    "strNameFriendly": "Пол: Testudo «100 Series»"
   },
   "ItmFloorTSDO05Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"100 Series\""
+    "strNameFriendly": "Пол (поврежденный): Testudo «100 Series»"
   },
   "ItmFloorTSDO05Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"100 Series\""
+    "strNameFriendly": "Пол (латаный): Testudo «100 Series»"
   },
   "ItmFloorTSDO05Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"100 Series\""
+    "strNameFriendly": "Пол (незакрепленный): Testudo «100 Series»"
   },
   "ItmFloorTSDO46_01": {
-    "strNameFriendly": "Пол: Testudo \"46 Series\""
+    "strNameFriendly": "Пол: Testudo «46 Series»"
   },
   "ItmFloorTSDO46_01Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"46 Series\""
+    "strNameFriendly": "Пол (поврежденный): Testudo «46 Series»"
   },
   "ItmFloorTSDO46_01Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"46 Series\""
+    "strNameFriendly": "Пол (латаный): Testudo «46 Series»"
   },
   "ItmFloorTSDO46_01Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"46 Series\""
+    "strNameFriendly": "Пол (незакрепленный): Testudo «46 Series»"
   },
   "ItmFloorTSDO46_02": {
-    "strNameFriendly": "Пол: Testudo \"47 Series\""
+    "strNameFriendly": "Пол: Testudo «47 Series»"
   },
   "ItmFloorTSDO46_02Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"47 Series\""
+    "strNameFriendly": "Пол (поврежденный): Testudo «47 Series»"
   },
   "ItmFloorTSDO46_02Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"47 Series\""
+    "strNameFriendly": "Пол (латаный): Testudo «47 Series»"
   },
   "ItmFloorTSDO46_02Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"47 Series\""
+    "strNameFriendly": "Пол (незакрепленный): Testudo «47 Series»"
   },
   "ItmFloorTSDO46_03": {
-    "strNameFriendly": "Пол: Testudo \"48 Series\""
+    "strNameFriendly": "Пол: Testudo «48 Series»"
   },
   "ItmFloorTSDO46_03Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"48 Series\""
+    "strNameFriendly": "Пол (поврежденный): Testudo «48 Series»"
   },
   "ItmFloorTSDO46_03Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"48 Series\""
+    "strNameFriendly": "Пол (латаный): Testudo «48 Series»"
   },
   "ItmFloorTSDO46_03Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"48 Series\""
+    "strNameFriendly": "Пол (незакрепленный): Testudo «48 Series»"
   },
   "ItmFloorTSDO46_04": {
-    "strNameFriendly": "Пол: Testudo \"49 Series\""
+    "strNameFriendly": "Пол: Testudo «49 Series»"
   },
   "ItmFloorTSDO46_04Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"49 Series\""
+    "strNameFriendly": "Пол (поврежденный): Testudo «49 Series»"
   },
   "ItmFloorTSDO46_04Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"49 Series\""
+    "strNameFriendly": "Пол (латаный): Testudo «49 Series»"
   },
   "ItmFloorTSDO46_04Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"49 Series\""
+    "strNameFriendly": "Пол (незакрепленный): Testudo «49 Series»"
   },
   "ItmFloorTSDO46_05": {
-    "strNameFriendly": "Пол: Testudo \"50 Series\""
+    "strNameFriendly": "Пол: Testudo «50 Series»"
   },
   "ItmFloorTSDO46_05Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"50 Series\""
+    "strNameFriendly": "Пол (поврежденный): Testudo «50 Series»"
   },
   "ItmFloorTSDO46_05Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"50 Series\""
+    "strNameFriendly": "Пол (латаный): Testudo «50 Series»"
   },
   "ItmFloorTSDO46_05Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"50 Series\""
+    "strNameFriendly": "Пол (незакрепленный): Testudo «50 Series»"
   },
   "ItmFloorVHF01": {
-    "strNameFriendly": "Пол: Van Hummel \"Herald\", панель A"
+    "strNameFriendly": "Пол: Van Hummel «Herald», панель A"
   },
   "ItmFloorVHF01Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Van Hummel \"Herald\", панель A"
+    "strNameFriendly": "Пол (поврежденный): Van Hummel «Herald», панель A"
   },
   "ItmFloorVHF01Patch": {
-    "strNameFriendly": "Пол (латаный): Van Hummel \"Herald\", панель A"
+    "strNameFriendly": "Пол (латаный): Van Hummel «Herald», панель A"
   },
   "ItmFloorVHF01Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Van Hummel \"Herald\", панель A"
+    "strNameFriendly": "Пол (незакрепленный): Van Hummel «Herald», панель A"
   },
   "ItmFloorVHF02": {
-    "strNameFriendly": "Пол: Van Hummel \"Herald\", панель B"
+    "strNameFriendly": "Пол: Van Hummel «Herald», панель B"
   },
   "ItmFloorVHF02Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Van Hummel \"Herald\", панель B"
+    "strNameFriendly": "Пол (поврежденный): Van Hummel «Herald», панель B"
   },
   "ItmFloorVHF02Patch": {
-    "strNameFriendly": "Пол (латаный): Van Hummel \"Herald\", панель B"
+    "strNameFriendly": "Пол (латаный): Van Hummel «Herald», панель B"
   },
   "ItmFloorVHF02Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Van Hummel \"Herald\", панель B"
+    "strNameFriendly": "Пол (незакрепленный): Van Hummel «Herald», панель B"
   },
   "ItmFloorVHF03": {
-    "strNameFriendly": "Пол: Van Hummel \"Herald\", панель C"
+    "strNameFriendly": "Пол: Van Hummel «Herald», панель C"
   },
   "ItmFloorVHF03Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Van Hummel \"Herald\", панель C"
+    "strNameFriendly": "Пол (поврежденный): Van Hummel «Herald», панель C"
   },
   "ItmFloorVHF03Patch": {
-    "strNameFriendly": "Пол (латаный): Van Hummel \"Herald\", панель C"
+    "strNameFriendly": "Пол (латаный): Van Hummel «Herald», панель C"
   },
   "ItmFloorVHF03Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Van Hummel \"Herald\", панель C"
+    "strNameFriendly": "Пол (незакрепленный): Van Hummel «Herald», панель C"
   },
   "ItmFloorVHF04": {
-    "strNameFriendly": "Пол: Van Hummel \"Herald\", панель D"
+    "strNameFriendly": "Пол: Van Hummel «Herald», панель D"
   },
   "ItmFloorVHF04Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Van Hummel \"Herald\", панель D"
+    "strNameFriendly": "Пол (поврежденный): Van Hummel «Herald», панель D"
   },
   "ItmFloorVHF04Patch": {
-    "strNameFriendly": "Пол (латаный): Van Hummel \"Herald\", панель D"
+    "strNameFriendly": "Пол (латаный): Van Hummel «Herald», панель D"
   },
   "ItmFloorVHF04Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Van Hummel \"Herald\", панель D"
+    "strNameFriendly": "Пол (незакрепленный): Van Hummel «Herald», панель D"
   },
   "ItmFloorVHF05": {
-    "strNameFriendly": "Пол: Van Hummel \"Herald\", панель E"
+    "strNameFriendly": "Пол: Van Hummel «Herald», панель E"
   },
   "ItmFloorVHF05Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Van Hummel \"Herald\", панель E"
+    "strNameFriendly": "Пол (поврежденный): Van Hummel «Herald», панель E"
   },
   "ItmFloorVHF05Patch": {
-    "strNameFriendly": "Пол (латаный): Van Hummel \"Herald\", панель E"
+    "strNameFriendly": "Пол (латаный): Van Hummel «Herald», панель E"
   },
   "ItmFloorVHF05Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Van Hummel \"Herald\", панель E"
+    "strNameFriendly": "Пол (незакрепленный): Van Hummel «Herald», панель E"
   },
   "ItmFloorTSDOC_01": {
-    "strNameFriendly": "Пол: Testudo \"Spring\", панель A"
+    "strNameFriendly": "Пол: Testudo «Spring», панель A"
   },
   "ItmFloorTSDOC_01Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"Spring\", панель A"
+    "strNameFriendly": "Пол (поврежденный): Testudo «Spring», панель A"
   },
   "ItmFloorTSDOC_01Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"Spring\", панель A"
+    "strNameFriendly": "Пол (латаный): Testudo «Spring», панель A"
   },
   "ItmFloorTSDOC_01Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"Spring\", панель A"
+    "strNameFriendly": "Пол (незакрепленный): Testudo «Spring», панель A"
   },
   "ItmFloorTSDOC_02": {
-    "strNameFriendly": "Пол: Testudo \"Spring\", панель B"
+    "strNameFriendly": "Пол: Testudo «Spring», панель B"
   },
   "ItmFloorTSDOC_02Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"Spring\", панель B"
+    "strNameFriendly": "Пол (поврежденный): Testudo «Spring», панель B"
   },
   "ItmFloorTSDOC_02Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"Spring\", панель B"
+    "strNameFriendly": "Пол (латаный): Testudo «Spring», панель B"
   },
   "ItmFloorTSDOC_02Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"Spring\", панель B"
+    "strNameFriendly": "Пол (незакрепленный): Testudo «Spring», панель B"
   },
   "ItmFloorTSDOC_03": {
-    "strNameFriendly": "Пол: Testudo \"Spring\", панель C"
+    "strNameFriendly": "Пол: Testudo «Spring», панель C"
   },
   "ItmFloorTSDOC_03Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"Spring\", панель C"
+    "strNameFriendly": "Пол (поврежденный): Testudo «Spring», панель C"
   },
   "ItmFloorTSDOC_03Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"Spring\", панель C"
+    "strNameFriendly": "Пол (латаный): Testudo «Spring», панель C"
   },
   "ItmFloorTSDOC_03Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"Spring\", панель C"
+    "strNameFriendly": "Пол (незакрепленный): Testudo «Spring», панель C"
   },
   "ItmFloorTSDOC_04": {
-    "strNameFriendly": "Пол: Testudo \"Spring\", панель D"
+    "strNameFriendly": "Пол: Testudo «Spring», панель D"
   },
   "ItmFloorTSDOC_04Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"Spring\", панель D"
+    "strNameFriendly": "Пол (поврежденный): Testudo «Spring», панель D"
   },
   "ItmFloorTSDOC_04Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"Spring\", панель D"
+    "strNameFriendly": "Пол (латаный): Testudo «Spring», панель D"
   },
   "ItmFloorTSDOC_04Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"Spring\", панель D"
+    "strNameFriendly": "Пол (незакрепленный): Testudo «Spring», панель D"
   },
   "ItmFloorTSDOC_05": {
-    "strNameFriendly": "Пол: Testudo \"Spring\", панель E"
+    "strNameFriendly": "Пол: Testudo «Spring», панель E"
   },
   "ItmFloorTSDOC_05Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"Spring\", панель E"
+    "strNameFriendly": "Пол (поврежденный): Testudo «Spring», панель E"
   },
   "ItmFloorTSDOC_05Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"Spring\", панель E"
+    "strNameFriendly": "Пол (латаный): Testudo «Spring», панель E"
   },
   "ItmFloorTSDOC_05Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"Spring\", панель E"
+    "strNameFriendly": "Пол (незакрепленный): Testudo «Spring», панель E"
   },
   "ItmFloorTSDOC_06": {
-    "strNameFriendly": "Пол: Testudo \"Spring\", панель F"
+    "strNameFriendly": "Пол: Testudo «Spring», панель F"
   },
   "ItmFloorTSDOC_06Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"Spring\", панель F"
+    "strNameFriendly": "Пол (поврежденный): Testudo «Spring», панель F"
   },
   "ItmFloorTSDOC_06Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"Spring\", панель F"
+    "strNameFriendly": "Пол (латаный): Testudo «Spring», панель F"
   },
   "ItmFloorTSDOC_06Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"Spring\", панель F"
+    "strNameFriendly": "Пол (незакрепленный): Testudo «Spring», панель F"
   },
   "ItmFloorTSDOC_07": {
-    "strNameFriendly": "Пол: Testudo \"Spring\", панель G"
+    "strNameFriendly": "Пол: Testudo «Spring», панель G"
   },
   "ItmFloorTSDOC_07Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"Spring\", панель G"
+    "strNameFriendly": "Пол (поврежденный): Testudo «Spring», панель G"
   },
   "ItmFloorTSDOC_07Patch": {
-    "strNameFriendly": "Пол (латаный): Testudo \"Spring\", панель G"
+    "strNameFriendly": "Пол (латаный): Testudo «Spring», панель G"
   },
   "ItmFloorTSDOC_07Loose": {
-    "strNameFriendly": "Пол (незакрепленный): Testudo \"Spring\", панель G"
+    "strNameFriendly": "Пол (незакрепленный): Testudo «Spring», панель G"
   },
   "ItmFloorTSDOC_08": {
-    "strNameFriendly": "Пол: Testudo \"Breakout Turf\""
+    "strNameFriendly": "Пол: Testudo «Breakout Turf»"
   },
   "ItmFloorTSDOC_08Dmg": {
-    "strNameFriendly": "Пол (поврежденный): Testudo \"Breakout Turf\""
+    "strNameFriendly": "Пол (поврежденный): Testudo «Breakout Turf»"
   },
   "ItmFloorTSDOC_08Patch": {
     "strNameFriendly": "Пол (залатан): Тестудо «Прорывное покрытие»"

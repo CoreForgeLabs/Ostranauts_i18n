@@ -666,47 +666,47 @@
   },
   "PDAGradient01": {
     "strDesc": "Включает использование визуального фильтра _____.",
-    "strNameFriendly": "(PDA) Градиент: #1 \"_____\""
+    "strNameFriendly": "(PDA) Градиент: #1 «_____»"
   },
   "PDAGradient02": {
     "strDesc": "Включает использование черно-белого визуального фильтра.",
-    "strNameFriendly": "(PDA) Градиент: #2 \"Монохром\""
+    "strNameFriendly": "(PDA) Градиент: #2 «Монохром»"
   },
   "PDAGradient03": {
     "strDesc": "Включает использование сине-бело-красного визуального фильтра.",
-    "strNameFriendly": "(PDA) Градиент: #3 \"Триколор\""
+    "strNameFriendly": "(PDA) Градиент: #3 «Триколор»"
   },
   "PDAGradient04": {
     "strDesc": "Включает использование радужного визуального фильтра.",
-    "strNameFriendly": "(PDA) Градиент: #4 \"Радуга\""
+    "strNameFriendly": "(PDA) Градиент: #4 «Радуга»"
   },
   "PDAGradient05": {
     "strDesc": "Включает использование бело-красного визуального фильтра.",
-    "strNameFriendly": "(PDA) Градиент: #5 \"Старкрас\""
+    "strNameFriendly": "(PDA) Градиент: #5 «Старкрас»"
   },
   "PDAGradient06": {
     "strDesc": "Включает использование визуального фильтра прозрачности.",
-    "strNameFriendly": "(PDA) Градиент: #6 \"Прозрачность\""
+    "strNameFriendly": "(PDA) Градиент: #6 «Прозрачность»"
   },
   "PDAGradient07": {
     "strDesc": "Включает использование черно-желтого визуального фильтра.",
-    "strNameFriendly": "(PDA) Градиент: #7 \"Золотой\""
+    "strNameFriendly": "(PDA) Градиент: #7 «Золотой»"
   },
   "PDAGradient08": {
     "strDesc": "Включает использование полноспектрального визуального фильтра.",
-    "strNameFriendly": "(PDA) Градиент: #8 \"Инверсная радуга\""
+    "strNameFriendly": "(PDA) Градиент: #8 «Инверсная радуга»"
   },
   "PDAGradient09": {
     "strDesc": "Включает использование визуального фильтра тепловой карты.",
-    "strNameFriendly": "(PDA) Градиент: #9 \"Тепловая карта\""
+    "strNameFriendly": "(PDA) Градиент: #9 «Тепловая карта»"
   },
   "PDAGradient10": {
     "strDesc": "Включает визуальный фильтр, имитирующий сбои.",
-    "strNameFriendly": "(PDA) Градиент: #10 \"h4cK3d\""
+    "strNameFriendly": "(PDA) Градиент: #10 «h4cK3d»"
   },
   "PDAGradient11": {
     "strDesc": "Превращает ваш корабль в дискотеку!",
-    "strNameFriendly": "(PDA) Градиент: #11 \"Диско\""
+    "strNameFriendly": "(PDA) Градиент: #11 «Диско»"
   },
   "PDAShowInputGradient": {
     "strDesc": "Включает ввод градиента.",
@@ -4210,27 +4210,27 @@
   },
   "TraitChronicScarBrandThief": {
     "strDesc": "[us] [has] в основном заживший шрам от карательного клейма за обвинение в краже.",
-    "strNameFriendly": "Шрам: клеймо \"Вор\""
+    "strNameFriendly": "Шрам: клеймо «Вор»"
   },
   "ChronicScarBrandThief": {
     "strDesc": "[us] [has] в основном заживший шрам от карательного клейма за обвинение в краже.",
-    "strNameFriendly": "Шрам: клеймо \"Вор\""
+    "strNameFriendly": "Шрам: клеймо «Вор»"
   },
   "ChronicScarBrandThief2": {
-    "strDesc": "[us] [experiences] боль, зуд и онемение из-за рубцовой ткани от вашего клейма \"Вор\".",
-    "strNameFriendly": "Боль от шрама: клеймо \"Вор\""
+    "strDesc": "[us] [experiences] боль, зуд и онемение из-за рубцовой ткани от вашего клейма «Вор».",
+    "strNameFriendly": "Боль от шрама: клеймо «Вор»"
   },
   "TraitChronicScarBrandPiracy": {
     "strDesc": "[us] [has] в основном заживший шрам от карательного клейма за обвинение в пиратстве.",
-    "strNameFriendly": "Шрам: клеймо \"Пират\""
+    "strNameFriendly": "Шрам: клеймо «Пират»"
   },
   "ChronicScarBrandPiracy": {
     "strDesc": "[us] [has] в основном заживший шрам от карательного клейма за обвинение в пиратстве.",
-    "strNameFriendly": "Шрам: клеймо \"Пират\""
+    "strNameFriendly": "Шрам: клеймо «Пират»"
   },
   "ChronicScarBrandPiracy2": {
-    "strDesc": "[us] [experiences] боль, зуд и онемение из-за рубцовой ткани от вашего клейма \"Пират\".",
-    "strNameFriendly": "Боль от шрама: клеймо \"Пират\""
+    "strDesc": "[us] [experiences] боль, зуд и онемение из-за рубцовой ткани от вашего клейма «Пират».",
+    "strNameFriendly": "Боль от шрама: клеймо «Пират»"
   },
   "DcABLWall01": {
     "strDesc": "[us] [has] абляционную радиационную обшивку в новом состоянии.",
@@ -4816,11 +4816,11 @@
   },
   "IsSocialWarriorsSuck": {
     "strNameFriendly": "Воины — отстой. Да здравствуют Стрелки!",
-    "strDesc": "[us] — \"воины отстой\"."
+    "strDesc": "[us] — «воины отстой»."
   },
   "IsSokol": {
     "strNameFriendly": "Сокол",
-    "strDesc": "[us] — предмет бренда \"Сокол\"."
+    "strDesc": "[us] — предмет бренда «Сокол»."
   },
   "IsSolid": {
     "strNameFriendly": "Твердое",
@@ -5036,7 +5036,7 @@
   },
   "IsSulaiman": {
     "strNameFriendly": "Сулейман",
-    "strDesc": "[us] — предмет бренда \"Сулейман\"."
+    "strDesc": "[us] — предмет бренда «Сулейман»."
   },
   "IsSupplySet": {
     "strDesc": "Игрок использовал [us] для покупки стартового снаряжения.",
@@ -5160,7 +5160,7 @@
   },
   "IsTSDO": {
     "strNameFriendly": "Тестудо",
-    "strDesc": "[us] — предмет бренда \"Тестудо\"."
+    "strDesc": "[us] — предмет бренда «Тестудо»."
   },
   "IsTudykosaurusTex": {
     "strNameFriendly": "Тудикозавр Тех",
@@ -5300,11 +5300,11 @@
   },
   "IsVB": {
     "strNameFriendly": "Ван Бюрен",
-    "strDesc": "[us] — предмет бренда \"Ван Бюрен\"."
+    "strDesc": "[us] — предмет бренда «Ван Бюрен»."
   },
   "IsVH": {
     "strNameFriendly": "Ван Хаммел",
-    "strDesc": "[us] — предмет бренда \"Ван Хаммел\"."
+    "strDesc": "[us] — предмет бренда «Ван Хаммел»."
   },
   "IsWall": {
     "strNameFriendly": "Стена",
@@ -5392,7 +5392,7 @@
   },
   "IsWeber": {
     "strNameFriendly": "Вебер",
-    "strDesc": "[us] — предмет бренда \"Вебер\"."
+    "strDesc": "[us] — предмет бренда «Вебер»."
   },
   "IsWedge": {
     "strNameFriendly": "Клин",
@@ -7765,16 +7765,16 @@
     "strNameFriendly": "Боль в шраме: Грузовая авария"
   },
   "TraitChronicScarAirlock": {
-    "strDesc": "У [us-gen] почти заживший шрам от \"несчастного случая\" со шлюзом.",
+    "strDesc": "У [us-gen] почти заживший шрам от «несчастного случая» со шлюзом.",
     "strNameFriendly": "Шрам: Авария в шлюзе"
   },
   "ChronicScarAirlock": {
-    "strDesc": "У [us-gen] почти заживший шрам от \"несчастного случая\" со шлюзом.",
-    "strNameFriendly": "Шрам: \"Авария\" в шлюзе"
+    "strDesc": "У [us-gen] почти заживший шрам от «несчастного случая» со шлюзом.",
+    "strNameFriendly": "Шрам: «Авария» в шлюзе"
   },
   "ChronicScarAirlock2": {
-    "strDesc": "У [us-gen] боль, зуд и онемение от шрама старой \"аварии\" в шлюзе.",
-    "strNameFriendly": "Боль в шраме: \"Авария\" в шлюзе"
+    "strDesc": "У [us-gen] боль, зуд и онемение от шрама старой «аварии» в шлюзе.",
+    "strNameFriendly": "Боль в шраме: «Авария» в шлюзе"
   },
   "TraitChronicScarMining": {
     "strDesc": "У [us-gen] почти заживший шрам от аварии на шахте.",
@@ -9641,7 +9641,7 @@
     "strNameFriendly": "Одиночество"
   },
   "DcPlotLonesome04": {
-    "strDesc": "\"Сухой период\" — это мягко сказано. [us] [burns] от постоянной, грызущей потребности и непрекращающейся зависти.\n\n[us-subj] [assumes], что смех и улыбки всех остальных пропитаны романтическим удовлетворением, которое ускользает от [us-obj]. Другие держатся за руки, делят напитки, вместе чинят систему жизнеобеспечения.\n\n[us] [feels] себя обреченным на вечное одиночество.",
+    "strDesc": "«Сухой период» — это мягко сказано. [us] [burns] от постоянной, грызущей потребности и непрекращающейся зависти.\n\n[us-subj] [assumes], что смех и улыбки всех остальных пропитаны романтическим удовлетворением, которое ускользает от [us-obj]. Другие держатся за руки, делят напитки, вместе чинят систему жизнеобеспечения.\n\n[us] [feels] себя обреченным на вечное одиночество.",
     "strNameFriendly": "Отчаяние"
   },
   "IsDecoratedAmorously": {
@@ -9658,147 +9658,147 @@
   },
   "Plot_Meat_WhispersFound": {
     "strDesc": "Включен триггер этапа WhispersFound сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - WhispersFound"
+    "strNameFriendly": "Сюжет: Мясо — WhispersFound"
   },
   "Plot_Meat_WhispersFoundTriggered": {
     "strDesc": "Сработал триггер этапа WhispersFound сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - Сработал WhispersFound"
+    "strNameFriendly": "Сюжет: Мясо — Сработал WhispersFound"
   },
   "Plot_Meat_WhispersFound01": {
     "strDesc": "Завершен этап WhispersFound 01 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - WhispersFound 01"
+    "strNameFriendly": "Сюжет: Мясо — WhispersFound 01"
   },
   "Plot_Meat_WhispersFound01Cooldown": {
     "strDesc": "Недавно завершен этап WhispersFound 01 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
-    "strNameFriendly": "Сюжет: Мясо - Кулдаун WhispersFound 01"
+    "strNameFriendly": "Сюжет: Мясо — Кулдаун WhispersFound 01"
   },
   "Plot_Meat_WhispersFound02": {
     "strDesc": "Завершен этап WhispersFound 02 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - WhispersFound 02"
+    "strNameFriendly": "Сюжет: Мясо — WhispersFound 02"
   },
   "Plot_Meat_WhispersFound02Cooldown": {
     "strDesc": "Недавно завершен этап WhispersFound 02 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
-    "strNameFriendly": "Сюжет: Мясо - Кулдаун WhispersFound 02"
+    "strNameFriendly": "Сюжет: Мясо — Кулдаун WhispersFound 02"
   },
   "Plot_Meat_WhispersFound03": {
     "strDesc": "Завершен этап WhispersFound 03 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - WhispersFound 03"
+    "strNameFriendly": "Сюжет: Мясо — WhispersFound 03"
   },
   "Plot_Meat_WhispersFound04": {
     "strDesc": "Завершен этап WhispersFound 04 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - WhispersFound 04"
+    "strNameFriendly": "Сюжет: Мясо — WhispersFound 04"
   },
   "Plot_Meat_WhispersFound04b": {
     "strDesc": "Завершен этап WhispersFound 04b IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - WhispersFound 04b"
+    "strNameFriendly": "Сюжет: Мясо — WhispersFound 04b"
   },
   "Plot_Meat_WhispersFound05": {
     "strDesc": "Завершен этап WhispersFound 05 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - WhispersFound 05"
+    "strNameFriendly": "Сюжет: Мясо — WhispersFound 05"
   },
   "Plot_Meat_WhispersFound05Cooldown": {
     "strDesc": "Недавно завершен этап WhispersFound 05 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
-    "strNameFriendly": "Сюжет: Мясо - Кулдаун WhispersFound 05"
+    "strNameFriendly": "Сюжет: Мясо — Кулдаун WhispersFound 05"
   },
   "Plot_Meat_WhispersFound06": {
     "strDesc": "Завершен этап WhispersFound 06 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - WhispersFound 06"
+    "strNameFriendly": "Сюжет: Мясо — WhispersFound 06"
   },
   "Plot_Meat_WhispersFound06Cooldown": {
     "strDesc": "Недавно завершен этап WhispersFound 06 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
-    "strNameFriendly": "Сюжет: Мясо - Кулдаун WhispersFound 06"
+    "strNameFriendly": "Сюжет: Мясо — Кулдаун WhispersFound 06"
   },
   "Plot_Meat_SignsDiscussed": {
     "strDesc": "Включен триггер этапа SignsDiscussed сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - SignsDiscussed"
+    "strNameFriendly": "Сюжет: Мясо — SignsDiscussed"
   },
   "Plot_Meat_SignsDiscussedTriggered": {
     "strDesc": "Сработал триггер этапа SignsDiscussed сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - Сработал SignsDiscussed"
+    "strNameFriendly": "Сюжет: Мясо — Сработал SignsDiscussed"
   },
   "Plot_Meat_SignsDiscussed01": {
     "strDesc": "Завершен этап SignsDiscussed 01 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - SignsDiscussed 01"
+    "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 01"
   },
   "Plot_Meat_SignsDiscussed02": {
     "strDesc": "Завершен этап SignsDiscussed 02 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - SignsDiscussed 02"
+    "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 02"
   },
   "Plot_Meat_SignsDiscussed03": {
     "strDesc": "Завершен этап SignsDiscussed 03 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - SignsDiscussed 03"
+    "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 03"
   },
   "Plot_Meat_SignsDiscussed04": {
     "strDesc": "Завершен этап SignsDiscussed 04 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - SignsDiscussed 04"
+    "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 04"
   },
   "Plot_Meat_SignsDiscussed05": {
     "strDesc": "Завершен этап SignsDiscussed 05 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - SignsDiscussed 05"
+    "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 05"
   },
   "Plot_Meat_SignsDiscussed06": {
     "strDesc": "Завершен этап SignsDiscussed 06 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - SignsDiscussed 06"
+    "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 06"
   },
   "Plot_Meat_SignsDiscussed06Cooldown": {
     "strDesc": "Недавно завершен этап SignsDiscussed 06 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
-    "strNameFriendly": "Сюжет: Мясо - Кулдаун SignsDiscussed 06"
+    "strNameFriendly": "Сюжет: Мясо — Кулдаун SignsDiscussed 06"
   },
   "Plot_Meat_MeatEngaged": {
     "strDesc": "Включен триггер этапа MeatEngaged сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - MeatEngaged"
+    "strNameFriendly": "Сюжет: Мясо — MeatEngaged"
   },
   "Plot_Meat_MeatEngagedTriggered": {
     "strDesc": "Сработал триггер этапа MeatEngaged сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - Сработал MeatEngaged"
+    "strNameFriendly": "Сюжет: Мясо — Сработал MeatEngaged"
   },
   "Plot_Meat_MeatEngaged01": {
     "strDesc": "Завершен этап MeatEngaged 01 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - MeatEngaged 01"
+    "strNameFriendly": "Сюжет: Мясо — MeatEngaged 01"
   },
   "Plot_Meat_MeatEngaged02": {
     "strDesc": "Завершен этап MeatEngaged 02 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - MeatEngaged 02"
+    "strNameFriendly": "Сюжет: Мясо — MeatEngaged 02"
   },
   "Plot_Meat_MeatEngaged03": {
     "strDesc": "Завершен этап MeatEngaged 03 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - MeatEngaged 03"
+    "strNameFriendly": "Сюжет: Мясо — MeatEngaged 03"
   },
   "Plot_Meat_MeatEngaged03Cooldown": {
     "strDesc": "Недавно завершен этап MeatEngaged 03 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
-    "strNameFriendly": "Сюжет: Мясо - Кулдаун MeatEngaged 03"
+    "strNameFriendly": "Сюжет: Мясо — Кулдаун MeatEngaged 03"
   },
   "Plot_Meat_MeatEngaged03Cultist": {
     "strDesc": "Завершен этап MeatEngaged 03 IA путем получения информации от культиста Мяса в сюжете: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - MeatEngaged 03 Культист"
+    "strNameFriendly": "Сюжет: Мясо — MeatEngaged 03 Культист"
   },
   "Plot_Meat_MeatEngaged04": {
     "strDesc": "Завершен этап MeatEngaged 04 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - MeatEngaged 04"
+    "strNameFriendly": "Сюжет: Мясо — MeatEngaged 04"
   },
   "Plot_Meat_MeatEngaged05": {
     "strDesc": "Завершен этап MeatEngaged 05 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - MeatEngaged 05"
+    "strNameFriendly": "Сюжет: Мясо — MeatEngaged 05"
   },
   "Plot_Meat_MeatEngaged05Cooldown": {
     "strDesc": "Недавно завершен этап MeatEngaged 05 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
-    "strNameFriendly": "Сюжет: Мясо - Кулдаун MeatEngaged 05"
+    "strNameFriendly": "Сюжет: Мясо — Кулдаун MeatEngaged 05"
   },
   "Plot_Meat_MeatEngagedAttack": {
     "strDesc": "Завершен этап MeatEngaged Attack IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - MeatEngaged Attack"
+    "strNameFriendly": "Сюжет: Мясо — MeatEngaged Attack"
   },
   "Plot_Meat_MeatEngagedEat": {
     "strDesc": "Завершен этап MeatEngaged Eat IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - MeatEngaged Eat"
+    "strNameFriendly": "Сюжет: Мясо — MeatEngaged Eat"
   },
   "Plot_Meat_MeatKnown": {
     "strDesc": "Включен триггер этапа MeatKnown сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - MeatKnown"
+    "strNameFriendly": "Сюжет: Мясо — MeatKnown"
   },
   "Plot_Meat_MeatKnownTriggered": {
     "strDesc": "Сработал триггер этапа MeatKnown сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - Сработал MeatKnown"
+    "strNameFriendly": "Сюжет: Мясо — Сработал MeatKnown"
   },
   "Plot_Meat_MeatKnown01": {
     "strDesc": "Завершен этап MeatKnown 01 IA сюжета: Мясо.",
@@ -9814,7 +9814,7 @@
   },
   "Plot_Meat_MeatKnown04": {
     "strDesc": "Завершен этап MeatKnown 04 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - MeatKnown 04"
+    "strNameFriendly": "Сюжет: Мясо — MeatKnown 04"
   },
   "Plot_Meat_MeatKnown05": {
     "strDesc": "Завершен этап MeatKnown 05 IA сюжета: Мясо.",
@@ -9822,47 +9822,47 @@
   },
   "Plot_Meat_RitualPrepared": {
     "strDesc": "Включен триггер этапа RitualPrepared сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - RitualPrepared"
+    "strNameFriendly": "Сюжет: Мясо — RitualPrepared"
   },
   "Plot_Meat_RitualPreparedTriggered": {
     "strDesc": "Сработал триггер этапа RitualPrepared сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - Сработал RitualPrepared"
+    "strNameFriendly": "Сюжет: Мясо — Сработал RitualPrepared"
   },
   "Plot_Meat_RitualPrepared01": {
     "strDesc": "Завершен этап RitualPrepared 01 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - RitualPrepared 01"
+    "strNameFriendly": "Сюжет: Мясо — RitualPrepared 01"
   },
   "Plot_Meat_RitualPrepared02": {
     "strDesc": "Завершен этап RitualPrepared 02 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - RitualPrepared 02"
+    "strNameFriendly": "Сюжет: Мясо — RitualPrepared 02"
   },
   "Plot_Meat_GoatBoss_MFinal": {
     "strDesc": "Выбран этап GoatBoss A1 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - GoatBoss_MFinal"
+    "strNameFriendly": "Сюжет: Мясо — GoatBoss_MFinal"
   },
   "Plot_Meat_GoatBoss_ZFinal": {
     "strDesc": "Выбран этап GoatBoss A2 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - GoatBoss_ZFinal"
+    "strNameFriendly": "Сюжет: Мясо — GoatBoss_ZFinal"
   },
   "Plot_Meat_GoatBoss_CFinal": {
     "strDesc": "Выбран этап GoatBoss A3 IA сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - GoatBoss_CFinal"
+    "strNameFriendly": "Сюжет: Мясо — GoatBoss_CFinal"
   },
   "Plot_Meat_RitualCompleted": {
     "strDesc": "Включен триггер этапа RitualCompleted сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - RitualCompleted"
+    "strNameFriendly": "Сюжет: Мясо — RitualCompleted"
   },
   "Plot_Meat_RitualCompletedTriggered": {
     "strDesc": "Сработал триггер этапа RitualCompleted сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - Сработал RitualCompleted"
+    "strNameFriendly": "Сюжет: Мясо — Сработал RitualCompleted"
   },
   "Plot_Meat_End": {
     "strDesc": "Включен триггер этапа End сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - End"
+    "strNameFriendly": "Сюжет: Мясо — End"
   },
   "Plot_Meat_EndTriggered": {
     "strDesc": "Сработал триггер этапа End сюжета: Мясо.",
-    "strNameFriendly": "Сюжет: Мясо - Сработал End"
+    "strNameFriendly": "Сюжет: Мясо — Сработал End"
   },
   "StatPlotMeat": {
     "strDesc": "Степень вовлеченности в действия сюжета: Мясо.",
@@ -9961,15 +9961,15 @@
     "strNameFriendly": "Дозы вируса: 0"
   },
   "DcAntiMeat01": {
-    "strDesc": "\"Заражения\" больше не будут распространяться вокруг [us-gen].",
+    "strDesc": "«Заражения» больше не будут распространяться вокруг [us-gen].",
     "strNameFriendly": "Дозы вируса: 1"
   },
   "DcAntiMeat02": {
-    "strDesc": "\"Заражения\" будут медленно получать урон вокруг [us-gen].",
+    "strDesc": "«Заражения» будут медленно получать урон вокруг [us-gen].",
     "strNameFriendly": "Дозы вируса: 2"
   },
   "DcAntiMeat03": {
-    "strDesc": "\"Заражения\" будут быстро погибать вокруг [us-gen].",
+    "strDesc": "«Заражения» будут быстро погибать вокруг [us-gen].",
     "strNameFriendly": "Дозы вируса: 3"
   },
   "IsLeadDetective": {
@@ -10042,135 +10042,135 @@
   },
   "Plot_Merga_WhispersFound": {
     "strDesc": "Включен триггер этапа WhispersFound сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - WhispersFound"
+    "strNameFriendly": "Сюжет: Мерга — WhispersFound"
   },
   "Plot_Merga_WhispersFoundTriggered": {
     "strDesc": "Сработал триггер этапа WhispersFound сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - Сработал WhispersFound"
+    "strNameFriendly": "Сюжет: Мерга — Сработал WhispersFound"
   },
   "Plot_Merga_WhispersFound01": {
     "strDesc": "Завершен этап WhispersFound 01 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - WhispersFound 01"
+    "strNameFriendly": "Сюжет: Мерга — WhispersFound 01"
   },
   "Plot_Merga_WhispersFound02": {
     "strDesc": "Завершен этап WhispersFound 02 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - WhispersFound 02"
+    "strNameFriendly": "Сюжет: Мерга — WhispersFound 02"
   },
   "Plot_Merga_WhispersFound03": {
     "strDesc": "Завершен этап WhispersFound 03 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - WhispersFound 03"
+    "strNameFriendly": "Сюжет: Мерга — WhispersFound 03"
   },
   "Plot_Merga_WhispersFound04": {
     "strDesc": "Завершен этап WhispersFound 04 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - WhispersFound 04"
+    "strNameFriendly": "Сюжет: Мерга — WhispersFound 04"
   },
   "Plot_Merga_WhispersFound05": {
     "strDesc": "Завершен этап WhispersFound 05 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - WhispersFound 05"
+    "strNameFriendly": "Сюжет: Мерга — WhispersFound 05"
   },
   "Plot_Merga_WhispersFound06": {
     "strDesc": "Завершен этап WhispersFound 06 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - WhispersFound 06"
+    "strNameFriendly": "Сюжет: Мерга — WhispersFound 06"
   },
   "Plot_Merga_WhispersFound07": {
     "strDesc": "Завершен этап WhispersFound 07 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - WhispersFound 07"
+    "strNameFriendly": "Сюжет: Мерга — WhispersFound 07"
   },
   "Plot_Merga_WhispersFound08": {
     "strDesc": "Завершен этап WhispersFound 08 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - WhispersFound 08"
+    "strNameFriendly": "Сюжет: Мерга — WhispersFound 08"
   },
   "Plot_Merga_WhispersFound09": {
     "strDesc": "Завершен этап WhispersFound 09 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - WhispersFound 09"
+    "strNameFriendly": "Сюжет: Мерга — WhispersFound 09"
   },
   "Plot_Merga_WhispersFound10": {
     "strDesc": "Завершен этап WhispersFound 10 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - WhispersFound 10"
+    "strNameFriendly": "Сюжет: Мерга — WhispersFound 10"
   },
   "Plot_Merga_SignsDiscussed": {
     "strDesc": "Включен триггер этапа SignsDiscussed сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - SignsDiscussed"
+    "strNameFriendly": "Сюжет: Мерга — SignsDiscussed"
   },
   "Plot_Merga_SignsDiscussedTriggered": {
     "strDesc": "Сработал триггер этапа SignsDiscussed сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - Сработал SignsDiscussed"
+    "strNameFriendly": "Сюжет: Мерга — Сработал SignsDiscussed"
   },
   "Plot_Merga_SignsDiscussed01": {
     "strDesc": "Завершен этап SignsDiscussed 01 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - SignsDiscussed 01"
+    "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 01"
   },
   "Plot_Merga_SignsDiscussed02": {
     "strDesc": "Завершен этап SignsDiscussed 02 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - SignsDiscussed 02"
+    "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 02"
   },
   "Plot_Merga_SignsDiscussed03": {
     "strDesc": "Завершен этап SignsDiscussed 03 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - SignsDiscussed 03"
+    "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 03"
   },
   "Plot_Merga_SignsDiscussed04": {
     "strDesc": "Завершен этап SignsDiscussed 04 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - SignsDiscussed 04"
+    "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 04"
   },
   "Plot_Merga_SignsDiscussed05": {
     "strDesc": "Завершен этап SignsDiscussed 05 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - SignsDiscussed 05"
+    "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 05"
   },
   "Plot_Merga_SignsDiscussed06": {
     "strDesc": "Завершен этап SignsDiscussed 06 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - SignsDiscussed 06"
+    "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 06"
   },
   "Plot_Merga_SignsDiscussed07": {
     "strDesc": "Завершен этап SignsDiscussed 07 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - SignsDiscussed 07"
+    "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 07"
   },
   "Plot_Merga_SignsDiscussed08": {
     "strDesc": "Завершен этап SignsDiscussed 08 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - SignsDiscussed 08"
+    "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 08"
   },
   "Plot_Merga_MergaEngaged": {
     "strDesc": "Включен триггер этапа MergaEngaged сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - MergaEngaged"
+    "strNameFriendly": "Сюжет: Мерга — MergaEngaged"
   },
   "Plot_Merga_MergaEngagedTriggered": {
     "strDesc": "Сработал триггер этапа MergaEngaged сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - Сработал MergaEngaged"
+    "strNameFriendly": "Сюжет: Мерга — Сработал MergaEngaged"
   },
   "Plot_Merga_MergaEngaged01": {
     "strDesc": "Завершен этап MergaEngaged 01 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - MergaEngaged 01"
+    "strNameFriendly": "Сюжет: Мерга — MergaEngaged 01"
   },
   "Plot_Merga_MergaEngaged02": {
     "strDesc": "Завершен этап MergaEngaged 02 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - MergaEngaged 02"
+    "strNameFriendly": "Сюжет: Мерга — MergaEngaged 02"
   },
   "Plot_Merga_MergaEngaged03": {
     "strDesc": "Завершен этап MergaEngaged 03 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - MergaEngaged 03"
+    "strNameFriendly": "Сюжет: Мерга — MergaEngaged 03"
   },
   "Plot_Merga_MergaEngaged04": {
     "strDesc": "Завершен этап MergaEngaged 04 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - MergaEngaged 04"
+    "strNameFriendly": "Сюжет: Мерга — MergaEngaged 04"
   },
   "Plot_Merga_MergaEngaged05": {
     "strDesc": "Завершен этап MergaEngaged 05 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - MergaEngaged 05"
+    "strNameFriendly": "Сюжет: Мерга — MergaEngaged 05"
   },
   "Plot_Merga_MergaEngaged06": {
     "strDesc": "Завершен этап MergaEngaged 06 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - MergaEngaged 06"
+    "strNameFriendly": "Сюжет: Мерга — MergaEngaged 06"
   },
   "Plot_Merga_MergaEngaged07": {
     "strDesc": "Завершен этап MergaEngaged 07 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - MergaEngaged 07"
+    "strNameFriendly": "Сюжет: Мерга — MergaEngaged 07"
   },
   "Plot_Merga_MergaKnown": {
     "strDesc": "Включен триггер этапа MergaKnown сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - MergaKnown"
+    "strNameFriendly": "Сюжет: Мерга — MergaKnown"
   },
   "Plot_Merga_MergaKnownTriggered": {
     "strDesc": "Сработал триггер этапа MergaKnown сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - Сработал MergaKnown"
+    "strNameFriendly": "Сюжет: Мерга — Сработал MergaKnown"
   },
   "Plot_Merga_MergaKnown01": {
     "strDesc": "Завершен этап MergaKnown 01 IA сюжета: Мерга.",
@@ -10186,7 +10186,7 @@
   },
   "Plot_Merga_MergaKnown04": {
     "strDesc": "Завершен этап MergaKnown 04 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - MergaKnown 04"
+    "strNameFriendly": "Сюжет: Мерга — MergaKnown 04"
   },
   "Plot_Merga_MergaKnown05": {
     "strDesc": "Завершен этап MergaKnown 05 IA сюжета: Мерга.",
@@ -10198,43 +10198,43 @@
   },
   "Plot_Merga_EndgamePrepared": {
     "strDesc": "Включен триггер этапа EndgamePrepared сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - EndgamePrepared"
+    "strNameFriendly": "Сюжет: Мерга — EndgamePrepared"
   },
   "Plot_Merga_EndgamePreparedTriggered": {
     "strDesc": "Сработал триггер этапа EndgamePrepared сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - Сработал EndgamePrepared"
+    "strNameFriendly": "Сюжет: Мерга — Сработал EndgamePrepared"
   },
   "Plot_Merga_EndgamePrepared01": {
     "strDesc": "Завершен этап EndgamePrepared 01 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - EndgamePrepared 01"
+    "strNameFriendly": "Сюжет: Мерга — EndgamePrepared 01"
   },
   "Plot_Merga_EndgamePrepared02": {
     "strDesc": "Завершен этап EndgamePrepared 02 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - EndgamePrepared 02"
+    "strNameFriendly": "Сюжет: Мерга — EndgamePrepared 02"
   },
   "Plot_Merga_GoatBoss_MFinal": {
     "strDesc": "Выбран этап GoatBoss A1 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - GoatBoss_MFinal"
+    "strNameFriendly": "Сюжет: Мерга — GoatBoss_MFinal"
   },
   "Plot_Merga_GoatBoss_ZFinal": {
     "strDesc": "Выбран этап GoatBoss A2 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - GoatBoss_ZFinal"
+    "strNameFriendly": "Сюжет: Мерга — GoatBoss_ZFinal"
   },
   "Plot_Merga_GoatBoss_CFinal": {
     "strDesc": "Выбран этап GoatBoss A3 IA сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - GoatBoss_CFinal"
+    "strNameFriendly": "Сюжет: Мерга — GoatBoss_CFinal"
   },
   "Plot_Merga_EndgameCompleted": {
     "strDesc": "Включен триггер этапа EndgameCompleted сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - EndgameCompleted"
+    "strNameFriendly": "Сюжет: Мерга — EndgameCompleted"
   },
   "Plot_Merga_EndgameCompletedTriggered": {
     "strDesc": "Сработал триггер этапа EndgameCompleted сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - Сработал EndgameCompleted"
+    "strNameFriendly": "Сюжет: Мерга — Сработал EndgameCompleted"
   },
   "Plot_Merga_End": {
     "strDesc": "Включен триггер этапа End сюжета: Мерга.",
-    "strNameFriendly": "Сюжет: Мерга - End"
+    "strNameFriendly": "Сюжет: Мерга — End"
   },
   "79AU_Boheme5_Completed": {
     "strNameFriendly": "Завершено: 79AU_Boheme5",
@@ -11731,7 +11731,7 @@
   },
   "Plot_MedHeist_ApproachThem": {
     "strDesc": "К игроку обратился контакт по поводу медицинского ограбления.",
-    "strNameFriendly": "Сюжет: MedHeist - Обращение контакта"
+    "strNameFriendly": "Сюжет: MedHeist — Обращение контакта"
   },
   "Plot_MedHeist_PersuadeTrigger": {
     "strDesc": "Запущено убеждение для медицинского ограбления.",
@@ -11743,7 +11743,7 @@
   },
   "Plot_MedHeist_PersuadeUs": {
     "strDesc": "Игрок попытался убедить контакт позволить ему помочь в медицинском ограблении.",
-    "strNameFriendly": "Сюжет: MedHeist - Убеждение"
+    "strNameFriendly": "Сюжет: MedHeist — Убеждение"
   },
   "Plot_MedHeist_PlanInMotionSupportTrigger": {
     "strDesc": "Запущен PlanInMotionSupport медицинского ограбления.",

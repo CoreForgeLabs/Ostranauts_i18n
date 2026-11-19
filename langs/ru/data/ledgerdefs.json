@@ -1,4 +1,4 @@
-﻿{
+{
   "ENCHeatAyoSecFinePublicDisorder": {
     "strDesc": "Штраф АйоСек (Нарушение общественного порядка)"
   },
@@ -18,7 +18,7 @@
     "strDesc": "Посольство ОКЛГ: Заявка на визу квалифицированного работника"
   },
   "ENCEmbassyServicesOKLGVisaSkilledLaborIllicit": {
-    "strDesc": "Посольство ОКЛГ: Заявка на визу \"квалифицированного работника\""
+    "strDesc": "Посольство ОКЛГ: Заявка на визу «квалифицированного работника»"
   },
   "ENCEmbassyServicesVENCVisaInvestor": {
     "strDesc": "Посольство VENC: Заявка на визу инвестора"
@@ -27,7 +27,7 @@
     "strDesc": "Посольство VENC: Заявка на визу квалифицированного работника"
   },
   "ENCEmbassyServicesVENCVisaSkilledLaborIllicit": {
-    "strDesc": "Посольство VENC: Заявка на визу \"квалифицированного работника\""
+    "strDesc": "Посольство VENC: Заявка на визу «квалифицированного работника»"
   },
   "ENCEmbassyServicesVENCVisaAuthoritySponsored": {
     "strDesc": "Посольство VENC: Заявка на визу, спонсируемую властями"
@@ -42,7 +42,7 @@
     "strDesc": "Посольство VNCA: Заявка на визу квалифицированного работника"
   },
   "ENCEmbassyServicesVNCAVisaSkilledLaborIllicit": {
-    "strDesc": "Посольство VNCA: Заявка на визу \"квалифицированного работника\""
+    "strDesc": "Посольство VNCA: Заявка на визу «квалифицированного работника»"
   },
   "ENCEmbassyServicesVNCAVisaAuthoritySponsored": {
     "strDesc": "Посольство VNCA: Заявка на визу, спонсируемую властями"
@@ -66,7 +66,7 @@
     "strDesc": "Медицинские услуги: Лечение шрамов или хронических заболеваний"
   },
   "ENCPoliceShakedown": {
-    "strDesc": "Оплата за \"оказанные услуги\"."
+    "strDesc": "Оплата за «оказанные услуги»."
   },
   "ENCPoliceShakedownFineOgiso": {
     "strDesc": "Полицейский штраф (Постер с Огисо)"
@@ -108,22 +108,22 @@
     "strDesc": "Пожертвование"
   },
   "PLOTMessenger_PayLow": {
-    "strDesc": "Оплата за \"оказанные услуги\"."
+    "strDesc": "Оплата за «оказанные услуги»."
   },
   "PLOTMessenger_PayMed": {
-    "strDesc": "Оплата за \"оказанные услуги\"."
+    "strDesc": "Оплата за «оказанные услуги»."
   },
   "PLOTMessenger_PayHigh": {
-    "strDesc": "Оплата за \"оказанные услуги\"."
+    "strDesc": "Оплата за «оказанные услуги»."
   },
   "PLOTScavFetch_Pay20CarbonFiber": {
     "strDesc": "Оплата за доставку коллекции углеволокна из лома."
   },
   "PLOTScavFetch_PayKang": {
-    "strDesc": "Оплата за доставку регулятора забора РСУ: коллекция Kang \"2202\"."
+    "strDesc": "Оплата за доставку регулятора забора РСУ: коллекция Kang «2202»."
   },
   "PLOTScavFetch_PayMiura": {
-    "strDesc": "Оплата за доставку регулятора забора РСУ: Miura \"Hydra\"."
+    "strDesc": "Оплата за доставку регулятора забора РСУ: Miura «Hydra»."
   },
   "PLOTVLAFetch_PayCaylon": {
     "strDesc": "Оплата за доставку коллекции лома Caylon."
@@ -285,7 +285,7 @@
     "strDesc": "Посольство GalCon: Заявка на визу квалифицированного работника"
   },
   "ENCEmbassyServicesBCERVisaSkilledLaborIllicit": {
-    "strDesc": "Посольство GalCon: Заявка на визу \"квалифицированного работника\""
+    "strDesc": "Посольство GalCon: Заявка на визу «квалифицированного работника»"
   },
   "ENCEmbassyServicesBCERVisaFactionSponsored": {
     "strDesc": "Посольство GalCon: Заявка на визу за национальную службу"
@@ -300,7 +300,7 @@
     "strDesc": "Посольство CCRE: Заявка на визу квалифицированного работника"
   },
   "ENCEmbassyServicesBCRSVisaSkilledLaborIllicit": {
-    "strDesc": "Посольство CCRE: Заявка на визу \"квалифицированного работника\""
+    "strDesc": "Посольство CCRE: Заявка на визу «квалифицированного работника»"
   },
   "ENCHeatCCREFinePublicDisorder": {
     "strDesc": "Штраф CCRE (Нарушение общественного порядка)"
