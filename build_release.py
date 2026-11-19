@@ -311,6 +311,32 @@ def build_release(version=None, only=None):
         for ln in [x for x in (res.stdout or "").splitlines() if x.strip()][:3]:
             print("   " + ln)
 
+    # 2b. Оверлей контента: сироты (записи без строки-оригинала в текущих данных
+    # игры) и расхождения разметки. Именно такая проверка не сработала, когда
+    # путь к игре переехал: в консоли игрока сыпались 14 оверлей-сирот, а релиз
+    # уходил. Проверка требует установленной игры, поэтому без неё пропускается.
+    ov = os.path.join(SCRIPT_DIR, "tools", "validate_content_overlay.py")
+    game_found = False
+    try:
+        sys.path.insert(0, os.path.join(SCRIPT_DIR, "tools"))
+        from game_path import find_game
+        game_found = find_game() is not None
+    except Exception:
+        game_found = False
+    if os.path.exists(ov) and game_found:
+        res = subprocess.run([sys.executable, ov], cwd=SCRIPT_DIR,
+                             capture_output=True, text=True, encoding="utf-8")
+        lines = [x for x in (res.stdout or "").splitlines() if x.strip()]
+        for ln in lines[-2:]:
+            print("   " + ln)
+        if res.returncode != 0:
+            print("   ОШИБКА: оверлей не прошёл проверку, релиз остановлен")
+            for ln in [x.strip() for x in lines if "ОШИБКА" in x][:10]:
+                print("     " + ln)
+            raise SystemExit(1)
+    elif os.path.exists(ov):
+        print("[qa] оверлей: установка игры не найдена, проверка сирот пропущена")
+
     # 3. Сборка одного архива с обеими версиями
     print("")
     print(f"[{len(targets) + 1}/{len(targets) + 1}] Сборка архива в 'Релиз'...")

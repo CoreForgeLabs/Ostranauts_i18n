@@ -42,6 +42,11 @@ scratch/
 # отрицающее правило не сработает.
 tools/*
 !tools/qa_*.py
+# проверки и общий код, на которые ссылается build_release.py:
+# без них чистая копия репозитория не соберёт релиз
+!tools/game_path.py
+!tools/validate_content_overlay.py
+!tools/import_old_translation.py
 tools_cs/
 docs/
 patches/
