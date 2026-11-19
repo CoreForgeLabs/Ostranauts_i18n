@@ -1894,7 +1894,7 @@
   },
   "IsPowerObjective": {
     "strNameFriendly": "Энергетическая цель",
-    "strDesc": "[us] должен создавать цель при отключении питания."
+    "strDesc": "[us-dat] нужно создавать цель при отключении питания."
   },
   "IsPowerObservable": {
     "strNameFriendly": "Наблюдаемая энергия",
@@ -2174,7 +2174,7 @@
   },
   "IsSalvageValueHigh": {
     "strNameFriendly": "Ценный лом",
-    "strDesc": "[us] [is] считается ценным ломом."
+    "strDesc": "[us] — ценный лом."
   },
   "IsSanDiegoTrader": {
     "strNameFriendly": "Торговец Сан-Диего",
@@ -2598,7 +2598,7 @@
   },
   "IsCategoryVolatiles": {
     "strNameFriendly": "Категория: Летучие вещества",
-    "strDesc": "[us] [is] состоит из летучих веществ."
+    "strDesc": "[us] — из летучих веществ."
   },
   "IsCategoryWater": {
     "strNameFriendly": "Категория: Вода",
@@ -2626,7 +2626,7 @@
   },
   "IsCarried": {
     "strNameFriendly": "Переносится",
-    "strDesc": "[us] [is] переносится."
+    "strDesc": "[us] — на руках."
   },
   "IsCathcartNorth": {
     "strNameFriendly": "Северный Кэткарт",
@@ -2726,7 +2726,7 @@
   },
   "IsCombatActive": {
     "strNameFriendly": "Активен в бою",
-    "strDesc": "[us] [is] остается в бою. Используется для проверок лидерства ИИ."
+    "strDesc": "[us] — в бою. Используется для проверок лидерства ИИ."
   },
   "IsCombatPassive": {
     "strNameFriendly": "Пассивен в бою",
@@ -2758,23 +2758,23 @@
   },
   "IsOKLGVisaAuthoritySponsored": {
     "strNameFriendly": "Спонсируется властями ОКЛГ",
-    "strDesc": "[us] [is] спонсируется властями ОКЛГ."
+    "strDesc": "[us] — под спонсорством властей ОКЛГ."
   },
   "IsVENCVisaAuthoritySponsored": {
     "strNameFriendly": "Спонсируется властями VENC",
-    "strDesc": "[us] [is] спонсируется властями VENC."
+    "strDesc": "[us] — под спонсорством властей VENC."
   },
   "IsVNCAVisaAuthoritySponsored": {
     "strNameFriendly": "Спонсируется властями VNCA",
-    "strDesc": "[us] [is] спонсируется властями VNCA."
+    "strDesc": "[us] — под спонсорством властей VNCA."
   },
   "IsVENCVisaLocalSponsored": {
     "strNameFriendly": "Спонсируется местными жителями VENC",
-    "strDesc": "[us] [is] спонсируется местным жителем VENC."
+    "strDesc": "[us] — под спонсорством местного жителя VENC."
   },
   "IsVNCAVisaLocalSponsored": {
     "strNameFriendly": "Спонсируется местными жителями VNCA",
-    "strDesc": "[us] [is] спонсируется местным жителем VNCA."
+    "strDesc": "[us] — под спонсорством местного жителя VNCA."
   },
   "IsComponent": {
     "strNameFriendly": "Компонент",
@@ -2838,7 +2838,7 @@
   },
   "IsCushion": {
     "strNameFriendly": "Амортизатор",
-    "strDesc": "[us] [is] обеспечивает амортизацию."
+    "strDesc": "[us] — в роли амортизатора."
   },
   "IsCustomizableWallLight1x0": {
     "strNameFriendly": "Настраиваемый настенный светильник",
@@ -2986,7 +2986,7 @@
   },
   "IsDerelictVictim": {
     "strNameFriendly": "Жертва на заброшенном корабле",
-    "strDesc": "[us] [is] появляется раненым на заброшенном корабле."
+    "strDesc": "[us] — ранен[us-endsadj] на заброшенном корабле."
   },
   "IsDestructable": {
     "strNameFriendly": "Разрушаемый",
@@ -3478,7 +3478,7 @@
   },
   "IsNotTrafficAI": {
     "strNameFriendly": "Не ИИ трафика",
-    "strDesc": "[us] не должен использоваться для праздношатающегося ИИ трафика."
+    "strDesc": "[us] не используется для ИИ праздного трафика."
   },
   "IsNourishing": {
     "strNameFriendly": "Питательный",
@@ -3646,15 +3646,15 @@
   },
   "IsDueBonusDerelict": {
     "strNameFriendly": "Ожидается бонусный заброшенный корабль",
-    "strDesc": "[us] [is] полагается бонусный заброшенный корабль."
+    "strDesc": "[us] — положен бонусный заброшенный корабль."
   },
   "IsDueCopSpawn": {
     "strNameFriendly": "Ожидается появление полиции",
-    "strDesc": "[us] [is] полагается событие появления полиции."
+    "strDesc": "[us] — положено событие появления полиции."
   },
   "IsDueReactorPart": {
     "strNameFriendly": "Ожидается бонусная деталь реактора",
-    "strDesc": "[us] [is] полагается бонусная деталь реактора в инвентаре торговцев."
+    "strDesc": "[us] — положена бонусная деталь реактора в инвентаре торговцев."
   },
   "IsEdged": {
     "strNameFriendly": "С острыми краями",
@@ -3870,7 +3870,7 @@
   },
   "IsFallingAway": {
     "strNameFriendly": "Падает",
-    "strDesc": "[us] [is] падает прочь от корабля."
+    "strDesc": "[us] — в свободном падении от корабля."
   },
   "IsFan3FC": {
     "strNameFriendly": "Фанат 3FC",
@@ -4178,7 +4178,7 @@
   },
   "IsNonHighlightable": {
     "strNameFriendly": "Без подсветки",
-    "strDesc": "[us] не должен подсвечиваться горячей клавишей."
+    "strDesc": "[us] не подсвечивается горячей клавишей."
   },
   "IsHomeAtlantis": {
     "strNameFriendly": "Из Атлантиды",
@@ -4405,7 +4405,7 @@
     "strNameFriendly": "Тепловое истощение"
   },
   "DcBodyTemp08": {
-    "strDesc": "[us] [is] кружится голова от теплового удара.",
+    "strDesc": "[us] — головокружение от теплового удара.",
     "strNameFriendly": "Тепловой удар"
   },
   "DcBodyTemp09": {
@@ -4703,11 +4703,11 @@
     "strNameFriendly": "Высокая темп."
   },
   "DcGrav01": {
-    "strDesc": "[us] [is] находится в условиях микрогравитации.",
+    "strDesc": "[us] — в микрогравитации.",
     "strNameFriendly": "Микрогравитация"
   },
   "DcGrav02": {
-    "strDesc": "[us] [is] находится в условиях нормальной гравитации.",
+    "strDesc": "[us] — в нормальной гравитации.",
     "strNameFriendly": "Нормальная гравитация"
   },
   "DcGrav03": {
@@ -4828,7 +4828,7 @@
   },
   "IsSpaced": {
     "strNameFriendly": "На связи",
-    "strDesc": "[us] [is] ведет радиообмен."
+    "strDesc": "[us] — в радиоэфире."
   },
   "IsSplinted": {
     "strNameFriendly": "С шиной",
@@ -5388,7 +5388,7 @@
   },
   "IsWearingSuitCooled": {
     "strNameFriendly": "В охлаждаемом костюме",
-    "strDesc": "[us] [is] носит костюм со встроенным охлаждением."
+    "strDesc": "[us] — в костюме со встроенным охлаждением."
   },
   "IsWeber": {
     "strNameFriendly": "Вебер",
@@ -5408,7 +5408,7 @@
   },
   "IsWieldingRanged": {
     "strNameFriendly": "Держит оружие дальнего боя",
-    "strDesc": "[us] [is] держит оружие дальнего боя."
+    "strDesc": "[us] — с оружием дальнего боя в руках."
   },
   "IsWood": {
     "strNameFriendly": "Дерево",
@@ -5716,7 +5716,7 @@
     "strNameFriendly": "Чувствует амбиции"
   },
   "IsAntiGMO": {
-    "strDesc": "[us] [is] выступает против генетических модификаций живых организмов.",
+    "strDesc": "[us] — против генетических модификаций живых организмов.",
     "strNameFriendly": "Против ГМО"
   },
   "IsApathetic": {
@@ -5816,7 +5816,7 @@
     "strNameFriendly": "Чувствует неуклюжесть"
   },
   "IsCombatBlocking": {
-    "strDesc": "[us] [is] блокирует входящие атаки.",
+    "strDesc": "[us] — в блоке от входящих атак.",
     "strNameFriendly": "Блокирование"
   },
   "IsCombatDodging": {
@@ -5908,7 +5908,7 @@
     "strNameFriendly": "Аварийное перекрытие"
   },
   "IsExercisingCardio": {
-    "strDesc": "[us] [is] работает над улучшением своей сердечно-сосудистой системы.",
+    "strDesc": "[us] — занят[us-endsadj] тренировкой сердечно-сосудистой системы.",
     "strNameFriendly": "Кардиотренировка"
   },
   "IsExercisingCardioHot": {
@@ -5917,7 +5917,7 @@
   },
   "IsExercisingStrength": {
     "strNameFriendly": "Силовая тренировка",
-    "strDesc": "[us] [is] работает над улучшением своей силы мышц и костей."
+    "strDesc": "[us] — занят[us-endsadj] укреплением мышц и костей."
   },
   "IsExercisingStrengthHot": {
     "strNameFriendly": "Интенсивная силовая тренировка",
@@ -5976,7 +5976,7 @@
     "strNameFriendly": "Чувствует гениальность"
   },
   "IsGlassesA02": {
-    "strDesc": "[us] [is] носит очки модели A02.",
+    "strDesc": "[us] — в очках модели A02.",
     "strNameFriendly": "Очки A02"
   },
   "IsGlutton": {
@@ -6004,11 +6004,11 @@
     "strNameFriendly": "Сердцебиение"
   },
   "IsHonest": {
-    "strDesc": "[us] [is] вряд ли будет лгать.",
+    "strDesc": "[us] — не склон[us-endsadj] ко лжи.",
     "strNameFriendly": "Честность"
   },
   "IsHonestTemp": {
-    "strDesc": "[us] [feels], что вряд ли будет лгать.",
+    "strDesc": "[us] [feels], что не склон[us-endsadj] ко лжи.",
     "strNameFriendly": "Чувствует честность"
   },
   "IsHumble": {
@@ -6048,7 +6048,7 @@
     "strNameFriendly": "Ордер MVOL на арест"
   },
   "CrimeMVOLThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым правоохранителями Вольтера и считается врагом общества.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у правоохранителей Вольтера; враг общества.",
     "strNameFriendly": "Враг общества MVOL"
   },
   "CrimeMVOLTrespass": {
@@ -6083,7 +6083,7 @@
     "strNameFriendly": "Ордер JFTS на арест"
   },
   "CrimeJFTSThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым правоохранителями форта Симпсон и считается врагом общества.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у правоохранителей форта Симпсон; враг общества.",
     "strNameFriendly": "Враг общества JFTS"
   },
   "CrimeJFTSTrespass": {
@@ -6107,7 +6107,7 @@
     "strNameFriendly": "Ордер MHNG на арест"
   },
   "CrimeMHNGThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым правоохранителями Ханчжоу и считается врагом общества.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у правоохранителей Ханчжоу; враг общества.",
     "strNameFriendly": "Враг общества MHNG"
   },
   "CrimeMHNGTrespass": {
@@ -6169,7 +6169,7 @@
     "strNameFriendly": "Перезарядка обучения без сюжетов"
   },
   "IsTempDraftedLong": {
-    "strDesc": "[us] [is] подвергается принуждению.",
+    "strDesc": "[us] — под принуждением.",
     "strNameFriendly": "Временно призван надолго"
   },
   "CrimeHQCHStolenShip": {
@@ -6189,7 +6189,7 @@
     "strNameFriendly": "Ордер JATL на арест"
   },
   "CrimeJATLThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым правоохранителями Атлантиса и считается врагом общества.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у правоохранителей Атлантиса; враг общества.",
     "strNameFriendly": "Враг общества JATL"
   },
   "CrimeJATLTrespass": {
@@ -6222,7 +6222,7 @@
     "strNameFriendly": "Ордер SVIR на арест"
   },
   "CrimeSVIRThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым правоохранителями Вирджинии, Титан, и считается врагом общества.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у правоохранителей Вирджинии и Титана; враг общества.",
     "strNameFriendly": "Враг общества SVIR"
   },
   "CrimeSVIRTrespass": {
@@ -7098,7 +7098,7 @@
   },
   "TutorialProgress": {
     "strNameFriendly": "Прогресс обучения",
-    "strDesc": "[us] [is] продвигается по обучению."
+    "strDesc": "[us] — в процессе обучения."
   },
   "TutorialStillInDorm": {
     "strNameFriendly": "Обучение: Все еще в общежитии",
@@ -8461,7 +8461,7 @@
     "strNameFriendly": "Неподходящая обувь"
   },
   "IsInARelationship": {
-    "strDesc": "[us] [is] состоит в романтических отношениях.",
+    "strDesc": "[us] — в романтических отношениях.",
     "strNameFriendly": "Зацикленный"
   },
   "IsInsomniac": {
@@ -8869,11 +8869,11 @@
     "strNameFriendly": "Перезарядка пустоты"
   },
   "IsWieldedL": {
-    "strDesc": "[us] [is] удерживается в левой руке.",
+    "strDesc": "[us] — в левой руке.",
     "strNameFriendly": "Удерживается в левой руке"
   },
   "IsWieldedR": {
-    "strDesc": "[us] [is] удерживается в правой руке.",
+    "strDesc": "[us] — в правой руке.",
     "strNameFriendly": "Удерживается в правой руке"
   },
   "IsWristSlotted": {
@@ -8913,15 +8913,15 @@
     "strNameFriendly": "Радиационное воздействие при развитии"
   },
   "IsWearingPants": {
-    "strDesc": "[us] [is] носит штаны.",
+    "strDesc": "[us] — в штанах.",
     "strNameFriendly": "В штанах"
   },
   "IsWearingCompressionPants": {
-    "strDesc": "[us] [is] носит компрессионные штаны, предназначенные для небольшого сопротивления G-LOC за счет улучшения кровообращения и уменьшения застоя крови в нижних конечностях в условиях высокой перегрузки.",
+    "strDesc": "[us] — в компрессионных штанах, которые слегка противятся G-LOC за счёт улучшения кровообращения и уменьшения застоя крови в ногах при высоких перегрузках.",
     "strNameFriendly": "Преимущество компрессионных штанов"
   },
   "IsWearingPressureSuit": {
-    "strDesc": "[us] [is] носит утепленный компенсационный костюм.",
+    "strDesc": "[us] — в утеплённом компенсационном костюме.",
     "strNameFriendly": "В компенсационном костюме"
   },
   "IsTrainingEVASuit": {
@@ -8929,7 +8929,7 @@
     "strNameFriendly": "Тренировка скафандра EVA"
   },
   "IsWearingEVASuit": {
-    "strDesc": "[us] [is] носит скафандр EVA.",
+    "strDesc": "[us] — в скафандре ВКД.",
     "strNameFriendly": "В скафандре EVA"
   },
   "IsWearingEVASuitWorkRatePenalty": {
@@ -9577,7 +9577,7 @@
     "strNameFriendly": "Перезарядка"
   },
   "IsReloadingTrigger": {
-    "strDesc": "[us] должен запустить перезарядку",
+    "strDesc": "[us-dat] нужно запустить перезарядку",
     "strNameFriendly": "Триггер перезарядки"
   },
   "IsSignalBeacon": {
@@ -10714,7 +10714,7 @@
     "strNameFriendly": "Награда получена"
   },
   "IsBountyWantedAlive": {
-    "strDesc": "[us] [is] разыскивается живым.",
+    "strDesc": "[us] — в розыске живым.",
     "strNameFriendly": "Разыскивается живым"
   },
   "IsBountyTargetShip": {
@@ -10734,7 +10734,7 @@
     "strNameFriendly": "Заработанные награды"
   },
   "CrimeMSUZThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым ЛА Сучжоу и [is] считается врагом народа.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у ЛА Сучжоу; враг народа.",
     "strNameFriendly": "Враг народа Сучжоу"
   },
   "CrimeMSUZTrespass": {
@@ -10758,7 +10758,7 @@
     "strNameFriendly": "Ордер на арест в ТАРС"
   },
   "CrimeMTRSThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым ЛА Тарсис-Лендинг и [is] считается врагом народа.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у ЛА Тарсис-Лендинг; враг народа.",
     "strNameFriendly": "Враг народа ТАРС"
   },
   "CrimeMTRSTrespass": {
@@ -10786,7 +10786,7 @@
     "strNameFriendly": "Ордер на арест в EJDR"
   },
   "CrimeEJDRThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым ЛА Джейд Рэббит и [is] считается врагом народа.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у ЛА Джейд Рэббит; враг народа.",
     "strNameFriendly": "Враг народа EJDR"
   },
   "CrimeEJDRTrespass": {
@@ -10810,7 +10810,7 @@
     "strNameFriendly": "Ордер на арест в HQCH"
   },
   "CrimeHQCHThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым ЛА Циньчэна и [is] считается врагом народа.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у ЛА Циньчэна; враг народа.",
     "strNameFriendly": "Враг народа HQCH"
   },
   "CrimeHQCHTrespass": {
@@ -12193,7 +12193,7 @@
     "strNameFriendly": "Требует капитуляции"
   },
   "IsSurrenderOffer": {
-    "strDesc": "[us] [is] предлагает кому-то сдаться.",
+    "strDesc": "[us] — с предложением сдаться.",
     "strNameFriendly": "Предлагает капитуляцию"
   },
   "IsAutoMode": {
@@ -12233,7 +12233,7 @@
     "strNameFriendly": "Ордер на арест ОКЛГ"
   },
   "CrimeOKLGThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым LA ОКЛГ и [is] считается врагом общества.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у ЛА ОКЛГ; враг общества.",
     "strNameFriendly": "Враг общества ОКЛГ"
   },
   "CrimeVenusArrest": {
@@ -12245,7 +12245,7 @@
     "strNameFriendly": "Ордер за незаконное проникновение на Венере"
   },
   "CrimeVenusThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым LA Венеры и [is] считается врагом общества.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у ЛА Венеры; враг общества.",
     "strNameFriendly": "Враг общества Венеры"
   },
   "IsReportingCrimeArrestEnd": {
@@ -12265,11 +12265,11 @@
     "strNameFriendly": "Иммунитет к действиям правоохранителей"
   },
   "IsTeleportLA": {
-    "strDesc": "[us] [is] телепортируется вниз в зону строительства LA.",
+    "strDesc": "[us] — телепорт в зону строительства LA.",
     "strNameFriendly": "Телепортация вниз в зону LA"
   },
   "IsTeleportLAUp": {
-    "strDesc": "[us] [is] телепортируется вверх в зону строительства LA.",
+    "strDesc": "[us] — телепорт вверх, в зону строительства LA.",
     "strNameFriendly": "Телепортация вверх в зону LA"
   },
   "IsTeleportLAExpress": {
@@ -12277,7 +12277,7 @@
     "strNameFriendly": "Экспресс-телепортация в зону LA"
   },
   "IsTeleportPrison": {
-    "strDesc": "[us] [is] телепортируется в тюрьму.",
+    "strDesc": "[us] — телепорт в тюрьму.",
     "strNameFriendly": "Телепортация в тюрьму"
   },
   "IsRetrievedBody": {
@@ -12397,7 +12397,7 @@
     "strNameFriendly": "ОЛБ: угрожающая жизни латентная фаза"
   },
   "Bleeding": {
-    "strDesc": "[us] [is] истекает кровью.",
+    "strDesc": "[us] — с кровотечением.",
     "strNameFriendly": "Кровотечение"
   },
   "BleedingInternal": {
@@ -12465,7 +12465,7 @@
     "strNameFriendly": "Кашель"
   },
   "CoughingBlood": {
-    "strDesc": "[us] [is] кашляет кровью.",
+    "strDesc": "[us] — с кровавым кашлем.",
     "strNameFriendly": "Кровохарканье"
   },
   "CoughingSevere": {
@@ -12617,7 +12617,7 @@
     "strNameFriendly": "Раздраженные глаза"
   },
   "Itching": {
-    "strDesc": "[us] [is] беспокоит постоянный зуд.",
+    "strDesc": "[us] — с постоянным зудом.",
     "strNameFriendly": "Зуд"
   },
   "Jaundice1": {
@@ -12629,7 +12629,7 @@
     "strNameFriendly": "Желтуха"
   },
   "Jolted": {
-    "strDesc": "[us] [is] сотрясается от боли, вызванной электричеством, и непроизвольных мышечных сокращений.",
+    "strDesc": "[us] — в судорогах от электрической боли и непроизвольных мышечных сокращений.",
     "strNameFriendly": "Электрошок"
   },
   "NanoFirstAid": {
@@ -12650,7 +12650,7 @@
   },
   "OssifexStim2": {
     "strNameFriendly": "Зуд от оссифекса",
-    "strDesc": "[us] [is] жаждет еще одной инъекции ручки оссифекса."
+    "strDesc": "[us] — с тягой к ещё одной инъекции ручки «Оссифекс»."
   },
   "PainAbdominal": {
     "strDesc": "[us] [has] сильные боли в животе, которые, кажется, усиливаются с каждой минутой.",
@@ -12701,7 +12701,7 @@
     "strNameFriendly": "Химический пневмонит"
   },
   "Prone": {
-    "strDesc": "[us] [is] лежит ничком.",
+    "strDesc": "[us] — ничком.",
     "strNameFriendly": "Лежа"
   },
   "PulmonaryHemorrhage": {
@@ -12709,7 +12709,7 @@
     "strNameFriendly": "Легочное кровотечение"
   },
   "Recovering": {
-    "strDesc": "[us] [is] восстанавливается и на мгновение не может двигаться.",
+    "strDesc": "[us] — на восстановлении, без движения на мгновение.",
     "strNameFriendly": "Восстановление"
   },
   "Roused": {
@@ -12721,7 +12721,7 @@
     "strNameFriendly": "Под седативным"
   },
   "Shivering": {
-    "strDesc": "[us] [is] дрожит.",
+    "strDesc": "[us] — в ознобе.",
     "strNameFriendly": "Дрожь"
   },
   "Sitting": {
@@ -12733,15 +12733,15 @@
     "strNameFriendly": "Надежно пристегнут"
   },
   "Sleeping": {
-    "strDesc": "[us] [is] спит.",
+    "strDesc": "[us] — во сне.",
     "strNameFriendly": "Спит"
   },
   "SleepingComfortable": {
-    "strDesc": "[us] [is] спит в удобной кровати.",
+    "strDesc": "[us] — во сне, в удобной кровати.",
     "strNameFriendly": "Спит"
   },
   "SleepingMedical": {
-    "strDesc": "[us] [is] восстанавливается, отдыхая под медицинским наблюдением.",
+    "strDesc": "[us] — на восстановлении под медицинским наблюдением.",
     "strNameFriendly": "Восстановление"
   },
   "StrainedBack": {
@@ -13221,7 +13221,7 @@
     "strNameFriendly": "Очередное подавление воспоминания"
   },
   "IsAngryCeasefireViolated": {
-    "strDesc": "[us] [is] злится, что кто-то недавно нарушил перемирие, и не позволит этому повториться.",
+    "strDesc": "[us] — в ярости из-за недавнего нарушения перемирия; повторения не будет.",
     "strNameFriendly": "Перемирие нарушено"
   },
   "IsClumsyTempSleep": {
@@ -13309,7 +13309,7 @@
     "strNameFriendly": "Ордер на арест ГК"
   },
   "CrimeGalConThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым правоохранительными органами Галилеевой Конфедерации и [is] считается врагом народа.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у Галилеевой Конфедерации; враг народа.",
     "strNameFriendly": "Враг народа ГК"
   },
   "CrimeGalConTrespass": {
@@ -14110,7 +14110,7 @@
   },
   "IsMineable": {
     "strNameFriendly": "Добываемо",
-    "strDesc": "[us] [is] поддается добыче."
+    "strDesc": "[us] — можно добывать."
   },
   "IsOre": {
     "strNameFriendly": "Руда",
@@ -14877,7 +14877,7 @@
     "strNameFriendly": "Выплата в случае смерти"
   },
   "PoliceBribe": {
-    "strDesc": "[us] [is] дает взятку в таком размере.",
+    "strDesc": "[us] — взятка в таком размере.",
     "strNameFriendly": "Взятка"
   },
   "Nicotine1": {
@@ -14889,7 +14889,7 @@
     "strNameFriendly": "Никотиновый приход"
   },
   "Nicotine3": {
-    "strDesc": "[us] [is] выходит из никотинового прихода.",
+    "strDesc": "[us] — на выходе из никотинового прихода.",
     "strNameFriendly": "Никотиновый спад"
   },
   "Nicotine4": {
@@ -14909,7 +14909,7 @@
     "strNameFriendly": "Никотиновый зуд"
   },
   "Nicotine6": {
-    "strDesc": "[us] [is] жаждет дозы никотина.",
+    "strDesc": "[us] — с тягой к никотину.",
     "strNameFriendly": "Тяга к никотину"
   },
   "Cannabis1": {
@@ -14925,7 +14925,7 @@
     "strNameFriendly": "Клево"
   },
   "Cannabis4": {
-    "strDesc": "[us] [is] выходит из состояния кайфа от каннабиса.",
+    "strDesc": "[us] — на выходе из кайфа от каннабиса.",
     "strNameFriendly": "Спад от сативы"
   },
   "CannabisIndica1": {
@@ -14941,7 +14941,7 @@
     "strNameFriendly": "Обкурен"
   },
   "CannabisIndica4": {
-    "strDesc": "[us] [is] выходит из состояния кайфа от каннабиса.",
+    "strDesc": "[us] — на выходе из кайфа от каннабиса.",
     "strNameFriendly": "Спад от индики"
   },
   "IsSmoker": {
@@ -14961,7 +14961,7 @@
     "strNameFriendly": "Никотиновый зуд"
   },
   "NicotineCraving": {
-    "strDesc": "[us] [is] жаждет дозы никотина.",
+    "strDesc": "[us] — с никотиновой тягой.",
     "strNameFriendly": "Тяга к никотину"
   },
   "CannabisHigh": {
@@ -14981,7 +14981,7 @@
     "strNameFriendly": "Обкурен"
   },
   "CannabisComedown": {
-    "strDesc": "[us] [is] выходит из состояния кайфа.",
+    "strDesc": "[us] — на выходе из кайфа.",
     "strNameFriendly": "Спад от каннабиса"
   },
   "StatNicotineUsed": {
@@ -15029,7 +15029,7 @@
     "strNameFriendly": "Ордер на арест от CCRE"
   },
   "CrimeCCREThreat": {
-    "strDesc": "[us] [is] разыскивается живым или мертвым сотрудниками CCRE и [is] считается врагом народа.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у сотрудников CCRE; враг народа.",
     "strNameFriendly": "Враг народа по версии CCRE"
   },
   "CrimeCCRETrespass": {

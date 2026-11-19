@@ -323,7 +323,7 @@
   },
   "HackingCrimePenalty": {
     "strTitle": "Применить штраф за хакерство",
-    "strDesc": "[us] [is] совершает хакерское преступление против [them]."
+    "strDesc": "[us] — хакерское преступление против [them]."
   },
   "ACTFloorGrate01PatchNPC": {
     "strTitle": "Залатать",
@@ -2300,7 +2300,7 @@
   },
   "ACTShipKnockDown": {
     "strTitle": "Падение члена экипажа",
-    "strDesc": "[us] [is] сбит с ног из-за резких маневров корабля.",
+    "strDesc": "[us] — сбит[us-endsadj] с ног резкими манёврами корабля.",
     "strTooltip": "Цель сбита с ног."
   },
   "ACTShipKnockDownDone": {
@@ -3143,7 +3143,7 @@
   },
   "PLGPatrolCommand": {
     "strTitle": "Приказано патрулировать корабль",
-    "strDesc": "[us] [is] патрулирует."
+    "strDesc": "[us] — на патрулировании."
   },
   "PLGPatrolCommandFinish": {
     "strTitle": "Патрулирование завершено",
@@ -3151,7 +3151,7 @@
   },
   "PLGDisembarkCommand": {
     "strTitle": "Приказано покинуть текущий корабль",
-    "strDesc": "[us] [is] высаживается."
+    "strDesc": "[us] — на высадке."
   },
   "PLGDisembarkCommandFinish": {
     "strTitle": "Высадка завершена",
@@ -3163,7 +3163,7 @@
   },
   "PLGEmbarkCommand": {
     "strTitle": "Приказано вернуться на корабль",
-    "strDesc": "[us] [is] возвращается на корабль."
+    "strDesc": "[us] — на пути к кораблю."
   },
   "PLGEmbarkCommandFinish": {
     "strTitle": "Посадка завершена",
@@ -3191,83 +3191,83 @@
   },
   "PLGStandTable": {
     "strTitle": "[us] стоит у стола",
-    "strDesc": "[us] [is] стоит у стола."
+    "strDesc": "[us] — у стола."
   },
   "PLGStandTerminal": {
     "strTitle": "[us] стоит у терминала",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalBingham": {
     "strTitle": "[us] стоит у терминала Bingham",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalPolaris": {
     "strTitle": "[us] стоит у терминала Polaris",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalRenbao": {
     "strTitle": "[us] стоит у терминала Renbao",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalGEC": {
     "strTitle": "[us] стоит у терминала GEC",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalClothes": {
     "strTitle": "[us] стоит у терминала Clothes",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalShoes": {
     "strTitle": "[us] стоит у терминала Shoes",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalCollectiveElectric": {
     "strTitle": "[us] стоит у терминала CollectiveElectric",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalMiura": {
     "strTitle": "[us] стоит у терминала Miura",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalRakow": {
     "strTitle": "[us] стоит у терминала Rakow",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalKang": {
     "strTitle": "[us] стоит у терминала Kang",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalSulaiman": {
     "strTitle": "[us] стоит у терминала Sulaiman",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalWeber": {
     "strTitle": "[us] стоит у терминала Weber",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalHorang": {
     "strTitle": "[us] стоит у терминала Horang",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalHalvorson": {
     "strTitle": "[us] стоит у терминала Halvorson",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalBlackWing": {
     "strTitle": "[us] стоит у терминала BlackWing",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalFutureFoods": {
     "strTitle": "[us] стоит у терминала FutureFoods",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandTerminalGott": {
     "strTitle": "[us] стоит у терминала Gott",
-    "strDesc": "[us] [is] стоит у терминала."
+    "strDesc": "[us] — у терминала."
   },
   "PLGStandKiosk": {
     "strTitle": "[us] стоит у киоска",
-    "strDesc": "[us] [is] стоит у киоска."
+    "strDesc": "[us] — у киоска."
   },
   "PLGTransit": {
     "strTitle": "Доступ НИП к транзиту",
@@ -3279,7 +3279,7 @@
   },
   "PLGUseNavAllow": {
     "strTitle": "Обработка запроса на расстыковку",
-    "strDesc": "[us] [is] используется [them]."
+    "strDesc": "[us] — в работе у [them]."
   },
   "PLGUseNavEnd": {
     "strTitle": "Запрос на расстыковку завершен",
@@ -3495,7 +3495,7 @@
   },
   "PLOTSnapPhotoTargetTrigger": {
     "strTitle": "Триггер для этапа цели съемки фото",
-    "strDesc": "[us] должен вернуть это фото [them]."
+    "strDesc": "[us-dat] нужно вернуть это фото [them]."
   },
   "PLOTSnapPhotoTurnInTrigger": {
     "strTitle": "Триггер для этапа сдачи фото",
@@ -3591,7 +3591,7 @@
   },
   "PLOT_Messenger_AgreeTrigger": {
     "strTitle": "Триггер для этапа согласия курьера",
-    "strDesc": "[us] должен найти [3rd] и замолвить словечко за [them-ins]."
+    "strDesc": "[us-dat] нужно найти [3rd] и замолвить словечко за [them-ins]."
   },
   "PLOT_Messenger_QuestionLegality": {
     "strTitle": "Спросить о законности карьерной помощи",
@@ -3665,7 +3665,7 @@
   },
   "PLOT_Messenger_TargetTrigger": {
     "strTitle": "Триггер для этапа цели курьера",
-    "strDesc": "[us] должен отчитаться перед [them-ins] о разговоре."
+    "strDesc": "[us-dat] нужно отчитаться перед [them-ins] о разговоре."
   },
   "PLOT_Messenger_TurnInSplit": {
     "strTitle": "Отчитаться о карьерной проблеме",
@@ -3721,7 +3721,7 @@
   },
   "PLOT_Messenger02_OfferTrigger": {
     "strTitle": "Триггер для этапа предложения курьера",
-    "strDesc": "[us] должен согласиться или отказаться помочь [them] с карьерным соперником, убедив [3rd] отступить."
+    "strDesc": "[us-dat] нужно согласиться или отказаться помочь [them] с карьерным соперником, убедив [3rd] отступить."
   },
   "PLOT_Messenger02_Agree": {
     "strTitle": "Согласиться помочь с карьерными проблемами",
@@ -3729,7 +3729,7 @@
   },
   "PLOT_Messenger02_AgreeTrigger": {
     "strTitle": "Триггер для этапа согласия курьера",
-    "strDesc": "[us] должен найти [3rd] и убедить [3rd-obj] прекратить своё карьерное соперничество с [them-ins]."
+    "strDesc": "[us-dat] нужно найти [3rd] и убедить [3rd-obj] прекратить своё карьерное соперничество с [them-ins]."
   },
   "PLOT_Messenger02_QuestionLegality": {
     "strTitle": "Спросить о законности карьерной помощи",
@@ -4496,7 +4496,7 @@
   },
   "PLOT_MessengerLegal_TargetTrigger": {
     "strTitle": "Триггер бита цели MessengerLegal",
-    "strDesc": "[us] должен отчитаться перед [them-ins] о разговоре."
+    "strDesc": "[us-dat] нужно отчитаться перед [them-ins] о разговоре."
   },
   "PLOT_MessengerLegal_TurnInSplit": {
     "strTitle": "Отчитаться о юридических вопросах",
@@ -4595,7 +4595,7 @@
   },
   "PLOT_MessengerRomantic_OfferTrigger": {
     "strTitle": "Триггер бита предложения Messenger",
-    "strDesc": "[us] должен согласиться или отказаться помочь [them] с [them-pos] проблемой, найдя подходящего партнера, готового попробовать."
+    "strDesc": "[us-dat] нужно согласиться или отказаться помочь [them] с [them-pos] проблемой, найдя подходящего партнера, готового попробовать."
   },
   "PLOT_MessengerRomantic_Agree": {
     "strTitle": "Согласиться помочь со сватовством",
@@ -4603,28 +4603,28 @@
   },
   "PLOT_MessengerRomantic_AgreeTrigger": {
     "strTitle": "Триггер бита согласия Messenger",
-    "strDesc": "[us] должен найти потенциального романтического партнера для [them-gen] и замолвить за него словечко."
+    "strDesc": "[us-dat] нужно найти потенциального романтического партнера для [them-gen] и замолвить за него словечко."
   },
   "PLOT_MessengerRomantic_AgreeFollowAny": {
-    "strDesc": "[us] должен найти потенциального романтического партнера для [them-gen] и замолвить за него словечко. Похоже, [them-subj] не особо привередничает."
+    "strDesc": "[us-dat] нужно найти потенциального романтического партнера для [them-gen] и замолвить за него словечко. Похоже, [them-subj] не особо привередничает."
   },
   "PLOT_MessengerRomantic_AgreeFollowMenWomen": {
-    "strDesc": "[us] должен найти потенциального романтического партнера мужского или женского пола для [them-gen] и замолвить за него словечко."
+    "strDesc": "[us-dat] нужно найти потенциального романтического партнера мужского или женского пола для [them-gen] и замолвить за него словечко."
   },
   "PLOT_MessengerRomantic_AgreeFollowMenNB": {
-    "strDesc": "[us] должен найти потенциального романтического партнера мужского пола или небинарной идентичности для [them-gen] и замолвить за него словечко."
+    "strDesc": "[us-dat] нужно найти потенциального романтического партнера мужского пола или небинарной идентичности для [them-gen] и замолвить за него словечко."
   },
   "PLOT_MessengerRomantic_AgreeFollowNBWomen": {
-    "strDesc": "[us] должен найти потенциального романтического партнера женского пола или небинарной идентичности для [them-gen] и замолвить за него словечко."
+    "strDesc": "[us-dat] нужно найти потенциального романтического партнера женского пола или небинарной идентичности для [them-gen] и замолвить за него словечко."
   },
   "PLOT_MessengerRomantic_AgreeFollowMen": {
-    "strDesc": "[us] должен найти потенциального романтического партнера мужского пола для [them-gen] и замолвить за него словечко."
+    "strDesc": "[us-dat] нужно найти потенциального романтического партнера мужского пола для [them-gen] и замолвить за него словечко."
   },
   "PLOT_MessengerRomantic_AgreeFollowNB": {
-    "strDesc": "[us] должен найти потенциального небинарного романтического партнера для [them-gen] и замолвить за него словечко."
+    "strDesc": "[us-dat] нужно найти потенциального небинарного романтического партнера для [them-gen] и замолвить за него словечко."
   },
   "PLOT_MessengerRomantic_AgreeFollowWomen": {
-    "strDesc": "[us] должен найти потенциального романтического партнера женского пола для [them-gen] и замолвить за него словечко."
+    "strDesc": "[us-dat] нужно найти потенциального романтического партнера женского пола для [them-gen] и замолвить за него словечко."
   },
   "PLOT_MessengerRomantic_QuestionLegality": {
     "strTitle": "Спросить о законности сватовства",
@@ -4724,7 +4724,7 @@
   },
   "PLOT_MessengerRomantic_TargetTrigger": {
     "strTitle": "Триггер бита цели Messenger",
-    "strDesc": "[us] должен отчитаться перед [them-ins] о разговоре с [3rd]."
+    "strDesc": "[us-dat] нужно отчитаться перед [them-ins] о разговоре с [3rd]."
   },
   "PLOT_MessengerRomantic_TurnInSplit": {
     "strTitle": "Отчитаться о сватовстве",
@@ -4832,7 +4832,7 @@
   },
   "PLOT_MessengerTechnical_OfferTrigger": {
     "strTitle": "Триггер бита предложения Messenger",
-    "strDesc": "[us] должен согласиться или отказаться помочь [them] с [them-pos] технической проблемой, поговорив с [3rd]."
+    "strDesc": "[us-dat] нужно согласиться или отказаться помочь [them] с [them-pos] технической проблемой, поговорив с [3rd]."
   },
   "PLOT_MessengerTechnical_Agree": {
     "strTitle": "Согласиться помочь с техническими проблемами",
@@ -4840,7 +4840,7 @@
   },
   "PLOT_MessengerTechnical_AgreeTrigger": {
     "strTitle": "Триггер бита согласия Messenger",
-    "strDesc": "[us] должен найти [3rd] и найти решение технической проблемы [them-gen]."
+    "strDesc": "[us-dat] нужно найти [3rd] и найти решение технической проблемы [them-gen]."
   },
   "PLOT_MessengerTechnical_QuestionLegality": {
     "strTitle": "Спросить о законности технической помощи",
@@ -4914,7 +4914,7 @@
   },
   "PLOT_MessengerTechnical_TargetTrigger": {
     "strTitle": "Триггер бита цели Messenger",
-    "strDesc": "[us] должен отчитаться перед [them-ins] о разговоре."
+    "strDesc": "[us-dat] нужно отчитаться перед [them-ins] о разговоре."
   },
   "PLOT_MessengerTechnical_TurnInSplit": {
     "strTitle": "Отчитаться о технической проблеме",
@@ -7300,7 +7300,7 @@
   },
   "SeekOxygenAllow": {
     "strTitle": "Дыхание кислородом",
-    "strDesc": "[us] [is] восстанавливает уровень кислорода."
+    "strDesc": "[us] — набор кислорода."
   },
   "SeekPrivacy": {
     "strTitle": "Уединиться",
@@ -7314,7 +7314,7 @@
   },
   "SeekPrivacy2Allow": {
     "strTitle": "Передышка",
-    "strDesc": "[us] [is] берет передышку, чтобы уйти от всех."
+    "strDesc": "[us] — передышка вдали от всех."
   },
   "SeekPrivacy2Deny": {
     "strTitle": "Не удается побыть одному",
@@ -7332,7 +7332,7 @@
   },
   "ACTSeekSecurityChairAllow": {
     "strTitle": "Расслабление",
-    "strDesc": "[us] [is] расслабляется.",
+    "strDesc": "[us] — на отдыхе.",
     "strTooltip": "Пытается успокоиться, чтобы восстановить чувство безопасности. Должен сидеть и не находиться в физическом или социальном бою."
   },
   "ACTSeekSecurityChairDeny": {
@@ -7346,10 +7346,10 @@
   },
   "SeekSleepSimpleAllow": {
     "strTitle": "Спит",
-    "strDesc": "[us] [is] спит."
+    "strDesc": "[us] — во сне."
   },
   "SeekSleepSimpleCont": {
-    "strDesc": "[us] [is] спит."
+    "strDesc": "[us] — во сне."
   },
   "SeekSleepSimpleDeny": {
     "strTitle": "Попытка уснуть",
@@ -7412,7 +7412,7 @@
     "strDesc": "[them] [is] просыпается от испуга из-за [us]."
   },
   "SeekSocialDeny": {
-    "strDesc": "[us] [is] справляется с нехваткой общения."
+    "strDesc": "[us] — с нехваткой общения."
   },
   "SOCComplainAboutWork": {
     "strTitle": "Пожаловаться на работу",
@@ -7503,7 +7503,7 @@
   },
   "Walk": {
     "strTitle": "Идти к",
-    "strDesc": "[us] [is] идет."
+    "strDesc": "[us] — в движении."
   },
   "SHIPSOSDispatchHauler": {
     "strTitle": "Принято",
@@ -8363,7 +8363,7 @@
   },
   "PLOT_ScavFetch03_OfferTrigger": {
     "strTitle": "Триггер события предложения сбора утильсырья",
-    "strDesc": "[us] должен принести [them] регулятор впуска РСУ марки Miura."
+    "strDesc": "[us-dat] нужно принести [them] регулятор впуска РСУ марки Miura."
   },
   "PLOT_ScavFetch03_Deliver": {
     "strTitle": "Доставить регулятор впуска РСУ Miura",
@@ -8423,7 +8423,7 @@
   },
   "PLOT_VLAFetch_OfferTrigger": {
     "strTitle": "Триггер события предложения сбора для VLA",
-    "strDesc": "[us] должен принести [them] 20 единиц лома кайлонового пластика."
+    "strDesc": "[us-dat] нужно принести [them] 20 единиц лома кайлонового пластика."
   },
   "PLOT_VLAFetch_Deliver": {
     "strTitle": "Доставить 20 единиц лома кайлонового пластика",
@@ -8471,7 +8471,7 @@
   },
   "PLOT_VLAFetch02_OfferTrigger": {
     "strTitle": "Триггер события предложения сбора для VLA",
-    "strDesc": "[us] должен принести [them] аэродинамическую наклонную стену."
+    "strDesc": "[us-dat] нужно принести [them] аэродинамическую наклонную стену."
   },
   "PLOT_VLAFetch02_Deliver": {
     "strTitle": "Доставить аэродинамическую наклонную стену",
@@ -8523,7 +8523,7 @@
   },
   "PLOT_VLAFetch03_OfferTrigger": {
     "strTitle": "Триггер события предложения сбора для VLA",
-    "strDesc": "[us] должен принести [them] активный стабилизатор."
+    "strDesc": "[us-dat] нужно принести [them] активный стабилизатор."
   },
   "PLOT_VLAFetch03_Deliver": {
     "strTitle": "Доставить активный стабилизатор",
@@ -8563,7 +8563,7 @@
   },
   "PLOT_VLAFetch04_OfferTrigger": {
     "strTitle": "Триггер события предложения сбора для VLA",
-    "strDesc": "[us] должен принести [them] ротор тяжелого подъемника."
+    "strDesc": "[us-dat] нужно принести [them] ротор тяжелого подъемника."
   },
   "PLOT_VLAFetch04_Deliver": {
     "strTitle": "Доставить ротор тяжелого подъемника",
@@ -8603,7 +8603,7 @@
   },
   "PLOT_VLAFetch05_OfferTrigger": {
     "strTitle": "Триггер события предложения сбора для VLA",
-    "strDesc": "[us] должен принести [them] файл данных ОС дрона."
+    "strDesc": "[us-dat] нужно принести [them] файл данных ОС дрона."
   },
   "PLOT_VLAFetch05_Deliver": {
     "strTitle": "Доставить ОС дрона",
@@ -8635,7 +8635,7 @@
   },
   "PLOTTEMP3ActBEGTargetTrigger": {
     "strTitle": "Триггер события цели TEMP3ActBEG",
-    "strDesc": "[us] должен вернуть этот TEMP3ActBEG [them]."
+    "strDesc": "[us-dat] нужно вернуть этот TEMP3ActBEG [them]."
   },
   "PLOTTEMP3ActBEGTurnInTrigger": {
     "strTitle": "Триггер события сдачи TEMP3ActBEG",
@@ -10869,7 +10869,7 @@
   },
   "PLOT_Messenger02_TargetTrigger": {
     "strTitle": "Триггер для бита цели Посыльного",
-    "strDesc": "[us] должен сообщить [them] о разговоре."
+    "strDesc": "[us-dat] нужно сообщить [them] о разговоре."
   },
   "PLOT_Messenger02_TurnInSplit": {
     "strTitle": "Доложить об успешной помощи с карьерой",
@@ -11035,7 +11035,7 @@
   },
   "PLOT_MessengerCorp_AgreeTrigger": {
     "strTitle": "Триггер для бита согласия Посыльного",
-    "strDesc": "[us] должен найти [3rd] и разобраться с любыми проблемами, которые корпорация создает для [them-gen]."
+    "strDesc": "[us-dat] нужно найти [3rd] и разобраться с любыми проблемами, которые корпорация создает для [them-gen]."
   },
   "PLOT_MessengerCorp_QuestionLegality": {
     "strTitle": "Спросить о законности корпоративной помощи",
@@ -11109,7 +11109,7 @@
   },
   "PLOT_MessengerCorp_TargetTrigger": {
     "strTitle": "Триггер для бита цели Посыльного",
-    "strDesc": "[us] должен сообщить [them] о разговоре."
+    "strDesc": "[us-dat] нужно сообщить [them] о разговоре."
   },
   "PLOT_MessengerCorp_TurnInSplit": {
     "strTitle": "Доложить о помощи с корпоративными проблемами",
@@ -11217,7 +11217,7 @@
   },
   "PLOT_MessengerFamily_OfferTrigger": {
     "strTitle": "Триггер для бита предложения Посыльного",
-    "strDesc": "[us] должен согласиться или отказаться помочь [them] с семейной проблемой, поговорив с [3rd]."
+    "strDesc": "[us-dat] нужно согласиться или отказаться помочь [them] с семейной проблемой, поговорив с [3rd]."
   },
   "PLOT_MessengerFamily_Agree": {
     "strTitle": "Согласиться помочь с семейными проблемами",
@@ -11225,7 +11225,7 @@
   },
   "PLOT_MessengerFamily_AgreeTrigger": {
     "strTitle": "Триггер для бита согласия Посыльного",
-    "strDesc": "[us] должен найти [3rd] и попытаться уладить дела для [them-gen]."
+    "strDesc": "[us-dat] нужно найти [3rd] и попытаться уладить дела для [them-gen]."
   },
   "PLOT_MessengerFamily_QuestionLegality": {
     "strTitle": "Спросить о законности семейной помощи",
@@ -11299,7 +11299,7 @@
   },
   "PLOT_MessengerFamily_TargetTrigger": {
     "strTitle": "Триггер для бита цели Посыльного",
-    "strDesc": "[us] должен сообщить [them] о разговоре."
+    "strDesc": "[us-dat] нужно сообщить [them] о разговоре."
   },
   "PLOT_MessengerFamily_TurnInSplit": {
     "strTitle": "Доложить о семейных проблемах",
@@ -11431,7 +11431,7 @@
   },
   "PLOT_MessengerLegal_OfferTrigger": {
     "strTitle": "Триггер для бита предложения MessengerLegal",
-    "strDesc": "[us] должен согласиться или отказаться помочь [them] с проблемой [them-gen], поговорив с [3rd]."
+    "strDesc": "[us-dat] нужно согласиться или отказаться помочь [them] с проблемой [them-gen], поговорив с [3rd]."
   },
   "PLOT_MessengerLegal_Agree": {
     "strTitle": "Согласиться помочь с юридическими проблемами",
@@ -11439,7 +11439,7 @@
   },
   "PLOT_MessengerLegal_AgreeTrigger": {
     "strTitle": "Триггер для бита согласия MessengerLegal",
-    "strDesc": "[us] должен найти [3rd] и выяснить дополнительные юридические варианты для [them-gen]."
+    "strDesc": "[us-dat] нужно найти [3rd] и выяснить дополнительные юридические варианты для [them-gen]."
   },
   "PLOTChoicesDialogue02b": {
     "strTitle": "Выбор: 02a",
@@ -11981,7 +11981,7 @@
   },
   "PLOT_ScavFetch_OfferTrigger": {
     "strTitle": "Триггер предложения в сюжете с добычей мусорщика",
-    "strDesc": "[us] должен принести [them] 20 обломков углеволокна."
+    "strDesc": "[us-dat] нужно принести [them] 20 обломков углеволокна."
   },
   "PLOT_ScavFetch_Deliver": {
     "strTitle": "Доставить 20 углеволокна",
@@ -12025,7 +12025,7 @@
   },
   "PLOT_ScavFetch02_OfferTrigger": {
     "strTitle": "Триггер предложения в сюжете с добычей мусорщика",
-    "strDesc": "[us] должен принести [them] 4 регулятора забора РСУ марки Kang."
+    "strDesc": "[us-dat] нужно принести [them] 4 регулятора забора РСУ марки Kang."
   },
   "PLOT_ScavFetch02_Deliver": {
     "strTitle": "Доставить регулятор забора РСУ Kang",
@@ -12566,11 +12566,11 @@
   },
   "AIModeDisable": {
     "strTitle": "Поведение: Ручное",
-    "strDesc": "[us] [is] выключает ИИ."
+    "strDesc": "[us] — выключение ИИ."
   },
   "AIModeEnable": {
     "strTitle": "Поведение: Автоматическое",
-    "strDesc": "[us] [is] включает ИИ."
+    "strDesc": "[us] — включение ИИ."
   },
   "CancelAction": {
     "strTitle": "Отменить действие",
@@ -17001,7 +17001,7 @@
   },
   "PLOT_ProspectorBCRSFetchGold_OfferTrigger": {
     "strTitle": "Триггер для бита предложения ProspectorBCRSFetchGold",
-    "strDesc": "[us] должен принести [them] золотую руду."
+    "strDesc": "[us-dat] нужно принести [them] золотую руду."
   },
   "PLOT_ProspectorBCRSFetchGold_Deliver": {
     "strTitle": "Доставить золотую руду",
@@ -17870,7 +17870,7 @@
   },
   "PLOT_ProspectorBCERFetchGold_OfferTrigger": {
     "strTitle": "Триггер сцены предложения ProspectorBCERFetchGold",
-    "strDesc": "[us] должен принести [them] золотую руду."
+    "strDesc": "[us-dat] нужно принести [them] золотую руду."
   },
   "PLOT_ProspectorBCERFetchGold_Deliver": {
     "strTitle": "Доставить золотую руду",
@@ -18183,19 +18183,19 @@
   },
   "PLOT_MedHeist_ApproachTrigger": {
     "strTitle": "Триггер сцены подхода Medheist",
-    "strDesc": "[us] должен убедить или отговорить [them] от [them-pos] рискованного плана."
+    "strDesc": "[us-dat] нужно убедить или отговорить [them] от [them-pos] рискованного плана."
   },
   "PLOT_MedHeist_PersuadeTrigger": {
     "strTitle": "Триггер сцены убеждения Medheist",
-    "strDesc": "[us] должен убедить или отговорить [them] от [them-pos] рискованного плана."
+    "strDesc": "[us-dat] нужно убедить или отговорить [them] от [them-pos] рискованного плана."
   },
   "PLOT_MedHeist_DissuadeTrigger": {
     "strTitle": "Триггер сцены отговаривания Medheist",
-    "strDesc": "[us] должен убедить или отговорить [them] от [them-pos] рискованного плана."
+    "strDesc": "[us-dat] нужно убедить или отговорить [them] от [them-pos] рискованного плана."
   },
   "PLOT_MedHeist_PlanInMotionSupportTrigger": {
     "strTitle": "Триггер сцены поддержки Medheist",
-    "strDesc": "[us] должен ждать вестей от [them-gen] после [them-pos] рискованного плана."
+    "strDesc": "[us-dat] нужно ждать вестей от [them-gen] после [them-pos] рискованного плана."
   },
   "PLOT_MedHeist_PlanInMotionResistTrigger": {
     "strTitle": "Триггер сцены сопротивления Medheist",
@@ -21071,7 +21071,7 @@
   },
   "PLOT_ProspectorFetchGold_OfferTrigger": {
     "strTitle": "Триггер для этапа предложения ProspectorFetchGold",
-    "strDesc": "[us] должен принести [them] золотую руду, добывающий лазер, PDC и радар."
+    "strDesc": "[us-dat] нужно принести [them] золотую руду, добывающий лазер, PDC и радар."
   },
   "PLOT_ProspectorFetchGold_Deliver": {
     "strTitle": "Доставить золотую руду",
@@ -23838,7 +23838,7 @@
   },
   "QuickWaitWork": {
     "strTitle": "Планирование работы",
-    "strDesc": "[us] [is] планирует работу."
+    "strDesc": "[us] — планирование работы."
   },
   "MSDestroyOutfitPS03": {
     "strDesc": "[us] [is] поврежден."
