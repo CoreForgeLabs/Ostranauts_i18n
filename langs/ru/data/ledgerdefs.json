@@ -1,9 +1,9 @@
-{
+﻿{
   "ENCHeatAyoSecFinePublicDisorder": {
-    "strDesc": "Штраф AyoSec (Нарушение общественного порядка)"
+    "strDesc": "Штраф АйоСек (Нарушение общественного порядка)"
   },
   "ENCHeatAyoSecFinePublicDisorderDebt": {
-    "strDesc": "Штраф AyoSec (Нарушение общественного порядка)"
+    "strDesc": "Штраф АйоСек (Нарушение общественного порядка)"
   },
   "ENCHeatVenusFinePublicDisorder": {
     "strDesc": "Штраф Венеры (Нарушение общественного порядка)"
@@ -12,13 +12,13 @@
     "strDesc": "Штраф Венеры (Нарушение общественного порядка)"
   },
   "ENCEmbassyServicesOKLGVisaInvestor": {
-    "strDesc": "Посольство OKLG: Заявка на визу инвестора"
+    "strDesc": "Посольство ОКЛГ: Заявка на визу инвестора"
   },
   "ENCEmbassyServicesOKLGVisaSkilledLabor": {
-    "strDesc": "Посольство OKLG: Заявка на визу квалифицированного работника"
+    "strDesc": "Посольство ОКЛГ: Заявка на визу квалифицированного работника"
   },
   "ENCEmbassyServicesOKLGVisaSkilledLaborIllicit": {
-    "strDesc": "Посольство OKLG: Заявка на визу \"квалифицированного работника\""
+    "strDesc": "Посольство ОКЛГ: Заявка на визу \"квалифицированного работника\""
   },
   "ENCEmbassyServicesVENCVisaInvestor": {
     "strDesc": "Посольство VENC: Заявка на визу инвестора"
@@ -90,19 +90,19 @@
     "strDesc": "Среднегодовые сбережения"
   },
   "OKLGSalvagePermit": {
-    "strDesc": "Лицензия на утилизацию Ayotimiwa"
+    "strDesc": "Лицензия на утилизацию Айотимива"
   },
   "OKLGSalvagePermitb": {
-    "strDesc": "Лицензия на утилизацию Ayotimiwa"
+    "strDesc": "Лицензия на утилизацию Айотимива"
   },
   "OKLGSalvagePermitc": {
-    "strDesc": "Лицензия на утилизацию Ayotimiwa"
+    "strDesc": "Лицензия на утилизацию Айотимива"
   },
   "OKLGSalvagePermitd": {
-    "strDesc": "Лицензия на утилизацию Ayotimiwa"
+    "strDesc": "Лицензия на утилизацию Айотимива"
   },
   "OKLGSalvagePermite": {
-    "strDesc": "Лицензия на утилизацию Ayotimiwa"
+    "strDesc": "Лицензия на утилизацию Айотимива"
   },
   "Donation250": {
     "strDesc": "Пожертвование"
@@ -120,10 +120,10 @@
     "strDesc": "Оплата за доставку коллекции углеволокна из лома."
   },
   "PLOTScavFetch_PayKang": {
-    "strDesc": "Оплата за доставку регулятора забора RCS: коллекция Kang \"2202\"."
+    "strDesc": "Оплата за доставку регулятора забора РСУ: коллекция Kang \"2202\"."
   },
   "PLOTScavFetch_PayMiura": {
-    "strDesc": "Оплата за доставку регулятора забора RCS: Miura \"Hydra\"."
+    "strDesc": "Оплата за доставку регулятора забора РСУ: Miura \"Hydra\"."
   },
   "PLOTVLAFetch_PayCaylon": {
     "strDesc": "Оплата за доставку коллекции лома Caylon."
@@ -147,58 +147,58 @@
     "strDesc": "Доставка хороших новостей о враге."
   },
   "Plot_Whodunnit_ReportMurderConfession": {
-    "strDesc": "Награда: Признание в убийстве передано AyoSec."
+    "strDesc": "Награда: Признание в убийстве передано АйоСек."
   },
   "Plot_Whodunnit_ReportMurderedShipbreakerToLEO": {
-    "strDesc": "Награда: Дело об убийстве корабельного утилизатора передано AyoSec."
+    "strDesc": "Награда: Дело об убийстве корабельного утилизатора передано АйоСек."
   },
   "Plot_Whodunnit_ReportMurderedLEOToLEO": {
-    "strDesc": "Награда: Дело об убийстве офицера передано AyoSec."
+    "strDesc": "Награда: Дело об убийстве офицера передано АйоСек."
   },
   "Plot_Whodunnit_ReportMurderedManagerToLEO": {
-    "strDesc": "Награда: Дело об убийстве корпоративного менеджера передано AyoSec."
+    "strDesc": "Награда: Дело об убийстве корпоративного менеджера передано АйоСек."
   },
   "Plot_Whodunnit_ReportMurderedCriminalToLEO": {
-    "strDesc": "Награда: Дело об убийстве преступника передано AyoSec."
+    "strDesc": "Награда: Дело об убийстве преступника передано АйоСек."
   },
   "Plot_Whodunnit_ReportMurderedPirateToLEO": {
-    "strDesc": "Награда: Дело об убийстве пирата передано AyoSec (включая невыплаченную награду)."
+    "strDesc": "Награда: Дело об убийстве пирата передано АйоСек (включая невыплаченную награду)."
   },
   "Plot_Whodunnit_ReportMurderedBartenderToLEO": {
-    "strDesc": "Награда: Дело об убийстве бармена передано AyoSec."
+    "strDesc": "Награда: Дело об убийстве бармена передано АйоСек."
   },
   "Plot_Whodunnit_ReportMurderedOtherToLEO": {
-    "strDesc": "Награда: Дело об убийстве передано AyoSec."
+    "strDesc": "Награда: Дело об убийстве передано АйоСек."
   },
   "Plot_Whodunnit_ReportToFaction": {
     "strDesc": "Смерть зарегистрирована."
   },
   "Plot_Whodunnit_ReportDeadShipbreakerToLEO": {
-    "strDesc": "Смерть сборщика мусора зарегистрирована AyoSec."
+    "strDesc": "Смерть сборщика мусора зарегистрирована АйоСек."
   },
   "Plot_Whodunnit_ReportDeadLEOToLEO": {
-    "strDesc": "Смерть офицера зарегистрирована AyoSec."
+    "strDesc": "Смерть офицера зарегистрирована АйоСек."
   },
   "Plot_Whodunnit_ReportDeadManagerToLEO": {
-    "strDesc": "Смерть корпоративного сотрудника зарегистрирована AyoSec."
+    "strDesc": "Смерть корпоративного сотрудника зарегистрирована АйоСек."
   },
   "Plot_Whodunnit_ReportDeadCriminalToLEO": {
-    "strDesc": "Информация о смерти преступника вознаграждена AyoSec."
+    "strDesc": "Информация о смерти преступника вознаграждена АйоСек."
   },
   "Plot_Whodunnit_ReportDeadPirateToLEO": {
-    "strDesc": "Награда за пирата предоставлена AyoSec."
+    "strDesc": "Награда за пирата предоставлена АйоСек."
   },
   "Plot_Whodunnit_ReportDeadBartenderToLEO": {
-    "strDesc": "Смерть бармена зарегистрирована AyoSec."
+    "strDesc": "Смерть бармена зарегистрирована АйоСек."
   },
   "Plot_Whodunnit_ReportDeadShipbreakerToManager": {
-    "strDesc": "Смерть утилизатора зарегистрирована корпорацией Ayotimiwa."
+    "strDesc": "Смерть утилизатора зарегистрирована корпорацией Айотимива."
   },
   "Plot_Whodunnit_ReportDeadManagerToManager": {
-    "strDesc": "Смерть корпоративного сотрудника зарегистрирована корпорацией Ayotimiwa."
+    "strDesc": "Смерть корпоративного сотрудника зарегистрирована корпорацией Айотимива."
   },
   "Plot_Whodunnit_ReportDeadBartenderToManager": {
-    "strDesc": "Смерть артиста зарегистрирована корпорацией Ayotimiwa."
+    "strDesc": "Смерть артиста зарегистрирована корпорацией Айотимива."
   },
   "Plot_Whodunnit_ReportDeadBartenderToBartender": {
     "strDesc": "Смерть бармена сообщена народу."
@@ -411,7 +411,7 @@
     "strDesc": "Оплата за путешествие на Цереру"
   },
   "PLOT_Ceres_AyoPunitive": {
-    "strDesc": "Судебное слушание Ayotimiwa f-57621043"
+    "strDesc": "Судебное слушание Айотимива f-57621043"
   },
   "ScripBCRSBuy100": {
     "strDesc": "Купить 100 скрипов CCRE"

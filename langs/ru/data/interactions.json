@@ -536,11 +536,11 @@
   },
   "ACTPlayGameDenyContact": {
     "strTitle": "Хочет общения",
-    "strDesc": "[us] сейчас не [wants] играть в [them], потому что [us-subj] предпочел бы с кем-нибудь поговорить."
+    "strDesc": "[us] сейчас не [wants] играть в [them], потому что [us-subj] предпочел[us-ends] бы с кем-нибудь поговорить."
   },
   "ACTPlayGameDenyEsteem": {
     "strTitle": "Стремится к уважению",
-    "strDesc": "[us] сейчас не [wants] играть в [them], потому что [us-subj] предпочел бы достичь чего-то более осязаемого."
+    "strDesc": "[us] сейчас не [wants] играть в [them], потому что [us-subj] предпочел[us-ends] бы достичь чего-то более осязаемого."
   },
   "ACTPlayGameJoin": {
     "strTitle": "Присоединиться к игре",
@@ -572,7 +572,7 @@
   },
   "ACTPlayGameContBossWin": {
     "strTitle": "Победа!",
-    "strDesc": "[us] [has] победоносно преодолел(а) напряженный кульминационный этап в [them] и [levels] уровень."
+    "strDesc": "[us] [has] победоносно преодолел[us-ends] напряженный кульминационный этап в [them] и [levels] уровень."
   },
   "Wander": {
     "strDesc": "[us] [is] в блуждании.",
@@ -1942,7 +1942,7 @@
   },
   "SOCAskFamilyDeny": {
     "strTitle": "Отказаться говорить об этом.",
-    "strDesc": "[us] [says], что [us-subj] предпочел бы не говорить о своей семье."
+    "strDesc": "[us] [says], что [us-subj] предпочел[us-ends] бы не говорить о своей семье."
   },
   "SOCAskFamilyAcceptParents1": {
     "strTitle": "Рассказать о родителях.",
@@ -2046,7 +2046,7 @@
   },
   "SOCBragToEnemy1": {
     "strTitle": "Похвастаться новым домом",
-    "strDesc": "[us] [says], что [us-subj] заработал на своей последней работе достаточно, чтобы купить жилье на Тарсисской Посадке. Не то чтобы такой захолустный старьевщик, как [them], знал, где это."
+    "strDesc": "[us] [says], что [us-subj] заработал[us-ends] на своей последней работе достаточно, чтобы купить жилье на Тарсисской Посадке. Не то чтобы такой захолустный старьевщик, как [them], знал, где это."
   },
   "SOCBragToEnemy2": {
     "strTitle": "Похвастаться новой работой",
@@ -2704,43 +2704,43 @@
     "strDesc": "[us] поврежден."
   },
   "MSWallRock011x1Dmg": {
-    "strDesc": "[us] треснул."
+    "strDesc": "[us] треснул[us-ends]."
   },
   "MSWallRock011x1Destroy": {
     "strDesc": "[us] уничтожен."
   },
   "MSWallRock021x1Dmg": {
-    "strDesc": "[us] треснул."
+    "strDesc": "[us] треснул[us-ends]."
   },
   "MSWallRock021x1Destroy": {
     "strDesc": "[us] уничтожен."
   },
   "MSWallRock031x1Dmg": {
-    "strDesc": "[us] треснул."
+    "strDesc": "[us] треснул[us-ends]."
   },
   "MSWallRock031x1Destroy": {
     "strDesc": "[us] уничтожен."
   },
   "MSWallRock041x1Dmg": {
-    "strDesc": "[us] треснул."
+    "strDesc": "[us] треснул[us-ends]."
   },
   "MSWallRock041x1Destroy": {
     "strDesc": "[us] уничтожен."
   },
   "MSWallRock051x1Dmg": {
-    "strDesc": "[us] треснул."
+    "strDesc": "[us] треснул[us-ends]."
   },
   "MSWallRock051x1Destroy": {
     "strDesc": "[us] уничтожен."
   },
   "MSWallRock061x1Dmg": {
-    "strDesc": "[us] треснул."
+    "strDesc": "[us] треснул[us-ends]."
   },
   "MSWallRock061x1Destroy": {
     "strDesc": "[us] уничтожен."
   },
   "MSWallIce011x1Dmg": {
-    "strDesc": "[us] треснул."
+    "strDesc": "[us] треснул[us-ends]."
   },
   "MSWallIce011x1Destroy": {
     "strDesc": "[us] уничтожен."
@@ -2794,15 +2794,15 @@
     "strDesc": "[us] [checks] свой уровень гидратации."
   },
   "PLGAICrimeOKLGLEOArrest": {
-    "strTitle": "Правоохранитель OKLG начинает арест преступника",
+    "strTitle": "Правоохранитель ОКЛГ начинает арест преступника",
     "strDesc": "\"Подозреваемый замечен,\" — [us] [says], глядя на [them-acc]."
   },
   "PLGAICrimeOKLGLEOArrestStolenShip": {
-    "strTitle": "Правоохранитель OKLG начинает арест преступника за кражу корабля",
+    "strTitle": "Правоохранитель ОКЛГ начинает арест преступника за кражу корабля",
     "strDesc": "\"Вы объявлены в розыск за угон корабля,\" — [us] [says], глядя на [them-acc]. \"Мы вас забираем.\""
   },
   "PLGAICrimeOKLGLEOInterruptSelf": {
-    "strTitle": "Правоохранитель OKLG отвлечен преступлением",
+    "strTitle": "Правоохранитель ОКЛГ отвлечен преступлением",
     "strDesc": "Прервать их."
   },
   "PLGAICrimeOKLGLEOArrestDo": {
@@ -2818,7 +2818,7 @@
     "strDesc": "[us] [tells] [them], что [them-subj] [has] не того человека."
   },
   "PLGAICrimeOKLGLEOArrestEnd": {
-    "strTitle": "Правоохранитель OKLG завершил арест преступника",
+    "strTitle": "Правоохранитель ОКЛГ завершил арест преступника",
     "strDesc": "\"Еще одна победа закона,\" — [us] [says]."
   },
   "PLGAICrimeLEOArrestEndCancel": {
@@ -2838,7 +2838,7 @@
     "strDesc": "Правоохранитель завершает нейтрализацию угрозы со стороны Игрока."
   },
   "PLGAICrimeOKLGLEOThreat": {
-    "strTitle": "Правоохранитель OKLG атакует преступника",
+    "strTitle": "Правоохранитель ОКЛГ атакует преступника",
     "strDesc": "\"Эй, это тот самый преступник! Взять его!\" — [us-shouts] [us], указывая на [them-acc]."
   },
   "PLGAIMaintenanceTechWorkOKLGBreak": {
@@ -3298,16 +3298,16 @@
     "strDesc": "[us] [gains] обязательство угрозы на НОО Венеры."
   },
   "PSPAIAICrimeOKLGLEOArrestAdd": {
-    "strTitle": "Добавляет нам обязательство ареста на НОО OKLG",
-    "strDesc": "[us] [gains] обязательство ареста на НОО OKLG."
+    "strTitle": "Добавляет нам обязательство ареста на НОО ОКЛГ",
+    "strDesc": "[us] [gains] обязательство ареста на НОО ОКЛГ."
   },
   "PSPAIAICrimeOKLGLEOArrestStolenShipAdd": {
-    "strTitle": "Добавляет нам обязательство ареста на НОО OKLG, потому что игрок украл корабль.",
-    "strDesc": "[us] [gains] обязательство ареста на НОО OKLG за угнанный корабль."
+    "strTitle": "Добавляет нам обязательство ареста на НОО ОКЛГ, потому что игрок украл корабль.",
+    "strDesc": "[us] [gains] обязательство ареста на НОО ОКЛГ за угнанный корабль."
   },
   "PSPAIAICrimeOKLGLEOThreatAdd": {
-    "strTitle": "Добавляет нам обязательство угрозы на НОО OKLG",
-    "strDesc": "[us] [gains] обязательство угрозы на НОО OKLG."
+    "strTitle": "Добавляет нам обязательство угрозы на НОО ОКЛГ",
+    "strDesc": "[us] [gains] обязательство угрозы на НОО ОКЛГ."
   },
   "PSPAIRobotDroneDecoyStartAdd": {
     "strTitle": "Добавляет нам обязательство начала отвлечения роботом-дроном",
@@ -3318,36 +3318,36 @@
     "strDesc": "[us] [gains] обязательство участия в бое фракций."
   },
   "PSPAIMaintenanceTechWorkOKLGPatchAdd": {
-    "strTitle": "Добавляет нам обязательство техобслуживания OKLG: Патч",
-    "strDesc": "[us] [gains] обязательство техобслуживания OKLG: Патч."
+    "strTitle": "Добавляет нам обязательство техобслуживания ОКЛГ: Патч",
+    "strDesc": "[us] [gains] обязательство техобслуживания ОКЛГ: Патч."
   },
   "PSPAIMaintenanceTechWorkRepairAdd": {
-    "strTitle": "Добавляет нам обязательство техобслуживания OKLG: Ремонт",
-    "strDesc": "[us] [gains] обязательство техобслуживания OKLG: Ремонт."
+    "strTitle": "Добавляет нам обязательство техобслуживания ОКЛГ: Ремонт",
+    "strDesc": "[us] [gains] обязательство техобслуживания ОКЛГ: Ремонт."
   },
   "PSPAIMaintenanceTechWorkReplaceCanAdd": {
-    "strTitle": "Добавляет нам обязательство техобслуживания OKLG: Замена баллона",
-    "strDesc": "[us] [gains] обязательство техобслуживания OKLG: Замена баллона."
+    "strTitle": "Добавляет нам обязательство техобслуживания ОКЛГ: Замена баллона",
+    "strDesc": "[us] [gains] обязательство техобслуживания ОКЛГ: Замена баллона."
   },
   "PSPAIMaintenanceTechWorkRestAdd": {
-    "strTitle": "Добавляет нам обязательство техобслуживания OKLG: Отдых",
-    "strDesc": "[us] [gains] обязательство техобслуживания OKLG: Отдых."
+    "strTitle": "Добавляет нам обязательство техобслуживания ОКЛГ: Отдых",
+    "strDesc": "[us] [gains] обязательство техобслуживания ОКЛГ: Отдых."
   },
   "PSPAIMaintenanceTechWorkOKLGRestorePriorityAdd": {
-    "strTitle": "Добавляет нам обязательство техобслуживания OKLG: Восстановление",
-    "strDesc": "[us] [gains] обязательство техобслуживания OKLG: Восстановление."
+    "strTitle": "Добавляет нам обязательство техобслуживания ОКЛГ: Восстановление",
+    "strDesc": "[us] [gains] обязательство техобслуживания ОКЛГ: Восстановление."
   },
   "PSPAIMaintenanceTechWorkOKLGRestorePriority2Add": {
-    "strTitle": "Добавляет нам обязательство техобслуживания OKLG: Восстановление",
-    "strDesc": "[us] [gains] обязательство техобслуживания OKLG: Восстановление."
+    "strTitle": "Добавляет нам обязательство техобслуживания ОКЛГ: Восстановление",
+    "strDesc": "[us] [gains] обязательство техобслуживания ОКЛГ: Восстановление."
   },
   "PSPAIMaintenanceTechWorkOKLGRestoreAdd": {
-    "strTitle": "Добавляет нам обязательство техобслуживания OKLG: Восстановление",
-    "strDesc": "[us] [gains] обязательство техобслуживания OKLG: Восстановление."
+    "strTitle": "Добавляет нам обязательство техобслуживания ОКЛГ: Восстановление",
+    "strDesc": "[us] [gains] обязательство техобслуживания ОКЛГ: Восстановление."
   },
   "PSPAIMaintenanceTechWorkRetrieveDeadAdd": {
-    "strTitle": "Добавляет нам обязательство техобслуживания OKLG: Извлечение погибшего",
-    "strDesc": "[us] [gains] обязательство техобслуживания OKLG: Извлечение погибшего."
+    "strTitle": "Добавляет нам обязательство техобслуживания ОКЛГ: Извлечение погибшего",
+    "strDesc": "[us] [gains] обязательство техобслуживания ОКЛГ: Извлечение погибшего."
   },
   "PSPAIReplyAdd": {
     "strTitle": "Добавляет нам обязательство ответа",
@@ -3499,7 +3499,7 @@
   },
   "PLOTSnapPhotoTurnInTrigger": {
     "strTitle": "Триггер для этапа сдачи фото",
-    "strDesc": "[us] вернул фото [them]."
+    "strDesc": "[us] вернул[us-ends] фото [them]."
   },
   "PLOTSnapPhotoTarget": {
     "strTitle": "Сделать фото",
@@ -5005,7 +5005,7 @@
     "strDesc": "[them] [asks] [us] сделать несколько выборов."
   },
   "PLOTChoicesDialogue01Trigger": {
-    "strDesc": "[us] столкнулся с необходимостью выбора."
+    "strDesc": "[us] встретил[us-ends] необходимость выбора."
   },
   "PLOTChoicesDialogue01": {
     "strTitle": "Выбор: 01",
@@ -5024,11 +5024,11 @@
   },
   "PLOTChoicesDialogue01aTrigger": {
     "strTitle": "Триггер диалогового бита выбора 01a",
-    "strDesc": "[us] принял решение."
+    "strDesc": "[us] принял[us-ends] решение."
   },
   "PLOTChoicesDialogue01bTrigger": {
     "strTitle": "Триггер диалогового бита выбора 01b",
-    "strDesc": "[us] принял решение."
+    "strDesc": "[us] принял[us-ends] решение."
   },
   "PLOTChoicesDialogue01a": {
     "strTitle": "Выбор: 01a",
@@ -5245,7 +5245,7 @@
   },
   "Plot_Whodunnit_ReportToFactionOKLGNoCasefile": {
     "strTitle": "Нет файла дела",
-    "strDesc": "[them] должен показать [us] файл дела с информацией о [3rd]."
+    "strDesc": "[them] должен показать [us] файл[us-ends] дела с информацией о [3rd]."
   },
   "Plot_Whodunnit_ReportToFactionOKLGNotInterested": {
     "strTitle": "Не заинтересован",
@@ -5381,7 +5381,7 @@
   },
   "SOCPortAuthorityFinisherAskForBreakResist": {
     "strTitle": "Сопротивляться: Попросить поблажку",
-    "strDesc": "[us] [says], что если бы они делали поблажки каждому комику здесь, [us-subj] лишился бы своей работы. [us] [asks] [them] оплатить счет, если они хотят покинуть станцию."
+    "strDesc": "[us] [says], что если бы они делали поблажки каждому комику здесь, [us-subj] потерял[us-ends] бы свою работу. [us] [asks] [them] оплатить счет, если они хотят покинуть станцию."
   },
   "SOCPortAuthorityFinisherPromise": {
     "strTitle": "Пообещать заплатить позже",
@@ -6115,8 +6115,8 @@
     "strDesc": "Отказ, [them-captain]. Ваш корабль не помещается на нашем стыковочном узле."
   },
   "PSPAIMaintenanceTechWorkFireExtinguishAdd": {
-    "strTitle": "Добавляет нам обязательство техработ OKLG: Тушение пожара",
-    "strDesc": "[us] [gains] обязательство техработ OKLG: Тушение пожара."
+    "strTitle": "Добавляет нам обязательство техработ ОКЛГ: Тушение пожара",
+    "strDesc": "[us] [gains] обязательство техработ ОКЛГ: Тушение пожара."
   },
   "PSPAIFirefightAdd": {
     "strTitle": "Добавляет нам обязательство ИИ по тушению пожара",
@@ -6220,8 +6220,8 @@
     "strDesc": "Что у нас тут?"
   },
   "SHIPHailAllowLEOWantedOKLG": {
-    "strTitle": "Приветствие: Разрешить розыск OKLG",
-    "strDesc": "Внимание, [them-regID], вы разыскиваетесь в пространстве OKLG."
+    "strTitle": "Приветствие: Разрешить розыск ОКЛГ",
+    "strDesc": "Внимание, [them-regID], вы разыскиваетесь в пространстве ОКЛГ."
   },
   "SHIPDockWithShipDenyDoesNotFitForced": {
     "strTitle": "Стыковка заблокирована. Нет места",
@@ -7040,7 +7040,7 @@
   },
   "SeekAchievement": {
     "strTitle": "Вспомнить обман смерти",
-    "strDesc": "[us] [thinks] о времени, когда [us-subj] обманул смерть, и [tries] заставить [us-reflexive] почувствовать большее удовлетворение.",
+    "strDesc": "[us] [thinks] о времени, когда [us-subj] обманул[us-ends] смерть, и [tries] заставить [us-reflexive] почувствовать большее удовлетворение.",
     "strTooltip": "Пытается улучшить чувство достижения."
   },
   "SeekDefecation": {
@@ -8355,19 +8355,19 @@
   },
   "PLOT_ScavFetch02_DeliverAllow01": {
     "strTitle": "Доставить регулятор впуска Kang (1/4)",
-    "strDesc": "[us] [gives] [them] регулятор впуска RCS марки Kang (1/4)."
+    "strDesc": "[us] [gives] [them] регулятор впуска РСУ марки Kang (1/4)."
   },
   "PLOT_ScavFetch02_DeliverAllow02": {
     "strTitle": "Доставить регулятор впуска Kang (2/4)",
-    "strDesc": "[us] [gives] [them] еще один регулятор впуска RCS марки Kang (2/4)."
+    "strDesc": "[us] [gives] [them] еще один регулятор впуска РСУ марки Kang (2/4)."
   },
   "PLOT_ScavFetch02_DeliverAllow03": {
     "strTitle": "Доставить регулятор впуска Kang (3/4)",
-    "strDesc": "[us] [gives] [them] еще один регулятор впуска RCS марки Kang (3/4)."
+    "strDesc": "[us] [gives] [them] еще один регулятор впуска РСУ марки Kang (3/4)."
   },
   "PLOT_ScavFetch02_DeliverAllowLast": {
     "strTitle": "Доставить регулятор впуска Kang (4/4)",
-    "strDesc": "[us] [gives] [them] последний регулятор впуска RCS марки Kang (4/4)."
+    "strDesc": "[us] [gives] [them] последний регулятор впуска РСУ марки Kang (4/4)."
   },
   "PLOT_ScavFetch02_DeliverReply": {
     "strTitle": "Спасибо",
@@ -8375,7 +8375,7 @@
   },
   "PLOT_ScavFetch02_DeliverFail": {
     "strTitle": "Не хватает предметов",
-    "strDesc": "Невозможно выполнить задание: [us] не [carries] неповрежденный регулятор впуска RCS марки Kang."
+    "strDesc": "Невозможно выполнить задание: [us] не [carries] неповрежденный регулятор впуска РСУ марки Kang."
   },
   "PLOT_ScavFetch02_DeliverReplyFail": {
     "strTitle": "Не торопитесь",
@@ -8383,7 +8383,7 @@
   },
   "PLOT_ScavFetch02_DeliverTrigger": {
     "strTitle": "Триггер события сдачи сбора утильсырья",
-    "strDesc": "[us] доставил то, что хотел [them]. Возможно, [us-subj] [can] искать еще в будущем."
+    "strDesc": "[us] доставил[us-ends] то, что хотел [them]. Возможно, [us-subj] [can] искать еще в будущем."
   },
   "PLOT_ScavFetch03_StartTrigger": {
     "strTitle": "Событие начала следующего этапа сбора утильсырья",
@@ -8399,15 +8399,15 @@
   },
   "PLOT_ScavFetch03_OfferTrigger": {
     "strTitle": "Триггер события предложения сбора утильсырья",
-    "strDesc": "[us] должен принести [them] регулятор впуска RCS марки Miura."
+    "strDesc": "[us] должен принести [them] регулятор впуска РСУ марки Miura."
   },
   "PLOT_ScavFetch03_Deliver": {
-    "strTitle": "Доставить регулятор впуска RCS Miura",
-    "strDesc": "[us] [gives] [them] регулятор впуска RCS марки Miura."
+    "strTitle": "Доставить регулятор впуска РСУ Miura",
+    "strDesc": "[us] [gives] [them] регулятор впуска РСУ марки Miura."
   },
   "PLOT_ScavFetch03_DeliverAllow": {
-    "strTitle": "Доставить регулятор впуска RCS Miura",
-    "strDesc": "[us] [gives] [them] регулятор впуска RCS марки Miura."
+    "strTitle": "Доставить регулятор впуска РСУ Miura",
+    "strDesc": "[us] [gives] [them] регулятор впуска РСУ марки Miura."
   },
   "PLOT_ScavFetch03_DeliverReply": {
     "strTitle": "Спасибо",
@@ -8415,7 +8415,7 @@
   },
   "PLOT_ScavFetch03_DeliverFail": {
     "strTitle": "Не хватает предмета",
-    "strDesc": "Невозможно выполнить задание: [us] не [carries] неповрежденный регулятор впуска RCS марки Miura."
+    "strDesc": "Невозможно выполнить задание: [us] не [carries] неповрежденный регулятор впуска РСУ марки Miura."
   },
   "PLOT_ScavFetch03_DeliverReplyFail": {
     "strTitle": "Не торопитесь",
@@ -8423,7 +8423,7 @@
   },
   "PLOT_ScavFetch03_DeliverTrigger": {
     "strTitle": "Триггер события сдачи сбора утильсырья",
-    "strDesc": "[us] доставил то, что хотел [them]. Возможно, [them-subj] будет искать еще в будущем."
+    "strDesc": "[us] доставил[us-ends] то, что хотел [them]. Возможно, [them-subj] будет искать еще в будущем."
   },
   "PLOT_VLAFetch_PreStartTrigger": {
     "strTitle": "Триггер события начала сюжета сбора для VLA",
@@ -8443,7 +8443,7 @@
   },
   "PLOT_VLAFetch_SolicitPlayerEnd": {
     "strTitle": "Предложены работы для VLA",
-    "strDesc": "[us] предложил [them] работы по перевозке грузов для VLA."
+    "strDesc": "[us] предложил[us-ends] [them] работы по перевозке грузов для VLA."
   },
   "PLOT_VLAFetch_StartTrigger": {
     "strTitle": "Триггер события начала сюжета сбора для VLA",
@@ -8487,7 +8487,7 @@
   },
   "PLOT_VLAFetch_DeliverTrigger": {
     "strTitle": "Триггер события сдачи сбора для VLA",
-    "strDesc": "[us] доставил то, что хотел [them]. Возможно, [us-subj] [can] искать еще в будущем."
+    "strDesc": "[us] доставил[us-ends] то, что хотел [them]. Возможно, [us-subj] [can] искать еще в будущем."
   },
   "PLOT_VLAFetch_EndTrigger": {
     "strTitle": "Триггер события окончания сбора для VLA",
@@ -8543,7 +8543,7 @@
   },
   "PLOT_VLAFetch02_DeliverTrigger": {
     "strTitle": "Триггер события сдачи сбора для VLA",
-    "strDesc": "[us] доставил то, что хотел [them]. Возможно, [us-subj] [can] искать еще в будущем."
+    "strDesc": "[us] доставил[us-ends] то, что хотел [them]. Возможно, [us-subj] [can] искать еще в будущем."
   },
   "PLOT_VLAFetch03_StartTrigger": {
     "strTitle": "Триггер события начала сюжета сбора для VLA 03",
@@ -8583,7 +8583,7 @@
   },
   "PLOT_VLAFetch03_DeliverTrigger": {
     "strTitle": "Триггер события сдачи сбора для VLA",
-    "strDesc": "[us] доставил то, что хотел [them]. Возможно, [us-subj] [can] искать еще в будущем."
+    "strDesc": "[us] доставил[us-ends] то, что хотел [them]. Возможно, [us-subj] [can] искать еще в будущем."
   },
   "PLOT_VLAFetch04_StartTrigger": {
     "strTitle": "Триггер события начала сюжета сбора для VLA 04",
@@ -8623,7 +8623,7 @@
   },
   "PLOT_VLAFetch04_DeliverTrigger": {
     "strTitle": "Триггер события сдачи сбора для VLA",
-    "strDesc": "[us] доставил то, что хотел [them]. Возможно, [us-subj] [can] искать еще в будущем."
+    "strDesc": "[us] доставил[us-ends] то, что хотел [them]. Возможно, [us-subj] [can] искать еще в будущем."
   },
   "PLOT_VLAFetch05_StartTrigger": {
     "strTitle": "Триггер события начала сюжета сбора для VLA 02",
@@ -8663,7 +8663,7 @@
   },
   "PLOT_VLAFetch05_DeliverTrigger": {
     "strTitle": "Триггер события сдачи сбора для VLA",
-    "strDesc": "[us] доставил то, что хотел [them]. Возможно, [us-subj] [can] искать еще в будущем."
+    "strDesc": "[us] доставил[us-ends] то, что хотел [them]. Возможно, [us-subj] [can] искать еще в будущем."
   },
   "PLOTTEMP3ActBEGStartTrigger": {
     "strTitle": "Триггер события начала сюжета TEMP3ActBEG",
@@ -8687,35 +8687,35 @@
   },
   "PLOT_Meat_StartTrigger": {
     "strTitle": "Триггер события начала сюжета Мясо",
-    "strDesc": "[us] начал предаваться одиноким размышлениям."
+    "strDesc": "[us] начал[us-ends] предаваться одиноким размышлениям."
   },
   "PLOT_Meat_WhispersFoundTrigger": {
     "strTitle": "Триггер перехода к событию Найденные шепоты сюжета Мясо",
-    "strDesc": "[us] заметил упоминание о секретном эксперименте."
+    "strDesc": "[us] заметил[us-ends] упоминание о секретном эксперименте."
   },
   "PLOT_Meat_SignsDiscussedTrigger": {
     "strTitle": "Триггер перехода к событию Обсужденные признаки сюжета Мясо",
-    "strDesc": "[us] обсудил признаки секретного эксперимента."
+    "strDesc": "[us] обсудил[us-ends] признаки секретного эксперимента."
   },
   "PLOT_Meat_MeatEngagedTrigger": {
     "strTitle": "Триггер перехода к событию Вовлеченное мясо сюжета Мясо",
-    "strDesc": "[us] столкнулся с продуктами секретного эксперимента."
+    "strDesc": "[us] обнаружил[us-ends] продукты секретного эксперимента."
   },
   "PLOT_Meat_MeatKnownTrigger": {
     "strTitle": "Триггер перехода к событию Известное мясо сюжета Мясо",
-    "strDesc": "[us] рисковал пострадать, чтобы взаимодействовать с продуктами секретного эксперимента."
+    "strDesc": "[us] рисковал[us-ends] пострадать, чтобы взаимодействовать с продуктами секретного эксперимента."
   },
   "PLOT_Meat_RitualPreparedTrigger": {
     "strTitle": "Триггер перехода к событию Подготовленный ритуал сюжета Мясо",
-    "strDesc": "[us] собрал и подготовил ритуал, связанный с секретным экспериментом."
+    "strDesc": "[us] собрал[us-ends] и подготовил ритуал, связанный с секретным экспериментом."
   },
   "PLOT_Meat_RitualCompletedTrigger": {
     "strTitle": "Триггер перехода к событию Завершенный ритуал сюжета Мясо",
-    "strDesc": "[us] дошел до завершения секретного эксперимента."
+    "strDesc": "[us] дошел[us-ends] до завершения секретного эксперимента."
   },
   "PLOT_Meat_EndTrigger": {
     "strTitle": "Триггер перехода к событию окончания сюжета Мясо",
-    "strDesc": "[us] завершил сюжет Мясо."
+    "strDesc": "[us] завершил[us-ends] сюжет Мясо."
   },
   "PLOT_Meat_WhispersFound01": {
     "strTitle": "Тоска по лучшей еде",
@@ -8861,7 +8861,7 @@
   },
   "PLOT_Meat_MeatEngaged03Reply": {
     "strTitle": "Пожимает плечами",
-    "strDesc": "[us] [tells] [them], что это звучит довольно противно и странно, но [us-subj] слышал, как другие люди обсуждают подобные темы."
+    "strDesc": "[us] [tells] [them], что это звучит довольно противно и странно, но [us-subj] слышал[us-ends], как другие люди обсуждают подобные темы."
   },
   "PLOT_Meat_MeatEngaged04": {
     "strTitle": "Поговорить с мясом",
@@ -9004,7 +9004,7 @@
   },
   "PLOT_Merga_Present_Evidence_RacingIcon_Clue3": {
     "strTitle": "Звезда гонок: Три улики",
-    "strDesc": "[us] [says], что [us-contractHas] достаточно наслушался. [us-subj] [is] намерен(а) осмотреть бар, а затем вместе вы сможете устроить очную ставку с гонщиком."
+    "strDesc": "[us] [says], что [us-contractHas] достаточно наслушался. [us-subj] [is] намерен[us-ends] осмотреть бар, а затем вместе вы сможете устроить очную ставку с гонщиком."
   },
   "PLOT_Merga_Present_Evidence_Mogul": {
     "strTitle": "Предложить улики на бизнес-магната",
@@ -9062,7 +9062,7 @@
   },
   "PLOT_Merga_MergaEngaged07": {
     "strTitle": "Опровергнуть алиби",
-    "strDesc": "[us] [asks] [them], почему [them-subj] лгал(а) и почему [them-subj] совершил(а) так много визитов в магазины Сан-Диего в ночь исчезновения мисс М."
+    "strDesc": "[us] [asks] [them], почему [them-subj] лгал[us-ends] и почему [them-subj] совершил[us-ends] так много визитов в магазины Сан-Диего в ночь исчезновения мисс М."
   },
   "PLOT_Merga_MergaEngaged07_Reply": {
     "strTitle": "Ответ: Опровержение алиби",
@@ -9366,7 +9366,7 @@
   },
   "Plot_Whodunnit_StartTrigger": {
     "strTitle": "Триггер для стартового бита сюжета \"Кто это сделал\"",
-    "strDesc": "[us] [is] готов(а) начать сюжет «Кто это сделал»."
+    "strDesc": "[us] [is] готов[us-ends] начать сюжет «Кто это сделал»."
   },
   "Plot_Whodunnit_VictimFoundTrigger": {
     "strTitle": "Триггер для бита \"Жертва найдена\" сюжета \"Кто это сделал\"",
@@ -9485,7 +9485,7 @@
     "strDesc": "[us] [notes] для [them-gen], что [3rd-pos] убийца вырос в окрестностях Сатурна."
   },
   "Plot_Whodunnit_ClueKillerHomeOKLGTrigger": {
-    "strTitle": "Улика об убийце: OKLG",
+    "strTitle": "Улика об убийце: ОКЛГ",
     "strDesc": "[us] [notes] для [them-gen], что [3rd-pos] убийца вырос в окрестностях станции К-Лег."
   },
   "Plot_Whodunnit_ClueKillerHomeAtlantisTrigger": {
@@ -9793,84 +9793,84 @@
     "strDesc": "[us] [shows] [them] свои доступные товары."
   },
   "GUITradeAllowOKLGFixer": {
-    "strTitle": "Обзор черного рынка OKLG",
+    "strTitle": "Обзор черного рынка ОКЛГ",
     "strTooltip": "Позволяет покупать или продавать предметы из инвентаря или зон бартера, назначенных на вашем корабле.",
     "strDesc": "[us] [shows] [them] свои товары черного рынка."
   },
   "GUITradeAllowOKLGFixerTrustIssues": {
-    "strTitle": "Обзор черного рынка OKLG",
+    "strTitle": "Обзор черного рынка ОКЛГ",
     "strTooltip": "Позволяет покупать или продавать предметы из инвентаря или зон бартера, назначенных на вашем корабле.",
     "strDesc": "[us] [shows] [them] свои товары черного рынка."
   },
   "GUITradeAllowOKLGLicensed": {
-    "strTitle": "Обзор лицензированного киоска OKLG",
+    "strTitle": "Обзор лицензированного киоска ОКЛГ",
     "strDesc": "[us] [uses] своё разрешение, чтобы начать торговлю с [them-ins].",
     "strTooltip": "Позволяет покупать или продавать предметы из инвентаря или зон бартера, назначенных на вашем корабле."
   },
   "GUITradeBuyOKLGLicense": {
     "strTitle": "Купить лицензию на 24 часа ($5000)",
-    "strDesc": "[us] [requests] Желтую лицензию на утилизацию Ayotimiwa.",
+    "strDesc": "[us] [requests] Желтую лицензию на утилизацию Айотимива.",
     "strTooltip": "Покупает 24-часовую \"Желтую\" официальную лицензию на утилизацию."
   },
   "GUITradeBuyOKLGLicenseAllow": {
     "strTitle": "Разрешить покупку лицензии на утилизацию",
-    "strDesc": "[us] [purchases] Желтую лицензию на утилизацию Ayotimiwa."
+    "strDesc": "[us] [purchases] Желтую лицензию на утилизацию Айотимива."
   },
   "GUITradeBuyOKLGLicenseB": {
     "strTitle": "Купить лицензию на 72 часа ($13500)",
-    "strDesc": "[us] [requests] Красную лицензию на утилизацию Ayotimiwa.",
+    "strDesc": "[us] [requests] Красную лицензию на утилизацию Айотимива.",
     "strTooltip": "Покупает 72-часовую \"Красную\" официальную лицензию на утилизацию."
   },
   "GUITradeBuyOKLGLicenseBAllow": {
     "strTitle": "Разрешить покупку лицензии на утилизацию",
-    "strDesc": "[them] [purchases] Красную лицензию на утилизацию Ayotimiwa."
+    "strDesc": "[them] [purchases] Красную лицензию на утилизацию Айотимива."
   },
   "GUITradeBuyOKLGLicenseC": {
     "strTitle": "Купить лицензию на 7 дней ($30000)",
-    "strDesc": "[us] [requests] Синюю лицензию на утилизацию Ayotimiwa.",
+    "strDesc": "[us] [requests] Синюю лицензию на утилизацию Айотимива.",
     "strTooltip": "Покупает 7-дневную \"Синюю \" официальную лицензию на утилизацию."
   },
   "GUITradeBuyOKLGLicenseCAllow": {
     "strTitle": "Разрешить покупку лицензии на утилизацию",
-    "strDesc": "[them] [purchases] Синюю лицензию на утилизацию Ayotimiwa."
+    "strDesc": "[them] [purchases] Синюю лицензию на утилизацию Айотимива."
   },
   "GUITradeBuyOKLGLicenseD": {
     "strTitle": "Купить лицензию на 30 дней ($120000)",
-    "strDesc": "[us] [requests] Серебряную лицензию на утилизацию Ayotimiwa.",
+    "strDesc": "[us] [requests] Серебряную лицензию на утилизацию Айотимива.",
     "strTooltip": "Покупает 30-дневную \"Серебряную\" официальную лицензию на утилизацию."
   },
   "GUITradeBuyOKLGLicenseDAllow": {
     "strTitle": "Разрешить покупку лицензии на утилизацию",
-    "strDesc": "[them] [purchases] Серебряную лицензию на утилизацию Ayotimiwa."
+    "strDesc": "[them] [purchases] Серебряную лицензию на утилизацию Айотимива."
   },
   "GUITradeBuyOKLGLicenseE": {
     "strTitle": "Купить лицензию на 300 дней ($1 миллион)",
-    "strDesc": "[us] [requests] Черную лицензию на утилизацию Ayotimiwa.",
+    "strDesc": "[us] [requests] Черную лицензию на утилизацию Айотимива.",
     "strTooltip": "Покупает 300-дневную \"Черную\" официальную лицензию на утилизацию."
   },
   "GUITradeBuyOKLGLicenseEAllow": {
     "strTitle": "Разрешить покупку лицензии на утилизацию",
-    "strDesc": "[them] [purchases] Черную лицензию на утилизацию Ayotimiwa."
+    "strDesc": "[them] [purchases] Черную лицензию на утилизацию Айотимива."
   },
   "GUITradeBuyOKLGLicenseDeny": {
     "strTitle": "Отклонить покупку лицензии на утилизацию",
-    "strDesc": "[them] не может позволить себе лицензию на утилизацию Ayotimiwa."
+    "strDesc": "[them] не может позволить себе лицензию на утилизацию Айотимива."
   },
   "GUITradeCheckOKLGLicensed": {
-    "strTitle": "Проверить наличие лицензии на утилизацию OKLG",
-    "strDesc": "[us] [asks] у [them-gen] действующую лицензию на утилизацию Ayotimiwa."
+    "strTitle": "Проверить наличие лицензии на утилизацию ОКЛГ",
+    "strDesc": "[us] [asks] у [them-gen] действующую лицензию на утилизацию Айотимива."
   },
   "GUITradeDenyOKLGLicensed": {
-    "strTitle": "Отказать в доступе к киоску лицензий на утилизацию OKLG",
-    "strDesc": "Доступ запрещен. Для доступа к этой услуге требуется лицензия на утилизацию Ayotimiwa.\nПожалуйста, сначала приобретите лицензию на утилизацию Ayotimiwa здесь."
+    "strTitle": "Отказать в доступе к киоску лицензий на утилизацию ОКЛГ",
+    "strDesc": "Доступ запрещен. Для доступа к этой услуге требуется лицензия на утилизацию Айотимива.\nПожалуйста, сначала приобретите лицензию на утилизацию Айотимива здесь."
   },
   "GUITradeDenyOKLGLicensedExpiredCheck": {
     "strTitle": "Проверить, истекла ли лицензия игрока",
     "strDesc": "[us] [presents] [them] свою лицензию на утилизацию."
   },
   "GUITradeDenyOKLGLicensedExpired": {
-    "strTitle": "Отказать в доступе к киоску лицензий на утилизацию OKLG (Истекла)",
-    "strDesc": "Доступ запрещен. Срок действия лицензии на утилизацию Ayotimiwa истек.\nПожалуйста, приобретите новую лицензию на утилизацию Ayotimiwa здесь, чтобы возобновить торговлю."
+    "strTitle": "Отказать в доступе к киоску лицензий на утилизацию ОКЛГ (Истекла)",
+    "strDesc": "Доступ запрещен. Срок действия лицензии на утилизацию Айотимива истек.\nПожалуйста, приобретите новую лицензию на утилизацию Айотимива здесь, чтобы возобновить торговлю."
   },
   "GUITradeKiosk": {
     "strTitle": "Торговля",
@@ -10052,7 +10052,7 @@
   },
   "JOBHeavy1TellThemWhoSentYouFail": {
     "strTitle": "Передать ясное послание",
-    "strDesc": "[them] [is] не испытывает достаточно боли или страха, чтобы [us] передал ясное послание."
+    "strDesc": "[them] [is] не испытывает достаточно боли или страха, чтобы [us] передал[us-ends] ясное послание."
   },
   "JOBDeadBody1Do": {
     "strTitle": "Изучить медицинское состояние",
@@ -10272,7 +10272,7 @@
   },
   "AVClub_The_Return_Listen": {
     "strTitle": "Прислушаться",
-    "strDesc": "Где-то вдалеке раздается жалобный крик: <i>\"Чжоу? Ты где? Чжоу?\"</i>\n\nЭтот крик хорошо известен на К-ЛЕГе. Возможно, реже встречается на Флотилии. Приближается AyoSec.\n\n\"Это облава!\" Комната взрывается хаосом. Горстка людей бежит к двери. Идут они за этой группой или нет, лучше не задерживаться, чтобы это выяснить.\n\nУ вас есть от силы тридцать секунд на действия."
+    "strDesc": "Где-то вдалеке раздается жалобный крик: <i>\"Чжоу? Ты где? Чжоу?\"</i>\n\nЭтот крик хорошо известен на К-ЛЕГе. Возможно, реже встречается на Флотилии. Приближается АйоСек.\n\n\"Это облава!\" Комната взрывается хаосом. Горстка людей бежит к двери. Идут они за этой группой или нет, лучше не задерживаться, чтобы это выяснить.\n\nУ вас есть от силы тридцать секунд на действия."
   },
   "AVClub_The_Return_Cops_MakeBreak": {
     "strTitle": "Попытаться прорваться вместе с толпой",
@@ -11055,7 +11055,7 @@
   },
   "PLOT_MessengerCorp_OfferReply15": {
     "strTitle": "Предложение",
-    "strDesc": "[us] обнаружил доказательства несоблюдения местной корпорацией межколониальных правил и [asks] [them] тихо поговорить с [3rd] о следующих шагах, пока корпорация не спохватилась или не нанесла ответный удар."
+    "strDesc": "[us] обнаружил[us-ends] доказательства несоблюдения местной корпорацией межколониальных правил и [asks] [them] тихо поговорить с [3rd] о следующих шагах, пока корпорация не спохватилась или не нанесла ответный удар."
   },
   "PLOT_MessengerCorp_OfferReply16": {
     "strTitle": "Предложение",
@@ -11221,11 +11221,11 @@
   },
   "PLOT_MessengerFamily_OfferReply05": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [outlines] вкратце отчужденные отношения с членом семьи, которые [us-subj] хотел бы восстановить, и [asks] [them] поговорить с [3rd], чтобы помочь [us-obj]."
+    "strDesc": "[us] [outlines] вкратце отчужденные отношения с членом семьи, которые [us-subj] хотел[us-ends] бы восстановить, и [asks] [them] поговорить с [3rd], чтобы помочь [us-obj]."
   },
   "PLOT_MessengerFamily_OfferReply06": {
     "strTitle": "Предложение",
-    "strDesc": "[us] потерял связь с важным членом семьи и [asks] [them] поговорить с [3rd], чтобы помочь [us-obj] восстановить связь."
+    "strDesc": "[us] потерял[us-ends] связь с важным членом семьи и [asks] [them] поговорить с [3rd], чтобы помочь [us-obj] восстановить связь."
   },
   "PLOT_MessengerFamily_OfferReply07": {
     "strTitle": "Предложение",
@@ -11439,7 +11439,7 @@
   },
   "PLOT_MessengerLegal_OfferReply12": {
     "strTitle": "Предложение",
-    "strDesc": "[us] участвовал в том, что оказалось незаконной схемой, и [wants] заключить сделку со следствием. [us-subj] [asks] [them] поговорить с офицером [3rd] о вариантах для [us-gen], прежде чем [us-contractIs] будет готов признаться."
+    "strDesc": "[us] участвовал[us-ends] в том, что оказалось незаконной схемой, и [wants] заключить сделку со следствием. [us-subj] [asks] [them] поговорить с офицером [3rd] о вариантах для [us-gen], прежде чем [us-contractIs] будет готов признаться."
   },
   "PLOT_MessengerLegal_OfferReply13": {
     "strTitle": "Предложение",
@@ -11451,11 +11451,11 @@
   },
   "PLOT_MessengerLegal_OfferReply15": {
     "strTitle": "Предложение",
-    "strDesc": "[us] приобрел право собственности на обустроенную часть станции и [wants] начать собирать арендную плату и дивиденды, но [needs] поддержки местной власти, чтобы делать это безопасно. [us-subj] [asks] [them] поговорить с офицером [3rd] от имени [us-gen]."
+    "strDesc": "[us] приобрел[us-ends] право собственности на обустроенную часть станции и [wants] начать собирать арендную плату и дивиденды, но [needs] поддержки местной власти, чтобы делать это безопасно. [us-subj] [asks] [them] поговорить с офицером [3rd] от имени [us-gen]."
   },
   "PLOT_MessengerLegal_OfferReply16": {
     "strTitle": "Предложение",
-    "strDesc": "[us] устал от того, что местные банды вымогают деньги за \"защиту\" бизнеса [us-gen]. [us-subj] [asks] [them] поговорить с офицером [3rd] от имени [us-gen]."
+    "strDesc": "[us] устал[us-ends] от того, что местные банды вымогают деньги за \"защиту\" бизнеса [us-gen]. [us-subj] [asks] [them] поговорить с офицером [3rd] от имени [us-gen]."
   },
   "PLOT_MessengerLegal_OfferReply17": {
     "strTitle": "Предложение",
@@ -11762,7 +11762,7 @@
   },
   "PLOTChoicePanhandling_SolicitPlayerEnd": {
     "strTitle": "Попросили денег",
-    "strDesc": "[us] попросил у [them-gen] денег."
+    "strDesc": "[us] попросил[us-ends] у [them-gen] денег."
   },
   "PLOTFixerTrustIssuesStart": {
     "strTitle": "Триггер начала сюжета с проблемами доверия к фиксеру",
@@ -11790,11 +11790,11 @@
   },
   "PLOT_Lonesome_StartTrigger": {
     "strTitle": "Триггер начала сюжета одиночества",
-    "strDesc": "[us] начал думать об одиночестве."
+    "strDesc": "[us] начал[us-ends] думать об одиночестве."
   },
   "PLOT_Lonesome_Stage01Trigger": {
     "strTitle": "Триггер перехода к 1-й стадии сюжета одиночества",
-    "strDesc": "[us] начал думать об одиночестве."
+    "strDesc": "[us] начал[us-ends] думать об одиночестве."
   },
   "PLOT_Lonesome_Stage01EndTrigger": {
     "strTitle": "Триггер окончания 1-й стадии сюжета одиночества",
@@ -12041,7 +12041,7 @@
   },
   "PLOT_ScavFetch_DeliverTrigger": {
     "strTitle": "Триггер доставки в сюжете с добычей мусорщика",
-    "strDesc": "[us] доставил то, что хотел [them]. Возможно, [us-subj] [can] искать больше в будущем."
+    "strDesc": "[us] доставил[us-ends] то, что хотел [them]. Возможно, [us-subj] [can] искать больше в будущем."
   },
   "PLOT_ScavFetch_EndTrigger": {
     "strTitle": "Триггер окончания сюжета с добычей мусорщика",
@@ -12061,11 +12061,11 @@
   },
   "PLOT_ScavFetch02_OfferTrigger": {
     "strTitle": "Триггер предложения в сюжете с добычей мусорщика",
-    "strDesc": "[us] должен принести [them] 4 регулятора забора RCS марки Kang."
+    "strDesc": "[us] должен принести [them] 4 регулятора забора РСУ марки Kang."
   },
   "PLOT_ScavFetch02_Deliver": {
-    "strTitle": "Доставить регулятор забора RCS Kang",
-    "strDesc": "[us] [gives] [them] регулятор забора RCS марки Kang."
+    "strTitle": "Доставить регулятор забора РСУ Kang",
+    "strDesc": "[us] [gives] [them] регулятор забора РСУ марки Kang."
   },
   "ACTPlayGameOver": {
     "strTitle": "Конец игры",
@@ -12073,7 +12073,7 @@
   },
   "ACTPlayGameOverBoss": {
     "strTitle": "Конец игры",
-    "strDesc": "КОНЕЦ ИГРЫ. [us] был(а) так близок(ка) к победе. Может, в следующий раз. [us] [stops] играть в [them]."
+    "strDesc": "КОНЕЦ ИГРЫ. [us] был[us-ends] так близок(ка) к победе. Может, в следующий раз. [us] [stops] играть в [them]."
   },
   "ACTPlayGameStopShift": {
     "strDesc": "[us] [stops] играть на [them-acc] из-за смены."
@@ -12178,7 +12178,7 @@
   },
   "ACTStorageBinFloor1x101PatchAllow": {
     "strTitle": "Залатать",
-    "strDesc": "[us] залатан(а)."
+    "strDesc": "[us] залатан[us-ends]."
   },
   "ACTStudySkill": {
     "strTitle": "Изучение: Тренировка навыка",
@@ -12191,15 +12191,15 @@
   },
   "ACTStudySkillDeny": {
     "strTitle": "Сейчас не интересно",
-    "strDesc": "[us] [is] сейчас не заинтересован(а) в занятиях с [them-ins]."
+    "strDesc": "[us] [is] сейчас не заинтересован[us-ends] в занятиях с [them-ins]."
   },
   "ACTStudySkillDenyContact": {
     "strTitle": "Хочет общения",
-    "strDesc": "[us] [is] сейчас не заинтересован(а) в занятиях с [them-ins], потому что [us-subj] предпочел(ла) бы с кем-нибудь поговорить."
+    "strDesc": "[us] [is] сейчас не заинтересован[us-ends] в занятиях с [them-ins], потому что [us-subj] предпочел[us-ends](ла) бы с кем-нибудь поговорить."
   },
   "ACTStudySkillDenyMeaning": {
     "strTitle": "Хочет смысла",
-    "strDesc": "[us] [is] сейчас не заинтересован(а) в занятиях с [them-ins], потому что [us-subj] предпочел(ла) бы искать смысл и красоту в жизни."
+    "strDesc": "[us] [is] сейчас не заинтересован[us-ends] в занятиях с [them-ins], потому что [us-subj] предпочел[us-ends](ла) бы искать смысл и красоту в жизни."
   },
   "ACTStudySkillDenyTypeless": {
     "strTitle": "Хочет смысла",
@@ -12211,7 +12211,7 @@
   },
   "ACTStudySkillAllow": {
     "strTitle": "Подготовка к изучению",
-    "strDesc": "[us] готовится к занятиям с [them-ins], размышляя о том, что [us] уже узнал(а) и как это связано со своим опытом."
+    "strDesc": "[us] готовится к занятиям с [them-ins], размышляя о том, что [us] уже узнал[us-ends] и как это связано со своим опытом."
   },
   "ACTStudySkillAllowCont": {
     "strTitle": "Продолжение изучения",
@@ -12361,7 +12361,7 @@
   },
   "ACTStudySkillContChallengeWin": {
     "strTitle": "Изучение: Эврика!",
-    "strDesc": "[us] связал(а) воедино озарения, мотивирующие к более глубокому изучению [them]."
+    "strDesc": "[us] связал[us-ends] воедино озарения, мотивирующие к более глубокому изучению [them]."
   },
   "ACTStudySkillOver": {
     "strTitle": "Усталость от учебы",
@@ -12369,7 +12369,7 @@
   },
   "ACTStudySkillOverChallenge": {
     "strTitle": "Усталость от учебы",
-    "strDesc": "[us] почти разобрался(лась), но [isn't] уверен(а), что это стоило усилий."
+    "strDesc": "[us] почти разобрался(лась), но [isn't] уверен[us-ends], что это стоило усилий."
   },
   "ACTStudySkillStop": {
     "strDesc": "[us] [stops] занятия с [them-ins]."
@@ -12529,7 +12529,7 @@
   },
   "ACTWall1x1PatchAllow": {
     "strTitle": "Залатать",
-    "strDesc": "[us] залатан(а)."
+    "strDesc": "[us] залатан[us-ends]."
   },
   "ACTWallPlastic1x1Patch": {
     "strTitle": "Залатать",
@@ -12538,7 +12538,7 @@
   },
   "ACTWallPlastic1x1PatchAllow": {
     "strTitle": "Залатать",
-    "strDesc": "[us] залатан(а)."
+    "strDesc": "[us] залатан[us-ends]."
   },
   "ACTWallAeroToggleLayout": {
     "strTitle": "Изменить компоновку",
@@ -12547,27 +12547,27 @@
   },
   "ACTWallAeroFlip1x1Allow": {
     "strTitle": "Изменить компоновку",
-    "strDesc": "[us] изменен(а) на квадратную компоновку."
+    "strDesc": "[us] изменен[us-ends] на квадратную компоновку."
   },
   "ACTWallAeroFlip1x1SqAllow": {
     "strTitle": "Изменить компоновку",
-    "strDesc": "[us] изменен(а) на угловую компоновку."
+    "strDesc": "[us] изменен[us-ends] на угловую компоновку."
   },
   "ACTWallAeroMirror1x2SlantAllow": {
     "strTitle": "Изменить компоновку",
-    "strDesc": "[us] изменен(а) на зеркальную компоновку."
+    "strDesc": "[us] изменен[us-ends] на зеркальную компоновку."
   },
   "ACTWallAeroMirror1x2SlantBAllow": {
     "strTitle": "Изменить компоновку",
-    "strDesc": "[us] изменен(а) на зеркальную компоновку."
+    "strDesc": "[us] изменен[us-ends] на зеркальную компоновку."
   },
   "ACTWallAeroMirror1x3SlantAllow": {
     "strTitle": "Изменить на зеркальную компоновку",
-    "strDesc": "[us] изменен(а) на зеркальную компоновку."
+    "strDesc": "[us] изменен[us-ends] на зеркальную компоновку."
   },
   "ACTWallAeroMirror1x3SlantBAllow": {
     "strTitle": "Изменить на зеркальную компоновку",
-    "strDesc": "[us] изменен(а) на зеркальную компоновку."
+    "strDesc": "[us] изменен[us-ends] на зеркальную компоновку."
   },
   "ACTWallWindow1x1Patch": {
     "strTitle": "Залатать",
@@ -12576,7 +12576,7 @@
   },
   "ACTWallWindow1x1PatchAllow": {
     "strTitle": "Залатать",
-    "strDesc": "[us] залатан(а)."
+    "strDesc": "[us] залатан[us-ends]."
   },
   "ACTWallWindow1x1SqPatch": {
     "strTitle": "Залатать",
@@ -12585,7 +12585,7 @@
   },
   "ACTWallWindow1x1SqPatchAllow": {
     "strTitle": "Залатать",
-    "strDesc": "[us] залатан(а)."
+    "strDesc": "[us] залатан[us-ends]."
   },
   "ACTWallWindowToggleLayout": {
     "strTitle": "Изменить компоновку",
@@ -12594,11 +12594,11 @@
   },
   "ACTWallWindowFlip1x1Allow": {
     "strTitle": "Изменить компоновку",
-    "strDesc": "[us] изменен(а) на квадратную компоновку."
+    "strDesc": "[us] изменен[us-ends] на квадратную компоновку."
   },
   "ACTWallWindowFlip1x1SqAllow": {
     "strTitle": "Изменить компоновку",
-    "strDesc": "[us] изменен(а) на угловую компоновку."
+    "strDesc": "[us] изменен[us-ends] на угловую компоновку."
   },
   "AIModeDisable": {
     "strTitle": "Поведение: Ручное",
@@ -12618,7 +12618,7 @@
   },
   "QABStunned": {
     "strTitle": "Оглушение...",
-    "strDesc": "[us] [is] сейчас оглушен(а)."
+    "strDesc": "[us] [is] сейчас оглушен[us-ends]."
   },
   "MSDestroyMeat": {
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
@@ -13492,7 +13492,7 @@
     "strDesc": "[us] [switches] on."
   },
   "MSSwitchSwitchOnAllowTut": {
-    "strTitle": "Версия обучения OKLG Chargen",
+    "strTitle": "Версия обучения ОКЛГ Chargen",
     "strDesc": "[us] [switches] on."
   },
   "MSSwitch02SwitchOnAllow": {
@@ -13692,7 +13692,7 @@
   },
   "FFWDEventBrave": {
     "strTitle": "Вдохновение (Храбрый)",
-    "strDesc": "[us] вдохновил [them], встретив страхи и трудности лицом к лицу."
+    "strDesc": "[us] вдохновил[us-ends] [them], встретив страхи и трудности лицом к лицу."
   },
   "FFWDEventCharismatic": {
     "strTitle": "Вдохновение (Харизматичный)",
@@ -13776,7 +13776,7 @@
   },
   "FFWDEventMoodHygienePoor": {
     "strTitle": "Критика гигиены",
-    "strDesc": "[us] раскритиковал [them] за отталкивающие привычки в плане гигиены."
+    "strDesc": "[us] раскритиковал[us-ends] [them] за отталкивающие привычки в плане гигиены."
   },
   "FFWDEventMoodAchievement": {
     "strTitle": "Жалобы на бесполезность",
@@ -13784,7 +13784,7 @@
   },
   "FFWDEventMoodAltruismThem": {
     "strTitle": "Жалобы на эгоизм",
-    "strDesc": "[us] пожаловался на то, что [them] слишком эгоистичен."
+    "strDesc": "[us] [complains] на то, что [them] слишком эгоистичен."
   },
   "FFWDEventMoodAltruism": {
     "strTitle": "Жалобы на заслуженное",
@@ -13804,7 +13804,7 @@
   },
   "FFWDEventMoodMeaning": {
     "strTitle": "Жалобы на бессмысленность",
-    "strDesc": "[us] пожаловался [them-dat] на нехватку смысла и красоты в жизни."
+    "strDesc": "[us] [complains] [them-dat] на нехватку смысла и красоты в жизни."
   },
   "FFWDEventMoodSelfRespect": {
     "strTitle": "Жалобы на самоуважение",
@@ -13832,7 +13832,7 @@
   },
   "FFWDEventSoloRememberFamily": {
     "strTitle": "Воспоминания о семье",
-    "strDesc": "[us] вспомнил семью, думая о прошлых разговорах и моментах с [them-ins]."
+    "strDesc": "[us] вспомнил[us-ends] семью, думая о прошлых разговорах и моментах с [them-ins]."
   },
   "FFWDEventConverseFamily": {
     "strTitle": "Общение с семьей",
@@ -13848,19 +13848,19 @@
   },
   "FFWDEventSoloRememberLover": {
     "strTitle": "Воспоминания о возлюбленном",
-    "strDesc": "[us] фантазировал о близости с [them-ins]."
+    "strDesc": "[us] фантазировал[us-ends] о близости с [them-ins]."
   },
   "FFWDEventConverseLover": {
     "strTitle": "Общение с возлюбленным",
-    "strDesc": "[us] нашел момент, чтобы разделить близость с [them-ins]."
+    "strDesc": "[us] нашел[us-ends] момент, чтобы разделить близость с [them-ins]."
   },
   "FFWDEventConversePartner": {
     "strTitle": "Общение с напарником по циклу",
-    "strDesc": "[us] нашел момент, чтобы разделить близость с [them-ins] как напарники по циклу. Поддерживая этот огонек."
+    "strDesc": "[us] нашел[us-ends] момент, чтобы разделить близость с [them-ins] как напарники по циклу. Поддерживая этот огонек."
   },
   "FFWDEventSoloRememberEx": {
     "strTitle": "Мечты о потерянной любви",
-    "strDesc": "[us] фантазировал об утраченной химии с [them-ins], до того как все остыло."
+    "strDesc": "[us] фантазировал[us-ends] об утраченной химии с [them-ins], до того как все остыло."
   },
   "FFWDEventSoloRememberIntimacy": {
     "strTitle": "Мечты о близости",
@@ -13868,27 +13868,27 @@
   },
   "FFWDEventConverseEx": {
     "strTitle": "Общение с бывшим",
-    "strDesc": "[us] устроил мерзкую ссору с [them-ins] как бывшие возлюбленные."
+    "strDesc": "[us] устроил[us-ends] мерзкую ссору с [them-ins] как бывшие возлюбленные."
   },
   "FFWDEventSoloForgivingEnemy": {
     "strTitle": "Мечты о примирении",
-    "strDesc": "[us] размышлял о способах простить и разрешить конфликты и вражду со своим врагом [them-ins]."
+    "strDesc": "[us] размышлял[us-ends] о способах простить и разрешить конфликты и вражду со своим врагом [them-ins]."
   },
   "FFWDEventSoloVengeance": {
     "strTitle": "Мечты о мести",
-    "strDesc": "[us] мечтал дать их врагу [them] то, что он заслуживает."
+    "strDesc": "[us] мечтал[us-ends] дать их врагу [them] то, что он заслуживает."
   },
   "FFWDEventSoloCruelEnemy": {
     "strTitle": "Мечты о мести",
-    "strDesc": "[us] наслаждался грезами о том, как [us-pos] враг [them] подвергается ужасной участи."
+    "strDesc": "[us] [daydreams] о том, как [us-pos] враг [them] подвергается ужасной участи."
   },
   "FFWDEventSoloCruel": {
     "strTitle": "Мечты о мести",
-    "strDesc": "[us] представлял, как срывает свою агрессию на невинных космонавтах или петвэрах."
+    "strDesc": "[us] представлял[us-ends], как срывает свою агрессию на невинных космонавтах или петвэрах."
   },
   "FFWDEventSoloComplacent": {
     "strTitle": "Обретение удовлетворения",
-    "strDesc": "[us] находил удовлетворение в мелочах. Секрет счастья — желать того, что у тебя есть."
+    "strDesc": "[us] находил[us-ends] удовлетворение в мелочах. Секрет счастья — желать того, что у тебя есть."
   },
   "FFWDEventSoloPatient": {
     "strTitle": "Терпеливое ожидание",
@@ -13896,15 +13896,15 @@
   },
   "FFWDEventSoloImpatient": {
     "strTitle": "Нетерпеливые муки о времени",
-    "strDesc": "[us] мучился из-за потраченного впустую времени. Время и прилив никого не ждут."
+    "strDesc": "[us] [suffers] из-за потраченного впустую времени. Время и прилив никого не ждут."
   },
   "FFWDEventApathetic": {
     "strTitle": "Плыть по течению",
-    "strDesc": "[us] наслаждался моментом, не суетясь по пустякам. Что будет, то будет."
+    "strDesc": "[us] [enjoys] момент, не суетясь по пустякам. Что будет, то будет."
   },
   "FFWDEventSkillSpaceship": {
     "strTitle": "Инженерное проектирование корабля",
-    "strDesc": "[us] мечтал о перепроектировании корабля."
+    "strDesc": "[us] мечтал[us-ends] о перепроектировании корабля."
   },
   "FFWDEventSkillSoftware": {
     "strTitle": "Обновление программного обеспечения",
@@ -13912,22 +13912,22 @@
   },
   "FFWDEventSkillElectronicBatteries": {
     "strTitle": "Обновление батарей",
-    "strDesc": "[us] почистил контакты и убрал коррозию на [them-acc]."
+    "strDesc": "[us] почистил[us-ends] контакты и убрал коррозию на [them-acc]."
   },
   "FFWDEventSkillElectronic": {
     "strTitle": "Обновление электроники",
-    "strDesc": "[us] потратил время на перемонтаж проводки [them]."
+    "strDesc": "[us] потратил[us-ends] время на перемонтаж проводки [them]."
   },
   "FFWDEventAdmiringShipParts": {
     "strTitle": "Уборка корабля",
-    "strDesc": "[us] восхищался [them]. Разве это не прекрасно?"
+    "strDesc": "[us] [admires] [them-acc]. Разве это не прекрасно?"
   },
   "FFWDEventFinickyCleaningShipParts": {
     "strTitle": "Уборка корабля",
     "strDesc": "[us] снова почистил [them], просто на всякий случай."
   },
   "FFWDEventTendingShipParts": {
-    "strDesc": "[us] ковырялся в [them]."
+    "strDesc": "[us] [inspects] [them-acc]."
   },
   "FFWDEventMakeMessShipParts": {
     "strTitle": "Уборка корабля",
@@ -14606,22 +14606,22 @@
     "strDesc": "Раскрывает, каким фракциям может быть интересно узнать о гибели [them-gen]."
   },
   "Plot_Whodunnit_ExamineForFactionReplyShipbreaker": {
-    "strDesc": "[them] [is] разборщик кораблей — самая распространённая душа на Кладбище. Сообщить другу или ближайшему родственнику было бы добрым поступком, но сообщение AyoSec или другому разборщику может принести благосклонность или награду."
+    "strDesc": "[them] [is] разборщик кораблей — самая распространённая душа на Кладбище. Сообщить другу или ближайшему родственнику было бы добрым поступком, но сообщение АйоСек или другому разборщику может принести благосклонность или награду."
   },
   "Plot_Whodunnit_ExamineForFactionReplyCriminal": {
-    "strDesc": "[them] [is] преступник. Сообщение кому-то влиятельному в криминальном мире или офицеру AyoSec, скорее всего, принесёт благосклонность или награду от соответствующей стороны."
+    "strDesc": "[them] [is] преступник. Сообщение кому-то влиятельному в криминальном мире или офицеру АйоСек, скорее всего, принесёт благосклонность или награду от соответствующей стороны."
   },
   "Plot_Whodunnit_ExamineForFactionReplyPirate": {
     "strDesc": "[them] [is] изгой, которого уважают немногие, но чью смерть многие бы отпраздновали. Если вы найдёте кого-то, кто считает [them-acc] врагом, вы можете обрести друга. В противном случае местные сотрудники службы безопасности всегда рады сообщить об очередной угрозе, которая больше не представляет опасности для их юрисдикции."
   },
   "Plot_Whodunnit_ExamineForFactionReplyLEO": {
-    "strDesc": "[them] [is] подрядчик, работающий на частную военную компанию AyoSec. Сообщение менеджеру корпорации Ayotimiwa или другому офицеру AyoSec может принести благосклонность или награду."
+    "strDesc": "[them] [is] подрядчик, работающий на частную военную компанию АйоСек. Сообщение менеджеру корпорации Айотимива или другому офицеру АйоСек может принести благосклонность или награду."
   },
   "Plot_Whodunnit_ExamineForFactionReplyManager": {
-    "strDesc": "[them] [is] сотрудник корпорации Ayotimiwa. Сообщение AyoSec или менеджеру корпорации Ayotimiwa может принести благосклонность или награду."
+    "strDesc": "[them] [is] сотрудник корпорации Айотимива. Сообщение АйоСек или менеджеру корпорации Айотимива может принести благосклонность или награду."
   },
   "Plot_Whodunnit_ExamineForFactionReplyBartender": {
-    "strDesc": "[them] [is] бармен, а значит, [them-subj], скорее всего, [was] хорошо известен[them-endsadj] и имел[them-ends] обширные связи. Сообщение другому бармену или офицеру AyoSec может принести благосклонность или награду."
+    "strDesc": "[them] [is] бармен, а значит, [them-subj], скорее всего, [was] хорошо известен[them-endsadj] и имел[them-ends] обширные связи. Сообщение другому бармену или офицеру АйоСек может принести благосклонность или награду."
   },
   "Plot_Whodunnit_ExamineForFactionReplyUnknown": {
     "strDesc": "Принадлежность или род занятий [them-gen] неясны."
@@ -15068,11 +15068,11 @@
   },
   "PLOT_Merga_MergaKnownTrigger": {
     "strTitle": "Триггер перехода к этапу осведомленности о Мерге в сюжете Мерги",
-    "strDesc": "[us] рискнул жизнью, чтобы столкнуться с порождениями глубокой истины."
+    "strDesc": "[us] рискнул[us-ends] жизнью, чтобы столкнуться с порождениями глубокой истины."
   },
   "PLOT_Merga_EndgamePreparedTrigger": {
     "strTitle": "Триггер перехода к этапу подготовки эндшпиля сюжета Мерги",
-    "strDesc": "[us] собрал и подготовил эндшпиль, связанный с глубокой истиной."
+    "strDesc": "[us] собрал[us-ends] и подготовил эндшпиль, связанный с глубокой истиной."
   },
   "PLOT_Merga_EndgameCompletedTrigger": {
     "strTitle": "Триггер перехода к этапу завершения эндшпиля сюжета Мерги",
@@ -15080,12 +15080,12 @@
   },
   "PLOT_Merga_EndTrigger": {
     "strTitle": "Триггер перехода к финальному этапу сюжета Мерги",
-    "strDesc": "[us] завершил сюжет Мерги."
+    "strDesc": "[us] завершил[us-ends] сюжет Мерги."
   },
   "PLOT_Merga_WhispersFound01": {
     "strTitle": "Просмотр новостей: пропажа любимой артистки",
     "strTooltip": "Обратите больше внимания на новости, чтобы узнать подробности о пропаже любимой артистки с Венеры.",
-    "strDesc": "Толпа любопытных космонавтов собирается вокруг телевизора и бормочет друг другу, пока программа OWNG \"Коротко о новостях\" сообщает Внутренним Планетам о последних событиях.\n\nВы протискиваетесь между двумя убитыми горем профсоюзными рабочими в скафандрах, чтобы мельком взглянуть на причину переполоха. На экране вы видите кадры с красивой женщиной в красном платье. Монтаж быстро сменяет последовательности: женщина на сцене поет в атмосферном лаунже на фоне бархатных портьер, та же женщина убегает от папарацци и надвигает солнцезащитные очки на глаза, серия фотографий, где она идет под руку с лихим спортсменом, которого вы не узнаете.\n\nПоверх всего этого наложена тревожная бегущая строка жирными буквами:\n\nВЕНЕРИАНСКАЯ ПОП-ИКОНА КАМЕЛИЯ МИДДЛМИСТ, ТАКЖЕ ИЗВЕСТНАЯ КАК МИСС М, ВСЕ ЕЩЕ ПРОПАЛА БЕЗ ВЕСТИ.\n\nРядом с вами молодая женщина опускает голову и прикрывает глаза рукой.\n\n\"Вот же высокомерный ублюдок\", — бормочет она в пустоту.\n\n\"Кто?\" — спрашиваете вы.\n\n\"А сам как думаешь\", — говорит она и кивает в сторону экрана. На кадрах снова появляется лихой спортсмен, Рекс Корин, на этот раз садящийся в маневренный гоночный корабль RCS на Гран-при Энкантадо. Более поздние кадры показывают, как Корин поднимает трофей.\n\n\"Эти зазнавшиеся выжигатели нитро все на одно лицо\", — говорит женщина и отходит, чтобы взять себя в руки.\n\nНа боковой панели показано расписание предстоящих трансляций. Большинство собравшихся космонавтов, кажется, прилипли к телевизору.\n"
+    "strDesc": "Толпа любопытных космонавтов собирается вокруг телевизора и бормочет друг другу, пока программа OWNG \"Коротко о новостях\" сообщает Внутренним Планетам о последних событиях.\n\nВы протискиваетесь между двумя убитыми горем профсоюзными рабочими в скафандрах, чтобы мельком взглянуть на причину переполоха. На экране вы видите кадры с красивой женщиной в красном платье. Монтаж быстро сменяет последовательности: женщина на сцене поет в атмосферном лаунже на фоне бархатных портьер, та же женщина убегает от папарацци и надвигает солнцезащитные очки на глаза, серия фотографий, где она идет под руку с лихим спортсменом, которого вы не узнаете.\n\nПоверх всего этого наложена тревожная бегущая строка жирными буквами:\n\nВЕНЕРИАНСКАЯ ПОП-ИКОНА КАМЕЛИЯ МИДДЛМИСТ, ТАКЖЕ ИЗВЕСТНАЯ КАК МИСС М, ВСЕ ЕЩЕ ПРОПАЛА БЕЗ ВЕСТИ.\n\nРядом с вами молодая женщина опускает голову и прикрывает глаза рукой.\n\n\"Вот же высокомерный ублюдок\", — бормочет она в пустоту.\n\n\"Кто?\" — спрашиваете вы.\n\n\"А сам как думаешь\", — говорит она и кивает в сторону экрана. На кадрах снова появляется лихой спортсмен, Рекс Корин, на этот раз садящийся в маневренный гоночный корабль РСУ на Гран-при Энкантадо. Более поздние кадры показывают, как Корин поднимает трофей.\n\n\"Эти зазнавшиеся выжигатели нитро все на одно лицо\", — говорит женщина и отходит, чтобы взять себя в руки.\n\nНа боковой панели показано расписание предстоящих трансляций. Большинство собравшихся космонавтов, кажется, прилипли к телевизору.\n"
   },
   "PLOT_Merga_WhispersFound01Reply": {
     "strTitle": "Новости с Тревором Бэнком: Кем была Мисс М?",
@@ -15093,7 +15093,7 @@
   },
   "PLOT_Merga_WhispersFound02": {
     "strTitle": "Просмотр новостей: серия смертей",
-    "strDesc": "[us] [watches] [them] внимательнее и [learns] о загадочной серии смертей в регионе OKLG и за его пределами. Похоже, космонавтов находят мертвыми без видимых причин, кроме почерневшего отпечатка руки на теле.",
+    "strDesc": "[us] [watches] [them] внимательнее и [learns] о загадочной серии смертей в регионе ОКЛГ и за его пределами. Похоже, космонавтов находят мертвыми без видимых причин, кроме почерневшего отпечатка руки на теле.",
     "strTooltip": "Обратите больше внимания на новости, чтобы узнать подробности о странной серии смертей."
   },
   "PLOT_Merga_WhispersFound02Reply": {
@@ -15109,12 +15109,12 @@
     "strDesc": "Не могу перестать думать о пропаже Мисс М из ее дома на аэростате Энкантадо, что на Венере. Готов поспорить, [3rd] тут замешан. Мне плевать, сколько гонок Grande Prêmio [3rd-contractHas] выиграл. Этот тип темный."
   },
   "PLOT_Merga_WhispersFound05": {
-    "strTitle": "Просмотр новостей: чемпион гонок RCS",
+    "strTitle": "Просмотр новостей: чемпион гонок РСУ",
     "strDesc": "[us] [watches] [them] внимательнее и [learns] о венерианской иконе гонок [3rd] и [3rd-pos] недавних скандалах."
   },
   "PLOT_Merga_WhispersFound05Reply": {
-    "strTitle": "Просмотр новостей: чемпион гонок RCS",
-    "strDesc": "Феноменальный гонщик RCS [3rd] выиграл рекордную четвертую гонку Grande Prêmio do Encantado на этой неделе. Подозрения и интриги окружают это в остальном радостное событие, поскольку супруга гонщика, лаунж-певица Камелия Миддлмист, все еще пропадает без вести."
+    "strTitle": "Просмотр новостей: чемпион гонок РСУ",
+    "strDesc": "Феноменальный гонщик РСУ [3rd] выиграл рекордную четвертую гонку Grande Prêmio do Encantado на этой неделе. Подозрения и интриги окружают это в остальном радостное событие, поскольку супруга гонщика, лаунж-певица Камелия Миддлмист, все еще пропадает без вести."
   },
   "PLOT_Merga_WhispersFound06": {
     "strTitle": "Спросить о пропавшей знаменитости",
@@ -15146,15 +15146,15 @@
   },
   "PLOT_Merga_WhispersFound07Reply1": {
     "strTitle": "Обсудить первую теорию о пропавшей знаменитости",
-    "strDesc": "[us] с энтузиазмом [replies] замысловатой историей о заговоре между супругом Миддлмист, знаменитым гонщиком RCS и мужчиной, который владеет клубом, где она поет."
+    "strDesc": "[us] с энтузиазмом [replies] замысловатой историей о заговоре между супругом Миддлмист, знаменитым гонщиком РСУ и мужчиной, который владеет клубом, где она поет."
   },
   "PLOT_Merga_WhispersFound07Reply2": {
     "strTitle": "Обсудить вторую теорию о пропавшей знаменитости",
-    "strDesc": "[us] [says], что [us-subj] смотрел концертные нарезки, сделанные кем-то, кто кажется совершенно неадекватным. [us-subj] [insists], что этот человек как-то замешан."
+    "strDesc": "[us] [says], что [us-subj] смотрел[us-ends] концертные нарезки, сделанные кем-то, кто кажется совершенно неадекватным. [us-subj] [insists], что этот человек как-то замешан."
   },
   "PLOT_Merga_WhispersFound07Reply3": {
     "strTitle": "Обсудить третью теорию о пропавшей знаменитости",
-    "strDesc": "[us] читал на форуме, что у Миддлмист был роман с кем-то из правоохранительных органов. [us-subj] также [insists], что она клон."
+    "strDesc": "[us] читал[us-ends] на форуме, что у Миддлмист был роман с кем-то из правоохранительных органов. [us-subj] также [insists], что она клон."
   },
   "PLOT_Merga_WhispersFound07Reply4": {
     "strTitle": "Обсудить четвертую теорию о пропавшей знаменитости",
@@ -15286,7 +15286,7 @@
   },
   "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Threat_Fail": {
     "strTitle": "Сопротивляться страху",
-    "strDesc": "[us] [says], что ребят с Венеры так просто не напугать, и что, может быть, [them] стоит вернуться в тот темный угол на OKLG, из которого [them-subj] выполз."
+    "strDesc": "[us] [says], что ребят с Венеры так просто не напугать, и что, может быть, [them] стоит вернуться в тот темный угол на ОКЛГ, из которого [them-subj] выполз."
   },
   "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Threat_Succeed": {
     "strTitle": "Поддаться страху",
@@ -15826,19 +15826,19 @@
   },
   "DataWIKIOKLGStats": {
     "strTitle": "Статистика К-Лег",
-    "strDesc": "<b>Правительство:</b> Корпоративная республика\n<b>Глава государства:</b> Начальник порта Адейеми\n<b>Суверенитет:</b> Независимая (принадлежит компании Ayotimiwa Shipbreakers)\n<b>Местоположение:</b> 1036-Ганимед\n<b>Основана:</b> 2032\n<b>Крупные порты:</b> Порт Азикиве\n<b>Промышленность:</b> Строительство космических кораблей\n<b>Валюта:</b> XNY, USD\n<b>Оценка населения:</b> 200 000\n<b>Языки:</b> Английский, Мандарин\n<b>Религии:</b> Банту, Буддизм"
+    "strDesc": "<b>Правительство:</b> Корпоративная республика\n<b>Глава государства:</b> Начальник порта Адейеми\n<b>Суверенитет:</b> Независимая (принадлежит компании Айотимива Shipbreakers)\n<b>Местоположение:</b> 1036-Ганимед\n<b>Основана:</b> 2032\n<b>Крупные порты:</b> Порт Азикиве\n<b>Промышленность:</b> Строительство космических кораблей\n<b>Валюта:</b> XNY, USD\n<b>Оценка населения:</b> 200 000\n<b>Языки:</b> Английский, Мандарин\n<b>Религии:</b> Банту, Буддизм"
   },
   "DataWIKIOKLGHistory": {
     "strTitle": "История К-Лег",
-    "strDesc": "К-Лег была основана в 2032 году как перевалочный пункт для Ayotimiwa, нигерийской судоходной компании. Поселение состояло из пяти сооружений: заправочной станции, склада топлива и припасов, купольного общежития и бара под названием Мескаформ. Из первоначального поселения остались только заправочная станция и бар.\n\nВ 2036 году К-Лег выросла, поскольку практика Ayotimiwa по консервации своих кораблей на Ганимеде позволила корпорации успешно позиционировать себя как утилизатора кораблей. Она принимала крупные контракты от Марса, Земли и Пояса и привлекала таланты и иммигрантов со всей Системы. Позже корпорация приняла материальную и финансовую помощь от Тарсиса для модернизации своей инфраструктуры с целью стать официальной территорией Тарсиса. Однако после нескольких первоначальных выплат переговоры между двумя сторонами зашли в тупик. Материалы, предназначенные для командного и контрольного центра, как утверждается, были использованы для строительства Резиденции Начальника порта, роскошного служебного жилья для этой должности.\n\nПосле Синдрома Кесслера и потери одного из своих крупнейших контрактов К-Лег активно инвестировала в свои верфи и услуги по модернизации в попытке предотвратить долгосрочный экономический упадок."
+    "strDesc": "К-Лег была основана в 2032 году как перевалочный пункт для Айотимива, нигерийской судоходной компании. Поселение состояло из пяти сооружений: заправочной станции, склада топлива и припасов, купольного общежития и бара под названием Мескаформ. Из первоначального поселения остались только заправочная станция и бар.\n\nВ 2036 году К-Лег выросла, поскольку практика Айотимива по консервации своих кораблей на Ганимеде позволила корпорации успешно позиционировать себя как утилизатора кораблей. Она принимала крупные контракты от Марса, Земли и Пояса и привлекала таланты и иммигрантов со всей Системы. Позже корпорация приняла материальную и финансовую помощь от Тарсиса для модернизации своей инфраструктуры с целью стать официальной территорией Тарсиса. Однако после нескольких первоначальных выплат переговоры между двумя сторонами зашли в тупик. Материалы, предназначенные для командного и контрольного центра, как утверждается, были использованы для строительства Резиденции Начальника порта, роскошного служебного жилья для этой должности.\n\nПосле Синдрома Кесслера и потери одного из своих крупнейших контрактов К-Лег активно инвестировала в свои верфи и услуги по модернизации в попытке предотвратить долгосрочный экономический упадок."
   },
   "DataWIKIOKLGShipyard": {
     "strTitle": "Верфь утилизатора К-Лег",
-    "strDesc": "Корабли разбираются в одном из трех Главных Ангаров недалеко от центра Верфи утилизатора. Ayotimiwa максимизирует свою прибыль, выполняя свои контракты как можно быстрее, снимая и спасая сырье и легкодоступные компоненты. Это привело к созданию вторичной экономики на Кладбище из старьевщиков, которые охотятся за более редкими деталями. Разборка может занять несколько недель для небольших судов и до нескольких месяцев для более крупных судов, таких как грузовые корабли глубокого космоса или баржи."
+    "strDesc": "Корабли разбираются в одном из трех Главных Ангаров недалеко от центра Верфи утилизатора. Айотимива максимизирует свою прибыль, выполняя свои контракты как можно быстрее, снимая и спасая сырье и легкодоступные компоненты. Это привело к созданию вторичной экономики на Кладбище из старьевщиков, которые охотятся за более редкими деталями. Разборка может занять несколько недель для небольших судов и до нескольких месяцев для более крупных судов, таких как грузовые корабли глубокого космоса или баржи."
   },
   "DataWIKIOKLGBoneyard": {
     "strTitle": "Кладбище К-Лег",
-    "strDesc": "Вокруг Верфи утилизатора находится Кладбище, где десятки, даже сотни заброшенных кораблей низкого приоритета ждут разборки. Ayotimiwa позволяет старьевщикам рыться в ее обломках в поисках редких или устаревших деталей — публично она осуждает эту практику, но не предпринимает реальных усилий для ее прекращения, — зная, что она извлекает выгоду из вторичной экономики, которую их существование создает на К-Лег, и из потока кораблей, которые ее ищут. Поиск старых или редких деталей в Системе очень часто сводится просто к попытке удачи на К-Лег, что намного дешевле, чем выслеживание оригинального производителя."
+    "strDesc": "Вокруг Верфи утилизатора находится Кладбище, где десятки, даже сотни заброшенных кораблей низкого приоритета ждут разборки. Айотимива позволяет старьевщикам рыться в ее обломках в поисках редких или устаревших деталей — публично она осуждает эту практику, но не предпринимает реальных усилий для ее прекращения, — зная, что она извлекает выгоду из вторичной экономики, которую их существование создает на К-Лег, и из потока кораблей, которые ее ищут. Поиск старых или редких деталей в Системе очень часто сводится просто к попытке удачи на К-Лег, что намного дешевле, чем выслеживание оригинального производителя."
   },
   "DataWIKIAtlantis": {
     "strTitle": "Станция Атлантида, Европа, спутник Юпитера",
@@ -16030,7 +16030,7 @@
   },
   "CGEncShadyDealJoinFail": {
     "strTitle": "РИСК: Присоединиться к схеме (Уличная смекалка)",
-    "strDesc": "План хорош, и вы рады быть в деле. Вы работаете смотрящим несколько недель и попутно зарабатываете деньги.\n\nВы считали главаря честным парнем, поэтому были шокированы, когда однажды ночью в дверь вашего общежития постучали сотрудники AyoSec. По их словам, вы организовали сеть краж и контрабанды.\n\nНа коротком суде ваше слово против их слова, а они уже сдали всю команду. Вас приговаривают к сроку в бригаде Азикиве. Пора закаляться.\n\n"
+    "strDesc": "План хорош, и вы рады быть в деле. Вы работаете смотрящим несколько недель и попутно зарабатываете деньги.\n\nВы считали главаря честным парнем, поэтому были шокированы, когда однажды ночью в дверь вашего общежития постучали сотрудники АйоСек. По их словам, вы организовали сеть краж и контрабанды.\n\nНа коротком суде ваше слово против их слова, а они уже сдали всю команду. Вас приговаривают к сроку в бригаде Азикиве. Пора закаляться.\n\n"
   },
   "CGEncShadyDealIntro": {
     "strTitle": "Темная делишка.",
@@ -16038,15 +16038,15 @@
   },
   "CGEncShadyDealGatherIntel": {
     "strTitle": "Собрать информацию для копов",
-    "strDesc": "Вы отклоняете предложение, но продолжаете следить за участниками. Схема хорошая. Работает как часы. Через пару недель вы знаете все имена, места и время.\n\nВы передаете эту информацию офицеру AyoSec. Они шокированы уровнем детализации. Это не дело всей жизни, но близко к тому.\n\nТеперь у вас есть друг в органах и кое-какая ценная информация впридачу.\n\n"
+    "strDesc": "Вы отклоняете предложение, но продолжаете следить за участниками. Схема хорошая. Работает как часы. Через пару недель вы знаете все имена, места и время.\n\nВы передаете эту информацию офицеру АйоСек. Они шокированы уровнем детализации. Это не дело всей жизни, но близко к тому.\n\nТеперь у вас есть друг в органах и кое-какая ценная информация впридачу.\n\n"
   },
   "CGEncShadyDealBackstab": {
     "strTitle": "Ударить в спину",
-    "strDesc": "Схема хорошая. Но была бы еще лучше, если бы была вашей.\n\nПоэтому вы пару недель ведете себя паинькой в роли смотрящего, попутно распуская среди команды злостные слухи о главаре: что он работает на AyoSec, что он стрижет купюры, что он в любой момент может сдать всё начальству.\n\nПроходит совсем немного времени, и все участники хотят избавиться от этого человека. Вы выступаете в роли рационального актора на собрании, когда все решают избить его до полусмерти на рабочей барже во время следующей смены.\n\nКогда грязная работа сделана, все решают, что теперь аферу должны вести вы. Вы смиренно соглашаетесь.\n\n"
+    "strDesc": "Схема хорошая. Но была бы еще лучше, если бы была вашей.\n\nПоэтому вы пару недель ведете себя паинькой в роли смотрящего, попутно распуская среди команды злостные слухи о главаре: что он работает на АйоСек, что он стрижет купюры, что он в любой момент может сдать всё начальству.\n\nПроходит совсем немного времени, и все участники хотят избавиться от этого человека. Вы выступаете в роли рационального актора на собрании, когда все решают избить его до полусмерти на рабочей барже во время следующей смены.\n\nКогда грязная работа сделана, все решают, что теперь аферу должны вести вы. Вы смиренно соглашаетесь.\n\n"
   },
   "CGEncShadyDealReportThem": {
-    "strTitle": "Сообщить в Ayotimiwa",
-    "strDesc": "Возмущенный этим наглым актом воровства, вы идете прямиком к самому высокопоставленному менеджеру, которого можете найти. Менеджер вызывает прикрепленный отряд AyoSec, и втроем вы вычисляете всех участников схемы.\n\nПрежде чем вы покидаете кабинет, менеджер вручает вам подарок. Это худи Ayotimiwa ограниченной серии. Вот это подарок.\n\n"
+    "strTitle": "Сообщить в Айотимива",
+    "strDesc": "Возмущенный этим наглым актом воровства, вы идете прямиком к самому высокопоставленному менеджеру, которого можете найти. Менеджер вызывает прикрепленный отряд АйоСек, и втроем вы вычисляете всех участников схемы.\n\nПрежде чем вы покидаете кабинет, менеджер вручает вам подарок. Это худи Айотимива ограниченной серии. Вот это подарок.\n\n"
   },
   "CGEncShadyDealViolence": {
     "strTitle": "Спровоцировать насилие",
@@ -16102,7 +16102,7 @@
   },
   "CGEncShipSalvageUtilityPodIntro": {
     "strTitle": "Вспомогательная капсула.",
-    "strDesc": "Вам удается найти наводку на продавца Testudo Melody. Это небольшой корабль с системой жизнеобеспечения, энергией и двигателями, но многие важнейшие компоненты открыты жесткому вакууму, что затрудняет обслуживание без скафандра. Тем не менее, любой корабль может стать способом избежать поденной работы на OKLG.\n\nРегистр Огисо присвоил этому судну ОКС «умеренный», что означает, что оно легально для продажи, но не имеет корабельных систем, кроме базовых для полета и жизнеобеспечения."
+    "strDesc": "Вам удается найти наводку на продавца Testudo Melody. Это небольшой корабль с системой жизнеобеспечения, энергией и двигателями, но многие важнейшие компоненты открыты жесткому вакууму, что затрудняет обслуживание без скафандра. Тем не менее, любой корабль может стать способом избежать поденной работы на ОКЛГ.\n\nРегистр Огисо присвоил этому судну ОКС «умеренный», что означает, что оно легально для продажи, но не имеет корабельных систем, кроме базовых для полета и жизнеобеспечения."
   },
   "CGEncShipSalvageContainerPodTake": {
     "strTitle": "Взять корабль",
@@ -16142,27 +16142,27 @@
   },
   "CGEncRichSchmuckIntro": {
     "strTitle": "Король инкогнито",
-    "strDesc": "Вы пьете в местном кабаке после смены, когда замечаете единорога. Это отпрыск руководителя Ayotimiwa, выбравшийся пообщаться и поразвлечься с простым народом. Вы морщитесь, когда он пытается оплатить напитки в юанях — для таких, как мы, друг, это доллары.\n\nЕсли быть осторожным и удачливым, это может стать возможностью."
+    "strDesc": "Вы пьете в местном кабаке после смены, когда замечаете единорога. Это отпрыск руководителя Айотимива, выбравшийся пообщаться и поразвлечься с простым народом. Вы морщитесь, когда он пытается оплатить напитки в юанях — для таких, как мы, друг, это доллары.\n\nЕсли быть осторожным и удачливым, это может стать возможностью."
   },
   "CGEncRichSchmuckIntroMan": {
     "strTitle": "Король инкогнито",
-    "strDesc": "Вы пьете в местном кабаке после смены, когда замечаете единорога. Это отпрыск руководителя Ayotimiwa, выбравшийся пообщаться и поразвлечься с простым народом. Вы морщитесь, когда он пытается оплатить напитки в юанях — для таких, как мы, друг, это доллары.\n\nЕсли быть осторожным и удачливым, это может стать возможностью."
+    "strDesc": "Вы пьете в местном кабаке после смены, когда замечаете единорога. Это отпрыск руководителя Айотимива, выбравшийся пообщаться и поразвлечься с простым народом. Вы морщитесь, когда он пытается оплатить напитки в юанях — для таких, как мы, друг, это доллары.\n\nЕсли быть осторожным и удачливым, это может стать возможностью."
   },
   "CGEncRichSchmuckIntroWoman": {
     "strTitle": "Король инкогнито",
-    "strDesc": "Вы пьете в местном кабаке после смены, когда замечаете единорога. Это отпрыск руководителя Ayotimiwa, выбравшийся пообщаться и поразвлечься с простым народом. Вы морщитесь, когда он пытается оплатить напитки в юанях — для таких, как мы, друг, это доллары.\n\nЕсли быть осторожным и удачливым, это может стать возможностью."
+    "strDesc": "Вы пьете в местном кабаке после смены, когда замечаете единорога. Это отпрыск руководителя Айотимива, выбравшийся пообщаться и поразвлечься с простым народом. Вы морщитесь, когда он пытается оплатить напитки в юанях — для таких, как мы, друг, это доллары.\n\nЕсли быть осторожным и удачливым, это может стать возможностью."
   },
   "CGEncRichSchmuckIntroNB": {
     "strTitle": "Король инкогнито",
-    "strDesc": "Вы пьете в местном кабаке после смены, когда замечаете единорога. Это отпрыск руководителя Ayotimiwa, выбравшийся пообщаться и поразвлечься с простым народом. Вы морщитесь, когда он пытается оплатить напитки в юанях — для таких, как мы, друг, это доллары.\n\nЕсли быть осторожным и удачливым, это может стать возможностью."
+    "strDesc": "Вы пьете в местном кабаке после смены, когда замечаете единорога. Это отпрыск руководителя Айотимива, выбравшийся пообщаться и поразвлечься с простым народом. Вы морщитесь, когда он пытается оплатить напитки в юанях — для таких, как мы, друг, это доллары.\n\nЕсли быть осторожным и удачливым, это может стать возможностью."
   },
   "CGEncRichSchmuckIntroNone": {
     "strTitle": "Король инкогнито",
-    "strDesc": "Вы пьете в местном кабаке после смены, когда замечаете единорога. Это отпрыск руководителя Ayotimiwa, выбравшийся пообщаться и поразвлечься с простым народом. Вы морщитесь, когда он пытается оплатить напитки в юанях — для таких, как мы, друг, это доллары.\n\nЕсли быть осторожным и удачливым, это может стать возможностью."
+    "strDesc": "Вы пьете в местном кабаке после смены, когда замечаете единорога. Это отпрыск руководителя Айотимива, выбравшийся пообщаться и поразвлечься с простым народом. Вы морщитесь, когда он пытается оплатить напитки в юанях — для таких, как мы, друг, это доллары.\n\nЕсли быть осторожным и удачливым, это может стать возможностью."
   },
   "CGEncRichSchmuckInciteRiot": {
     "strTitle": "Устроить бунт",
-    "strDesc": "Ладно, может, вы сегодня и выпили. Может, ваши чувства не столько «обобрать богатых», сколько «сожрать богатых». Бары К-Лег нестабильны даже в лучшие времена, и достаточно немного театральности с вашей стороны, чтобы натравить толпу на них и их модные шелковые одежки.\n\nОднако все становится некрасиво, когда одна из их свиты оказывается охранницей, да еще и любительницей пострелять. Дозвуковые патроны оглушительно грохочут в тесноте бара. Вдруг все погружается в хаос, люди истекают кровью на полу, а AyoSec уже в пути. Пора и вам сматываться.\n\nНу что ж. Внесли в черный список еще одного бара. Не такой уж плохой исход, правда? Важно сохранять перспективу."
+    "strDesc": "Ладно, может, вы сегодня и выпили. Может, ваши чувства не столько «обобрать богатых», сколько «сожрать богатых». Бары К-Лег нестабильны даже в лучшие времена, и достаточно немного театральности с вашей стороны, чтобы натравить толпу на них и их модные шелковые одежки.\n\nОднако все становится некрасиво, когда одна из их свиты оказывается охранницей, да еще и любительницей пострелять. Дозвуковые патроны оглушительно грохочут в тесноте бара. Вдруг все погружается в хаос, люди истекают кровью на полу, а АйоСек уже в пути. Пора и вам сматываться.\n\nНу что ж. Внесли в черный список еще одного бара. Не такой уж плохой исход, правда? Важно сохранять перспективу."
   },
   "CGEncRichSchmuckPickpocket": {
     "strTitle": "Обчистить карманы",
@@ -16174,23 +16174,23 @@
   },
   "CGEncRichSchmuckSeduce": {
     "strTitle": "Соблазнить",
-    "strDesc": "Вы встречаетесь взглядами через переполненный бар. Долгий взгляд, изгиб брови — вот и все, что нужно. Вы настолько хороши. Просто обидно, что вы зарабатываете на жизнь утилизацией космических кораблей.\n\nКонечно, это типичная афера, и, надо отдать им должное, они достаточно сообразительны, чтобы это понять, но это же не рабский труд. Это дело Внутренней Системы. Полгода, потом год: время летит в относительной роскоши.\n\nВ конце концов, они вынуждены порвать отношения ради устроенной «петли» (сленг для брака) с другой семьей Ayotimiwa. Но у вас всегда будет Париж — единственное кафе на астероиде."
+    "strDesc": "Вы встречаетесь взглядами через переполненный бар. Долгий взгляд, изгиб брови — вот и все, что нужно. Вы настолько хороши. Просто обидно, что вы зарабатываете на жизнь утилизацией космических кораблей.\n\nКонечно, это типичная афера, и, надо отдать им должное, они достаточно сообразительны, чтобы это понять, но это же не рабский труд. Это дело Внутренней Системы. Полгода, потом год: время летит в относительной роскоши.\n\nВ конце концов, они вынуждены порвать отношения ради устроенной «петли» (сленг для брака) с другой семьей Айотимива. Но у вас всегда будет Париж — единственное кафе на астероиде."
   },
   "CGEncRichSchmuckSeduceMan": {
     "strTitle": "Соблазнить его",
-    "strDesc": "Вы встречаетесь с ним взглядами через переполненный бар. Долгий взгляд, изгиб брови — вот и все, что нужно. Вы настолько хороши. Просто обидно, что вы зарабатываете на жизнь утилизацией космических кораблей.\n\nКонечно, это типичная афера, и, надо отдать ему должное, он достаточно сообразителен, чтобы это понять, но это же не рабский труд. Это дело Внутренней Системы. Полгода, потом год: время летит в относительной роскоши.\n\nВ конце концов, он вынужден порвать отношения. Может, ради устроенной «петли» (сленг для брака) с другой семьей Ayotimiwa. Но у вас всегда будет Париж — единственное кафе на астероиде."
+    "strDesc": "Вы встречаетесь с ним взглядами через переполненный бар. Долгий взгляд, изгиб брови — вот и все, что нужно. Вы настолько хороши. Просто обидно, что вы зарабатываете на жизнь утилизацией космических кораблей.\n\nКонечно, это типичная афера, и, надо отдать ему должное, он достаточно сообразителен, чтобы это понять, но это же не рабский труд. Это дело Внутренней Системы. Полгода, потом год: время летит в относительной роскоши.\n\nВ конце концов, он вынужден порвать отношения. Может, ради устроенной «петли» (сленг для брака) с другой семьей Айотимива. Но у вас всегда будет Париж — единственное кафе на астероиде."
   },
   "CGEncRichSchmuckSeduceWoman": {
     "strTitle": "Соблазнить ее",
-    "strDesc": "Вы встречаетесь с ней взглядами через переполненный бар. Долгий взгляд, изгиб брови — вот и все, что нужно. Вы настолько хороши. Просто обидно, что вы зарабатываете на жизнь утилизацией космических кораблей.\n\nКонечно, это типичная афера, и, надо отдать ей должное, она достаточно сообразительна, чтобы это понять, но это же не рабский труд. Это дело Внутренней Системы. Полгода, потом год: время летит в относительной роскоши.\n\nВ конце концов, она вынуждена порвать отношения. Может, ради устроенной «петли» (сленг для брака) с другой семьей Ayotimiwa. Но у вас всегда будет Париж — единственное кафе на астероиде."
+    "strDesc": "Вы встречаетесь с ней взглядами через переполненный бар. Долгий взгляд, изгиб брови — вот и все, что нужно. Вы настолько хороши. Просто обидно, что вы зарабатываете на жизнь утилизацией космических кораблей.\n\nКонечно, это типичная афера, и, надо отдать ей должное, она достаточно сообразительна, чтобы это понять, но это же не рабский труд. Это дело Внутренней Системы. Полгода, потом год: время летит в относительной роскоши.\n\nВ конце концов, она вынуждена порвать отношения. Может, ради устроенной «петли» (сленг для брака) с другой семьей Айотимива. Но у вас всегда будет Париж — единственное кафе на астероиде."
   },
   "CGEncRichSchmuckSeduceNB": {
     "strTitle": "Соблазнить",
-    "strDesc": "Вы встречаетесь с ними взглядами через переполненный бар. Долгий взгляд, изгиб брови — вот и все, что нужно. Вы настолько хороши. Просто обидно, что вы зарабатываете на жизнь утилизацией космических кораблей.\n\nКонечно, это типичная афера, и, надо отдать им должное, они достаточно сообразительны, чтобы это понять, но это же не рабский труд. Это дело Внутренней Системы. Полгода, потом год: время летит в относительной роскоши.\n\nВ конце концов, они вынуждены порвать отношения. Может, ради устроенной «петли» (сленг для брака) с другой семьей Ayotimiwa. Но у вас всегда будет Париж — единственное кафе на астероиде."
+    "strDesc": "Вы встречаетесь с ними взглядами через переполненный бар. Долгий взгляд, изгиб брови — вот и все, что нужно. Вы настолько хороши. Просто обидно, что вы зарабатываете на жизнь утилизацией космических кораблей.\n\nКонечно, это типичная афера, и, надо отдать им должное, они достаточно сообразительны, чтобы это понять, но это же не рабский труд. Это дело Внутренней Системы. Полгода, потом год: время летит в относительной роскоши.\n\nВ конце концов, они вынуждены порвать отношения. Может, ради устроенной «петли» (сленг для брака) с другой семьей Айотимива. Но у вас всегда будет Париж — единственное кафе на астероиде."
   },
   "CGEncRichSchmuckCorpSecrets": {
     "strTitle": "Напоить допьяна",
-    "strDesc": "Есть один товар, который ценнее всего, даже в таком моногороде, как К-Лег: информация. И вы готовы поспорить, что они ею просто набиты.\n\nТак и есть, после того как вы втерлись в доверие и следили, чтобы их фляга постоянно пополнялась, секреты льются из него рекой. Шокирующие вещи. Мрачные. Вы и не знали, что племянник финансового директора Ayotimiwa увлекается таким. Вы даже не знали, что это *может* быть сексуальной темой.\n\nКогда смена заканчивается, вы вместе поете в технической шахте, клянясь в вечной дружбе. Но когда вы трезвеете, вы понимаете, что не знаете, как с ними связаться."
+    "strDesc": "Есть один товар, который ценнее всего, даже в таком моногороде, как К-Лег: информация. И вы готовы поспорить, что они ею просто набиты.\n\nТак и есть, после того как вы втерлись в доверие и следили, чтобы их фляга постоянно пополнялась, секреты льются из него рекой. Шокирующие вещи. Мрачные. Вы и не знали, что племянник финансового директора Айотимива увлекается таким. Вы даже не знали, что это *может* быть сексуальной темой.\n\nКогда смена заканчивается, вы вместе поете в технической шахте, клянясь в вечной дружбе. Но когда вы трезвеете, вы понимаете, что не знаете, как с ними связаться."
   },
   "CGEncRichSchmuckHackPhone": {
     "strTitle": "РИСК: Взломать (Взлом)",
@@ -16198,7 +16198,7 @@
   },
   "CGEncRichSchmuckHackPhoneFail": {
     "strTitle": "РИСК: Взломать (Взлом)",
-    "strDesc": "Пароль не оказывает вам сопротивления, но как только вы входите, вы понимаете, что ваши движения замедлились. Все занимает чуть больше времени, чем нужно. Каждая дверь ведет к другой двери. Ничего нет на своих местах.\n\nРискнув оторвать взгляд от работы, вы осматриваете бар, ожидая увидеть ухмыляющегося вам «белого хакера». Но никто не выглядит даже отдаленно заинтересованным. Где наемные головорезы? AyoSec не отпустила бы такого простофилю просто так...\n\nВаш КПК начинает излучать жар. Дерьмо. Дерьмо-дерьмо-дерьмо-дерьмо.\n\nПосетители смотрят, как вы вгрызаетесь в батарейный отсек КПК и вытаскиваете элемент питания. Вы опрокидываете напитки и быстрым шагом направляетесь к выходу, ваши уши горят от смущения.\n\nВ дверях вы останавливаетесь, чтобы бросить последний взгляд. Тот факт, что отпрыск не смотрит в вашу сторону, говорит вам все, что нужно знать.\n\nПора идти домой и проверять свой банковский счет. Или то, что от него осталось."
+    "strDesc": "Пароль не оказывает вам сопротивления, но как только вы входите, вы понимаете, что ваши движения замедлились. Все занимает чуть больше времени, чем нужно. Каждая дверь ведет к другой двери. Ничего нет на своих местах.\n\nРискнув оторвать взгляд от работы, вы осматриваете бар, ожидая увидеть ухмыляющегося вам «белого хакера». Но никто не выглядит даже отдаленно заинтересованным. Где наемные головорезы? АйоСек не отпустила бы такого простофилю просто так...\n\nВаш КПК начинает излучать жар. Дерьмо. Дерьмо-дерьмо-дерьмо-дерьмо.\n\nПосетители смотрят, как вы вгрызаетесь в батарейный отсек КПК и вытаскиваете элемент питания. Вы опрокидываете напитки и быстрым шагом направляетесь к выходу, ваши уши горят от смущения.\n\nВ дверях вы останавливаетесь, чтобы бросить последний взгляд. Тот факт, что отпрыск не смотрит в вашу сторону, говорит вам все, что нужно знать.\n\nПора идти домой и проверять свой банковский счет. Или то, что от него осталось."
   },
   "CGEncPodDisasterIntro": {
     "strTitle": "Профессиональный риск",
@@ -16222,11 +16222,11 @@
   },
   "CGEncPodDisasterRiskAbandonShipSuccess": {
     "strTitle": "РИСК: Покинуть корабль! (Работа в скафандре)",
-    "strDesc": "Вы видели эту аварию достаточно раз, чтобы знать самый верный способ выживания. Покинуть корабль!\n\nВы быстро пристегиваетесь к аварийному скафандру и нажимаете катапульту достаточно рано, чтобы скафандр доставил вас к ближайшему члену команды утилизаторов. Они втягивают вас как раз вовремя.\n\nВаш бригадир — карьерист, метящий в руководство, поэтому после аварии они устраивают большое шоу из вашей находчивости и говорят о том, как важны человеческие ресурсы для семьи Ayotimiwa. На одном из таких показух присутствуют камеры и начальство Ayo, и ваш бригадир вручает вам пакет в корпоративной оберточной бумаге. Внутри вы находите скафандр, в котором спасались, тот самый, что спас вам жизнь.\n\nЭто мрачное напоминание о шаткости жизни утилизатора, но он также стоит больше, чем вы зарабатываете за месяц, так что вы его берете."
+    "strDesc": "Вы видели эту аварию достаточно раз, чтобы знать самый верный способ выживания. Покинуть корабль!\n\nВы быстро пристегиваетесь к аварийному скафандру и нажимаете катапульту достаточно рано, чтобы скафандр доставил вас к ближайшему члену команды утилизаторов. Они втягивают вас как раз вовремя.\n\nВаш бригадир — карьерист, метящий в руководство, поэтому после аварии они устраивают большое шоу из вашей находчивости и говорят о том, как важны человеческие ресурсы для семьи Айотимива. На одном из таких показух присутствуют камеры и начальство Ayo, и ваш бригадир вручает вам пакет в корпоративной оберточной бумаге. Внутри вы находите скафандр, в котором спасались, тот самый, что спас вам жизнь.\n\nЭто мрачное напоминание о шаткости жизни утилизатора, но он также стоит больше, чем вы зарабатываете за месяц, так что вы его берете."
   },
   "CGEncPodDisasterRiskAbandonShipFail": {
     "strTitle": "РИСК: Покинуть корабль! (Работа в скафандре)",
-    "strDesc": "Пока капсула все глубже улетает в черноту, вы бросаете взгляд на аварийный шкаф, тот самый, где Ayotimiwa хранит вакуумный скафандр. Это ужасающий расчет, но в конечном итоге вы знаете о работе в открытом космосе больше, чем о пилотировании, так что это кажется лучшим вариантом. Покинуть корабль!\n\nВы надеваете скафандр так быстро, как можете, но теряете драгоценные секунды на повторную герметизацию шлема. Тем временем чихающий двигатель перегрузил впускной регулятор, который загорелся. За считанные мгновения вся капсула охвачена огнем, а вы все еще возитесь с уплотнителем давления на шее.\n\nВам удается загерметизировать шлем, открыть шлюз и катапультировать капсулу до того, как вся кабина превратится в пылающее пекло. Используя тщательно рассчитанные микровспышки ДУ, вы доплываете до соседней капсулы утилизатора, пилотируемой напарником, который втягивает вас в безопасность. Только когда адреналин отпускает, вы замечаете ожоги на лице и шее.\n\nОднако эти травмы не вызывают сочувствия у Ayotimiwa. Они штрафуют вас за неправильное обращение, поджог и последующее оставление их капсулы утилизатора. В редком акте милосердия они позволяют вам сохранить работу утилизатора.\n\n"
+    "strDesc": "Пока капсула все глубже улетает в черноту, вы бросаете взгляд на аварийный шкаф, тот самый, где Айотимива хранит вакуумный скафандр. Это ужасающий расчет, но в конечном итоге вы знаете о работе в открытом космосе больше, чем о пилотировании, так что это кажется лучшим вариантом. Покинуть корабль!\n\nВы надеваете скафандр так быстро, как можете, но теряете драгоценные секунды на повторную герметизацию шлема. Тем временем чихающий двигатель перегрузил впускной регулятор, который загорелся. За считанные мгновения вся капсула охвачена огнем, а вы все еще возитесь с уплотнителем давления на шее.\n\nВам удается загерметизировать шлем, открыть шлюз и катапультировать капсулу до того, как вся кабина превратится в пылающее пекло. Используя тщательно рассчитанные микровспышки ДУ, вы доплываете до соседней капсулы утилизатора, пилотируемой напарником, который втягивает вас в безопасность. Только когда адреналин отпускает, вы замечаете ожоги на лице и шее.\n\nОднако эти травмы не вызывают сочувствия у Айотимива. Они штрафуют вас за неправильное обращение, поджог и последующее оставление их капсулы утилизатора. В редком акте милосердия они позволяют вам сохранить работу утилизатора.\n\n"
   },
   "CGEncDailyGrindIntro": {
     "strTitle": "Ежедневная рутина",
@@ -16234,35 +16234,35 @@
   },
   "CGEncDailyGrindHacking": {
     "strTitle": "Взлом",
-    "strDesc": "Хорошо в жизни в космосе то, что все системы объединены в сеть. Хорошо в сетевых системах то, что они созданы, чтобы их ломали. В буквальном смысле, судя по некоторым крамольным комментариям, которые вы нашли скрытыми в man-страницах во время одного из погружений в сеть.\n\nМедленно вы расширяете свое присутствие на станцию вокруг вас. Камеры безопасности в переулке за вашим общежитием? Теперь они работают на вас. Робот-уборщик следил за тем, кто обдуманно выбрасывает мусор, спутниковый элемент в системе социального рейтинга Ayotimiwa, так что вы подправляете свою запись. ИИ, отвечающий за программирование фоновой музыки, чаще ставит ваши любимые песни. Иногда, когда вы рыщетесь в этих сетях, у вас возникает странное ощущение, что за вами следят. В другие разы вы в этом уверены.\n\nЭто... забавное отвлечение, но ограниченное и, может быть, немного грустное. Это не вызов, это трата вашего таланта. Иногда вы подумываете о смене карьеры. Все вакансии по сетевой безопасности требуют академических справок, пяти лет опыта, блестящих рекомендаций — действительного удостоверения личности, конечно — а менее респектабельные вакансии... *очень* нереспектабельны. Нереспектабельны как самоубийство двумя пулями в затылок. Нереспектабельны как забытый скафандр перед выходом в открытый космос.\n\nОбратно к рутине."
+    "strDesc": "Хорошо в жизни в космосе то, что все системы объединены в сеть. Хорошо в сетевых системах то, что они созданы, чтобы их ломали. В буквальном смысле, судя по некоторым крамольным комментариям, которые вы нашли скрытыми в man-страницах во время одного из погружений в сеть.\n\nМедленно вы расширяете свое присутствие на станцию вокруг вас. Камеры безопасности в переулке за вашим общежитием? Теперь они работают на вас. Робот-уборщик следил за тем, кто обдуманно выбрасывает мусор, спутниковый элемент в системе социального рейтинга Айотимива, так что вы подправляете свою запись. ИИ, отвечающий за программирование фоновой музыки, чаще ставит ваши любимые песни. Иногда, когда вы рыщетесь в этих сетях, у вас возникает странное ощущение, что за вами следят. В другие разы вы в этом уверены.\n\nЭто... забавное отвлечение, но ограниченное и, может быть, немного грустное. Это не вызов, это трата вашего таланта. Иногда вы подумываете о смене карьеры. Все вакансии по сетевой безопасности требуют академических справок, пяти лет опыта, блестящих рекомендаций — действительного удостоверения личности, конечно — а менее респектабельные вакансии... *очень* нереспектабельны. Нереспектабельны как самоубийство двумя пулями в затылок. Нереспектабельны как забытый скафандр перед выходом в открытый космос.\n\nОбратно к рутине."
   },
   "CGEncDailyGrindKioskJob": {
     "strTitle": "Халтура электриком",
-    "strDesc": "Ведомый пьянящей смесью гордости и мазохизма, вы обнаруживаете, что берете вторую халтуру в Ayotimiwa на должности специалиста начального уровня по техобслуживанию. Официально ваша работа заключается в «обеспечении рабочего состояния потребительских активов Ayotimiwa», но ваши новые коллеги спешат сообщить вам, что на самом деле вы стали «сучкой киосков».\n\nСкромный киоск: OKLG усеян ими. Королевски красная Van Buren Pharma. Лаймово-серая Gig Nexus. Оранжевая, как выжженная земля, заправочная станция Ayotimiwa.\n\nВы не можете не заметить, что на заре колонизационного бума это могли бы быть рабочие места с персоналом, каждое из которых обеспечивало зарплату, достаточную для того, чтобы хотя бы один космонавт был сыт и одет. Но зачем платить космонавту за то, что экран может сделать в два раза быстрее? К тому же, вам не нужно платить киоску бонус за смерть после того, как экран неизбежно разобьют вдребезги пьяные гуляки в ОЭ.\n\nПоначалу работа не предлагает ничего захватывающего. Неисправная кнопка покупки на коробке Pharma в NoCo Marina (быстрая пайка). У заправочного киоска в порту застрял ползунок (админский сброс). У Gig Nexus в Azikiwe Estates мерцает экран (сильный удар помогает).\n\nНо очень скоро вы обнаруживаете в себе странную склонность к электротехническому обслуживанию. Печатные платы начинают представляться вам миниатюрными городами: медные дорожки бегут, как крошечные шоссе, светодиоды мигают, как светофоры под конденсаторами, возвышающимися, как жилые субскрейперы на Tharsis Landing.\n\nХалтура не длится долго, но ваше увлечение остается. Теперь каждый раз, проходя мимо киоска, вы не можете не прижаться лицом к вентиляционным решеткам, просто чтобы быстро взглянуть на маленький мир внутри."
+    "strDesc": "Ведомый пьянящей смесью гордости и мазохизма, вы обнаруживаете, что берете вторую халтуру в Айотимива на должности специалиста начального уровня по техобслуживанию. Официально ваша работа заключается в «обеспечении рабочего состояния потребительских активов Айотимива», но ваши новые коллеги спешат сообщить вам, что на самом деле вы стали «сучкой киосков».\n\nСкромный киоск: ОКЛГ усеян ими. Королевски красная Van Buren Pharma. Лаймово-серая Gig Nexus. Оранжевая, как выжженная земля, заправочная станция Айотимива.\n\nВы не можете не заметить, что на заре колонизационного бума это могли бы быть рабочие места с персоналом, каждое из которых обеспечивало зарплату, достаточную для того, чтобы хотя бы один космонавт был сыт и одет. Но зачем платить космонавту за то, что экран может сделать в два раза быстрее? К тому же, вам не нужно платить киоску бонус за смерть после того, как экран неизбежно разобьют вдребезги пьяные гуляки в ОЭ.\n\nПоначалу работа не предлагает ничего захватывающего. Неисправная кнопка покупки на коробке Pharma в NoCo Marina (быстрая пайка). У заправочного киоска в порту застрял ползунок (админский сброс). У Gig Nexus в Azikiwe Estates мерцает экран (сильный удар помогает).\n\nНо очень скоро вы обнаруживаете в себе странную склонность к электротехническому обслуживанию. Печатные платы начинают представляться вам миниатюрными городами: медные дорожки бегут, как крошечные шоссе, светодиоды мигают, как светофоры под конденсаторами, возвышающимися, как жилые субскрейперы на Tharsis Landing.\n\nХалтура не длится долго, но ваше увлечение остается. Теперь каждый раз, проходя мимо киоска, вы не можете не прижаться лицом к вентиляционным решеткам, просто чтобы быстро взглянуть на маленький мир внутри."
   },
   "CGEncDailyGrindOldMovies": {
     "strTitle": "Смотреть старые фильмы",
-    "strDesc": "Ваш Портал пищит, когда вы проходите через Общую зону отдыха Ayotimiwa. «Ночь старых фильмов!», гласит он, «Смена плюс пятнадцать». Вы бросаете сомнительный взгляд на вытянутый шкаф, являющийся зоной отдыха, и морщите нос от стойкого запаха пригоревшего кофе. Кто вообще сейчас смотрит «фильмы»? Судя по комнате, не больше трех взрослых и бродячий ХантКэт.\n\nКогда наступает смена, вы пялитесь на нижнюю сторону койки над вами. Вы вымотаны. Но... Ночь старых фильмов, скептически говорят ваши мысли. Ночь старых фильмов. Ночь старых фильмов. Какой идиот бы... о боже, кажется, мы вылезаем из постели.\n\nВаша догадка была близка. Единственный другой гость — это организатор и ведущий, кто-то из руководства Ayotimiwa, подрабатывающий тем, что похоже на хобби. Они машут вам из-под колпака для курящих. «Добро пожаловать». Их голос приглушен колпаком, но тепл. «Вы как раз к классике. Убийца копов, боевой дебют Джейсона Чена. Старый Гонконг, 32-й». Они переключают внимание на настенный экран. ХантКэт выпускает шпору в тень и прыгает, чтобы свернуть шею своей добыче.\n\nВы сонно наблюдаете за этим и многими другими «классическими» фильмами в течение нескольких недель. В дополнение к гонконгскому боевому кино вы смотрите возрождение блокбастеров 40-х, французскую новую волну, мамблкор, Синтетизм Синьхуань и так далее.\n\nЧасто фильмы убаюкивают вас, погружая в глубокий сон и еще глубже в сны. Там вы обнаруживаете себя в главной роли: отчаянным букмекером в шляпе, надвинутой на глаза, и с заряженным дробовиком, или же безответно влюбленным таксистом, колесющим по извилистым улицам Лондона в поисках пассажира, который никогда не появится.\n\nВсе это заканчивается, когда вас назначают на другую смену. Однако вы с ведущим остаетесь друзьями и часто встречаетесь в Мескаформе, чтобы обсудить кино былых времен. Иногда по дороге домой вы декламируете свои любимые реплики своему отражению в лужах, усеивающих грязные коридоры ОЭ."
+    "strDesc": "Ваш Портал пищит, когда вы проходите через Общую зону отдыха Айотимива. «Ночь старых фильмов!», гласит он, «Смена плюс пятнадцать». Вы бросаете сомнительный взгляд на вытянутый шкаф, являющийся зоной отдыха, и морщите нос от стойкого запаха пригоревшего кофе. Кто вообще сейчас смотрит «фильмы»? Судя по комнате, не больше трех взрослых и бродячий ХантКэт.\n\nКогда наступает смена, вы пялитесь на нижнюю сторону койки над вами. Вы вымотаны. Но... Ночь старых фильмов, скептически говорят ваши мысли. Ночь старых фильмов. Ночь старых фильмов. Какой идиот бы... о боже, кажется, мы вылезаем из постели.\n\nВаша догадка была близка. Единственный другой гость — это организатор и ведущий, кто-то из руководства Айотимива, подрабатывающий тем, что похоже на хобби. Они машут вам из-под колпака для курящих. «Добро пожаловать». Их голос приглушен колпаком, но тепл. «Вы как раз к классике. Убийца копов, боевой дебют Джейсона Чена. Старый Гонконг, 32-й». Они переключают внимание на настенный экран. ХантКэт выпускает шпору в тень и прыгает, чтобы свернуть шею своей добыче.\n\nВы сонно наблюдаете за этим и многими другими «классическими» фильмами в течение нескольких недель. В дополнение к гонконгскому боевому кино вы смотрите возрождение блокбастеров 40-х, французскую новую волну, мамблкор, Синтетизм Синьхуань и так далее.\n\nЧасто фильмы убаюкивают вас, погружая в глубокий сон и еще глубже в сны. Там вы обнаруживаете себя в главной роли: отчаянным букмекером в шляпе, надвинутой на глаза, и с заряженным дробовиком, или же безответно влюбленным таксистом, колесющим по извилистым улицам Лондона в поисках пассажира, который никогда не появится.\n\nВсе это заканчивается, когда вас назначают на другую смену. Однако вы с ведущим остаетесь друзьями и часто встречаетесь в Мескаформе, чтобы обсудить кино былых времен. Иногда по дороге домой вы декламируете свои любимые реплики своему отражению в лужах, усеивающих грязные коридоры ОЭ."
   },
   "CGEncDailyGrindFeverishSuitMaintenance": {
     "strTitle": "Обслуживание скафандра",
-    "strDesc": "В скафандре вакуумной мобильности Bingham-12 пятнадцать основных уплотнителей — смажьте их. У шлема собственная вторичная система батарей — проверьте индикатор, но также проверьте физическую батарею, на всякий случай, потому что однажды вы видели ложный отчет. Повторно ламинируйте торс, пах и череп поглотителем радиации с помощью тонкой кисти. ПОЛДАРН — это мнемоника для пользовательской проверки внутренних метрик скафандра, согласно Ayotimiwa... но как только вы ее пройдете, проверьте калибровку баланса, потому что мнемоника почему-то этого не охватывает. Проверьте подошвы ботинок на микроссадины и органический мусор. Постарайтесь раздобыть еще охлаждающего геля, радиатор 12-й серии жрет его как не в себя. Проверьте внутренние вентиляторы на пыль, потому что пыльные вентиляторы для тромбов — это то же, что сердечные приступы для вашего внезапного удушения...\n\nВ начале этого периода вы могли проводить полную проверку около 8 раз за свободную смену. К концу вы доходите до 14. За это кто-то мог бы назвать вас сумасшедшим, если бы это не было так невероятно распространено.\n\nВ один из ваших более ясных моментов вам приходит в голову, что эта рутина вполне может спасти вам жизнь, но с тем же успехом может ее и уничтожить."
+    "strDesc": "В скафандре вакуумной мобильности Bingham-12 пятнадцать основных уплотнителей — смажьте их. У шлема собственная вторичная система батарей — проверьте индикатор, но также проверьте физическую батарею, на всякий случай, потому что однажды вы видели ложный отчет. Повторно ламинируйте торс, пах и череп поглотителем радиации с помощью тонкой кисти. ПОЛДАРН — это мнемоника для пользовательской проверки внутренних метрик скафандра, согласно Айотимива... но как только вы ее пройдете, проверьте калибровку баланса, потому что мнемоника почему-то этого не охватывает. Проверьте подошвы ботинок на микроссадины и органический мусор. Постарайтесь раздобыть еще охлаждающего геля, радиатор 12-й серии жрет его как не в себя. Проверьте внутренние вентиляторы на пыль, потому что пыльные вентиляторы для тромбов — это то же, что сердечные приступы для вашего внезапного удушения...\n\nВ начале этого периода вы могли проводить полную проверку около 8 раз за свободную смену. К концу вы доходите до 14. За это кто-то мог бы назвать вас сумасшедшим, если бы это не было так невероятно распространено.\n\nВ один из ваших более ясных моментов вам приходит в голову, что эта рутина вполне может спасти вам жизнь, но с тем же успехом может ее и уничтожить."
   },
   "CGEncDailyGrindUndergroundBoxing": {
     "strTitle": "Бойцовский клуб",
-    "strDesc": "Просмотр повторов Чемпионата по боям в свободном падении на вашем Портале вас больше не вставляет. Вам нужно кого-то ударить. Вам нужно, чтобы ударили вас. Хватит этой смерти от тысячи порезов, ежедневной рутины, ХРЕНотени. Пора заняться физической стиркой, и вы отделяете ломоту от боли. Если жизнь будет причинять боль, то она будет ПРИЧИНЯТЬ ДЕЙСТВИТЕЛЬНО БОЛЬНО.\n\nВы встречаетесь в отсеке E4, и этот факт остается строго между вами. Это не незаконно — Ayotimiwa вообще плевать — но если узнает достаточно людей, смотрите, это просто будет не то, понятно? Приятно скрывать синяки. Приятно чувствовать тайну, глядя на коллег и зная: да, я мог бы его уделать. В месте, где человеческая жизнь имеет долларовый эквивалент, и не очень большой, вы нашли новый стандарт, по которому можно измерить свою.\n\nВас губят подражатели. Кучка идиотов начинает месить друг друга на площади третьего уровня торгового центра на виду у всех. Затем Ayotimiwa приходится вводить и обеспечивать повсеместный запрет, и вы возвращаетесь к каналу 3FC. По крайней мере, у вас есть запас свежего контента, готового к просмотру."
+    "strDesc": "Просмотр повторов Чемпионата по боям в свободном падении на вашем Портале вас больше не вставляет. Вам нужно кого-то ударить. Вам нужно, чтобы ударили вас. Хватит этой смерти от тысячи порезов, ежедневной рутины, ХРЕНотени. Пора заняться физической стиркой, и вы отделяете ломоту от боли. Если жизнь будет причинять боль, то она будет ПРИЧИНЯТЬ ДЕЙСТВИТЕЛЬНО БОЛЬНО.\n\nВы встречаетесь в отсеке E4, и этот факт остается строго между вами. Это не незаконно — Айотимива вообще плевать — но если узнает достаточно людей, смотрите, это просто будет не то, понятно? Приятно скрывать синяки. Приятно чувствовать тайну, глядя на коллег и зная: да, я мог бы его уделать. В месте, где человеческая жизнь имеет долларовый эквивалент, и не очень большой, вы нашли новый стандарт, по которому можно измерить свою.\n\nВас губят подражатели. Кучка идиотов начинает месить друг друга на площади третьего уровня торгового центра на виду у всех. Затем Айотимива приходится вводить и обеспечивать повсеместный запрет, и вы возвращаетесь к каналу 3FC. По крайней мере, у вас есть запас свежего контента, готового к просмотру."
   },
   "CGEncDailyGrindShippingNews": {
     "strTitle": "Понаблюдать за кораблями",
-    "strDesc": "«Сверхтяжелый грузовик приближается к солнечной высокой орбите, прибытие с Джейд Рэббит, начинает вторичное ретро-торможение. Обратите внимание на индиговые маркировки, это охранный подрядчик. Интересно, что он делал на Луне?»\n\n«Частный грузовой корабль, Зенит, рулит на старт. Разве это не корабль капитана Форрестора? Похоже, он воспринял угрозу Харбормастера всерьез.»\n\n«Гляньте на внешнюю высокую, сто кликов — кто-то проигнорировал УВД. Пара недоумков-пилотов играют в цыпленка, выясняя, кто уступит дорогу. Перехватывающий дрон вылетел.»\n\nК-Лег отслеживает корабли, приближающиеся и убывающие в объеме нескольких миллионов километров, так что всегда что-то происходит, и всегда кто-то смотрит. Shipping News — это чат-сервер для последних. Они с радостью объяснят свой жаргон новичку, и сложные орбитальные визуализации вскоре перестают быть запутанными и становятся захватывающими, даже гипнотическими. Вы узнаете много о том, сколько кораблей приходит и уходит из порта, и каких. В конечном итоге это делает вас более ценным для Ayotimiwa, и вы используете это для повышения зарплаты на верфи."
+    "strDesc": "«Сверхтяжелый грузовик приближается к солнечной высокой орбите, прибытие с Джейд Рэббит, начинает вторичное ретро-торможение. Обратите внимание на индиговые маркировки, это охранный подрядчик. Интересно, что он делал на Луне?»\n\n«Частный грузовой корабль, Зенит, рулит на старт. Разве это не корабль капитана Форрестора? Похоже, он воспринял угрозу Харбормастера всерьез.»\n\n«Гляньте на внешнюю высокую, сто кликов — кто-то проигнорировал УВД. Пара недоумков-пилотов играют в цыпленка, выясняя, кто уступит дорогу. Перехватывающий дрон вылетел.»\n\nК-Лег отслеживает корабли, приближающиеся и убывающие в объеме нескольких миллионов километров, так что всегда что-то происходит, и всегда кто-то смотрит. Shipping News — это чат-сервер для последних. Они с радостью объяснят свой жаргон новичку, и сложные орбитальные визуализации вскоре перестают быть запутанными и становятся захватывающими, даже гипнотическими. Вы узнаете много о том, сколько кораблей приходит и уходит из порта, и каких. В конечном итоге это делает вас более ценным для Айотимива, и вы используете это для повышения зарплаты на верфи."
   },
   "CGEncRareSalvageIntro": {
     "strTitle": "Редкий утиль",
-    "strDesc": "Она настоящая красавица, Testudo Heavy Lifter 448, и вас переполняет путаная смесь чести и уныния от того, что вам поручили ее разобрать.\n\nНа четвертый день разборки вы провариваете стеновой отсек, когда что-то привлекает ваше внимание. Вы выключаете горелку и присматриваетесь. У вас перехватывает дыхание от увиденного: впускной регулятор Miura, венец технических достижений ныне несуществующей компании, сегодня одна из самых редких запчастей на вторичном рынке.\n\nОн популярен и на других рынках тоже. Может, Ayotimiwa не обязательно об этом знать?"
+    "strDesc": "Она настоящая красавица, Testudo Heavy Lifter 448, и вас переполняет путаная смесь чести и уныния от того, что вам поручили ее разобрать.\n\nНа четвертый день разборки вы провариваете стеновой отсек, когда что-то привлекает ваше внимание. Вы выключаете горелку и присматриваетесь. У вас перехватывает дыхание от увиденного: впускной регулятор Miura, венец технических достижений ныне несуществующей компании, сегодня одна из самых редких запчастей на вторичном рынке.\n\nОн популярен и на других рынках тоже. Может, Айотимива не обязательно об этом знать?"
   },
   "CGEncRareSalvageTellAyotimiwa": {
-    "strTitle": "Уведомить корпорацию Ayotimiwa",
-    "strDesc": "Может, вы не одобряете эту практику, а может, просто в этот раз риск не стоит того. Вас уже проверяли раньше. Никогда не бывает весело объяснять, откуда берутся ваши лишние деньги на расходы. Какова бы ни была ваша причина, вы уведомляете своего начальника, который, в свою очередь, уведомляет своего начальника, и так далее, и так далее. Из призмы штаб-квартиры Ayotimiwa отправляется специальная группа, которая аккуратно вырезает спорную деталь, помещает ее в запечатанный контейнер и оперативно оставляет ее в выхлопной струе термоядерной горелки.\n\nВас рассматривают как кандидата на официальное благодарственное письмо, но в итоге не награждают. Вместо этой чести вам дарят футболку с логотипом Ayotimiwa."
+    "strTitle": "Уведомить корпорацию Айотимива",
+    "strDesc": "Может, вы не одобряете эту практику, а может, просто в этот раз риск не стоит того. Вас уже проверяли раньше. Никогда не бывает весело объяснять, откуда берутся ваши лишние деньги на расходы. Какова бы ни была ваша причина, вы уведомляете своего начальника, который, в свою очередь, уведомляет своего начальника, и так далее, и так далее. Из призмы штаб-квартиры Айотимива отправляется специальная группа, которая аккуратно вырезает спорную деталь, помещает ее в запечатанный контейнер и оперативно оставляет ее в выхлопной струе термоядерной горелки.\n\nВас рассматривают как кандидата на официальное благодарственное письмо, но в итоге не награждают. Вместо этой чести вам дарят футболку с логотипом Айотимива."
   },
   "CGEncRareSalvageSmash": {
     "strTitle": "Разнести в хлам и почувствовать себя живым",
@@ -16278,11 +16278,11 @@
   },
   "CGEncRareSalvageTakeItForYourselfFail": {
     "strTitle": "РИСК: Забрать себе (Терпеливый)",
-    "strDesc": "Ваш план — двигаться медленно и верно, ждать удобных моментов, любовно смотреть на Гидру только когда вы наедине с ней. Но к седьмому дню разборки притягательность детали становится просто невыносимой.\n\nВ тот момент, когда менеджер объекта подает сигнал, что идет отлить, вы беретесь за дело, уверенные, что сможете снять деталь и спрятать ее в надежном месте до его возвращения.\n\nНо хотя вам удается снять деталь, ваш менеджер возвращается и застает вас за тем, что вы прячете ее в малоизвестном воздуховоде 448-го, и нет никаких слов, чтобы убедить его, что ей там место.\n\nВаш менеджер сообщает о нарушении в AyoSec, и корпорация проводит ваш суд и выносит приговор еще до конца смены. Двое вооруженных офицеров уводят вас с объекта прямиком в участок.\n\nБригада Азикиве под управлением AyoSec — это не суровая каторга на Прокофьеве, но и не идеально. Вам все равно придется проявить хитрость, если вы хотите выбраться отсюда со всеми конечностями.\n\n"
+    "strDesc": "Ваш план — двигаться медленно и верно, ждать удобных моментов, любовно смотреть на Гидру только когда вы наедине с ней. Но к седьмому дню разборки притягательность детали становится просто невыносимой.\n\nВ тот момент, когда менеджер объекта подает сигнал, что идет отлить, вы беретесь за дело, уверенные, что сможете снять деталь и спрятать ее в надежном месте до его возвращения.\n\nНо хотя вам удается снять деталь, ваш менеджер возвращается и застает вас за тем, что вы прячете ее в малоизвестном воздуховоде 448-го, и нет никаких слов, чтобы убедить его, что ей там место.\n\nВаш менеджер сообщает о нарушении в АйоСек, и корпорация проводит ваш суд и выносит приговор еще до конца смены. Двое вооруженных офицеров уводят вас с объекта прямиком в участок.\n\nБригада Азикиве под управлением АйоСек — это не суровая каторга на Прокофьеве, но и не идеально. Вам все равно придется проявить хитрость, если вы хотите выбраться отсюда со всеми конечностями.\n\n"
   },
   "CGEncRareSalvageBribeBoss": {
     "strTitle": "Дать взятку боссу и поделить прибыль",
-    "strDesc": "Среднее звено руководства Ayotimiwa знает, куда дует солнечный ветер (к внешнему краю, если что-то не пошло совсем не так). Дядюшка Айо не хочет знать, как устроены его легендарные черные рынки, и уж точно не хочет информаторов. Но, как всегда, есть правильный и неправильный способ предложить взятку. И в любом случае слухи всегда находят путь обратно в отдел по борьбе с мошенничеством Ayosec.\n\nВсе это проносится у вас в голове, когда вы суете своему начальнику кредитный чип и просите его пораньше пойти на обед за ваш счет. Вы смотрите, как ее глаза стекленеют. Ясно, что ей приходилось делать это много раз раньше. «Только не облажайся», — бросает она и возвращается к капсуле. В целом хороший совет, думаете вы, зажигая сварку. Если вы не облажаетесь, деталь принесет вам гораздо больше, чем взятка, в конце дня. Хороший улов, хотя он неизбежно привлечет немного внимания со стороны властей."
+    "strDesc": "Среднее звено руководства Айотимива знает, куда дует солнечный ветер (к внешнему краю, если что-то не пошло совсем не так). Дядюшка Айо не хочет знать, как устроены его легендарные черные рынки, и уж точно не хочет информаторов. Но, как всегда, есть правильный и неправильный способ предложить взятку. И в любом случае слухи всегда находят путь обратно в отдел по борьбе с мошенничеством Ayosec.\n\nВсе это проносится у вас в голове, когда вы суете своему начальнику кредитный чип и просите его пораньше пойти на обед за ваш счет. Вы смотрите, как ее глаза стекленеют. Ясно, что ей приходилось делать это много раз раньше. «Только не облажайся», — бросает она и возвращается к капсуле. В целом хороший совет, думаете вы, зажигая сварку. Если вы не облажаетесь, деталь принесет вам гораздо больше, чем взятка, в конце дня. Хороший улов, хотя он неизбежно привлечет немного внимания со стороны властей."
   },
   "CGEncAnotherYear": {
     "strTitle": "Еще один год",
@@ -16332,7 +16332,7 @@
   },
   "CGEncTestAFail": {
     "strTitle": "РИСК: Взломать замок (Сила)",
-    "strDesc": "Вы уверены в своем первом замахе, огромном ударе ломом по дуге, заставляющем соседних космонавтов уклоняться. Однако второй замах заставляет вас впечатлиться добротной конструкцией ящика.\n\nК пятому неудачному удару вы уже обливаетесь потом и проклинаете родословную того, кто спроектировал, похоже, самый прочный замок для ящиков в истории человечества.\n\nВы продолжаете махать, потому что никто не любит слабаков. Соседние космонавты посмеиваются или уплывают прочь, пока офицер AyoSec подплывает к вам и кладет сочувственную, хотя и снисходительную, руку вам на плечо.\n\nВ конечном итоге вас штрафуют за проступок. В качестве последнего удара по вашему эго они снимают с вас ответственность за любой «ущерб», нанесенный ящику."
+    "strDesc": "Вы уверены в своем первом замахе, огромном ударе ломом по дуге, заставляющем соседних космонавтов уклоняться. Однако второй замах заставляет вас впечатлиться добротной конструкцией ящика.\n\nК пятому неудачному удару вы уже обливаетесь потом и проклинаете родословную того, кто спроектировал, похоже, самый прочный замок для ящиков в истории человечества.\n\nВы продолжаете махать, потому что никто не любит слабаков. Соседние космонавты посмеиваются или уплывают прочь, пока офицер АйоСек подплывает к вам и кладет сочувственную, хотя и снисходительную, руку вам на плечо.\n\nВ конечном итоге вас штрафуют за проступок. В качестве последнего удара по вашему эго они снимают с вас ответственность за любой «ущерб», нанесенный ящику."
   },
   "CGEncTestB": {
     "strTitle": "Взломать замок",
@@ -16348,7 +16348,7 @@
   },
   "CGEncTestE": {
     "strTitle": "Сообщить о плохой охране",
-    "strDesc": "Когда смена заканчивается, вы заходите в кабинет своего менеджера и сообщаете ему об утечке безопасности на рабочей барже. Они ценят лояльность и говорят, чтобы вы обращались к ним, если вам что-нибудь понадобится.\n\nКогда вы поворачиваетесь, чтобы уйти из кабинета, ваш менеджер бросает вам что-то, что вы едва успеваете поймать. Это наплечная сумка Ayotomiwa ограниченной серии. Класс!\n\n"
+    "strDesc": "Когда смена заканчивается, вы заходите в кабинет своего менеджера и сообщаете ему об утечке безопасности на рабочей барже. Они ценят лояльность и говорят, чтобы вы обращались к ним, если вам что-нибудь понадобится.\n\nКогда вы поворачиваетесь, чтобы уйти из кабинета, ваш менеджер бросает вам что-то, что вы едва успеваете поймать. Это наплечная сумка Айотимива ограниченной серии. Класс!\n\n"
   },
   "CGEncUprooted": {
     "strTitle": "Выселен.",
@@ -16360,19 +16360,19 @@
   },
   "CGEncCrackdownVents": {
     "strTitle": "Спрятаться в вентиляции",
-    "strDesc": "Вы видели, что это приближается. Честно говоря, все остальные тоже; облавы — это почти, но не совсем обычное дело в этом районе. Но в отличие от всех остальных, вы кое-что с этим сделали.\n\nУбежище, которое вы подготовили, вентиляция в бортовом корпусе, открывается без сучка и задоринки. Вы проскальзываете внутрь как раз тогда, когда первые AyoSec врываются в общежитие.\n\nВы смотрите, как они усмиряют ваших соседей. Вряд ли близкие друзья, тем не менее, больно смотреть. Позже, когда контрабанда сваливается в кучу для конфискации, а серийные нелегальные рабочие собираются для отправки в сектор каторжных работ, вам кажется, что один из них ловит ваш взгляд. Да, вы уверены, что ловит — он смотрит на вас, и по его окровавленному лицу расплывается насмешливая улыбка. На мгновение вы думаете, что он собирается вас сдать.\n\nНо вместо этого, когда грубые руки утаскивают его, он подмигивает.\n\n"
+    "strDesc": "Вы видели, что это приближается. Честно говоря, все остальные тоже; облавы — это почти, но не совсем обычное дело в этом районе. Но в отличие от всех остальных, вы кое-что с этим сделали.\n\nУбежище, которое вы подготовили, вентиляция в бортовом корпусе, открывается без сучка и задоринки. Вы проскальзываете внутрь как раз тогда, когда первые АйоСек врываются в общежитие.\n\nВы смотрите, как они усмиряют ваших соседей. Вряд ли близкие друзья, тем не менее, больно смотреть. Позже, когда контрабанда сваливается в кучу для конфискации, а серийные нелегальные рабочие собираются для отправки в сектор каторжных работ, вам кажется, что один из них ловит ваш взгляд. Да, вы уверены, что ловит — он смотрит на вас, и по его окровавленному лицу расплывается насмешливая улыбка. На мгновение вы думаете, что он собирается вас сдать.\n\nНо вместо этого, когда грубые руки утаскивают его, он подмигивает.\n\n"
   },
   "CGEncCrackdownBluff": {
     "strTitle": "Блеф",
-    "strDesc": "Невозможно провернуть аферу без подготовки. Невозможно вытащить ее без капли удачи. К счастью, сегодня у вас есть и то, и другое.\n\nХодит слух, что бюро AyoSec внедряет полицейских в штатском в такие общины, как эта. Если они существуют, они пока хорошо заметали следы. Не имея других зацепок, вы провели три долгие ночи, кропотливо копируя, моделируя и печатая фальшивый бейдж службы безопасности. Он не пройдет тщательную проверку, но если все пойдет по плану, ему и не придется.\n\nКогда инспектор достигает вашей позиции в строю, вы делаете так, чтобы она заметила ваш бейдж, прижатый к ладони. Вы смотрите прямо перед собой. Это игра на уверенность. Первый, кто моргнет, проигрывает.\n\nИнспектор долго смотрит на вас, но когда она роется в ваших вещах, она не реагирует на то, что вы там спрятали.\n\n«Ваша рабочая виза недействительна», — говорит она бесстрастно. «В этот раз я отпущу вас с предупреждением».\n\nОна идет дальше по строю. Две недели спустя вы видите депозит от Ayotimiwa на счет, который вы открыли на имя поддельного ID.\n\n"
+    "strDesc": "Невозможно провернуть аферу без подготовки. Невозможно вытащить ее без капли удачи. К счастью, сегодня у вас есть и то, и другое.\n\nХодит слух, что бюро АйоСек внедряет полицейских в штатском в такие общины, как эта. Если они существуют, они пока хорошо заметали следы. Не имея других зацепок, вы провели три долгие ночи, кропотливо копируя, моделируя и печатая фальшивый бейдж службы безопасности. Он не пройдет тщательную проверку, но если все пойдет по плану, ему и не придется.\n\nКогда инспектор достигает вашей позиции в строю, вы делаете так, чтобы она заметила ваш бейдж, прижатый к ладони. Вы смотрите прямо перед собой. Это игра на уверенность. Первый, кто моргнет, проигрывает.\n\nИнспектор долго смотрит на вас, но когда она роется в ваших вещах, она не реагирует на то, что вы там спрятали.\n\n«Ваша рабочая виза недействительна», — говорит она бесстрастно. «В этот раз я отпущу вас с предупреждением».\n\nОна идет дальше по строю. Две недели спустя вы видите депозит от Айотимива на счет, который вы открыли на имя поддельного ID.\n\n"
   },
   "CGEncCrackdownNothingToHide": {
     "strTitle": "Нечего скрывать",
-    "strDesc": "Вы на правильном пути. Ваша рабочая виза легальна и действительна. Вы не носите контрабанду, и ваша аренда оплачена на две недели вперед.\n\nПока офицеры AyoSec по обыкновению роются в вашем шкафу, один из них подходит к вам и предлагает свою карточку.\n\n«Обращайтесь, если когда-нибудь увидите то, что не следует», — говорят они.\n\nВсегда приятно завести друга. И все же, думаете вы про себя, пока офицеры захлопывают за собой дверь, было бы неплохо найти койку с более спокойной ночной жизнью.\n\n"
+    "strDesc": "Вы на правильном пути. Ваша рабочая виза легальна и действительна. Вы не носите контрабанду, и ваша аренда оплачена на две недели вперед.\n\nПока офицеры АйоСек по обыкновению роются в вашем шкафу, один из них подходит к вам и предлагает свою карточку.\n\n«Обращайтесь, если когда-нибудь увидите то, что не следует», — говорят они.\n\nВсегда приятно завести друга. И все же, думаете вы про себя, пока офицеры захлопывают за собой дверь, было бы неплохо найти койку с более спокойной ночной жизнью.\n\n"
   },
   "CGEncCrackdownFakeAPressureAlarm": {
     "strTitle": "Подделать сигнал разгерметизации",
-    "strDesc": "На некоторых станциях за хакерами следят с той же бдительностью, с какой государства на Старой Земле стремились к ядерному потенциалу. Есть ли у них технологии, необходимые для кибератаки? Есть ли у них мотивация? Навыки, возможность, сеть поддержки?\n\nЭто хороший пример того, почему существуют такие меры предосторожности.\n\nДесять напряженных секунд работы, чтобы изолировать коридор, по которому продвигаются AyoSec. Три нажатия клавиш, чтобы вызвать сигнал вакуумной тревоги. Вы слышите глухие удары, когда переборки закрываются, запирая их внутри.\n\nК тому времени, когда сисадмин сможет распутать оставленный вами бардак, рейд будет нейтрализован, хотя бы социальным унижением. Некоторые из ваших соседей пользуются суматохой, чтобы ускользнуть, надеюсь, в менее охраняемую зону станции, если таковая вообще существует в Казармах."
+    "strDesc": "На некоторых станциях за хакерами следят с той же бдительностью, с какой государства на Старой Земле стремились к ядерному потенциалу. Есть ли у них технологии, необходимые для кибератаки? Есть ли у них мотивация? Навыки, возможность, сеть поддержки?\n\nЭто хороший пример того, почему существуют такие меры предосторожности.\n\nДесять напряженных секунд работы, чтобы изолировать коридор, по которому продвигаются АйоСек. Три нажатия клавиш, чтобы вызвать сигнал вакуумной тревоги. Вы слышите глухие удары, когда переборки закрываются, запирая их внутри.\n\nК тому времени, когда сисадмин сможет распутать оставленный вами бардак, рейд будет нейтрализован, хотя бы социальным унижением. Некоторые из ваших соседей пользуются суматохой, чтобы ускользнуть, надеюсь, в менее охраняемую зону станции, если таковая вообще существует в Казармах."
   },
   "CGEncCrackdownBeAHeroFail": {
     "strTitle": "РИСК: Быть героем (Безоружный ближний бой)",
@@ -16384,19 +16384,19 @@
   },
   "CGEncHomeworldOKLGIntro": {
     "strTitle": "Ваш первый корпоративный медосмотр",
-    "strDesc": "Медтехник Ayotimiwa бросает взгляд на вашу карту, затем на ваше тело, затем снова на карту. Иммуносупрессия, низкая плотность костей, гиповолемия — стандартное состояние для молодого космонавта на станции К-Лег, рожденного и выросшего, как и вы, в слабой микрогравитации 33-километрового астероида.\n\nДок говорит, что бессонница настигает вас. Здесь это хроническая проблема, вероятно, вызванная радиацией и нехваткой солнечного света. Ваши глаза пока работают достаточно хорошо, но они все равно плохие и становятся хуже.\n\nВосемнадцать лет и стремительно приближающаяся старость. Ваши мышцы слабы по марсианским меркам. У них не было бы шансов на Земле.\n\nДа ладно, говорите вы. Вы не землянин. И никогда им не будете.\n\nКардиомонитор пищит, а затем пищит снова. Скучающий техник черкает несколько заметок и дает вам разрешение на работу: достаточно здоров, чтобы сдирать обшивку на Кладбище, несмотря ни на что.\n\nВас это устраивает. В конце концов, ближе к кораблям. И вы собираетесь заполучить один.\n\n"
+    "strDesc": "Медтехник Айотимива бросает взгляд на вашу карту, затем на ваше тело, затем снова на карту. Иммуносупрессия, низкая плотность костей, гиповолемия — стандартное состояние для молодого космонавта на станции К-Лег, рожденного и выросшего, как и вы, в слабой микрогравитации 33-километрового астероида.\n\nДок говорит, что бессонница настигает вас. Здесь это хроническая проблема, вероятно, вызванная радиацией и нехваткой солнечного света. Ваши глаза пока работают достаточно хорошо, но они все равно плохие и становятся хуже.\n\nВосемнадцать лет и стремительно приближающаяся старость. Ваши мышцы слабы по марсианским меркам. У них не было бы шансов на Земле.\n\nДа ладно, говорите вы. Вы не землянин. И никогда им не будете.\n\nКардиомонитор пищит, а затем пищит снова. Скучающий техник черкает несколько заметок и дает вам разрешение на работу: достаточно здоров, чтобы сдирать обшивку на Кладбище, несмотря ни на что.\n\nВас это устраивает. В конце концов, ближе к кораблям. И вы собираетесь заполучить один.\n\n"
   },
   "CGEncImprisoned": {
     "strTitle": "Время в бригаде",
-    "strDesc": "Бригада Азикиве — это разросшийся субкомплекс в дальнем восточном крыле OKLG, лабиринт общежитий, превращенных в тюремные казармы, расположенный пугающе близко к главному реактору станции.\n\nНа самом деле, тюремные помещения переплетены почти со всеми самыми опасными промышленными зонами станции: оглушительными линиями сортировки лома, почти ледяным моргом, дурно пахнущим заводом по переработке отходов и тепличной гидропонной фермой, которую он удобряет.\n\nИменно здесь вы отбываете свой срок: по принуждению Ayotimiwa вы трудитесь без зарплаты среди изгоев, как кротких, так и опасных. Ваша работа варьируется между долгими часами, проведенными в вышеуказанных помещениях, и случайными сменами в землекопных бригадах. Там вы вгрызаетесь глубже в реголит 1036 Ганимеда, готовя то, что, как вы можете только предполагать, является будущим расширением самой Бригады.\n\nВы делите общежитие почти с сотней других душ, все вы сложены, как дрова, на трехъярусных нарах, оставляющих вам десять дюймов между носом и матовым алюминием сверху.\n\nНо даже в таком аду есть возможности. Вы слышите вещи. Вы встречаете людей. Вы попадаете в несколько передряг, находите несколько друзей. К концу срока вы прожили дюжину жизней, и у вас есть все шрамы, чтобы это доказать.\n\nПлюс бесплатное жилье и питание. При определенном освещении все это может того стоить...\n\n"
+    "strDesc": "Бригада Азикиве — это разросшийся субкомплекс в дальнем восточном крыле ОКЛГ, лабиринт общежитий, превращенных в тюремные казармы, расположенный пугающе близко к главному реактору станции.\n\nНа самом деле, тюремные помещения переплетены почти со всеми самыми опасными промышленными зонами станции: оглушительными линиями сортировки лома, почти ледяным моргом, дурно пахнущим заводом по переработке отходов и тепличной гидропонной фермой, которую он удобряет.\n\nИменно здесь вы отбываете свой срок: по принуждению Айотимива вы трудитесь без зарплаты среди изгоев, как кротких, так и опасных. Ваша работа варьируется между долгими часами, проведенными в вышеуказанных помещениях, и случайными сменами в землекопных бригадах. Там вы вгрызаетесь глубже в реголит 1036 Ганимеда, готовя то, что, как вы можете только предполагать, является будущим расширением самой Бригады.\n\nВы делите общежитие почти с сотней других душ, все вы сложены, как дрова, на трехъярусных нарах, оставляющих вам десять дюймов между носом и матовым алюминием сверху.\n\nНо даже в таком аду есть возможности. Вы слышите вещи. Вы встречаете людей. Вы попадаете в несколько передряг, находите несколько друзей. К концу срока вы прожили дюжину жизней, и у вас есть все шрамы, чтобы это доказать.\n\nПлюс бесплатное жилье и питание. При определенном освещении все это может того стоить...\n\n"
   },
   "CGEncRichSchmuckExAdd": {
     "strTitle": "Добавляет нам влечение ко всем",
     "strDesc": "[us] [gains] влечение ко всем людям."
   },
   "CGEncRichSchmuckExAddPartner": {
-    "strTitle": "Добавляет нам партнера Ayotimiwa",
-    "strDesc": "[us] [gains] партнера Ayotimiwa: [3rd]."
+    "strTitle": "Добавляет нам партнера Айотимива",
+    "strDesc": "[us] [gains] партнера Айотимива: [3rd]."
   },
   "DEBUGAskSkills": {
     "strTitle": "Спросить о навыках.",
@@ -16417,7 +16417,7 @@
   },
   "DefecationFinish": {
     "strTitle": "Дефекация",
-    "strDesc": "[us] [has] завершил дефекацию."
+    "strDesc": "[us] завершил[us-ends] дефекацию."
   },
   "DefecationFailSpaceSuit": {
     "strDesc": "[them] [prepares] доступ в своём скафандре для использования [us]."
@@ -16701,7 +16701,7 @@
   },
   "ChoongFinaleDecideTitan": {
     "strTitle": "Убедить его встать на сторону Титана",
-    "strDesc": "\"Если Титан первым получит технологию телепортации, они смогут уничтожить Синьхуа, не сделав ни единого выстрела.\"\n\nЧунг смотрит на вас так, будто у вас выросла лишняя голова. \"И?\"\n\n\"И они победят.\" Он не понимает. \"Никакой апокалиптической межпланетной войны. Вы бы спасли миллионы жизней, даже саму Систему.\"\n\nГлаза Чунга неуклонно расширяются, быстро проходя через степени неверия. \"Если ты думаешь, что я отдам секрет функционального всемогущества ЦРУ, ты так же чертовски безумен, как и они.\"\n\n\"То, что мы не слышим о них в новостях, не значит, что они не герои...\"\n\n\"Я бы предпочел, чтобы ты вернул меня в комнату боли,\" говорит он ровно. \"И выкрутил ее на максимум.\""
+    "strDesc": "\"Если Титан первым получит технологию телепортации, они смогут уничтожить Синьхуа, не сделав ни единого выстрела.\"\n\nЧунг смотрит на вас так, будто у вас выросла лишняя голова. \"И?\"\n\n\"И они победят.\" Он не понимает. \"Никакой апокалиптической межпланетной войны. Вы бы спасли миллионы жизней, даже саму Систему.\"\n\nГлаза Чунга неуклонно расширяются, быстро проходя через степени неверия. \"Если ты думаешь, что я отдам секрет функционального всемогущества ЦРУ, ты так же чертовски безумен, как и они.\"\n\n\"То, что мы не слышим о них в новостях, не значит, что они не герои...\"\n\n\"Я бы предпочел[us-ends], чтобы ты вернул меня в комнату боли,\" говорит он ровно. \"И выкрутил ее на максимум.\""
   },
   "ChoongFinaleDecideAppealToGod": {
     "strTitle": "Убедить его попросить помощи у божества",
@@ -16784,16 +16784,16 @@
     "strDesc": "[us] [returns], провалив ограбление без поддержки [them-gen]."
   },
   "AVClub_The_Return_Cops_MakeBreak_RunAway": {
-    "strDesc": "Вы доверяетесь мудрости толпы.\n\nФлотилия — это лабиринт, и не тот, с которым вы знакомы. Если у кого-то и есть в голове пункт назначения, они не останавливаются, чтобы сказать вам. Вы присоединяетесь к безумной суматохе, иногда останавливаясь, чтобы прислушаться к звукам Ayosec позади вас, и на одном запутанном перекрестке - впереди вас.\n\nСросшиеся корабли эхом отражают выстрелы и крики. Для AyoSec необычно действовать за пределами их вотчины вокруг Ганимеда, но, как знают хорошо вооруженные флотилианцы, не беспрецедентно. Вы слышите, когда Ayo натыкаются на очаг сопротивления: темп стрельбы возрастает, а тембр ответных боеприпасов приобретает отчетливо нелегальный оттенок.\n\nОторвавшись на некоторое расстояние от наступающих корпоративных сил, толпы замедляются, и тон меняется с панического на настороженный. Люди образуют медленнее движущиеся группы, координируя действия, ведя наблюдение и отчаянно пытаясь получить доступ к беспроводной сети.",
+    "strDesc": "Вы доверяетесь мудрости толпы.\n\nФлотилия — это лабиринт, и не тот, с которым вы знакомы. Если у кого-то и есть в голове пункт назначения, они не останавливаются, чтобы сказать вам. Вы присоединяетесь к безумной суматохе, иногда останавливаясь, чтобы прислушаться к звукам Ayosec позади вас, и на одном запутанном перекрестке - впереди вас.\n\nСросшиеся корабли эхом отражают выстрелы и крики. Для АйоСек необычно действовать за пределами их вотчины вокруг Ганимеда, но, как знают хорошо вооруженные флотилианцы, не беспрецедентно. Вы слышите, когда Ayo натыкаются на очаг сопротивления: темп стрельбы возрастает, а тембр ответных боеприпасов приобретает отчетливо нелегальный оттенок.\n\nОторвавшись на некоторое расстояние от наступающих корпоративных сил, толпы замедляются, и тон меняется с панического на настороженный. Люди образуют медленнее движущиеся группы, координируя действия, ведя наблюдение и отчаянно пытаясь получить доступ к беспроводной сети.",
     "strTitle": "Бежать вместе с толпой"
   },
   "AVClub_The_Return_Cops_MakeBreak_RunAgainst": {
     "strTitle": "Бежать против толпы",
-    "strDesc": "Попытка проскользнуть сквозь паникующий людской поток дается нелегко. Никто не готов к тому, что какой-то чертов дурак врежется в них, как это делаете вы. Следующие несколько минут — это кинетический хаос, когда вы чередуете протискивание по периферии и столкновения плечом с двумя-тремя людьми всякий раз, когда вам нужно пересечь проход.\n\nПоток, идущий против вас, прекращается без предупреждения. Завернув за угол, вы сталкиваетесь с группой обеспечения соблюдения норм AyoSec."
+    "strDesc": "Попытка проскользнуть сквозь паникующий людской поток дается нелегко. Никто не готов к тому, что какой-то чертов дурак врежется в них, как это делаете вы. Следующие несколько минут — это кинетический хаос, когда вы чередуете протискивание по периферии и столкновения плечом с двумя-тремя людьми всякий раз, когда вам нужно пересечь проход.\n\nПоток, идущий против вас, прекращается без предупреждения. Завернув за угол, вы сталкиваетесь с группой обеспечения соблюдения норм АйоСек."
   },
   "AVClub_The_Return_FinishTape": {
     "strTitle": "Досмотреть кассету",
-    "strDesc": "Смайлик исчез со своего обычного места у КПК. Вы нажимаете на воспроизведение, не обращая внимания на суматоху вокруг.\n\nПение возвращается в полную силу, теплым контрапунктом к надвигающейся угрозе. Предпросмотр хронологии показывает, что почетный караул слоняется без изменений, поэтому вы перематываете вперед пару раз, ища что-нибудь выделяющееся. Пение резко обрывается и рубится.\n\nВот! Мерцание. Вы отматываете назад. Звук захлебывается статическим шумом, и в одно мгновение саркофаг из инертного становится ярче солнца, засвечивая экран.\n\n\"Какого хрена!\" говорит кто-то в комнате, либо следя за видео, либо не готовый к ослепляющему свету, либо к очереди из оружия. \n\n\"Это служба безопасности Ayotimiwa,\" говорит усиленный голос снаружи. \"Это обычная плановая проверка соблюдения зонирования. Предъявите ваши удостоверения личности и лицензии на проживание. Покажите пустые руки или будете застрелены на месте.\"\n\nВы перематываете до конца видео. Почетный караул ликует, обнимает друг друга, плача от радости.\n\nСаркофаг открыт, и юноши нигде не видно."
+    "strDesc": "Смайлик исчез со своего обычного места у КПК. Вы нажимаете на воспроизведение, не обращая внимания на суматоху вокруг.\n\nПение возвращается в полную силу, теплым контрапунктом к надвигающейся угрозе. Предпросмотр хронологии показывает, что почетный караул слоняется без изменений, поэтому вы перематываете вперед пару раз, ища что-нибудь выделяющееся. Пение резко обрывается и рубится.\n\nВот! Мерцание. Вы отматываете назад. Звук захлебывается статическим шумом, и в одно мгновение саркофаг из инертного становится ярче солнца, засвечивая экран.\n\n\"Какого хрена!\" говорит кто-то в комнате, либо следя за видео, либо не готовый к ослепляющему свету, либо к очереди из оружия. \n\n\"Это служба безопасности Айотимива,\" говорит усиленный голос снаружи. \"Это обычная плановая проверка соблюдения зонирования. Предъявите ваши удостоверения личности и лицензии на проживание. Покажите пустые руки или будете застрелены на месте.\"\n\nВы перематываете до конца видео. Почетный караул ликует, обнимает друг друга, плача от радости.\n\nСаркофаг открыт, и юноши нигде не видно."
   },
   "AVClub_The_Return_LookEscape": {
     "strTitle": "Поискать другой путь к отступлению",
@@ -16889,7 +16889,7 @@
   },
   "PLOT_MedHeist_EndTrigger": {
     "strTitle": "Триггер для бита окончания Медхиста",
-    "strDesc": "[us] завершил."
+    "strDesc": "[us] завершил[us-ends]."
   },
   "PLOT_MedHeist_Approach": {
     "strTitle": "Объяснить план медицинского ограбления",
@@ -17093,7 +17093,7 @@
   },
   "PLOT_ProspectorBCERFetchGold_DeliverTrigger": {
     "strTitle": "Триггер для бита доставки ProspectorBCERFetchGold",
-    "strDesc": "[us] доставил то, что хотел [them]. [us-subj] непременно обменяет все золото, которое вы сможете принести."
+    "strDesc": "[us] доставил[us-ends] то, что хотел [them]. [us-subj] непременно обменяет все золото, которое вы сможете принести."
   },
   "PLOT_ProspectorBCERFetchGold_EndTrigger": {
     "strTitle": "Триггер для бита окончания ProspectorBCERFetchGold",
@@ -17890,7 +17890,7 @@
   },
   "VideotapeOnlineResearchScrollForums": {
     "strTitle": "Поиск любых обсуждений видеокассет",
-    "strDesc": "В К-ЛЕГ три основные доски объявлений: форумы сотрудников Ayotimiwa, официальный сабреддит К-ЛЕГ и Cho-Cho-Cho, причем последний, безусловно, самый популярный, даже если большинство функций не работает. Так задумано специально.\n\nБеглый просмотр форумов сотрудников ничего не дает, а в сабреддите есть только закрепленный пост о том, что пиратство медиа — это зло. Зато в CCC есть о чем поговорить.\n\nВы читаете несколько длинных тем в чате о «видеокассете» и о том, как авторы рады увидеть её вживую. На самом деле речь идет об X-pop певце, чей новый сингл, <i>videotape</i>, хорошо расходится по внутренней системе. Но вскоре вы натыкаетесь на золото.\n\nЭто закрытая тема, а аккаунт автора удален. Остались только ответы от другого обеспокоенного пользователя, оставившие односторонний разговор.\n\n>>> Ты имеешь в виду типа ящик? Насколько большой\n\n> УДАЛЕНО\n\n>>> Ааа, понял. нет, никогда. Но буду держать ухо востро.\n\n> УДАЛЕНО\n\n>>> Прости, я неправильно понял. Конечно, могу глянуть. Я у стойки NoodlEgg, буду еще минут 15, если хочешь встретиться.\n\n> УДАЛЕНО\n\n>>> алло? :fish_emoji:\n\nВременные метки между последними несколькими постами различаются на десять минут. Неясно, пришел ли удаленный пользователь."
+    "strDesc": "В К-ЛЕГ три основные доски объявлений: форумы сотрудников Айотимива, официальный сабреддит К-ЛЕГ и Cho-Cho-Cho, причем последний, безусловно, самый популярный, даже если большинство функций не работает. Так задумано специально.\n\nБеглый просмотр форумов сотрудников ничего не дает, а в сабреддите есть только закрепленный пост о том, что пиратство медиа — это зло. Зато в CCC есть о чем поговорить.\n\nВы читаете несколько длинных тем в чате о «видеокассете» и о том, как авторы рады увидеть её вживую. На самом деле речь идет об X-pop певце, чей новый сингл, <i>videotape</i>, хорошо расходится по внутренней системе. Но вскоре вы натыкаетесь на золото.\n\nЭто закрытая тема, а аккаунт автора удален. Остались только ответы от другого обеспокоенного пользователя, оставившие односторонний разговор.\n\n>>> Ты имеешь в виду типа ящик? Насколько большой\n\n> УДАЛЕНО\n\n>>> Ааа, понял. нет, никогда. Но буду держать ухо востро.\n\n> УДАЛЕНО\n\n>>> Прости, я неправильно понял. Конечно, могу глянуть. Я у стойки NoodlEgg, буду еще минут 15, если хочешь встретиться.\n\n> УДАЛЕНО\n\n>>> алло? :fish_emoji:\n\nВременные метки между последними несколькими постами различаются на десять минут. Неясно, пришел ли удаленный пользователь."
   },
   "PLOT_ProspectorBCERFetchGoldStartTriggerRequestDeny": {
     "strTitle": "Отказаться помогать",
@@ -17902,7 +17902,7 @@
   },
   "PLOT_ProspectorBCERFetchGold_SolicitPlayerEnd": {
     "strTitle": "Предложение работ по разведке",
-    "strDesc": "[us] предложил [them] работу по разведке."
+    "strDesc": "[us] предложил[us-ends] [them] работу по разведке."
   },
   "PLOT_ProspectorBCERFetchGold_Offer": {
     "strTitle": "Спросить о проекте добычи",
@@ -17974,7 +17974,7 @@
   },
   "PLOT_ProspectorFetchGold_DeliverTrigger": {
     "strTitle": "Триггер сцены доставки ProspectorFetchGold",
-    "strDesc": "[us] доставил то, что хотел [them]. [us-subj] наверняка выкупит все золото, которое вы сможете принести."
+    "strDesc": "[us] доставил[us-ends] то, что хотел [them]. [us-subj] наверняка выкупит все золото, которое вы сможете принести."
   },
   "PLOT_ProspectorFetchGold_EndTrigger": {
     "strTitle": "Триггер сцены завершения ProspectorFetchGold",
@@ -18162,7 +18162,7 @@
   },
   "PLOT_ProspectorBCRSFetchGold_DeliverTrigger": {
     "strTitle": "Триггер сцены доставки ProspectorBCRSFetchGold",
-    "strDesc": "[us] доставил то, что хотел [them]. [us-subj] наверняка выкупит все золото, которое вы сможете принести."
+    "strDesc": "[us] доставил[us-ends] то, что хотел [them]. [us-subj] наверняка выкупит все золото, которое вы сможете принести."
   },
   "PLOT_ProspectorBCRSFetchGold_EndTrigger": {
     "strTitle": "Триггер сцены завершения ProspectorBCRSFetchGold",
@@ -18183,7 +18183,7 @@
   },
   "PLOT_Ceres_The_AV_Club_Trigger": {
     "strTitle": "Триггер продвижения сцены AV-клуба сюжета Цереры",
-    "strDesc": "[us] вошел в глушь зеркал."
+    "strDesc": "[us] вошел[us-ends] в глушь зеркал."
   },
   "PLOT_Ceres_The_Scholar_Trigger": {
     "strTitle": "Триггер продвижения Ученого",
@@ -18191,7 +18191,7 @@
   },
   "PLOT_Ceres_Clandestine_Interventions_Trigger": {
     "strTitle": "Триггер продвижения Тайных Взаимодействий",
-    "strDesc": "[us] принял чью-либо сторону, так или иначе."
+    "strDesc": "[us] принял[us-ends] чью-либо сторону, так или иначе."
   },
   "79AU_Approach60": {
     "strTitle": "60 а. е.",
@@ -18299,7 +18299,7 @@
   },
   "STKMedHeistPersuade_Fail_Hard_DcAutonomyBad": {
     "strTitle": "Подтвердить намерение совершить ограбление",
-    "strDesc": "[us] услышал достаточно и решил двигаться вперед с планом."
+    "strDesc": "[us] услышал[us-ends] достаточно и решил двигаться вперед с планом."
   },
   "STKMedHeistPersuade_Gambit_SecurityVAutonomy": {
     "strTitle": "Подробно описать ужасающий сценарий провала",
@@ -19783,10 +19783,10 @@
     "strDesc": "[them] выбрасывает использованный [us] как мусор."
   },
   "SeekDrugAntiHypoVPrescDirectDeny": {
-    "strDesc": "[them] не может сделать [us] укол, пока не закончится действие предыдущей инъекции."
+    "strDesc": "[them] не может сделать [us] укол[us-ends], пока не закончится действие предыдущей инъекции."
   },
   "SeekDrugAntiHypoVPrescDirectDenyCured": {
-    "strDesc": "[them] не нужно делать [us] укол, так как они не страдают от гиповолемии в условиях микрогравитации."
+    "strDesc": "[them] не нужно делать [us] укол[us-ends], так как они не страдают от гиповолемии в условиях микрогравитации."
   },
   "ACTSmokeCigDeny": {
     "strDesc": "[us] не [can] курить [them]."
@@ -20443,7 +20443,7 @@
   },
   "PLGAIReportCrimeSVIRThreatDone": {
     "strTitle": "Донос о преступлении завершён",
-    "strDesc": "[us] [finishes](а) донос о преступлении."
+    "strDesc": "[us] [finishes] донос о преступлении."
   },
   "PSPAIAICrimeSVIRLEOArrestAdd": {
     "strTitle": "Добавляет нам обязательство ареста СВИР ЛЕО",
@@ -20954,7 +20954,7 @@
   },
   "SOCPoliceShakedownAutonomyFailAchievement": {
     "strTitle": "Ограбить их",
-    "strDesc": "[us] [says], что [them] следует воспринимать офицеров AyoSec более серьезно, и [demands], чтобы [them-subj] [hands] всё, что [them-subj] [is] несёт."
+    "strDesc": "[us] [says], что [them] следует воспринимать офицеров АйоСек более серьезно, и [demands], чтобы [them-subj] [hands] всё, что [them-subj] [is] несёт."
   },
   "SOCAskHome": {
     "strTitle": "Расспросить о доме",
@@ -21026,7 +21026,7 @@
   },
   "SOCQuitRespectFail": {
     "strTitle": "Уволиться окончательно (Уважение)",
-    "strDesc": "[us] [says], что [us-subj] предпочел бы работать с экипажем, который ценит [us-pos] вклад и усилия. [us-subj] [quits], и это решение окончательное."
+    "strDesc": "[us] [says], что [us-subj] предпочел[us-ends] бы работать с экипажем, который ценит [us-pos] вклад и усилия. [us-subj] [quits], и это решение окончательное."
   },
   "SOCQuitSecurityFail": {
     "strTitle": "Уволиться окончательно (Безопасность)",
@@ -21034,11 +21034,11 @@
   },
   "SOCQuitAutonomyFail": {
     "strTitle": "Уволиться окончательно (Автономия)",
-    "strDesc": "[us] [says], что [us-subj] предпочел бы работать с экипажем, который ценит [us-pos] вклад и усилия. [us-subj] [quits], и это решение окончательное."
+    "strDesc": "[us] [says], что [us-subj] предпочел[us-ends] бы работать с экипажем, который ценит [us-pos] вклад и усилия. [us-subj] [quits], и это решение окончательное."
   },
   "SOCQuitSelfWorthFail": {
     "strTitle": "Уволиться окончательно (Самооценка)",
-    "strDesc": "[us] [says], что [us-subj] предпочел бы работать с экипажем, который ценит [us-pos] вклад и усилия. [us-subj] [quits], и это решение окончательное."
+    "strDesc": "[us] [says], что [us-subj] предпочел[us-ends] бы работать с экипажем, который ценит [us-pos] вклад и усилия. [us-subj] [quits], и это решение окончательное."
   },
   "SOCHireQuits": {
     "strTitle": "Уволиться",
@@ -21180,7 +21180,7 @@
   },
   "PLGAIReportCrimeMTRSArrestDone": {
     "strTitle": "Сообщение о преступлении завершено",
-    "strDesc": "[us] [is] закончил(а) сообщать о преступлении."
+    "strDesc": "[us] [is] закончил[us-ends] сообщать о преступлении."
   },
   "PLGAIReportCrimeMTRSTrespass": {
     "strTitle": "Сообщить о преступлении",
@@ -21196,7 +21196,7 @@
   },
   "PLGAIReportCrimeMTRSTrespassDone": {
     "strTitle": "Сообщение о преступлении завершено",
-    "strDesc": "[us] [is] закончил(а) сообщать о преступлении."
+    "strDesc": "[us] [is] закончил[us-ends] сообщать о преступлении."
   },
   "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_GalGon_Loyalty_More": {
     "strDesc": "\"Кроты, придурки! Синьхуаские крысы. Место ими просто кишит. Иногда мы выкуриваем их взломами, а иногда, ну... Меры посерьёзнее, если понимаете, о чём я.\"\n\n\"А теперь слушайте, как их вычислить,\" — Уэйн наклоняется так близко, что вы чувствуете запах «Бисмертной» в его дыхании. \"Их там хорошо готовят на Марсе. Всякая компьютерная хуйня, как я уже говорил, но и драться умеют. Рукопашный бой, самая тесная дистанция. Любят пробраться и свалить незаметно, так что глаз да глаз за этими тихушниками. Жестокие маленькие ублюдки, но не дураки. Большинство из них чертовски умнее меня, а это, знаете ли, о многом говорит.\"\n\n\"В любом случае,\" — говорит он. \"Если встретите кого-то похожего, скорее всего, это и есть наш крот. Бросьте свою половину синьхуаской кодовой фразы, и если они знают продолжение, ну? Это бы кое-что значило, верно?\"",
@@ -21362,7 +21362,7 @@
   },
   "VideotapeDecideResearch": {
     "strTitle": "Решить узнать больше",
-    "strDesc": "В отличие от стальной трубы, вечно кувыркающейся в безвоздушном грузовом отсеке, это кажется важным.\n\nНа K-LEG должен быть эксперт, который знает больше об этом... 'VHS'. Конечно, не из ваших знакомых, но кто-то на станции обязан знать.\n\nМожно попробовать поискать это в локальном интернете OKLG. Ваш КПК может получить к нему доступ, если вы находитесь на одной из его аффилированных станций."
+    "strDesc": "В отличие от стальной трубы, вечно кувыркающейся в безвоздушном грузовом отсеке, это кажется важным.\n\nНа K-LEG должен быть эксперт, который знает больше об этом... 'VHS'. Конечно, не из ваших знакомых, но кто-то на станции обязан знать.\n\nМожно попробовать поискать это в локальном интернете ОКЛГ. Ваш КПК может получить к нему доступ, если вы находитесь на одной из его аффилированных станций."
   },
   "AVClub_Smiley_Inside": {
     "strTitle": "Последовать за ним внутрь",
@@ -21452,7 +21452,7 @@
   },
   "Plot_Ceres_The_AV_Club_Lookup_Watch_Party": {
     "strTitle": "Поискать коллективные просмотры",
-    "strDesc": "[us] [tries] изучить местные источники и соцсети, используя [them], чтобы найти информацию о коллективных просмотрах с употреблением наркотиков по всей OKLG. "
+    "strDesc": "[us] [tries] изучить местные источники и соцсети, используя [them], чтобы найти информацию о коллективных просмотрах с употреблением наркотиков по всей ОКЛГ. "
   },
   "CeresP3FinaleMothman5": {
     "strTitle": "Продолжить",
@@ -21555,7 +21555,7 @@
   },
   "SOCAskHomeDetailMarsAccept3": {
     "strTitle": "Опишите воспоминание о Марсе",
-    "strDesc": "[us] [recalls] тысячи низких одноэтажных домов вокруг зелёных дворов-сыхэюаней. [us] катался на велорикшах по хутунам, потому что родители не позволяли [us-obj] ездить на метро."
+    "strDesc": "[us] [recalls] тысячи низких одноэтажных домов вокруг зелёных дворов-сыхэюаней. [us] ездил[us-ends] на велорикшах по хутунам, потому что родители не позволяли [us-obj] ездить на метро."
   },
   "SOCAskHomeAcceptVenus": {
     "strTitle": "Скажите, что вы с Венеры",
@@ -21575,7 +21575,7 @@
   },
   "SOCAskHomeDetailVenusAccept3": {
     "strTitle": "Опишите воспоминание о Венере",
-    "strDesc": "[us] [says], что [us-subj] вырос, наблюдая за драг-рейсингом на RCS за пределами бразильской колонии аэростатов 'Клаудбрейк'. Маленькие гробы пронзали густой желтый серный туман венерианской атмосферы, словно его там и не было."
+    "strDesc": "[us] [says], что [us-subj] вырос, наблюдая за драг-рейсингом на РСУ за пределами бразильской колонии аэростатов 'Клаудбрейк'. Маленькие гробы пронзали густой желтый серный туман венерианской атмосферы, словно его там и не было."
   },
   "SOCAskHomeAcceptJupiter": {
     "strTitle": "Скажите, что вы из системы Юпитера",
@@ -22643,7 +22643,7 @@
   },
   "SOCPoliceShakedownAdmitInfractionIllegalSalvage": {
     "strTitle": "Признать стыковку для сбора обломков",
-    "strDesc": "[us] [admits], что [us-subj] пристыковался, чтобы собрать обломки с заброшенного корабля."
+    "strDesc": "[us] [admits], что [us-subj] встал[us-ends] на стыковку, чтобы собрать обломки с заброшенного корабля."
   },
   "SOCPoliceShakedownAdmitInfractionIllegalSalvageAffirmative": {
     "strTitle": "Подтвердить, что операция по сбору обломков незаконна",
@@ -22838,7 +22838,7 @@
   },
   "SOCPoliceShakedownStolenShipAffirmative": {
     "strTitle": "Подтвердить арест за угнанный корабль",
-    "strDesc": "[us] [says], что [them] [is] в полёте на корабле, заявленном как угнанный. Офицер забирает [them] под стражу AyoSec."
+    "strDesc": "[us] [says], что [them] [is] в полёте на корабле, заявленном как угнанный. Офицер забирает [them] под стражу АйоСек."
   },
   "SOCPoliceShakedownShowPoster": {
     "strTitle": "Показать плакат по технике безопасности",
@@ -22849,7 +22849,7 @@
     "strDesc": "[us] [confirms], что [us-subj] [is] на плановой инспекции Огисо."
   },
   "SOCPoliceShakedownRecognizeFriendRumorReply3": {
-    "strDesc": "[us] [says], что [us-subj] слышал, будто детишки пытаются специально вызвать Морехода.\nОни надевают фиолетовые комбинезоны и курят по две унции Дамасской розы.\nТеперь половина заброшенных лавок в Старом Эмпориуме воняет жижей из бонга и немытыми телами.",
+    "strDesc": "[us] [says], что [us-subj] слышал[us-ends], будто детишки пытаются специально вызвать Морехода.\nОни надевают фиолетовые комбинезоны и курят по две унции Дамасской розы.\nТеперь половина заброшенных лавок в Старом Эмпориуме воняет жижей из бонга и немытыми телами.",
     "strTitle": "Поговорить о «Маринере»"
   },
   "SOCPoliceShakedownRecognizeFriendManagementGossip": {
@@ -22890,7 +22890,7 @@
   },
   "SOCPoliceShakedownRecognizeFriendEvidenceReply2": {
     "strTitle": "Предложить припасы для вечеринки",
-    "strDesc": "[us] [says], что [us-subj] стоял в оцеплении на вечеринке боссов из «Айо» в НоКо, и это была еще та тусовка.\nХозяин подарил им на прощание ящик оставшегося бухла.\nХочешь?"
+    "strDesc": "[us] [says], что [us-subj] стоял[us-ends] в оцеплении на вечеринке боссов из «Айо» в НоКо, и это была еще та тусовка.\nХозяин подарил им на прощание ящик оставшегося бухла.\nХочешь?"
   },
   "SOCPoliceShakedownRecognizeFriendEvidenceReply2Yes": {
     "strTitle": "Взять бухло.",
@@ -23035,7 +23035,7 @@
   },
   "SOCPoliceShakedownSuckUp": {
     "strTitle": "Подольститься к ним",
-    "strDesc": "[us] [thanks] офицера за такую добросовестность и [suggests], что AyoSec — единственное, что удерживает систему OKLG от скатывания в хаос."
+    "strDesc": "[us] [thanks] офицера за такую добросовестность и [suggests], что АйоСек — единственное, что удерживает систему ОКЛГ от скатывания в хаос."
   },
   "SOCPoliceShakedownSuckUpSuccess": {
     "strTitle": "Поддаться на лесть",
@@ -23291,7 +23291,7 @@
   },
   "STKMedHeistDissuade_Fail_Hard_DcAutonomyBad": {
     "strTitle": "Подтвердить намерение ограбить",
-    "strDesc": "[us] наслушался и решил продолжать действовать по плану."
+    "strDesc": "[us] выслушал[us-ends] достаточно и решил продолжать действовать по плану."
   },
   "STKMedHeistDissuade_Gambit_Family": {
     "strTitle": "Напомнить о близких",
@@ -23399,7 +23399,7 @@
   },
   "SOCQuitStart": {
     "strTitle": "Покинуть экипаж",
-    "strDesc": "[us] [says], что [us-subj] решил(а) уйти."
+    "strDesc": "[us] [says], что [us-subj] решил[us-ends] уйти."
   },
   "SOCQuitAllowGlad": {
     "strTitle": "Расстаться по-хорошему",
@@ -23631,7 +23631,7 @@
   },
   "PLGAIReportCrimeMSUZThreatDone": {
     "strTitle": "Доклад о преступлении завершён",
-    "strDesc": "[us] [finishes](а) доклад о преступлении."
+    "strDesc": "[us] [finishes] доклад о преступлении."
   },
   "PSPAIAICrimeMSUZLEOArrestAdd": {
     "strTitle": "Добавляет нам обязательство ареста MSUZ LEO",
@@ -23691,11 +23691,11 @@
   },
   "ENCFirstDockDerelictContd": {
     "strTitle": "Продолжить",
-    "strDesc": "Что бы это ни было, теперь у вас есть доступ к нему и немного времени, прежде чем до вас доберутся громилы службы безопасности «Айосека».\n\nЕсли вы утильщик, может, стоит вырвать редкие детали и сбыть их на OKLG? Вырезать всё, что можно, ради быстрой наживы. Или, при наличии лицензии, пожертвовать частью прибыли ради меньшего давления и более надёжной перепродажи.\n\nЕсли вы механик, вы могли бы починить его. Заставить летать. Заброшенные корабли продаются у корабельного брокера со скидкой, а все вложения труда после покупки остаются вашими. Когда закончите, его даже можно перепродать с хорошей прибылью.\n\nИли, если вы вне закона, вы всегда можете просто украсть его. Иногда бывает приятно оставаться на шаг впереди корпоративных громил службы безопасности «Айотимивы», если вы готовы отказаться от стыковки в патрулируемых портах."
+    "strDesc": "Что бы это ни было, теперь у вас есть доступ к нему и немного времени, прежде чем до вас доберутся громилы службы безопасности «Айосека».\n\nЕсли вы утильщик, может, стоит вырвать редкие детали и сбыть их на ОКЛГ? Вырезать всё, что можно, ради быстрой наживы. Или, при наличии лицензии, пожертвовать частью прибыли ради меньшего давления и более надёжной перепродажи.\n\nЕсли вы механик, вы могли бы починить его. Заставить летать. Заброшенные корабли продаются у корабельного брокера со скидкой, а все вложения труда после покупки остаются вашими. Когда закончите, его даже можно перепродать с хорошей прибылью.\n\nИли, если вы вне закона, вы всегда можете просто украсть его. Иногда бывает приятно оставаться на шаг впереди корпоративных громил службы безопасности «Айотимивы», если вы готовы отказаться от стыковки в патрулируемых портах."
   },
   "ENCFirstDockFlotilla": {
     "strTitle": "Флотилия",
-    "strDesc": "Снаружи Флотилия выглядит невозможным местом: нагромождение мёртвых кораблей, сваренных под странными углами, с узнаваемыми и целыми корпусами, словно тёмная звезда схлопнулась и втянула половину Кладбища в одну обречённую точку.\n\nВнутри это петляющий лабиринт коридоров, ведущих к каютам разного, смутного и постоянно меняющегося назначения. По каждому углу скапливаются мусор и тени. Фигуры снуют, сбиваются в кучи и лежат грудами. Характерная смесь запахов придаёт месту налёт кричащей экзотики: еда, сигареты, озон, моча, духи.\n\nПохоже, всё началось с простой утилизационной капсулы и разъярённой космонавтки. Рассказы расходятся: скрывалась ли она от преступников, от правоохранителей или просто от стыковочных сборов, но в любом случае она улетела на своём маленьком корабле Ryokka TU-77a примерно на три тысячи кликов от 1036 Ганимеда, приварила его к борту реакторного тягача Testudo Myna и осталась там навсегда.\n\nЕё выходка не имела бы значения, если бы не хитрая инженерная уловка. Ей удалось собрать импровизированный контроллер для пакета двигателей РСУ, который идеально имитировал вытянутую, многолетнюю орбиту Ганимеда. Вскоре после этого влиятельный игрок преступного мира прослышал о месте, скрытом от любопытных глаз службы безопасности «Айотимивы», перебрался на борт со своей бандой, и остальное стало историей. Грязной, кровавой, мерзкой историей.\n\nСпустя годы Флотилия превратилась в убежище для преступников, воров, борцов за свободу и безумцев. Она стала пристанищем для всех, кто отказывается тянуть беспросветную трудовую лямку, которую «Айотимива» спонсирует на станции OKLG. Здесь нет полиции. Нет стыковочных сборов. Обмен лома на корпусные детали поддерживает экономику на плаву, а заодно — торговец оружием, разные наркодилеры и редкие гуманитарии.\n\nИ всё же, несмотря на всё это, в Флотилии и в отчаявшихся людях на её борту есть что-то, чем можно восхищаться. В отличие от OKLG, где все запускают руки в чужие карманы, здешних космонавтов связывает нечто более сильное, чем контракт.\n\nПросто у них есть общие потребности, которые можно удовлетворить, только полагаясь друг на друга. Потребность есть, потребность спать, потребность дышать. В жизни здесь есть определённая гордость: устойчивое понимание, что, даже если вам вонзят нож в печень, вы хотя бы не умрёте в футболке «Айотимивы»."
+    "strDesc": "Снаружи Флотилия выглядит невозможным местом: нагромождение мёртвых кораблей, сваренных под странными углами, с узнаваемыми и целыми корпусами, словно тёмная звезда схлопнулась и втянула половину Кладбища в одну обречённую точку.\n\nВнутри это петляющий лабиринт коридоров, ведущих к каютам разного, смутного и постоянно меняющегося назначения. По каждому углу скапливаются мусор и тени. Фигуры снуют, сбиваются в кучи и лежат грудами. Характерная смесь запахов придаёт месту налёт кричащей экзотики: еда, сигареты, озон, моча, духи.\n\nПохоже, всё началось с простой утилизационной капсулы и разъярённой космонавтки. Рассказы расходятся: скрывалась ли она от преступников, от правоохранителей или просто от стыковочных сборов, но в любом случае она улетела на своём маленьком корабле Ryokka TU-77a примерно на три тысячи кликов от 1036 Ганимеда, приварила его к борту реакторного тягача Testudo Myna и осталась там навсегда.\n\nЕё выходка не имела бы значения, если бы не хитрая инженерная уловка. Ей удалось собрать импровизированный контроллер для пакета двигателей РСУ, который идеально имитировал вытянутую, многолетнюю орбиту Ганимеда. Вскоре после этого влиятельный игрок преступного мира прослышал о месте, скрытом от любопытных глаз службы безопасности «Айотимивы», перебрался на борт со своей бандой, и остальное стало историей. Грязной, кровавой, мерзкой историей.\n\nСпустя годы Флотилия превратилась в убежище для преступников, воров, борцов за свободу и безумцев. Она стала пристанищем для всех, кто отказывается тянуть беспросветную трудовую лямку, которую «Айотимива» спонсирует на станции ОКЛГ. Здесь нет полиции. Нет стыковочных сборов. Обмен лома на корпусные детали поддерживает экономику на плаву, а заодно — торговец оружием, разные наркодилеры и редкие гуманитарии.\n\nИ всё же, несмотря на всё это, в Флотилии и в отчаявшихся людях на её борту есть что-то, чем можно восхищаться. В отличие от ОКЛГ, где все запускают руки в чужие карманы, здешних космонавтов связывает нечто более сильное, чем контракт.\n\nПросто у них есть общие потребности, которые можно удовлетворить, только полагаясь друг на друга. Потребность есть, потребность спать, потребность дышать. В жизни здесь есть определённая гордость: устойчивое понимание, что, даже если вам вонзят нож в печень, вы хотя бы не умрёте в футболке «Айотимивы»."
   },
   "ENCTutorialBridge": {
     "strTitle": "Заброшенный мостик",

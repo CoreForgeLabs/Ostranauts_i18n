@@ -1,4 +1,4 @@
-{
+﻿{
   "BottleBismertnayaFull": {
     "strFriendlyName": "бутылка «Бисмертной Красной Этикетки»"
   },
@@ -15,7 +15,7 @@
     "strFriendlyName": "лазерный резак для левшей"
   },
   "PrototypeRCS": {
-    "strFriendlyName": "прототип воздухозаборника RCS"
+    "strFriendlyName": "прототип воздухозаборника РСУ"
   },
   "PurpleJumpsuit": {
     "strFriendlyName": "проклятый фиолетовый комбинезон"
