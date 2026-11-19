@@ -3,11 +3,13 @@
 
 Источник: readme/boosty_supporters.json
 Приёмники:
-  README.md                          (markdown-список "- **Тир:** имена")
+  README.md                               (markdown "- **Тир:** имена")
   docs/notes/workshop_description.bbcode  (bbcode "[*] [b]Тир:[/b] имена")
-  tools/prepare_workshop.py          (тот же bbcode внутри строкового литерала)
+  tools/prepare_workshop.py               (тот же bbcode внутри строкового литерала)
+  langs/ru/data/credits.json              (экран благодарностей в игре, aModCredits)
 
 Правится только JSON. Скрипт идемпотентен: повторный запуск ничего не меняет.
+Уровень давно записанных не пересчитывается -- имена только добавляются.
 """
 import io
 import json
@@ -17,35 +19,34 @@ import sys
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 SOURCE = os.path.join(SCRIPT_DIR, "readme", "boosty_supporters.json")
 HEADER = "Благодарности экипажу (Boosty)"
+CREDITS = os.path.join(SCRIPT_DIR, "langs", "ru", "data", "credits.json")
 
 
 def load_tiers():
     with io.open(SOURCE, encoding="utf-8-sig") as f:
         data = json.load(f)
     tiers = data["tiers"]
+    seen = set()
     for t in tiers:
         if not t.get("label") or not t.get("members"):
             raise SystemExit("подозрительная запись в %s: %r" % (SOURCE, t))
+        for name in t["members"]:
+            if name in seen:
+                raise SystemExit("дубль в списке благодарностей: %r" % name)
+            seen.add(name)
     return tiers
 
 
 def render_md(tiers):
-    out = []
-    for t in tiers:
-        out.append("- **%s:** %s" % (t["label"], ", ".join(t["members"])))
-    return out
+    return ["- **%s:** %s" % (t["label"], ", ".join(t["members"])) for t in tiers]
 
 
 def render_bbcode(tiers):
-    out = []
-    for t in tiers:
-        label = t.get("label_bbcode") or t["label"]
-        out.append("[*] [b]%s:[/b] %s" % (label, ", ".join(t["members"])))
-    return out
+    return ["[*] [b]%s:[/b] %s" % (t.get("label_bbcode") or t["label"], ", ".join(t["members"]))
+            for t in tiers]
 
 
 def replace_block(lines, is_item, new_items):
-    """Находит первый блок подряд идущих строк-элементов и заменяет его."""
     start = None
     for i, line in enumerate(lines):
         if is_item(line):
@@ -78,29 +79,39 @@ def sync(path, is_item, new_items):
     print(("  обновлён: " if changed else "  без изменений: ") + os.path.relpath(path, SCRIPT_DIR))
 
 
+def sync_credits(tiers):
+    payload = {"aModCredits": {}}
+    for t in tiers:
+        payload["aModCredits"][t.get("label_credits") or t["label"].upper()] = list(t["members"])
+    text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+    old = None
+    if os.path.exists(CREDITS):
+        with io.open(CREDITS, encoding="utf-8-sig") as f:
+            old = f.read()
+    if old != text:
+        with io.open(CREDITS, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+        print("  обновлён: " + os.path.relpath(CREDITS, SCRIPT_DIR))
+        return True
+    print("  без изменений: " + os.path.relpath(CREDITS, SCRIPT_DIR))
+    return False
+
+
 def main():
     tiers = load_tiers()
-    targets = [
-        (os.path.join(SCRIPT_DIR, "README.md"),
-         lambda l: l.startswith("- **"),
-         render_md(tiers)),
-        (os.path.join(SCRIPT_DIR, "docs", "notes", "workshop_description.bbcode"),
-         lambda l: l.startswith("[*] [b]"),
-         render_bbcode(tiers)),
-        (os.path.join(SCRIPT_DIR, "tools", "prepare_workshop.py"),
-         lambda l: l.startswith("[*] [b]"),
-         render_bbcode(tiers)),
-    ]
     print("источник: %s (%d тира)" % (os.path.relpath(SOURCE, SCRIPT_DIR), len(tiers)))
-    missing = 0
+    targets = [
+        (os.path.join(SCRIPT_DIR, "README.md"), lambda l: l.startswith("- **"), render_md(tiers)),
+        (os.path.join(SCRIPT_DIR, "docs", "notes", "workshop_description.bbcode"), lambda l: l.startswith("[*] [b]"), render_bbcode(tiers)),
+        (os.path.join(SCRIPT_DIR, "tools", "prepare_workshop.py"), lambda l: l.startswith("[*] [b]"), render_bbcode(tiers)),
+    ]
     for path, is_item, items in targets:
         if not os.path.exists(path):
             print("  пропущен (нет файла): " + os.path.relpath(path, SCRIPT_DIR))
-            missing += 1
             continue
         sync(path, is_item, items)
-    total = sum(len(t["members"]) for t in tiers)
-    print("итого имён: %d" % total)
+    sync_credits(tiers)
+    print("итого имён: %d" % sum(len(t["members"]) for t in tiers))
     return 0
 
 
