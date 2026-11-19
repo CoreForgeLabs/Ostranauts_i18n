@@ -1,0 +1,39 @@
+{
+  "note": "Единственный источник списка благодарностей. Правится руками, затем python sync_supporters.py разложит его в README.md, docs/notes/workshop_description.bbcode и tools/prepare_workshop.py",
+  "tiers": [
+    {
+      "label": "Шейх",
+      "members": [
+        "Сергей Коршунов"
+      ]
+    },
+    {
+      "label": "Адмиралы",
+      "members": [
+        "Миша Аверин",
+        "Towland",
+        "Игорь Мирошниченко"
+      ]
+    },
+    {
+      "label": "Капитаны",
+      "members": [
+        "Gundyar",
+        "Сергей Примаков",
+        "Zurics Game"
+      ]
+    },
+    {
+      "label": "Юнга",
+      "label_bbcode": "Юнги",
+      "members": [
+        "GreyViS",
+        "Pavel Bezik",
+        "LunarGoat",
+        "jard",
+        "languin",
+        "Анна Плагиатор"
+      ]
+    }
+  ]
+}
