@@ -172,6 +172,11 @@ namespace OstraI18n
                     var cComp = creditsGo.GetComponent<MenuAuthorCredits>();
                     cComp.Setup();
                 }
+
+                // Плашка Boosty и панель языков висят на канвасе главного меню,
+                // поэтому игра рисовала их поверх OPTIONS (настроек), мануала и
+                // кредитов. Гейт прячет их, пока такой экран открыт.
+                MenuPanelGate.Attach(mm, canvasTransform);
             }
             catch (Exception ex)
             {
