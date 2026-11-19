@@ -15139,5 +15139,31 @@
   "RecentlyWatchDrama": {
     "strDesc": "[us] [has] недавно смотрел драму.",
     "strNameFriendly": "Недавно смотрел драму"
+  },
+  "BlackingOutRepeater": {
+    "strDesc": "[us] [is] периодически теряет сознание из-за чего-то."
+  },
+  "BlackingOutEffect": {
+    "strDesc": "[us] [is] сейчас теряет сознание."
+  },
+  "IsTickerBump": {
+    "strNameFriendly": "Сдвиг тикера",
+    "strDesc": "Используется для пробуждения определенных объектов без тикеров и очередей, чтобы они отображались в AdvanceSim()."
+  },
+  "IsWearingSpaceSuitUnskilled": {
+    "strNameFriendly": "Замедление работы: Неумение обращаться со скафандром ВКД",
+    "strDesc": "[us] [is] испытывает трудности из-за неумения обращаться со скафандрами."
+  },
+  "Pain04WorkRatePenalty": {
+    "strNameFriendly": "Замедление работы: Боль",
+    "strDesc": "[us] [is] испытывает трудности из-за боли."
+  },
+  "StatThrustExhaustV": {
+    "strNameFriendly": "Скорость истечения",
+    "strDesc": "Скорость истечения этого двигателя в кратности к базовой. (1.0 = норма)"
+  },
+  "IsEnvironmentIDChange": {
+    "strNameFriendly": "Изменение ID окружения",
+    "strDesc": "[us] [is] — это ожидаемое изменение ID окружения."
   }
 }

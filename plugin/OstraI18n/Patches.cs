@@ -281,7 +281,23 @@ namespace OstraI18n
                     // пор оставалась в именительном: "Я вижу Вен Фан".
                     var declineAs = tokenData.category == "obj" ? "acc" : tokenData.category;
                     if (DeclinableCases.Contains(declineAs) && LangPack.Resolver != null)
-                        text = LangPack.Resolver.Resolve(ent.CondOwner.strName, ent.CondOwner.ShortName, declineAs);
+                    {
+                        // D-09: падеж зависит не только от строки, но и от сущности.
+                        // Одушевлённый мужской род в винительном требует формы
+                        // родительного ("вижу Вен Фана"), а женское имя на
+                        // согласную не склоняется вовсе ("вижу Келли Хурлей").
+                        bool animate = false;
+                        string entityGender = null;
+                        try
+                        {
+                            if (ent.CondOwner.HasCond("IsHuman")) animate = true;
+                            if (ent.CondOwner.HasCond("IsFemale")) entityGender = "f";
+                            else if (ent.CondOwner.HasCond("IsMale")) entityGender = "m";
+                        }
+                        catch { }
+                        text = LangPack.Resolver.Resolve(ent.CondOwner.strName, ent.CondOwner.ShortName,
+                            declineAs, animate, entityGender);
+                    }
 
                     AppendEntityText(ent, text);
                     if (tokenData.category == "subj")
@@ -1695,6 +1711,24 @@ namespace OstraI18n
                     strTitle = "Риски перемотки времени";
                     strBody = "Эти состояния опасны для жизни, перемотка времени может привести к гибели!";
                 }
+            }
+            catch { }
+        }
+
+        // New in game 18.11.2026: the 4-arg overload was renamed to SetToolTip_1 and grew a
+        // leading subtitle argument -> (strSubtitle, strTitle, strBody, show). Same translation
+        // table as the 3-arg version, plus the subtitle slot.
+        public static void TooltipSetToolTipV1Prefix(ref string strSubtitle, ref string strTitle, ref string strBody)
+        {
+            string sub = strSubtitle;
+            TooltipSetToolTipPrefix(ref strTitle, ref strBody);
+            try
+            {
+                if (!LangPack.Active || !string.Equals(LangPack.Code, "ru", StringComparison.OrdinalIgnoreCase)) return;
+                if (sub == "Rough Value") strSubtitle = "Приблизительная стоимость";
+                else if (sub == "Precise Value") strSubtitle = "Точная стоимость";
+                else if (sub == "Shift and Active Effects") strSubtitle = "Эффекты смены и активности";
+                else if (sub == "Fast-Forward Risks") strSubtitle = "Риски перемотки времени";
             }
             catch { }
         }

@@ -286,5 +286,8 @@
   },
   "AModeWeaponGoat01Helpless": {
     "strNameFriendly": "Очищающий удар"
+  },
+  "AModeRifle01Stock": {
+    "strNameFriendly": "Приклад винтовки"
   }
 }

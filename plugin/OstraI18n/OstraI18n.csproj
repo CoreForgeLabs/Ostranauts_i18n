@@ -1,4 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
+  <!-- ==== WS3 (19.11.2026): пути к игре вынесены в свойства ====
+       Старый хардкод F:\Games\Steam\... больше не существует (игра переехала в C:\Game\...),
+       из-за чего все Unity-ссылки молча отваливались (MSB3245) и сборка давала 94 ошибки CS0246/CS0012.
+       Переопределение: dotnet build ... -p:OstraGameDir=D:\Games\Ostranauts -->
+  <PropertyGroup>
+    <OstraGameDir Condition="'$(OstraGameDir)' == '' and Exists('C:\Game\steamapps\steamapps\common\Ostranauts\Ostranauts_Data\Managed\UnityEngine.dll')">C:\Game\steamapps\steamapps\common\Ostranauts</OstraGameDir>
+    <OstraGameDir Condition="'$(OstraGameDir)' == '' and Exists('F:\Games\Steam\steamapps\common\Ostranauts\Ostranauts_Data\Managed\UnityEngine.dll')">F:\Games\Steam\steamapps\common\Ostranauts</OstraGameDir>
+    <!-- Assembly-CSharp берём из установленной игры (актуальный API); фолбэк — копия в репозитории. -->
+    <OstraAssemblyCSharp Condition="'$(OstraAssemblyCSharp)' == '' and Exists('$(OstraGameDir)\Ostranauts_Data\Managed\Assembly-CSharp.dll')">$(OstraGameDir)\Ostranauts_Data\Managed\Assembly-CSharp.dll</OstraAssemblyCSharp>
+    <OstraAssemblyCSharp Condition="'$(OstraAssemblyCSharp)' == ''">$(MSBuildThisFileDirectory)..\..\dll\Assembly-CSharp.dll</OstraAssemblyCSharp>
+  </PropertyGroup>
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
     <AssemblyName>OstraI18n</AssemblyName>
@@ -14,18 +25,18 @@
   
   <ItemGroup>
     <!-- Common dependencies -->
-    <Reference Include="Assembly-CSharp"><HintPath>..\..\dll\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="UnityEngine"><HintPath>F:\Games\Steam\steamapps\common\Ostranauts\Ostranauts_Data\Managed\UnityEngine.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="UnityEngine.CoreModule"><HintPath>F:\Games\Steam\steamapps\common\Ostranauts\Ostranauts_Data\Managed\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="Unity.TextMeshPro"><HintPath>F:\Games\Steam\steamapps\common\Ostranauts\Ostranauts_Data\Managed\Unity.TextMeshPro.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>F:\Games\Steam\steamapps\common\Ostranauts\Ostranauts_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="UnityEngine.UI"><HintPath>F:\Games\Steam\steamapps\common\Ostranauts\Ostranauts_Data\Managed\UnityEngine.UI.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="UnityEngine.ScreenCaptureModule"><HintPath>F:\Games\Steam\steamapps\common\Ostranauts\Ostranauts_Data\Managed\UnityEngine.ScreenCaptureModule.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="UnityEngine.TextCoreFontEngineModule"><HintPath>F:\Games\Steam\steamapps\common\Ostranauts\Ostranauts_Data\Managed\UnityEngine.TextCoreFontEngineModule.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="UnityEngine.ImageConversionModule"><HintPath>F:\Games\Steam\steamapps\common\Ostranauts\Ostranauts_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="UnityEngine.UIModule"><HintPath>F:\Games\Steam\steamapps\common\Ostranauts\Ostranauts_Data\Managed\UnityEngine.UIModule.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>F:\Games\Steam\steamapps\common\Ostranauts\Ostranauts_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="Unity.InputSystem"><HintPath>F:\Games\Steam\steamapps\common\Ostranauts\Ostranauts_Data\Managed\Unity.InputSystem.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(OstraAssemblyCSharp)</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(OstraGameDir)\Ostranauts_Data\Managed\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(OstraGameDir)\Ostranauts_Data\Managed\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.TextMeshPro"><HintPath>$(OstraGameDir)\Ostranauts_Data\Managed\Unity.TextMeshPro.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(OstraGameDir)\Ostranauts_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(OstraGameDir)\Ostranauts_Data\Managed\UnityEngine.UI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule"><HintPath>$(OstraGameDir)\Ostranauts_Data\Managed\UnityEngine.ScreenCaptureModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TextCoreFontEngineModule"><HintPath>$(OstraGameDir)\Ostranauts_Data\Managed\UnityEngine.TextCoreFontEngineModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ImageConversionModule"><HintPath>$(OstraGameDir)\Ostranauts_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(OstraGameDir)\Ostranauts_Data\Managed\UnityEngine.UIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(OstraGameDir)\Ostranauts_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.InputSystem"><HintPath>$(OstraGameDir)\Ostranauts_Data\Managed\Unity.InputSystem.dll</HintPath><Private>false</Private></Reference>
 
     <ProjectReference Include="..\..\core\OstraI18n.Core\OstraI18n.Core.csproj" />
   </ItemGroup>

@@ -2881,5 +2881,20 @@
   "TORCH DRIVE:": "TORCH DRIVE:",
   "UNPAID DOCKING FEES": "UNPAID DOCKING FEES",
   "Sell Salvage At Kiosk": "Sell Salvage At Kiosk",
-  "Refuel At Kiosk": "Refuel At Kiosk"
+  "Refuel At Kiosk": "Refuel At Kiosk",
+  "GUI_INV_OPEN_ALL": "Pressing will open all containers. \n(Hold ␞Pan camera faster␞ to open all nested).",
+  "GUI_INV_OPEN_ALL_TITLE": "Open All",
+  "GUI_INV_WOUND_FRAC": "Fractured bone. (Slower to heal without a splint.)",
+  "GUI_INV_WOUND_FRAC_SPLINT": "Fractured bone. (Splint is aiding healing.)",
+  "GUI_INV_WOUND_GRAV": "Reduced healing due to microgravity.",
+  "GUI_INV_WOUND_PAIN_NEG": "Pain: Negligible",
+  "GUI_JOBS_INVALID_FOR_CLIENT": " for Client: ",
+  "GUI_JOBS_INVALID_MISSING_3RD": "3rd Party Has Gone Missing",
+  "GUI_JOBS_INVALID_MISSING_CLIENT": "Client Has Gone Missing",
+  "GUI_JOBS_INVALID_MISSING_TARGET": "Target Has Gone Missing",
+  "GUI_JOBS_INVALID_NULL_USTHEM": "Client/Target ID Missing",
+  "GUI_JOBS_INVALID_OFFER_EXPIRED": "Offer Has Expired",
+  "GUI_JOBS_INVALID_PREFIX": "Gig Canceled: ",
+  "GUI_OPTIONS_AI_BUDGET": "PATHFINDER/AI LIMIT PER FRAME",
+  "GUI_OPTIONS_HELMET_OVERLAY": "HELMET OVERLAY"
 }

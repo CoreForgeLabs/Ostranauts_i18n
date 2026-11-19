@@ -2,11 +2,11 @@
   <img src="readme/preview.png" alt="OstraI18n Logo" width="280"/>
 </p>
 
-# OstraI18n — Локализация Ostranauts (v2.2)
+# OstraI18n — Локализация Ostranauts (v2.3)
 
 [![Game: Ostranauts](https://img.shields.io/badge/Game-Ostranauts-00e5ff?style=flat-square)](https://store.steampowered.com/app/1020210/Ostranauts/)
 [![Framework: BepInEx 5 / 6](https://img.shields.io/badge/Framework-BepInEx_5_%2F_6-green?style=flat-square)](https://github.com/BepInEx/BepInEx)
-[![Version: 2.2](https://img.shields.io/badge/Version-v2.2-orange?style=flat-square)](https://github.com/CoreForgeLabs/Ostranauts_i18n/releases)
+[![Version: 2.3](https://img.shields.io/badge/Version-v2.3-orange?style=flat-square)](https://github.com/CoreForgeLabs/Ostranauts_i18n/releases)
 [![Boosty](https://img.shields.io/badge/Поддержка-Boosty-red?style=flat-square)](https://boosty.to/coreforgelabs)
 
 Комплексный русификатор и система локализации для космического симулятора **Ostranauts**.  
@@ -55,7 +55,24 @@
 
 ---
 
-## 🔧 Что входит в версию 2.2
+## 🆕 Что нового в 2.3
+
+Релиз под обновление игры от 18.11.2026 (Unity 6000.3.27f2). Игра разбила
+монолитные файлы данных на подпапки (`condowners/`, `interactions/`, `cooverlays/` …),
+добавила 23 корабля и 15 строк интерфейса — перевод пересобран под новую раскладку.
+
+| Изменение | Детали |
+|:---|:---|
+| **Переведено обновление игры** | 446 новых и изменённых текстов: корпуса, взаимодействия, условия, чертежи, контракты |
+| **Новые строки интерфейса** | 15 ключей: инвентарь (открыть всё, ранения, шины, гравитация), задания, настройки ИИ-бюджета и оверлея шлема |
+| **Тултипы стоимости** | Игра разделила `GUITooltip2.SetToolTip` на две перегрузки — теперь патчатся обе, подсказки цен снова на русском |
+| **Склонения имён** | Винительный падеж для людей: «вижу **Вен Фана**» вместо «вижу Вен Фан»; женские имена на согласную (Келли Хурлей) не склоняются |
+| **Автозагрузка сейва** | `RUNSAVE.bat` наконец работает: мод сам грузит последнее сохранение для тестов и стримов |
+| **Очередь перевода** | Пайплайн запоминает EN-текст, с которого сделан перевод, — «вечно устаревшие» строки больше не копятся |
+
+---
+
+## 🔧 Что входит в версию 2.3
 
 | Компонент | Описание |
 |:---|:---|
@@ -70,7 +87,7 @@
 
 ## 📦 Установка
 
-1. Скачайте архив **`OstraI18n_v2.2.zip`** (на [Boosty](https://boosty.to/coreforgelabs) или в [Releases](https://github.com/CoreForgeLabs/Ostranauts_i18n/releases)).
+1. Скачайте архив **`OstraI18n_v2.3.zip`** (на [Boosty](https://boosty.to/coreforgelabs) или в [Releases](https://github.com/CoreForgeLabs/Ostranauts_i18n/releases)).
 2. Внутри две папки — нужна **только одна**:
 
    | Папка | Когда брать |

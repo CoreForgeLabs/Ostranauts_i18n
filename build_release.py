@@ -276,7 +276,11 @@ def build_release(version=None, only=None):
     if not version:
         version = get_plugin_version()
 
-    display_ver = "2.2" if version in ("2.2.0", "2.2") else ("2.0" if version in ("2.0.0", "2.0") else version)
+    # Отображаемая версия = major.minor из полной версии плагина ("2.3.0" -> "2.3"),
+    # чтобы номер не приходилось править в двух местах при каждом релизе.
+    import re as _re
+    m = _re.match(r"^(\d+)\.(\d+)", version or "")
+    display_ver = f"{m.group(1)}.{m.group(2)}" if m else version
     targets = [only] if only in VARIANTS else ["6", "5"]
 
     print("=" * 65)

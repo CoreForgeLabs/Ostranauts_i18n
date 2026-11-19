@@ -20,7 +20,7 @@ namespace OstraI18n
     {
         public const string GUID = "com.coreforge.ostra.i18n";
         public const string Name = "OstraI18n";
-        public const string Version = "2.2.0";
+        public const string Version = "2.3.0";
 
         internal static Plugin Instance;
         internal static ManualLogSource Log;
@@ -41,6 +41,12 @@ namespace OstraI18n
             DataDir = Config.Bind("General", "DataDir", Path.Combine(Paths.PluginPath, "OstraI18n"), "Folder with language packs.");
             FormalYou = Config.Bind("General", "FormalYou", false, "true = vy-form for player address.");
             QaMode = Config.Bind("General", "QaMode", false, "true = псевдоязык ⟦...⟧ поверх переводов, для поиска непокрытых строк.");
+
+            // RUNSAVE.bat: если рядом с плагином лежит autoload.flag, после появления
+            // главного меню грузим самое свежее сохранение. Работает и при Enabled=false —
+            // это сервисная функция для смоук-тестов, а не часть локализации.
+            try { AutoLoadSave.Start(this); }
+            catch (Exception ex) { Log.LogWarning("[i18n] autoload start failed: " + ex.Message); }
 
             if (!Enabled.Value) { Log.LogInfo("[i18n] disabled by config"); return; }
 
@@ -369,7 +375,11 @@ namespace OstraI18n
                     "[us-subj] [is.aux] dismantle [us-obj].",
                     "[us-subj] [is.cop] ready.",
                     "[us-subj] [has.obj] a crowbar.",
-                    "AT [us-gen] [has.qual] mediocre piloting skills."
+                    "AT [us-gen] [has.qual] mediocre piloting skills.",
+                    // D-09: винительный падеж имени собственного. До правки тут
+                    // выходило "I see Вен Фан" (именительный) вместо "Вен Фана";
+                    // для женского имени на согласную склонения быть не должно.
+                    "They give [us-obj] a crowbar."
                 };
                 foreach (var t in templates)
                 {
@@ -390,6 +400,14 @@ namespace OstraI18n
                     }
                     catch { }
                 }
+                // Резолвер падежей: промахи слоя C (ни таблица named_forms.json, ни
+                // суффиксное правило не дали формы) -- метрика качества склонений.
+                try
+                {
+                    if (LangPack.Resolver != null)
+                        lw.AppendLine("declension misses (cumulative): " + LangPack.Resolver.MissCount);
+                }
+                catch { }
             }
             catch (Exception ex) { lw.AppendLine("LIVE ERROR: " + ex); }
             try { File.WriteAllText(outLive, lw.ToString()); } catch { }
@@ -496,9 +514,17 @@ namespace OstraI18n
                 null, M(nameof(Patches.NavModBaseStartPostfix)), ref ok, ref failed);
             TryPatch(h, typeof(Ostranauts.ShipGUIs.MFD.GUIMFDDisplay), "ShowMenu", flagsInstPriv,
                 null, M(nameof(Patches.GUIMFDDisplayShowMenuPostfix)), ref ok, ref failed);
+            // Game update 18.11.2026 (Unity 6000.3.27f2): GUITooltip2.SetToolTip was split into
+            //   SetToolTip(string strTitle, string strBody, bool show)                       (3 params)
+            //   SetToolTip_1(string strSubtitle, string strTitle, string strBody, bool show) (4 params)
+            // The old 4-arg (string,string,bool,bool) is gone, so this patch silently dropped out
+            // ("MISSING GUITooltip2.SetToolTip") and rough/precise value tooltips stayed English.
             TryPatch(h, typeof(GUITooltip2), "SetToolTip", flagsPub,
                 M(nameof(Patches.TooltipSetToolTipPrefix)), null, ref ok, ref failed,
-                new Type[] { typeof(string), typeof(string), typeof(bool), typeof(bool) });
+                new Type[] { typeof(string), typeof(string), typeof(bool) });
+            TryPatch(h, typeof(GUITooltip2), "SetToolTip_1", flagsPub,
+                M(nameof(Patches.TooltipSetToolTipV1Prefix)), null, ref ok, ref failed,
+                new Type[] { typeof(string), typeof(string), typeof(string), typeof(bool) });
             TryPatch(h, typeof(GUITooltip), "TooltipTextFormat4", flagsPriv | BindingFlags.Static,
                 null, M(nameof(Patches.TooltipTextFormat4Postfix)), ref ok, ref failed,
                 new Type[] { typeof(Interaction) });

@@ -102,9 +102,20 @@ namespace OstraI18n.Core
         /// <param name="caseCode">"nom"/"gen"/"dat"/"acc"/"ins"/"prep".</param>
         public string Resolve(string strName, string shortName, string caseCode)
         {
+            return Resolve(strName, shortName, caseCode, false, null);
+        }
+
+        /// <param name="animate">Сущность одушевлённая (человек/существо). Влияет
+        /// на винительный падеж мужского рода: acc берется как gen (D-09).</param>
+        /// <param name="entityGender">"m"/"f"/null -- пол сущности из её состояний.
+        /// Женское имя на согласную не склоняется (D-09).</param>
+        public string Resolve(string strName, string shortName, string caseCode, bool animate, string entityGender)
+        {
+            NamedFormEntry entry = null;
+            if (strName != null) _table.TryGetValue(strName, out entry);
+
             // Слой A: точное совпадение по стабильному ID в таблице.
-            if (strName != null && _table.TryGetValue(strName, out var entry)
-                && entry.Forms.TryGetValue(caseCode ?? "nom", out var tableForm))
+            if (entry != null && entry.Forms.TryGetValue(caseCode ?? "nom", out var tableForm))
                 return tableForm;
 
             var text = shortName ?? strName;
@@ -114,8 +125,16 @@ namespace OstraI18n.Core
             // и уж тем более не должны увеличивать счётчик промахов.
             if (caseCode == null || caseCode == "nom") return text;
 
+            // Подсказки вызывающего главнее (живые состояния CondOwner), но если
+            // их нет -- берём признаки из таблицы named_forms.json.
+            if (entry != null)
+            {
+                animate = animate || entry.Animate;
+                if (entityGender == null) entityGender = entry.Gender;
+            }
+
             // Слой B: суффиксное правило по реальному тексту.
-            if (_rules.TryDecline(text, caseCode, out var declined)) return declined;
+            if (_rules.TryDecline(text, caseCode, animate, entityGender, out var declined)) return declined;
 
             // Слой C: именительный без изменений + учёт промаха.
             MissCount++;

@@ -2850,5 +2850,20 @@
   "涡旋 / TURBO": "涡旋 / ТУРБО",
   "慢流 / SLOW": "慢流 / МЕДЛ",
   "相反 / REVERS": "相反 / РЕВЕРС",
-  "compartment": "отсек"
+  "compartment": "отсек",
+  "GUI_INV_OPEN_ALL": "Нажатие откроет все контейнеры. \n(Удерживайте ␞Pan camera faster␞, чтобы открыть и все вложенные).",
+  "GUI_INV_OPEN_ALL_TITLE": "Открыть все",
+  "GUI_INV_WOUND_FRAC": "Перелом кости. (Заживает медленнее без шины.)",
+  "GUI_INV_WOUND_FRAC_SPLINT": "Перелом кости. (Шина ускоряет заживление.)",
+  "GUI_INV_WOUND_GRAV": "Заживление замедлено из-за микрогравитации.",
+  "GUI_INV_WOUND_PAIN_NEG": "Боль: незначительная",
+  "GUI_JOBS_INVALID_FOR_CLIENT": " для клиента: ",
+  "GUI_JOBS_INVALID_MISSING_3RD": "Третья сторона пропала",
+  "GUI_JOBS_INVALID_MISSING_CLIENT": "Клиент пропал",
+  "GUI_JOBS_INVALID_MISSING_TARGET": "Цель пропала",
+  "GUI_JOBS_INVALID_NULL_USTHEM": "Отсутствует ID клиента/цели",
+  "GUI_JOBS_INVALID_OFFER_EXPIRED": "Срок предложения истёк",
+  "GUI_JOBS_INVALID_PREFIX": "Подработка отменена: ",
+  "GUI_OPTIONS_AI_BUDGET": "ЛИМИТ PATHFINDER/AI НА КАДР",
+  "GUI_OPTIONS_HELMET_OVERLAY": "ОВЕРЛЕЙ ШЛЕМА"
 }

@@ -6316,5 +6316,203 @@
   },
   "Bartop03Undamage": {
     "strTooltip": "Уменьшить износ предмета для предотвращения повреждений."
+  },
+  "CanisterN2BigInstall": {
+    "strTooltip": "Устанавливает предмет."
+  },
+  "CanisterN2BigUninstall": {
+    "strTooltip": "Демонтирует предмет."
+  },
+  "RCSCluster02OffInstall": {
+    "strTooltip": "Устанавливает предмет."
+  },
+  "RCSCluster02DmgInstall": {
+    "strTooltip": "Устанавливает предмет."
+  },
+  "RCSCluster02OffUninstall": {
+    "strTooltip": "Демонтирует предмет."
+  },
+  "RCSCluster02DmgUninstall": {
+    "strTooltip": "Демонтирует предмет."
+  },
+  "RCSCluster02Uninstall": {
+    "strTooltip": "Демонтирует предмет."
+  },
+  "RCSCluster03OffInstall": {
+    "strTooltip": "Устанавливает предмет."
+  },
+  "RCSCluster03DmgInstall": {
+    "strTooltip": "Устанавливает предмет."
+  },
+  "RCSCluster03OffUninstall": {
+    "strTooltip": "Демонтирует предмет."
+  },
+  "RCSCluster03DmgUninstall": {
+    "strTooltip": "Демонтирует предмет."
+  },
+  "RCSCluster03Uninstall": {
+    "strTooltip": "Демонтирует предмет."
+  },
+  "RCSCluster04OffInstall": {
+    "strTooltip": "Устанавливает предмет."
+  },
+  "RCSCluster04DmgInstall": {
+    "strTooltip": "Устанавливает предмет."
+  },
+  "RCSCluster04OffUninstall": {
+    "strTooltip": "Демонтирует предмет."
+  },
+  "RCSCluster04DmgUninstall": {
+    "strTooltip": "Демонтирует предмет."
+  },
+  "RCSCluster04Uninstall": {
+    "strTooltip": "Демонтирует предмет."
+  },
+  "RTG01Install": {
+    "strTooltip": "Устанавливает предмет."
+  },
+  "RTG01DmgInstall": {
+    "strTooltip": "Устанавливает предмет."
+  },
+  "RTG01Uninstall": {
+    "strTooltip": "Демонтирует предмет."
+  },
+  "RTG01DmgUninstall": {
+    "strTooltip": "Демонтирует предмет."
+  },
+  "RTG02Install": {
+    "strTooltip": "Устанавливает предмет."
+  },
+  "RTG02DmgInstall": {
+    "strTooltip": "Устанавливает предмет."
+  },
+  "OutfitEVA01AOffDismantle": {
+    "strTooltip": "Аккуратно разбирает предмет на составные части (необратимо)."
+  },
+  "OutfitEVA11OffDismantle": {
+    "strTooltip": "Аккуратно разбирает предмет на составные части (необратимо)."
+  },
+  "OutfitPS03Dismantle": {
+    "strTooltip": "Аккуратно разбирает предмет на составные части (необратимо)."
+  },
+  "OutfitPS05Dismantle": {
+    "strTooltip": "Аккуратно разбирает предмет на составные части (необратимо)."
+  },
+  "RCSCluster02OffDismantle": {
+    "strTooltip": "Аккуратно разбирает предмет на составные части (необратимо)."
+  },
+  "RCSCluster02LooseDismantle": {
+    "strTooltip": "Аккуратно разбирает предмет на составные части (необратимо)."
+  },
+  "RCSCluster03OffDismantle": {
+    "strTooltip": "Аккуратно разбирает предмет на составные части (необратимо)."
+  },
+  "RCSCluster03LooseDismantle": {
+    "strTooltip": "Аккуратно разбирает предмет на составные части (необратимо)."
+  },
+  "RCSCluster04OffDismantle": {
+    "strTooltip": "Аккуратно разбирает предмет на составные части (необратимо)."
+  },
+  "RCSCluster04LooseDismantle": {
+    "strTooltip": "Аккуратно разбирает предмет на составные части (необратимо)."
+  },
+  "RTG01Dismantle": {
+    "strTooltip": "Аккуратно разбирает предмет на составные части (необратимо)."
+  },
+  "RTG01LooseDismantle": {
+    "strTooltip": "Аккуратно разбирает предмет на составные части (необратимо)."
+  },
+  "OutfitEVA01ADmgRepair": {
+    "strTooltip": "Ремонтирует предмет до рабочего состояния."
+  },
+  "OutfitEVA11DmgRepair": {
+    "strTooltip": "Ремонтирует предмет до рабочего состояния."
+  },
+  "OutfitPS03DmgRepair": {
+    "strTooltip": "Ремонтирует предмет до рабочего состояния."
+  },
+  "OutfitPS05DmgRepair": {
+    "strTooltip": "Ремонтирует предмет до рабочего состояния."
+  },
+  "RCSCluster02DmgRepair": {
+    "strTooltip": "Ремонтирует предмет до рабочего состояния."
+  },
+  "RCSCluster02DmgLooseRepair": {
+    "strTooltip": "Ремонтирует предмет до рабочего состояния."
+  },
+  "RCSCluster03DmgRepair": {
+    "strTooltip": "Ремонтирует предмет до рабочего состояния."
+  },
+  "RCSCluster03DmgLooseRepair": {
+    "strTooltip": "Ремонтирует предмет до рабочего состояния."
+  },
+  "RCSCluster04DmgRepair": {
+    "strTooltip": "Ремонтирует предмет до рабочего состояния."
+  },
+  "RCSCluster04DmgLooseRepair": {
+    "strTooltip": "Ремонтирует предмет до рабочего состояния."
+  },
+  "RTG01Repair": {
+    "strTooltip": "Ремонтирует предмет до рабочего состояния."
+  },
+  "RTG01LooseRepair": {
+    "strTooltip": "Ремонтирует предмет до рабочего состояния."
+  },
+  "CanisterN2BigUndamage": {
+    "strTooltip": "Снижает износ предмета для предотвращения поломки."
+  },
+  "CanisterN2BigLooseUndamage": {
+    "strTooltip": "Снижает износ предмета для предотвращения поломки."
+  },
+  "OutfitEVA01AUndamage": {
+    "strTooltip": "Снижает износ предмета для предотвращения поломки."
+  },
+  "OutfitEVA01AOffUndamage": {
+    "strTooltip": "Снижает износ предмета для предотвращения поломки."
+  },
+  "OutfitEVA11Undamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "OutfitEVA11OffUndamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "OutfitPS03Undamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "OutfitPS05Undamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "RCSCluster02OffUndamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "RCSCluster02Undamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "RCSCluster02LooseUndamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "RCSCluster03OffUndamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "RCSCluster03Undamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "RCSCluster03LooseUndamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "RCSCluster04OffUndamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "RCSCluster04Undamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "RCSCluster04LooseUndamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "RTG01Undamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
+  },
+  "RTG01LooseUndamage": {
+    "strTooltip": "Снижает износ предмета, предотвращая повреждения."
   }
 }

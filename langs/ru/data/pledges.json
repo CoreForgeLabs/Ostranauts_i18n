@@ -433,5 +433,8 @@
   },
   "AIGreetFriendStart": {
     "strNameFriendly": "Поприветствовать друга"
+  },
+  "AIAutotaskRestore": {
+    "strNameFriendly": "Восстановление автозадачи"
   }
 }

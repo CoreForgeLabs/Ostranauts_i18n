@@ -10555,7 +10555,7 @@
   },
   "ACTMaintenanceTechFireExtinguishNPCAllow": {
     "strTitle": "Тушение",
-    "strDesc": "[us] потушен."
+    "strDesc": "[them] [is] потушен."
   },
   "ACTAlarmSmokeRepairNPC": {
     "strTitle": "Починить",
@@ -23856,5 +23856,234 @@
   "SOCPoliceShakedownRecognizeFriendRumorReply2": {
     "strTitle": "Поговорить о нелегальных гонках",
     "strDesc": "[us] [says], что [us-subj] слышали, что куча головорезов навешивает по дюжине двигателей на старые спасательные капсулы и устраивает кольцевые гонки вокруг астероидного поля в двадцати кликах от К-Лег."
+  },
+  "ACTExcerciseTreadmillStart": {
+    "strTitle": "Начать тренировку",
+    "strDesc": "[us] [starts] тренироваться на [them]."
+  },
+  "ACTExerciseReset": {
+    "strTitle": "Сбросить",
+    "strDesc": "[them] переходит в режим ожидания."
+  },
+  "ACTExcerciseStrengthTrainerStart": {
+    "strTitle": "Начать тренировку",
+    "strDesc": "[us] [starts] тренироваться на [them]."
+  },
+  "ACTMaintenanceTechFireExtinguishNPCDeny": {
+    "strTitle": "Потушить",
+    "strDesc": "[us] [fails] потушить [them]."
+  },
+  "ACTMaintenanceTechFireExtinguishNPCCancel": {
+    "strTitle": "Не удалось потушить",
+    "strDesc": "[them] [fails] потушить."
+  },
+  "SeekSleepSimpleKO": {
+    "strDesc": "[us] [is] выведен из строя."
+  },
+  "QuickWaitWork": {
+    "strTitle": "Планирование работы",
+    "strDesc": "[us] [is] планирует работу."
+  },
+  "MSDestroyOutfitPS03": {
+    "strDesc": "[us] [is] поврежден."
+  },
+  "MSDestroyOutfitPS05": {
+    "strDesc": "[us] [is] поврежден."
+  },
+  "MSDestroyEVA01ASuit": {
+    "strDesc": "[us] [is] поврежден."
+  },
+  "MSDestroyEVA11ASuit": {
+    "strDesc": "[us] [is] поврежден."
+  },
+  "MSEVA01ASwitchOffAllow": {
+    "strDesc": "[us] [switches] выключается."
+  },
+  "MSEVA01ASwitchOnAllow": {
+    "strDesc": "[us] [switches] включается."
+  },
+  "MSEVA11SwitchOffAllow": {
+    "strDesc": "[us] [switches] выключается."
+  },
+  "MSEVA11SwitchOnAllow": {
+    "strDesc": "[us] [switches] включается."
+  },
+  "MSFusionReactorCore01DamageSwitch": {
+    "strTitle": "Может взорваться или получить базовые повреждения.",
+    "strDesc": "[us] [is] поврежден."
+  },
+  "MSPS05SwitchOffAllow": {
+    "strDesc": "[us] [switches] выключается."
+  },
+  "MSPS05SwitchOnAllow": {
+    "strDesc": "[us] [switches] включается."
+  },
+  "MSRCSCluster02Damage": {
+    "strDesc": "[us] [is] повреждён."
+  },
+  "MSRCSCluster02Destroy": {
+    "strDesc": "[us] [is] уничтожен."
+  },
+  "MSRCSCluster02LooseDamage": {
+    "strDesc": "[us] [is] повреждён."
+  },
+  "MSRCSCluster02LooseDestroy": {
+    "strDesc": "[us] [is] уничтожен."
+  },
+  "MSRCSCluster02OffAllow": {
+    "strDesc": "[us] [switches] выключается."
+  },
+  "MSRCSCluster02OnAllow": {
+    "strDesc": "[us] запускается."
+  },
+  "MSRCSCluster03Damage": {
+    "strDesc": "[us] [is] повреждён."
+  },
+  "MSRCSCluster03Destroy": {
+    "strDesc": "[us] [is] уничтожен."
+  },
+  "MSRCSCluster03LooseDamage": {
+    "strDesc": "[us] [is] повреждён."
+  },
+  "MSRCSCluster03LooseDestroy": {
+    "strDesc": "[us] [is] уничтожен."
+  },
+  "MSRCSCluster03OffAllow": {
+    "strDesc": "[us] [switches] выключается."
+  },
+  "MSRCSCluster03OnAllow": {
+    "strDesc": "[us] запускается."
+  },
+  "MSRCSCluster04Damage": {
+    "strDesc": "[us] [is] повреждён."
+  },
+  "MSRCSCluster04Destroy": {
+    "strDesc": "[us] [is] уничтожен."
+  },
+  "MSRCSCluster04LooseDamage": {
+    "strDesc": "[us] [is] повреждён."
+  },
+  "MSRCSCluster04LooseDestroy": {
+    "strDesc": "[us] [is] уничтожен."
+  },
+  "MSRCSCluster04OffAllow": {
+    "strDesc": "[us] [switches] выключается."
+  },
+  "MSRCSCluster04OnAllow": {
+    "strDesc": "[us] запускается."
+  },
+  "MSRTG01Damage": {
+    "strDesc": "[us] [is] повреждён."
+  },
+  "MSRTG01Destroy": {
+    "strDesc": "[us] [is] уничтожен."
+  },
+  "MSRTG01LooseDamage": {
+    "strDesc": "[us] [is] поврежден."
+  },
+  "MSRTG01LooseDestroy": {
+    "strDesc": "[us] [is] уничтожен."
+  },
+  "MSStrengthTrainer01Standby": {
+    "strDesc": "[us] [switches] в режим ожидания."
+  },
+  "MSTreadmill01Standby": {
+    "strDesc": "[us] [switches] в режим ожидания."
+  },
+  "PLGAIAutotaskRestore": {
+    "strTitle": "Мы восстанавливаем AUTOTASK",
+    "strDesc": "[us] [checks] [us-pos] автозадачу."
+  },
+  "PLGAIMaintenanceTechWorkFireExtinguishEmerg": {
+    "strTitle": "ИИ проверяет наличие пожара",
+    "strDesc": "[us] [checks] наличие пожара."
+  },
+  "PSPAIAutotaskRestoreAdd": {
+    "strTitle": "Добавляет нам обязательство ИИ по восстановлению автозадачи",
+    "strDesc": "[us] [gains] обязательство ИИ по восстановлению автозадачи."
+  },
+  "SLOTEVASuit01A": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTEVASuit01AOff": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTEVASuit10": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTEVASuit10Off": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTEVASuit11": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTEVASuit11Off": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTHelmet11": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTHelmet11Dmg": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTPressureSuit03": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTPressureSuit04": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTPressureSuit05": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTPressureSuit05Off": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTPressureSuitSkilled": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "SLOTPressureSuitUnskilled": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTEVASuit01A": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTEVASuit01AOff": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTEVASuit10": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTEVASuit10Off": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTEVASuit11": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTEVASuit11Off": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTHelmet11": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTHelmet11Dmg": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTPressureSuit03": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTPressureSuit04": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTPressureSuit05": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTPressureSuit05Off": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTPressureSuitSkilled": {
+    "strDesc": "[us] установлен на [them]."
+  },
+  "UNSLOTPressureSuitUnskilled": {
+    "strDesc": "[us] установлен на [them]."
   }
 }

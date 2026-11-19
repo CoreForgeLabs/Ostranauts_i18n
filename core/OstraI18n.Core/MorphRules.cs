@@ -19,6 +19,9 @@ namespace OstraI18n.Core
         {
             public Regex Pattern;
             public int Strip;
+            // Род из правила (m/f/n) -- нужен, чтобы отличить склоняемое мужское
+            // имя от не склоняющейся женской фамилии на согласную (D-09).
+            public string Gender;
             public Dictionary<string, string> Suffix;
         }
 
@@ -67,6 +70,7 @@ namespace OstraI18n.Core
             {
                 Pattern = new Regex(m.GetString()),
                 Strip = item.TryGetProperty("strip", out var s) && s.ValueKind == JsonValueKind.Number ? s.GetInt32() : 0,
+                Gender = item.TryGetProperty("gender", out var g) && g.ValueKind == JsonValueKind.String ? g.GetString() : null,
                 Suffix = new Dictionary<string, string>(StringComparer.Ordinal),
             };
             if (item.TryGetProperty("suffix", out var suf) && suf.ValueKind == JsonValueKind.Object)
@@ -84,6 +88,25 @@ namespace OstraI18n.Core
         /// случае уходит в конечный фолбэк C.
         public bool TryDecline(string word, string caseCode, out string result)
         {
+            return TryDecline(word, caseCode, false, null, out result);
+        }
+
+        /// Склонение с учётом одушевлённости и пола сущности (D-09).
+        ///
+        /// Два реальных случая русского языка, которых суффиксный движок сам по
+        /// себе не знает:
+        ///   * одушевлённое мужского рода в винительном падеже получает форму
+        ///     родительного: "вижу Вен Фана", а не "вижу Вен Фан". Признак --
+        ///     правило даёт acc == nom (то есть трактует слово как
+        ///     неодушевлённое, см. catch-all в morph_rules.json);
+        ///   * женское имя/фамилия на согласную (иностранное) НЕ склоняется:
+        ///     "увидел Келли Хурлей", а не "Келли Хурлея". Признак -- правило
+        ///     мужского рода, а сущность женского.
+        ///
+        /// Оба случая возвращают true (слово обработано), поэтому не портят
+        /// MissCount резолвера -- это не промах, а решение.
+        public bool TryDecline(string word, string caseCode, bool animate, string entityGender, out string result)
+        {
             result = word;
             if (string.IsNullOrEmpty(word) || string.IsNullOrEmpty(caseCode)) return false;
 
@@ -91,8 +114,23 @@ namespace OstraI18n.Core
             {
                 if (rule.Strip > word.Length) continue;
                 if (!rule.Pattern.IsMatch(word)) continue;
-                if (!rule.Suffix.TryGetValue(caseCode, out var suffix)) continue;
+                if (!rule.Suffix.ContainsKey(caseCode)) continue;
 
+                // Женское имя/фамилия на согласную/й -- не склоняем вообще.
+                if (entityGender == "f" && rule.Gender == "m" && caseCode != "nom")
+                    return true;
+
+                var key = caseCode;
+                if (animate && rule.Gender == "m" && caseCode == "acc"
+                    && rule.Suffix.TryGetValue("acc", out var accForm)
+                    && rule.Suffix.TryGetValue("nom", out var nomForm)
+                    && accForm == nomForm
+                    && rule.Suffix.ContainsKey("gen"))
+                {
+                    key = "gen";
+                }
+
+                if (!rule.Suffix.TryGetValue(key, out var suffix)) continue;
                 result = word.Substring(0, word.Length - rule.Strip) + suffix;
                 return true;
             }
