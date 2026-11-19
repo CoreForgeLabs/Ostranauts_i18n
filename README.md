@@ -51,7 +51,7 @@
 - **Шейх:** Сергей Коршунов
 - **Адмиралы:** Миша Аверин, Towland, Игорь Мирошниченко, Nevermid
 - **Капитаны:** Gundyar, Сергей Примаков, Zurics Game, Sergei Mikhaylevskii
-- **Юнга:** GreyViS, Pavel Bezik, LunarGoat, jard, languin, Анна Плагиатор, Kscipii, Alisser, Красноармеец
+- **Юнга:** GreyViS, Pavel Bezik, LunarGoat, jard, languin, Анна Плагиатор, Kscipii, Alisser, Красноармеец, Максим Шарыгин
 
 ---
 
