@@ -264,6 +264,17 @@ def stage_variant(bep, display_ver, bundle_dir):
                 else:
                     freed += os.path.getsize(path)
                     os.remove(path)
+        # Ветки конвейера рядом с data/ (data_translated -- результат слияния до
+        # сборки пака, data_archived -- наш архив записей без строки-оригинала).
+        # Плагин читает только файлы, перечисленные в pack.json -> overlay, так что
+        # в поставке они инертны и только раздувают архив.
+        for lang in sorted(os.listdir(langs_dest)):
+            for extra in ("data_translated", "data_archived"):
+                path = os.path.join(langs_dest, lang, extra)
+                if os.path.isdir(path):
+                    freed += sum(os.path.getsize(os.path.join(r, f))
+                                 for r, _d, fs in os.walk(path) for f in fs)
+                    shutil.rmtree(path)
         if freed:
             print(f"  - материалы конвейера исключены из поставки ({freed / 1048576:.0f} МБ)")
         print("  + langs/ (languages.json, ru, en)")
