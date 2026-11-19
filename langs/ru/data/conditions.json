@@ -324,7 +324,7 @@
     "strNameFriendly": "Рекорд: Уровень 9"
   },
   "DcRecHighScore10": {
-    "strDesc": "!!! РЕКОРД: УРОВЕНЬ 10 !!! Кто-то прошел игру, преодолев уровень 10! !!!***!!!",
+    "strDesc": "!!! РЕКОРД: УРОВЕНЬ 10!!! Кто-то прошел игру, преодолев уровень 10! !!!***!!!",
     "strNameFriendly": "Рекорд: Уровень 10"
   },
   "DcSatiety01": {
@@ -2661,12 +2661,12 @@
     "strDesc": "[us] — сиденье, на котором можно сидеть."
   },
   "IsChambered45": {
-    "strNameFriendly": "Под патроны .45 ACP",
-    "strDesc": "[us] [is] рассчитан на патроны .45 ACP."
+    "strNameFriendly": "Под патроны.45 ACP",
+    "strDesc": "[us] [is] рассчитан на патроны.45 ACP."
   },
   "IsChambered38": {
-    "strNameFriendly": "Под патроны .38 Special",
-    "strDesc": "[us] [is] рассчитан на патроны .38 Special."
+    "strNameFriendly": "Под патроны.38 Special",
+    "strDesc": "[us] [is] рассчитан на патроны.38 Special."
   },
   "IsChambered556": {
     "strNameFriendly": "Под патроны 5.56 мм",
@@ -6469,12 +6469,12 @@
     "strDesc": "[us] — боеприпасы 12 калибра для дробовика."
   },
   "IsAmmo38": {
-    "strNameFriendly": "Боеприпасы .38",
-    "strDesc": "[us] — боеприпасы .38."
+    "strNameFriendly": "Боеприпасы.38",
+    "strDesc": "[us] — боеприпасы.38."
   },
   "IsAmmo45": {
-    "strNameFriendly": "Боеприпасы .45 ACP",
-    "strDesc": "[us] — боеприпасы .45 ACP."
+    "strNameFriendly": "Боеприпасы.45 ACP",
+    "strDesc": "[us] — боеприпасы.45 ACP."
   },
   "IsAmmo556": {
     "strNameFriendly": "Боеприпасы 5.56",
