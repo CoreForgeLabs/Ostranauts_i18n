@@ -242,11 +242,15 @@ def stage_variant(bep, display_ver, bundle_dir):
     langs_dest = os.path.join(plugin_dest, "langs")
     if os.path.exists(langs_src):
         copy_filtered_tree(langs_src, langs_dest)
-        # Языковой пак -- это ПЛОСКИЕ файлы категорий в data/: у русского их 33,
-        # у английского те же 25. Подпапки внутри data/ есть только у английского
-        # (ships, loot, condtrigs...) -- это сырой дамп игры для конвейера
-        # перевода, 210 МБ, к паку отношения не имеющий. Английский остаётся
-        # полноценным языком фреймворка, просто без материалов сборки.
+        # Языковой пак -- это ПЛОСКИЕ файлы категорий в data/ плюс семь папок
+        # names_*: их читает ContentOverlay.LoadSimpleNameList (имена людей,
+        # роботов и кораблей), без них в игре остаются английские имена.
+        # Остальные подпапки data/ -- сырой дамп игры для конвейера перевода
+        # (ships, loot, condtrigs...), 210 МБ, к паку отношения не имеющий.
+        KEEP_DATA_DIRS = {
+            "names_first", "names_last", "names_full", "names_robots",
+            "names_ship", "names_ship_adjectives", "names_ship_nouns",
+        }
         freed = 0
         for lang in sorted(os.listdir(langs_dest)):
             data_dir = os.path.join(langs_dest, lang, "data")
@@ -254,6 +258,8 @@ def stage_variant(bep, display_ver, bundle_dir):
                 continue
             for entry in sorted(os.listdir(data_dir)):
                 path = os.path.join(data_dir, entry)
+                if os.path.isdir(path) and entry in KEEP_DATA_DIRS:
+                    continue
                 drop = os.path.isdir(path) or entry.endswith("_translated.json")                     or entry.startswith("retry_queue") or entry.startswith("test_")
                 if not drop:
                     continue
