@@ -4,6 +4,12 @@
     <TargetFramework>net8.0</TargetFramework>
     <LangVersion>latest</LangVersion>
   </PropertyGroup>
+  <!-- InspectTests.cs — вспомогательный IL-инспектор для разбора Assembly-CSharp.dll,
+       написан под Xunit, но пакет в проект не подключён; консольный раннер (Program.cs)
+       его не использует. Без исключения из компиляции сборка падает CS0246. -->
+  <ItemGroup>
+    <Compile Remove="InspectTests.cs" />
+  </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\OstraI18n.Core\OstraI18n.Core.csproj" />
   </ItemGroup>

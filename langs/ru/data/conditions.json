@@ -4441,7 +4441,7 @@
     "strNameFriendly": "Сильная гиперкапния"
   },
   "DcCO2Poisoning06": {
-    "strDesc": "[us] [suffers] от мышечной дрожи, и тело [is] отказывает из-за гиперкапнии.",
+    "strDesc": "[us] [suffers] от мышечной дрожите, и тело [is] отказывает из-за гиперкапнии.",
     "strNameFriendly": "Критическая гиперкапния"
   },
   "DcCO2Poisoning07": {
@@ -12657,7 +12657,7 @@
     "strNameFriendly": "Боли в животе"
   },
   "PainAbdominalSevere": {
-    "strDesc": "[us] [experiences] боль в животе, которая [has] стала невыносимой, заставляя его упасть в приступе дрожи.",
+    "strDesc": "[us] [experiences] боль в животе, которая [has] стала невыносимой, заставляя его упасть в приступе дрожите.",
     "strNameFriendly": "Сильные боли в животе"
   },
   "PainkillerMinor1": {
