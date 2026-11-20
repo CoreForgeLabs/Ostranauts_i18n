@@ -8661,7 +8661,7 @@
     "strNameFriendly": "Режим файлов"
   },
   "IsReleaseCooldown": {
-    "strDesc": "[us] только что имел событие PM release и теперь перезаряжается.",
+    "strDesc": "[us] только что [had] событие «PM release» и сейчас перезаряжается.",
     "strNameFriendly": "Перезарядка релиза"
   },
   "IsRepulsive": {
@@ -8801,7 +8801,7 @@
     "strNameFriendly": "Умеренный"
   },
   "IsTensionCooldown": {
-    "strDesc": "[us] только что имел событие PM tension и [is] перезаряжается.",
+    "strDesc": "[us] только что [had] событие «PM tension» и сейчас перезаряжается.",
     "strNameFriendly": "Перезарядка напряжения"
   },
   "IsTidy": {
@@ -9665,7 +9665,7 @@
     "strNameFriendly": "Сюжет: Мясо — Сработал WhispersFound"
   },
   "Plot_Meat_WhispersFound01": {
-    "strDesc": "Завершен этап WhispersFound 01 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап WhispersFound 01 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — WhispersFound 01"
   },
   "Plot_Meat_WhispersFound01Cooldown": {
@@ -9673,7 +9673,7 @@
     "strNameFriendly": "Сюжет: Мясо — Кулдаун WhispersFound 01"
   },
   "Plot_Meat_WhispersFound02": {
-    "strDesc": "Завершен этап WhispersFound 02 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап WhispersFound 02 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — WhispersFound 02"
   },
   "Plot_Meat_WhispersFound02Cooldown": {
@@ -9681,19 +9681,19 @@
     "strNameFriendly": "Сюжет: Мясо — Кулдаун WhispersFound 02"
   },
   "Plot_Meat_WhispersFound03": {
-    "strDesc": "Завершен этап WhispersFound 03 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап WhispersFound 03 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — WhispersFound 03"
   },
   "Plot_Meat_WhispersFound04": {
-    "strDesc": "Завершен этап WhispersFound 04 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап WhispersFound 04 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — WhispersFound 04"
   },
   "Plot_Meat_WhispersFound04b": {
-    "strDesc": "Завершен этап WhispersFound 04b IA сюжета: Мясо.",
+    "strDesc": "Завершён этап WhispersFound 04b IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — WhispersFound 04b"
   },
   "Plot_Meat_WhispersFound05": {
-    "strDesc": "Завершен этап WhispersFound 05 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап WhispersFound 05 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — WhispersFound 05"
   },
   "Plot_Meat_WhispersFound05Cooldown": {
@@ -9701,7 +9701,7 @@
     "strNameFriendly": "Сюжет: Мясо — Кулдаун WhispersFound 05"
   },
   "Plot_Meat_WhispersFound06": {
-    "strDesc": "Завершен этап WhispersFound 06 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап WhispersFound 06 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — WhispersFound 06"
   },
   "Plot_Meat_WhispersFound06Cooldown": {
@@ -9717,27 +9717,27 @@
     "strNameFriendly": "Сюжет: Мясо — Сработал SignsDiscussed"
   },
   "Plot_Meat_SignsDiscussed01": {
-    "strDesc": "Завершен этап SignsDiscussed 01 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап SignsDiscussed 01 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 01"
   },
   "Plot_Meat_SignsDiscussed02": {
-    "strDesc": "Завершен этап SignsDiscussed 02 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап SignsDiscussed 02 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 02"
   },
   "Plot_Meat_SignsDiscussed03": {
-    "strDesc": "Завершен этап SignsDiscussed 03 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап SignsDiscussed 03 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 03"
   },
   "Plot_Meat_SignsDiscussed04": {
-    "strDesc": "Завершен этап SignsDiscussed 04 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап SignsDiscussed 04 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 04"
   },
   "Plot_Meat_SignsDiscussed05": {
-    "strDesc": "Завершен этап SignsDiscussed 05 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап SignsDiscussed 05 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 05"
   },
   "Plot_Meat_SignsDiscussed06": {
-    "strDesc": "Завершен этап SignsDiscussed 06 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап SignsDiscussed 06 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 06"
   },
   "Plot_Meat_SignsDiscussed06Cooldown": {
@@ -9753,15 +9753,15 @@
     "strNameFriendly": "Сюжет: Мясо — Сработал MeatEngaged"
   },
   "Plot_Meat_MeatEngaged01": {
-    "strDesc": "Завершен этап MeatEngaged 01 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап MeatEngaged 01 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged 01"
   },
   "Plot_Meat_MeatEngaged02": {
-    "strDesc": "Завершен этап MeatEngaged 02 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап MeatEngaged 02 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged 02"
   },
   "Plot_Meat_MeatEngaged03": {
-    "strDesc": "Завершен этап MeatEngaged 03 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап MeatEngaged 03 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged 03"
   },
   "Plot_Meat_MeatEngaged03Cooldown": {
@@ -9769,15 +9769,15 @@
     "strNameFriendly": "Сюжет: Мясо — Кулдаун MeatEngaged 03"
   },
   "Plot_Meat_MeatEngaged03Cultist": {
-    "strDesc": "Завершен этап MeatEngaged 03 IA путем получения информации от культиста Мяса в сюжете: Мясо.",
+    "strDesc": "Завершён этап MeatEngaged 03 IA путем получения информации от культиста Мяса в сюжете: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged 03 Культист"
   },
   "Plot_Meat_MeatEngaged04": {
-    "strDesc": "Завершен этап MeatEngaged 04 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап MeatEngaged 04 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged 04"
   },
   "Plot_Meat_MeatEngaged05": {
-    "strDesc": "Завершен этап MeatEngaged 05 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап MeatEngaged 05 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged 05"
   },
   "Plot_Meat_MeatEngaged05Cooldown": {
@@ -9785,11 +9785,11 @@
     "strNameFriendly": "Сюжет: Мясо — Кулдаун MeatEngaged 05"
   },
   "Plot_Meat_MeatEngagedAttack": {
-    "strDesc": "Завершен этап MeatEngaged Attack IA сюжета: Мясо.",
+    "strDesc": "Завершён этап MeatEngaged Attack IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged Attack"
   },
   "Plot_Meat_MeatEngagedEat": {
-    "strDesc": "Завершен этап MeatEngaged Eat IA сюжета: Мясо.",
+    "strDesc": "Завершён этап MeatEngaged Eat IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged Eat"
   },
   "Plot_Meat_MeatKnown": {
@@ -9801,23 +9801,23 @@
     "strNameFriendly": "Сюжет: Мясо — Сработал MeatKnown"
   },
   "Plot_Meat_MeatKnown01": {
-    "strDesc": "Завершен этап MeatKnown 01 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап MeatKnown 01 IA сюжета: Мясо.",
     "strNameFriendly": "Осмотрено копыто"
   },
   "Plot_Meat_MeatKnown02": {
-    "strDesc": "Завершен этап MeatKnown 02 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап MeatKnown 02 IA сюжета: Мясо.",
     "strNameFriendly": "Осмотрен рог"
   },
   "Plot_Meat_MeatKnown03": {
-    "strDesc": "Завершен этап MeatKnown 03 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап MeatKnown 03 IA сюжета: Мясо.",
     "strNameFriendly": "Осмотрен глаз"
   },
   "Plot_Meat_MeatKnown04": {
-    "strDesc": "Завершен этап MeatKnown 04 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап MeatKnown 04 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — MeatKnown 04"
   },
   "Plot_Meat_MeatKnown05": {
-    "strDesc": "Завершен этап MeatKnown 05 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап MeatKnown 05 IA сюжета: Мясо.",
     "strNameFriendly": "Осмотрен алтарь"
   },
   "Plot_Meat_RitualPrepared": {
@@ -9829,11 +9829,11 @@
     "strNameFriendly": "Сюжет: Мясо — Сработал RitualPrepared"
   },
   "Plot_Meat_RitualPrepared01": {
-    "strDesc": "Завершен этап RitualPrepared 01 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап RitualPrepared 01 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — RitualPrepared 01"
   },
   "Plot_Meat_RitualPrepared02": {
-    "strDesc": "Завершен этап RitualPrepared 02 IA сюжета: Мясо.",
+    "strDesc": "Завершён этап RitualPrepared 02 IA сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — RitualPrepared 02"
   },
   "Plot_Meat_GoatBoss_MFinal": {
@@ -10049,43 +10049,43 @@
     "strNameFriendly": "Сюжет: Мерга — Сработал WhispersFound"
   },
   "Plot_Merga_WhispersFound01": {
-    "strDesc": "Завершен этап WhispersFound 01 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап WhispersFound 01 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — WhispersFound 01"
   },
   "Plot_Merga_WhispersFound02": {
-    "strDesc": "Завершен этап WhispersFound 02 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап WhispersFound 02 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — WhispersFound 02"
   },
   "Plot_Merga_WhispersFound03": {
-    "strDesc": "Завершен этап WhispersFound 03 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап WhispersFound 03 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — WhispersFound 03"
   },
   "Plot_Merga_WhispersFound04": {
-    "strDesc": "Завершен этап WhispersFound 04 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап WhispersFound 04 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — WhispersFound 04"
   },
   "Plot_Merga_WhispersFound05": {
-    "strDesc": "Завершен этап WhispersFound 05 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап WhispersFound 05 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — WhispersFound 05"
   },
   "Plot_Merga_WhispersFound06": {
-    "strDesc": "Завершен этап WhispersFound 06 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап WhispersFound 06 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — WhispersFound 06"
   },
   "Plot_Merga_WhispersFound07": {
-    "strDesc": "Завершен этап WhispersFound 07 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап WhispersFound 07 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — WhispersFound 07"
   },
   "Plot_Merga_WhispersFound08": {
-    "strDesc": "Завершен этап WhispersFound 08 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап WhispersFound 08 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — WhispersFound 08"
   },
   "Plot_Merga_WhispersFound09": {
-    "strDesc": "Завершен этап WhispersFound 09 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап WhispersFound 09 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — WhispersFound 09"
   },
   "Plot_Merga_WhispersFound10": {
-    "strDesc": "Завершен этап WhispersFound 10 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап WhispersFound 10 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — WhispersFound 10"
   },
   "Plot_Merga_SignsDiscussed": {
@@ -10097,35 +10097,35 @@
     "strNameFriendly": "Сюжет: Мерга — Сработал SignsDiscussed"
   },
   "Plot_Merga_SignsDiscussed01": {
-    "strDesc": "Завершен этап SignsDiscussed 01 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап SignsDiscussed 01 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 01"
   },
   "Plot_Merga_SignsDiscussed02": {
-    "strDesc": "Завершен этап SignsDiscussed 02 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап SignsDiscussed 02 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 02"
   },
   "Plot_Merga_SignsDiscussed03": {
-    "strDesc": "Завершен этап SignsDiscussed 03 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап SignsDiscussed 03 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 03"
   },
   "Plot_Merga_SignsDiscussed04": {
-    "strDesc": "Завершен этап SignsDiscussed 04 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап SignsDiscussed 04 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 04"
   },
   "Plot_Merga_SignsDiscussed05": {
-    "strDesc": "Завершен этап SignsDiscussed 05 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап SignsDiscussed 05 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 05"
   },
   "Plot_Merga_SignsDiscussed06": {
-    "strDesc": "Завершен этап SignsDiscussed 06 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап SignsDiscussed 06 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 06"
   },
   "Plot_Merga_SignsDiscussed07": {
-    "strDesc": "Завершен этап SignsDiscussed 07 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап SignsDiscussed 07 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 07"
   },
   "Plot_Merga_SignsDiscussed08": {
-    "strDesc": "Завершен этап SignsDiscussed 08 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап SignsDiscussed 08 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 08"
   },
   "Plot_Merga_MergaEngaged": {
@@ -10137,31 +10137,31 @@
     "strNameFriendly": "Сюжет: Мерга — Сработал MergaEngaged"
   },
   "Plot_Merga_MergaEngaged01": {
-    "strDesc": "Завершен этап MergaEngaged 01 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaEngaged 01 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — MergaEngaged 01"
   },
   "Plot_Merga_MergaEngaged02": {
-    "strDesc": "Завершен этап MergaEngaged 02 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaEngaged 02 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — MergaEngaged 02"
   },
   "Plot_Merga_MergaEngaged03": {
-    "strDesc": "Завершен этап MergaEngaged 03 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaEngaged 03 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — MergaEngaged 03"
   },
   "Plot_Merga_MergaEngaged04": {
-    "strDesc": "Завершен этап MergaEngaged 04 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaEngaged 04 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — MergaEngaged 04"
   },
   "Plot_Merga_MergaEngaged05": {
-    "strDesc": "Завершен этап MergaEngaged 05 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaEngaged 05 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — MergaEngaged 05"
   },
   "Plot_Merga_MergaEngaged06": {
-    "strDesc": "Завершен этап MergaEngaged 06 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaEngaged 06 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — MergaEngaged 06"
   },
   "Plot_Merga_MergaEngaged07": {
-    "strDesc": "Завершен этап MergaEngaged 07 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaEngaged 07 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — MergaEngaged 07"
   },
   "Plot_Merga_MergaKnown": {
@@ -10173,27 +10173,27 @@
     "strNameFriendly": "Сюжет: Мерга — Сработал MergaKnown"
   },
   "Plot_Merga_MergaKnown01": {
-    "strDesc": "Завершен этап MergaKnown 01 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaKnown 01 IA сюжета: Мерга.",
     "strNameFriendly": "Осмотрено копыто"
   },
   "Plot_Merga_MergaKnown02": {
-    "strDesc": "Завершен этап MergaKnown 02 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaKnown 02 IA сюжета: Мерга.",
     "strNameFriendly": "Осмотрен рог"
   },
   "Plot_Merga_MergaKnown03": {
-    "strDesc": "Завершен этап MergaKnown 03 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaKnown 03 IA сюжета: Мерга.",
     "strNameFriendly": "Осмотрен глаз"
   },
   "Plot_Merga_MergaKnown04": {
-    "strDesc": "Завершен этап MergaKnown 04 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaKnown 04 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — MergaKnown 04"
   },
   "Plot_Merga_MergaKnown05": {
-    "strDesc": "Завершен этап MergaKnown 05 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaKnown 05 IA сюжета: Мерга.",
     "strNameFriendly": "Осмотрен алтарь"
   },
   "Plot_Merga_MergaKnown06": {
-    "strDesc": "Завершен этап MergaKnown 06 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап MergaKnown 06 IA сюжета: Мерга.",
     "strNameFriendly": "Осмотрен алтарь"
   },
   "Plot_Merga_EndgamePrepared": {
@@ -10205,11 +10205,11 @@
     "strNameFriendly": "Сюжет: Мерга — Сработал EndgamePrepared"
   },
   "Plot_Merga_EndgamePrepared01": {
-    "strDesc": "Завершен этап EndgamePrepared 01 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап EndgamePrepared 01 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — EndgamePrepared 01"
   },
   "Plot_Merga_EndgamePrepared02": {
-    "strDesc": "Завершен этап EndgamePrepared 02 IA сюжета: Мерга.",
+    "strDesc": "Завершён этап EndgamePrepared 02 IA сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — EndgamePrepared 02"
   },
   "Plot_Merga_GoatBoss_MFinal": {
@@ -10238,7 +10238,7 @@
   },
   "79AU_Boheme5_Completed": {
     "strNameFriendly": "Завершено: 79AU_Boheme5",
-    "strDesc": "Завершен 79AU_Boheme5"
+    "strDesc": "Завершён 79AU_Boheme5"
   },
   "79AU_Boheme6_Completed": {
     "strDesc": "Завершено: 79AU_Boheme6",
@@ -11246,11 +11246,11 @@
     "strNameFriendly": "СюжетВыборПопрошайничествоЦель"
   },
   "PlotChoicePanhandlingStart": {
-    "strDesc": "Завершен сюжет Попрошайничество.",
+    "strDesc": "Завершён сюжет Попрошайничество.",
     "strNameFriendly": "СюжетВыборПопрошайничествоЗавершен"
   },
   "PlotChoicePanhandlingDone": {
-    "strDesc": "Завершен сюжет Попрошайничество.",
+    "strDesc": "Завершён сюжет Попрошайничество.",
     "strNameFriendly": "СюжетВыборПопрошайничествоЗавершен"
   },
   "PlotOKLGCritterStarted": {
@@ -11642,16 +11642,16 @@
     "strNameFriendly": "Случайная задержка доставки ScavFetch"
   },
   "Plot_ScavFetch_Completed": {
-    "strDesc": "Завершен сюжет ScavFetch.",
-    "strNameFriendly": "Завершен сюжет: Scav Fetch"
+    "strDesc": "Завершён сюжет ScavFetch.",
+    "strNameFriendly": "Завершён сюжет: Scav Fetch"
   },
   "Plot_ScavFetch02_Completed": {
-    "strDesc": "Завершен сюжет ScavFetch 2.",
-    "strNameFriendly": "Завершен сюжет: Scav Fetch 2"
+    "strDesc": "Завершён сюжет ScavFetch 2.",
+    "strNameFriendly": "Завершён сюжет: Scav Fetch 2"
   },
   "Plot_ScavFetch03_Completed": {
-    "strDesc": "Завершен сюжет ScavFetch 3.",
-    "strNameFriendly": "Завершен сюжет: Scav Fetch 3"
+    "strDesc": "Завершён сюжет ScavFetch 3.",
+    "strNameFriendly": "Завершён сюжет: Scav Fetch 3"
   },
   "Plot_VLAFetch_Started": {
     "strDesc": "Начат сюжет: VLAFetch.",
@@ -11690,24 +11690,24 @@
     "strNameFriendly": "Случайная задержка доставки VLAFetch"
   },
   "Plot_VLAFetch_Completed": {
-    "strDesc": "Завершен сюжет VLAFetch.",
-    "strNameFriendly": "Завершен сюжет: VLA Fetch"
+    "strDesc": "Завершён сюжет VLAFetch.",
+    "strNameFriendly": "Завершён сюжет: VLA Fetch"
   },
   "Plot_VLAFetch02_Completed": {
-    "strDesc": "Завершен сюжет VLAFetch 2.",
-    "strNameFriendly": "Завершен сюжет: VLA Fetch 2"
+    "strDesc": "Завершён сюжет VLAFetch 2.",
+    "strNameFriendly": "Завершён сюжет: VLA Fetch 2"
   },
   "Plot_VLAFetch03_Completed": {
-    "strDesc": "Завершен сюжет VLAFetch 3.",
-    "strNameFriendly": "Завершен сюжет: VLA Fetch 3"
+    "strDesc": "Завершён сюжет VLAFetch 3.",
+    "strNameFriendly": "Завершён сюжет: VLA Fetch 3"
   },
   "Plot_VLAFetch04_Completed": {
-    "strDesc": "Завершен сюжет VLAFetch 4.",
-    "strNameFriendly": "Завершен сюжет: VLA Fetch 4"
+    "strDesc": "Завершён сюжет VLAFetch 4.",
+    "strNameFriendly": "Завершён сюжет: VLA Fetch 4"
   },
   "Plot_VLAFetch05_Completed": {
-    "strDesc": "Завершен сюжет VLAFetch 5.",
-    "strNameFriendly": "Завершен сюжет: VLA Fetch 5"
+    "strDesc": "Завершён сюжет VLAFetch 5.",
+    "strNameFriendly": "Завершён сюжет: VLA Fetch 5"
   },
   "StatTrustPlayer": {
     "strDesc": "Уровень доверия NPC к капитану-игроку (зависит от того, сколько раз игрок ему помогал).",
@@ -11910,112 +11910,112 @@
     "strNameFriendly": "Случайная задержка доставки ProspectorBCRSFetchGold"
   },
   "Plot_Plot_Snitch_Mojave_Completed": {
-    "strDesc": "Завершен Plot_Snitch_Mojave"
+    "strDesc": "Завершён Plot_Snitch_Mojave"
   },
   "Plot_Plot_Snitch_Mojave_Offer_Completed": {
-    "strDesc": "Завершен Plot_Snitch_Mojave_Offer"
+    "strDesc": "Завершён Plot_Snitch_Mojave_Offer"
   },
   "Plot_Plot_Snitch_Mojave_Offer_Reply_Completed": {
-    "strDesc": "Завершен Plot_Snitch_Mojave_Offer_Reply"
+    "strDesc": "Завершён Plot_Snitch_Mojave_Offer_Reply"
   },
   "Plot_Plot_Snitch_Mojave_Offer_Reply_CCRE_Completed": {
-    "strDesc": "Завершен Plot_Snitch_Mojave_Offer_Reply_CCRE"
+    "strDesc": "Завершён Plot_Snitch_Mojave_Offer_Reply_CCRE"
   },
   "Plot_PLOT_Ceres_StartTrigger1_Isambard_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_StartTrigger1_Isambard"
+    "strDesc": "Завершён PLOT_Ceres_StartTrigger1_Isambard"
   },
   "Plot_PLOT_Ceres_The_AV_Club_Trigger_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_The_AV_Club_Trigger"
+    "strDesc": "Завершён PLOT_Ceres_The_AV_Club_Trigger"
   },
   "Plot_PLOT_Ceres_The_Scholar_Trigger_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_The_Scholar_Trigger"
+    "strDesc": "Завершён PLOT_Ceres_The_Scholar_Trigger"
   },
   "Plot_PLOT_Ceres_Clandestine_Interventions_Trigger_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_Clandestine_Interventions_Trigger"
+    "strDesc": "Завершён PLOT_Ceres_Clandestine_Interventions_Trigger"
   },
   "Plot_PLOT_Ceres_Our_System_For_Whom_Trigger_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_Our_System_For_Whom_Trigger"
+    "strDesc": "Завершён PLOT_Ceres_Our_System_For_Whom_Trigger"
   },
   "Plot_PLOT_Ceres_Valkyrie_Trigger_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_Valkyrie_Trigger"
+    "strDesc": "Завершён PLOT_Ceres_Valkyrie_Trigger"
   },
   "Plot_PLOT_Ceres_Our_Strange_Denouement_Trigger_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_Our_Strange_Denouement_Trigger"
+    "strDesc": "Завершён PLOT_Ceres_Our_Strange_Denouement_Trigger"
   },
   "Plot_PLOT_Ceres_The_AV_Club_Step01_Completed": {
-    "strDesc": "Завершен Plot_PLOT_Ceres_The_AV_Club01_Trigger"
+    "strDesc": "Завершён Plot_PLOT_Ceres_The_AV_Club01_Trigger"
   },
   "Plot_PLOT_Ceres_The_AV_Club_Step02_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_The_AV_Club_Step02"
+    "strDesc": "Завершён PLOT_Ceres_The_AV_Club_Step02"
   },
   "Plot_PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Mojave_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Mojave"
+    "strDesc": "Завершён PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Mojave"
   },
   "Plot_PLOT_Ceres_Our_System_Gold_Delivery_Reply_Accept_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_Our_System_Gold_Delivery_Reply_Accept"
+    "strDesc": "Завершён PLOT_Ceres_Our_System_Gold_Delivery_Reply_Accept"
   },
   "Plot_PLOT_Ceres_Our_System_Gold_Delivery_Incoming": {
     "strDesc": "Игрок завершил PLOT_Ceres_Our_System_Gold_Delivery_Reply_Accept"
   },
   "Plot_PLOT_Ceres_Our_System_Gold_Delivery_Return_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_Our_System_Gold_Delivery_Return"
+    "strDesc": "Завершён PLOT_Ceres_Our_System_Gold_Delivery_Return"
   },
   "Plot_PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_The_Scholar_Establish_Contact_CCRE"
+    "strDesc": "Завершён PLOT_Ceres_The_Scholar_Establish_Contact_CCRE"
   },
   "Plot_PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_Shim_Completed": {
-    "strDesc": "Завершен PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_Shim"
+    "strDesc": "Завершён PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_Shim"
   },
   "Plot_VideotapeEncounterTest_Completed": {
-    "strDesc": "Завершен VideotapeEncounterTest"
+    "strDesc": "Завершён VideotapeEncounterTest"
   },
   "Plot_VideotapeOnlineResearch_Completed": {
-    "strDesc": "Завершен VideotapeOnlineResearch"
+    "strDesc": "Завершён VideotapeOnlineResearch"
   },
   "Plot_VideotapeOnlineResearchScrollForums_Completed": {
-    "strDesc": "Завершен VideotapeOnlineResearchScrollForums"
+    "strDesc": "Завершён VideotapeOnlineResearchScrollForums"
   },
   "Plot_VideotapeOnlineResearchScrollForumsReturn_Completed": {
-    "strDesc": "Завершен VideotapeOnlineResearchScrollForumsReturn"
+    "strDesc": "Завершён VideotapeOnlineResearchScrollForumsReturn"
   },
   "Plot_VideotapeOnlineResearchLookupManuf_Completed": {
-    "strDesc": "Завершен VideotapeOnlineResearchLookupManuf"
+    "strDesc": "Завершён VideotapeOnlineResearchLookupManuf"
   },
   "Plot_VideotapeOnlineResearchMakePostPlain_Completed": {
-    "strDesc": "Завершен VideotapeOnlineResearchMakePostPlain"
+    "strDesc": "Завершён VideotapeOnlineResearchMakePostPlain"
   },
   "Plot_VideotapeOnlineResearchMakePostSurreptitious_Completed": {
-    "strDesc": "Завершен VideotapeOnlineResearchMakePostSurreptitious"
+    "strDesc": "Завершён VideotapeOnlineResearchMakePostSurreptitious"
   },
   "Plot_TurnTapeOver_Completed": {
-    "strDesc": "Завершен TurnTapeOver"
+    "strDesc": "Завершён TurnTapeOver"
   },
   "Plot_AVClub_Start_Completed": {
-    "strDesc": "Завершен AVClub_Start"
+    "strDesc": "Завершён AVClub_Start"
   },
   "Plot_AVClub_Smiley_Tape3_Completed": {
-    "strDesc": "Завершен AVClub_Smiley_Tape3"
+    "strDesc": "Завершён AVClub_Smiley_Tape3"
   },
   "Plot_AVClub_Smiley_Tape2_Completed": {
-    "strDesc": "Завершен AVClub_Smiley_Tape2"
+    "strDesc": "Завершён AVClub_Smiley_Tape2"
   },
   "Plot_AVClub_Smiley_Tape3_Again_Completed": {
-    "strDesc": "Завершен AVClub_Smiley_Tape3_Again"
+    "strDesc": "Завершён AVClub_Smiley_Tape3_Again"
   },
   "Plot_AVClub_FirstWatch_Leave_Completed": {
-    "strDesc": "Завершен AVClub_FirstWatch_Leave"
+    "strDesc": "Завершён AVClub_FirstWatch_Leave"
   },
   "Plot_Isambard_Start_Completed": {
-    "strDesc": "Завершен Isambard_Start"
+    "strDesc": "Завершён Isambard_Start"
   },
   "Plot_Plot_Ceres_The_AV_Club_Watch_News_Completed": {
-    "strDesc": "Завершен Plot_Ceres_The_AV_Club_Watch_News"
+    "strDesc": "Завершён Plot_Ceres_The_AV_Club_Watch_News"
   },
   "Plot_Plot_Ceres_The_AV_Club_Lookup_Watch_Party_Completed": {
-    "strDesc": "Завершен Plot_Ceres_The_AV_Club_Lookup_Watch_Party"
+    "strDesc": "Завершён Plot_Ceres_The_AV_Club_Lookup_Watch_Party"
   },
   "Plot_AVClub_The_Return_Completed": {
-    "strDesc": "Завершен AVClub_The_Return"
+    "strDesc": "Завершён AVClub_The_Return"
   },
   "CeresSmoked": {
     "strDesc": "[us] выкурил[us-ends] немного сомнительного гашиша по пути на Цереру."
@@ -12024,17 +12024,17 @@
     "strDesc": "[us] отверг[us-ends] сомнительный гашиш по пути на Цереру."
   },
   "Plot_VideotapeDecideResearch_Completed": {
-    "strDesc": "Завершен VideotapeDecideResearch"
+    "strDesc": "Завершён VideotapeDecideResearch"
   },
   "Plot_AVClub_FirstWatch_Intrigued_Completed": {
-    "strDesc": "Завершен AVClub_FirstWatch_Intrigued"
+    "strDesc": "Завершён AVClub_FirstWatch_Intrigued"
   },
   "Plot_IsTitanAgent": {
     "strDesc": "Является агентом GalCon",
     "strNameFriendly": "Агент GalCon"
   },
   "Plot_AVClub_FirstWatch_Extras_FF2_Completed": {
-    "strDesc": "Завершен AVClub_FirstWatch_Extras_FF2"
+    "strDesc": "Завершён AVClub_FirstWatch_Extras_FF2"
   },
   "Plot_IsXinhuaAgent": {
     "strDesc": "Является агентом Синьхуа",
@@ -12093,60 +12093,60 @@
     "strNameFriendly": "Прием светской беседы STKFollow использован"
   },
   "ValkyrieBorderForgedCreds_Completed": {
-    "strDesc": "Завершен ValkyrieBorderForgedCreds",
-    "strNameFriendly": "Завершен ValkyrieBorderForgedCreds"
+    "strDesc": "Завершён ValkyrieBorderForgedCreds",
+    "strNameFriendly": "Завершён ValkyrieBorderForgedCreds"
   },
   "ValkyrieBorderCoolNoCreds_Completed": {
-    "strDesc": "Завершен ValkyrieBorderCoolNoCreds",
-    "strNameFriendly": "Завершен ValkyrieBorderCoolNoCreds"
+    "strDesc": "Завершён ValkyrieBorderCoolNoCreds",
+    "strNameFriendly": "Завершён ValkyrieBorderCoolNoCreds"
   },
   "79AU_Boheme12_Completed": {
-    "strNameFriendly": "Завершен 79AU_Boheme12",
-    "strDesc": "Завершен 79AU_Boheme12"
+    "strNameFriendly": "Завершён 79AU_Boheme12",
+    "strDesc": "Завершён 79AU_Boheme12"
   },
   "79AU_Boheme14_Completed": {
-    "strDesc": "Завершен 79AU_Boheme14",
-    "strNameFriendly": "Завершен 79AU_Boheme14"
+    "strDesc": "Завершён 79AU_Boheme14",
+    "strNameFriendly": "Завершён 79AU_Boheme14"
   },
   "79AU_Boheme1_Completed": {
-    "strDesc": "Завершен 79AU_Boheme1",
-    "strNameFriendly": "Завершен 79AU_Boheme1"
+    "strDesc": "Завершён 79AU_Boheme1",
+    "strNameFriendly": "Завершён 79AU_Boheme1"
   },
   "79AU_Boheme10_Completed": {
-    "strDesc": "Завершен 79AU_Boheme10",
-    "strNameFriendly": "Завершен 79AU_Boheme10"
+    "strDesc": "Завершён 79AU_Boheme10",
+    "strNameFriendly": "Завершён 79AU_Boheme10"
   },
   "79AU_Boheme9_Completed": {
-    "strDesc": "Завершен 79AU_Boheme9",
-    "strNameFriendly": "Завершен 79AU_Boheme9"
+    "strDesc": "Завершён 79AU_Boheme9",
+    "strNameFriendly": "Завершён 79AU_Boheme9"
   },
   "79AU_Basement4_Completed": {
-    "strDesc": "Завершен 79AU_Basement4",
-    "strNameFriendly": "Завершен 79AU_Basement4"
+    "strDesc": "Завершён 79AU_Basement4",
+    "strNameFriendly": "Завершён 79AU_Basement4"
   },
   "79AU_Basement5_Completed": {
-    "strDesc": "Завершен 79AU_Basement5",
-    "strNameFriendly": "Завершен 79AU_Basement5"
+    "strDesc": "Завершён 79AU_Basement5",
+    "strNameFriendly": "Завершён 79AU_Basement5"
   },
   "79AU_Basement6_Completed": {
-    "strDesc": "Завершен 79AU_Basement6",
-    "strNameFriendly": "Завершен 79AU_Basement6"
+    "strDesc": "Завершён 79AU_Basement6",
+    "strNameFriendly": "Завершён 79AU_Basement6"
   },
   "79AU_Inside7_Completed": {
-    "strDesc": "Завершен 79AU_Inside7",
-    "strNameFriendly": "Завершен 79AU_Inside7"
+    "strDesc": "Завершён 79AU_Inside7",
+    "strNameFriendly": "Завершён 79AU_Inside7"
   },
   "79AU_Elevator1_Completed": {
-    "strDesc": "Завершен 79AU_Elevator1",
-    "strNameFriendly": "Завершен 79AU_Elevator1"
+    "strDesc": "Завершён 79AU_Elevator1",
+    "strNameFriendly": "Завершён 79AU_Elevator1"
   },
   "79AU_Boheme3_Completed": {
-    "strDesc": "Завершен 79AU_Boheme3",
-    "strNameFriendly": "Завершен 79AU_Boheme3"
+    "strDesc": "Завершён 79AU_Boheme3",
+    "strNameFriendly": "Завершён 79AU_Boheme3"
   },
   "79AU_Boheme4_Completed": {
-    "strDesc": "Завершен 79AU_Boheme4",
-    "strNameFriendly": "Завершен 79AU_Boheme4"
+    "strDesc": "Завершён 79AU_Boheme4",
+    "strNameFriendly": "Завершён 79AU_Boheme4"
   },
   "???": {
     "strDesc": "Ещё не раскрыто.",
