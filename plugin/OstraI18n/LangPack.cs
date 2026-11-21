@@ -72,6 +72,28 @@ namespace OstraI18n
         internal static readonly Dictionary<string, string> PrepCases = new Dictionary<string, string>(StringComparer.Ordinal);
         internal static PrepositionCase Prepositions = PrepositionCase.Empty;
 
+        // pack.json -> "prepVariants": фонетические варианты предлогов («о» ->
+        // «об»/«обо», «с» -> «со»). Применяются к готовой строке в
+        // Patches.GetInflectedStringPostfix: предлог -- обычный текст перевода,
+        // ни один патч подстановки его не видит.
+        internal static PrepositionVariants Variants = PrepositionVariants.Empty;
+
+        // pack.json -> "motionVerbs": глаголы движения. Если в строке есть
+        // такой глагол, двоякий предлог (в/на/за/под) ставит винительный
+        // («вошли в корабль»), иначе предложный/творительный («сидите в
+        // корабле»).
+        internal static readonly HashSet<string> MotionVerbs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
+        // pack.json -> "animateConds": состояния одушевлённости для
+        // винительного падежа имён («вижу Вен Фана»). Пусто -> IsHuman.
+        internal static readonly List<string> AnimateConds = new List<string>();
+
+        // pack.json -> "numeralNouns": слово -> [одно, два-четыре, много].
+        // Работает через токен [x-num]: движок находит число перед словом и
+        // подставляет нужную форму (Core.NumeralAgreement).
+        internal static readonly Dictionary<string, string[]> NumeralNouns =
+            new Dictionary<string, string[]>(StringComparer.OrdinalIgnoreCase);
+
         // Task 6.4: table/rule/fallback declension for NAMED objects (e.g. condowners
         // like "стеллаж"), built from langs/<code>/named_forms.json (Task 6.2) +
         // morph_rules.json (Task 6.3's MorphRules) via Core's TokenResolver (Task
@@ -96,6 +118,10 @@ namespace OstraI18n
             AdjStems.Clear();
             PrepCases.Clear();
             Prepositions = PrepositionCase.Empty;
+            Variants = PrepositionVariants.Empty;
+            MotionVerbs.Clear();
+            AnimateConds.Clear();
+            NumeralNouns.Clear();
             YouWord = "you";
             Resolver = null;
 
@@ -202,7 +228,13 @@ namespace OstraI18n
             foreach (var kv in result.AdjStems) AdjStems[kv.Key] = kv.Value;
             AdjStemsVersion++;
             foreach (var kv in result.PrepCases) PrepCases[kv.Key] = kv.Value;
-            Prepositions = PrepositionCase.FromDefinitions(PrepCases);
+            // FromPack, а не FromDefinitions: кроме prepCases он подхватывает
+            // двоякие предлоги (dualPrepCases), которым нужен контекст строки.
+            Prepositions = PrepositionCase.FromPack(result);
+            Variants = PrepositionVariants.FromPack(result);
+            foreach (var v in result.MotionVerbs) MotionVerbs.Add(v);
+            foreach (var c in result.AnimateConds) AnimateConds.Add(c);
+            foreach (var kv in result.NumeralNouns) NumeralNouns[kv.Key] = kv.Value;
             if (PrepCases.Count == 0 && Active)
                 Plugin.Log.LogWarning("[i18n] " + packDir + ": pack has no \"prepCases\" table - [us@prep] tokens "
                     + "will resolve to no case at all (written nominative, logged once); add \"prepCases\" to pack.json");
@@ -223,7 +255,14 @@ namespace OstraI18n
                 Plugin.Log.LogWarning("[i18n] " + packDir + ": " + missingNoLonger + " of " + result.Verbs.Count
                     + " verbs have no \"noLonger\" override in verbs.json - using placeholder '"
                     + VerbForms.DefaultNoLongerBefore + "' (negated grammar output will look wrong until fixed)");
-            foreach (var kv in result.Strings) Strings[kv.Key] = kv.Value;
+            // Текстовая нормализация один раз на загрузке: «о этом» -> «об
+            // этом», двойные пробелы, пробел перед запятой. Строки берутся из
+            // data/ui и не проходят через токены, поэтому готовой строке --
+            // единственное место, где их можно поправить дёшево.
+            foreach (var kv in result.Strings)
+                Strings[kv.Key] = result.UsedLegacyLayout || Variants.Count == 0
+                    ? kv.Value
+                    : TextNormalizer.Normalize(kv.Value, Variants);
 
             OverlayValid = result.OverlayValid;
             foreach (var kv in result.OverlayCategoryToField) OverlayCategoryToField[kv.Key] = kv.Value;

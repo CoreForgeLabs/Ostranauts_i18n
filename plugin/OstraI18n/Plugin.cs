@@ -476,6 +476,7 @@ namespace OstraI18n
                 {
                     if (LangPack.Resolver != null)
                         lw.AppendLine("declension misses (cumulative): " + LangPack.Resolver.MissCount);
+            lw.AppendLine("declension by ending heuristic (cumulative): " + LangPack.Resolver.FallbackCount);
                 }
                 catch { }
             }
@@ -547,6 +548,12 @@ namespace OstraI18n
                 M(nameof(Patches.VerbPrefix)), null, ref ok, ref failed);
             TryPatch(h, typeof(GrammarUtils), "AttemptSubstitution", flagsPub,
                 M(nameof(Patches.AttemptSubstitutionPrefix)), null, ref ok, ref failed);
+            // Готовая строка: текстовые правила пака (варианты предлогов,
+            // пунктуация). Постфикс именно здесь: GetInflectedString --
+            // единственный метод, который возвращает уже подставленную строку.
+            TryPatch(h, typeof(GrammarUtils), "GetInflectedString", flagsPub,
+                null, M(nameof(Patches.GetInflectedStringPostfix)), ref ok, ref failed,
+                new Type[] { typeof(string), typeof(object) });
             TryPatch(h, typeof(GrammarUtils), "AttemptProperName", flagsPub,
                 M(nameof(Patches.AttemptProperNamePrefix)), null, ref ok, ref failed);
             TryPatch(h, typeof(TMPro.TMP_Settings), "get_instance", flagsPub,

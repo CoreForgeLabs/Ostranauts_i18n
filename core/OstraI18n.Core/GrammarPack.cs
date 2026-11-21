@@ -26,6 +26,23 @@ namespace OstraI18n.Core
         public bool OmitPresent;              // copula: dropped in present tense (Russian)
         public string[] Present;              // [1s, 2s, 3m, 3f, 3pl, 3n]
         public string[] Past;                 // [m, f, n, pl]
+        // Повелительное наклонение: [к одному, к нескольким] -- «возьми /
+        // возьмите». Раньше на ключ была одна пара форм, и императив
+        // приходилось писать готовым текстом (пункт §5 «Чего движок НЕ умеет»).
+        // null значит «в паке не объявлено»: тогда движок берёт форму из
+        // Present и пишет одно предупреждение на ключ.
+        public string[] Imp;
+
+        // Видовая пара: ключ глагола другого вида в этом же verbs.json («takes»
+        // -> «takesPf»). Токен с пометкой @pf/@ipf идёт по этой ссылке, поэтому
+        // переводчику больше не нужно выбирать вид руками в тексте.
+        public string AspectKey;
+
+        // Вид этого ключа: "impf" (по умолчанию) или "pf". Нужен, чтобы
+        // [us-goes@pf] и [us-goes@ipf] не путали, в какую сторону идти:
+        // ссылка "aspect" есть у обеих сторон пары.
+        public string AspectKind = "impf";
+
         public string NoLongerBefore = DefaultNoLongerBefore;
     }
 
@@ -69,6 +86,42 @@ namespace OstraI18n.Core
         // Пустой словарь (ключа в паке нет, старая раскладка) -> @-токены
         // дают null-падеж и логируются один раз, а не падают.
         public readonly Dictionary<string, string> PrepCases = new Dictionary<string, string>(StringComparer.Ordinal);
+
+        // Задача «грамматика без ограничений»: pack.json -> "prepVariants" --
+        // фонетические варианты предлогов («о» -> «об»/«обо», «с» -> «со»).
+        // Выбор зависит от начала следующего слова, поэтому данные описывают
+        // правила префиксами, а алгоритм живёт в Core.PrepositionVariant.
+        public readonly Dictionary<string, PrepositionVariant> PrepVariants =
+            new Dictionary<string, PrepositionVariant>(StringComparer.Ordinal);
+
+        // pack.json -> "dualPrepCases" -- двоякие предлоги: место против
+        // направления («в корабле» / «в корабль», «под столом» / «под стол»).
+        // Раньше такие предлоги не входили в prepCases вовсе и падеж писали
+        // руками; теперь падежи лежат здесь, а сторону выбирает контекст
+        // (глагол движения в этой же строке) или DirectionDefault.
+        public readonly Dictionary<string, PrepositionDualCase> DualPrepCases =
+            new Dictionary<string, PrepositionDualCase>(StringComparer.Ordinal);
+
+        // pack.json -> "motionVerbs": ключи verbs.json, означающие движение
+        // или направление («идёте», «входите», «летите»). Это единственная
+        // подсказка движку, куда указывает двоякий предлог: «вы вошли в
+        // корабль» (винительный) против «вы сидите в корабле» (предложный).
+        public readonly List<string> MotionVerbs = new List<string>();
+
+        // pack.json -> "animateConds": состояния, при которых сущность
+        // одушевлена для винительного падежа («вижу Вен Фана», а не «вижу
+        // Вен Фан»). Раньше это был зашитый IsHuman; теперь список данных,
+        // потому что животные и роботы-личности тоже одушевлены.
+        public readonly List<string> AnimateConds = new List<string>();
+
+        // pack.json -> "numeralNouns": форма слова -> три формы
+        // [одно, два-четыре, много]. Ключ -- любая известная форма, чаще
+        // всего та, что стоит в шаблоне: "скрипов" -> ["скрип","скрипа",
+        // "скрипов"]. Движок сам выбирает форму по числу (Core.NumeralAgreement),
+        // поэтому переводчик пишет «[amount] скрипов[amount-num]» и получает
+        // «1 скрип», «2 скрипа», «5 скрипов» из одного шаблона.
+        public readonly Dictionary<string, string[]> NumeralNouns =
+            new Dictionary<string, string[]>(StringComparer.OrdinalIgnoreCase);
     }
 
     /// Читает языковой пакет из каталога `dir`, поддерживая обе раскладки:
@@ -122,6 +175,88 @@ namespace OstraI18n.Core
                         result.PrepCases[kv.Name.Trim().ToLowerInvariant()] = caseCode.Trim();
                     }
                 }
+
+                // "prepVariants": предлог -> { "default": "о", "rules": [
+                //   { "form": "обо", "before": ["мн","вс"] },
+                //   { "form": "об",  "before": ["а","е","ё","и","о","у","э","ю","я"] } ] }
+                // Порядок правил -- приоритет, поэтому длинные формы идут первыми.
+                if (root.TryGetProperty("prepVariants", out var variants) && variants.ValueKind == JsonValueKind.Object)
+                {
+                    foreach (var kv in variants.EnumerateObject())
+                    {
+                        if (kv.Name.Length == 0 || kv.Name[0] == '_') continue;
+                        if (kv.Value.ValueKind != JsonValueKind.Object) continue;
+                        var variant = new PrepositionVariant();
+                        if (kv.Value.TryGetProperty("default", out var def) && def.ValueKind == JsonValueKind.String)
+                            variant.Default = def.GetString();
+                        if (kv.Value.TryGetProperty("rules", out var rules) && rules.ValueKind == JsonValueKind.Array)
+                        {
+                            foreach (var r in rules.EnumerateArray())
+                            {
+                                if (r.ValueKind != JsonValueKind.Object) continue;
+                                var rule = new VariantRule();
+                                if (r.TryGetProperty("form", out var formEl) && formEl.ValueKind == JsonValueKind.String)
+                                    rule.Form = formEl.GetString();
+                                if (r.TryGetProperty("before", out var beforeEl) && beforeEl.ValueKind == JsonValueKind.Array)
+                                    rule.Before = ToStrArray(beforeEl);
+                                if (string.IsNullOrEmpty(rule.Form) || rule.Before == null || rule.Before.Length == 0) continue;
+                                variant.Rules.Add(rule);
+                            }
+                        }
+                        if (string.IsNullOrEmpty(variant.Default) && variant.Rules.Count == 0) continue;
+                        if (string.IsNullOrEmpty(variant.Default))
+                            variant.Default = kv.Name;   // «как написано», если правила не сошлись
+                        result.PrepVariants[kv.Name.Trim().ToLowerInvariant()] = variant;
+                    }
+                }
+
+                // "dualPrepCases": предлог -> { "location": "prep", "direction": "acc",
+                // "default": "location" }. Двоякие предлоги не должны попадать в
+                // prepCases: там одна форма без контекста, и она всегда ошибалась
+                // в половине случаев.
+                if (root.TryGetProperty("dualPrepCases", out var duals) && duals.ValueKind == JsonValueKind.Object)
+                {
+                    foreach (var kv in duals.EnumerateObject())
+                    {
+                        if (kv.Name.Length == 0 || kv.Name[0] == '_') continue;
+                        if (kv.Value.ValueKind != JsonValueKind.Object) continue;
+                        var dual = new PrepositionDualCase();
+                        if (kv.Value.TryGetProperty("location", out var loc) && loc.ValueKind == JsonValueKind.String)
+                            dual.Location = loc.GetString();
+                        if (kv.Value.TryGetProperty("direction", out var dirEl) && dirEl.ValueKind == JsonValueKind.String)
+                            dual.Direction = dirEl.GetString();
+                        if (kv.Value.TryGetProperty("default", out var dflt) && dflt.ValueKind == JsonValueKind.String)
+                            dual.DirectionDefault = string.Equals(dflt.GetString(), "direction", StringComparison.OrdinalIgnoreCase);
+                        if (!dual.IsValid) continue;
+                        result.DualPrepCases[kv.Name.Trim().ToLowerInvariant()] = dual;
+                    }
+                }
+
+                // "motionVerbs" / "animateConds": простые списки ключей/состояний.
+                // "numeralNouns": слово -> [одно, два-четыре, много]. Нужны ровно
+                // три непустые формы; иначе ключ пропускается (частичная
+                // таблица лучше падения загрузки).
+                if (root.TryGetProperty("numeralNouns", out var nums) && nums.ValueKind == JsonValueKind.Object)
+                {
+                    foreach (var kv in nums.EnumerateObject())
+                    {
+                        if (kv.Name.Length == 0 || kv.Name[0] == '_') continue;
+                        if (kv.Value.ValueKind != JsonValueKind.Array) continue;
+                        var forms = ToStrArray(kv.Value);
+                        if (forms.Length < 3) continue;
+                        if (string.IsNullOrEmpty(forms[0]) || string.IsNullOrEmpty(forms[1]) || string.IsNullOrEmpty(forms[2])) continue;
+                        result.NumeralNouns[kv.Name.Trim().ToLowerInvariant()] = forms;
+                    }
+                }
+
+                if (root.TryGetProperty("motionVerbs", out var motion) && motion.ValueKind == JsonValueKind.Array)
+                    foreach (var e in motion.EnumerateArray())
+                        if (e.ValueKind == JsonValueKind.String && !string.IsNullOrEmpty(e.GetString()))
+                            result.MotionVerbs.Add(e.GetString());
+                if (root.TryGetProperty("animateConds", out var animate) && animate.ValueKind == JsonValueKind.Array)
+                    foreach (var e in animate.EnumerateArray())
+                        if (e.ValueKind == JsonValueKind.String && !string.IsNullOrEmpty(e.GetString()))
+                            result.AnimateConds.Add(e.GetString());
 
                 if (root.TryGetProperty("overlay", out var overlay) && overlay.ValueKind == JsonValueKind.Object)
                 {
@@ -188,6 +323,9 @@ namespace OstraI18n.Core
                             if (jv.TryGetProperty("noLonger", out var nl) && nl.ValueKind == JsonValueKind.String) vf.NoLongerBefore = nl.GetString();
                             if (jv.TryGetProperty("present", out var pres)) vf.Present = ToStrArray(pres);
                             if (jv.TryGetProperty("past", out var past)) vf.Past = ToStrArray(past);
+                            if (jv.TryGetProperty("imp", out var imp)) vf.Imp = ToStrArray(imp);
+                            if (jv.TryGetProperty("aspect", out var asp) && asp.ValueKind == JsonValueKind.String) vf.AspectKey = asp.GetString();
+                            if (jv.TryGetProperty("aspectKind", out var ak) && ak.ValueKind == JsonValueKind.String) vf.AspectKind = ak.GetString();
                             result.Verbs[vname] = vf;
                         }
                     }

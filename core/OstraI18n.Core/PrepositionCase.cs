@@ -54,6 +54,11 @@ namespace OstraI18n.Core
 
         private readonly Dictionary<string, string> _caseByPreposition;
 
+        // Двоякие предлоги (в/на/за/под): один предлог -- два падежа, выбор
+        // зависит от контекста строки. Пусто (старый пак) -> прежнее
+        // поведение: такой предлог не резолвится, падеж пишут руками.
+        private readonly Dictionary<string, PrepositionDualCase> _dualByPreposition;
+
         /// Пустая таблица: TryResolve всегда false, TryParse @-токен всё
         /// равно разбирает (alias/preposition), но caseOrNull=null. Нужна
         /// для старой раскладки (grammar.json без prepCases) и как
@@ -63,11 +68,25 @@ namespace OstraI18n.Core
         private PrepositionCase(Dictionary<string, string> map)
         {
             _caseByPreposition = map ?? SharedEmpty;
+            _dualByPreposition = new Dictionary<string, PrepositionDualCase>(StringComparer.Ordinal);
+        }
+
+        private PrepositionCase(Dictionary<string, string> map, Dictionary<string, PrepositionDualCase> dual)
+        {
+            _caseByPreposition = map ?? SharedEmpty;
+            _dualByPreposition = dual ?? new Dictionary<string, PrepositionDualCase>(StringComparer.Ordinal);
         }
 
         public int Count
         {
             get { return _caseByPreposition.Count; }
+        }
+
+        /// Сколько двояких предлогов знает пак (в/на/за/под). Отдельно от
+        /// Count: у них нет одной формы, поэтому в prepCases их не считают.
+        public int DualCount
+        {
+            get { return _dualByPreposition.Count; }
         }
 
         /// Собирает таблицу из пар «предлог -> код падежа» (pack.json ->
@@ -94,11 +113,40 @@ namespace OstraI18n.Core
         /// GrammarPackResult.PrepCases). null/старая раскладка -> Empty.
         public static PrepositionCase FromPack(GrammarPackResult pack)
         {
-            return pack == null ? Empty : FromDefinitions(pack.PrepCases);
+            if (pack == null) return Empty;
+            var single = FromDefinitions(pack.PrepCases);
+            if (pack.DualPrepCases.Count == 0) return single;
+            return new PrepositionCase(single._caseByPreposition, pack.DualPrepCases);
         }
 
         /// Предлог -> код падежа ("у" -> "gen"). Регистр не важен: в паках
         /// предлоги пишут строчными, но токен "[us@У]" тоже должен работать.
+        /// Резолв с контекстом строки: сначала обычная таблица (у неё один
+        /// падеж и контекст не нужен), потом двоякие предлоги. direction=null
+        /// означает «контекста нет» -- тогда берётся default из пака (у
+        /// «в»/«на» это место: в описаниях предметов оно встречается чаще).
+        public bool TryResolve(string preposition, bool? direction, out string caseCode)
+        {
+            if (TryResolve(preposition, out caseCode)) return true;
+            caseCode = null;
+            if (preposition == null || _dualByPreposition.Count == 0) return false;
+            var key = preposition.Trim().ToLowerInvariant();
+            if (key.Length == 0) return false;
+            PrepositionDualCase dual;
+            if (!_dualByPreposition.TryGetValue(key, out dual) || dual == null) return false;
+            var picked = dual.Pick(direction);
+            if (string.IsNullOrEmpty(picked)) return false;
+            caseCode = picked;
+            return true;
+        }
+
+        /// Есть ли предлог в таблице двояких (для диагностики/тестов).
+        public bool IsDual(string preposition)
+        {
+            if (preposition == null) return false;
+            return _dualByPreposition.ContainsKey(preposition.Trim().ToLowerInvariant());
+        }
+
         public bool TryResolve(string preposition, out string caseCode)
         {
             caseCode = null;
@@ -173,7 +221,10 @@ namespace OstraI18n.Core
             alias = head;
             preposition = prep;
             string resolved;
-            caseOrNull = TryResolve(prep, out resolved) ? resolved : null;
+            // Падеж без контекста: у обычных предлогов он один, у двояких
+            // (в/на/за/под) берётся default из пака -- иначе разбор "@"
+            // объявлял бы такой предлог неизвестным.
+            caseOrNull = TryResolve(prep, null, out resolved) ? resolved : null;
             return true;
         }
 

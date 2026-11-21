@@ -540,6 +540,188 @@ static class Program
             True(!missing, "неизвестная категория: фолбэк-признак не выставлен (это не «старый пак»)");
         }
 
+        Console.WriteLine("Грамматика без ограничений: варианты предлогов, двоякие предлоги, числительные");
+        {
+            var ruPack = GrammarPackLoader.Load(System.IO.Path.Combine(langsDir, "ru"));
+            var variants = PrepositionVariants.FromPack(ruPack);
+
+            // --- фонетические варианты (pack.json -> prepVariants) ---
+            True(variants.Count >= 10, "prepVariants прочитан: не меньше 10 предлогов с вариантами");
+            string picked;
+            string alias, caseCode, preposition;
+            True(variants.TryPick("о", "этом", out picked), "[о этом]: вариант найден");
+            Eq(picked ?? "<null>", "об", "[о этом] -> 'об'");
+            True(variants.TryPick("о", "мне", out picked), "[о мне]: вариант найден");
+            Eq(picked ?? "<null>", "обо", "[о мне] -> 'обо' (длинная форма идёт первой)");
+            True(variants.TryPick("о", "нём", out picked), "[о нём]: вариант найден");
+            Eq(picked ?? "<null>", "о", "[о нём] -> 'о' (согласный, короткая форма)");
+            True(variants.TryPick("о", "«этом»", out picked), "[о «этом»]: кавычки не мешают");
+            Eq(picked ?? "<null>", "об", "[о «этом»] -> 'об'");
+            True(variants.TryPick("о", "Огонь", out picked), "[о Огонь]: регистр не важен");
+            Eq(picked ?? "<null>", "об", "[о Огонь] -> 'об'");
+            True(variants.TryPick("с", "мной", out picked), "[с мной]: вариант найден");
+            Eq(picked ?? "<null>", "со", "[с мной] -> 'со'");
+            Eq(variants.TryPick("с", "тобой", out picked) ? picked : "<null>", "с", "[с тобой] -> 'с'");
+            Eq(variants.TryPick("с", "стола", out picked) ? picked : "<null>", "со", "[с стола] -> 'со' (стечение согласных)");
+            Eq(variants.TryPick("к", "мне", out picked) ? picked : "<null>", "ко", "[к мне] -> 'ко'");
+            Eq(variants.TryPick("к", "другу", out picked) ? picked : "<null>", "к", "[к другу] -> 'к'");
+            Eq(variants.TryPick("в", "Франции", out picked) ? picked : "<null>", "во", "[в Франции] -> 'во'");
+            Eq(variants.TryPick("в", "корабле", out picked) ? picked : "<null>", "в", "[в корабле] -> 'в'");
+            True(!variants.TryPick("вжух", "этом", out picked), "неизвестный предлог: варианта нет (текст не трогаем)");
+
+            // --- готовый текст: та же таблица, но на строке без токенов ---
+            Eq(TextNormalizer.ApplyEuphony("о этом", variants), "об этом", "текст: 'о этом' -> 'об этом'");
+            Eq(TextNormalizer.ApplyEuphony("думаю о этом", variants), "думаю об этом", "текст: слово в середине строки");
+            Eq(TextNormalizer.ApplyEuphony("о мне", variants), "обо мне", "текст: 'о мне' -> 'обо мне'");
+            Eq(TextNormalizer.ApplyEuphony("О этом", variants), "Об этом", "текст: заглавная буква сохранена");
+            Eq(TextNormalizer.ApplyEuphony("об этом", variants), "об этом", "текст: уже правильно -- не трогаем");
+            Eq(TextNormalizer.ApplyEuphony("обломок о", variants), "обломок о", "текст: слово с 'о' внутри не считается предлогом");
+            Eq(TextNormalizer.ApplyEuphony("о <color=red>огне</color>", variants), "об <color=red>огне</color>",
+                "текст: разметка перед словом не мешает");
+            Eq(TextNormalizer.CleanPunctuation("привет , мир"), "привет, мир", "пунктуация: пробел перед запятой убран");
+            Eq(TextNormalizer.CleanPunctuation("a  b"), "a b", "пунктуация: двойной пробел сжат");
+            Eq(TextNormalizer.Normalize("иди с мной .", variants), "иди со мной.", "нормализация: предлог + пунктуация вместе");
+            Eq(TextNormalizer.Normalize("%s", null), "%s", "null-таблица: текст не меняется");
+
+            // --- двоякие предлоги (pack.json -> dualPrepCases) ---
+            var prep2 = PrepositionCase.FromPack(ruPack);
+            Eq(prep2.DualCount.ToString(), "4", "dualPrepCases: четыре двояких предлога (в/на/за/под)");
+            string dualCase;
+            True(prep2.TryResolve("в", true, out dualCase), "[@в] с глаголом движения: падеж найден");
+            Eq(dualCase ?? "<null>", "acc", "[в + движение] -> acc ('вошли в корабль')");
+            Eq(prep2.TryResolve("в", false, out dualCase) ? dualCase : "<null>", "prep",
+                "[в + состояние] -> prep ('сидите в корабле')");
+            Eq(prep2.TryResolve("в", null, out dualCase) ? dualCase : "<null>", "prep",
+                "[в] без глагола -> default из пака (место)");
+            Eq(prep2.TryResolve("под", true, out dualCase) ? dualCase : "<null>", "acc", "[под + движение] -> acc");
+            Eq(prep2.TryResolve("под", false, out dualCase) ? dualCase : "<null>", "ins", "[под + состояние] -> ins");
+            Eq(prep2.TryResolve("на", true, out dualCase) ? dualCase : "<null>", "acc", "[на + движение] -> acc");
+            Eq(prep2.TryResolve("у", true, out dualCase) ? dualCase : "<null>", "gen",
+                "обычный предлог не зависит от контекста ('у' -> gen)");
+            True(!prep2.TryResolve("вжух", true, out dualCase), "неизвестный предлог: падежа нет");
+            True(prep2.IsDual("в"), "IsDual('в') = true");
+            True(!prep2.IsDual("у"), "IsDual('у') = false");
+            True(prep2.TryParse("us@в", out alias, out caseCode, out preposition), "[us@в] разобран");
+            Eq(caseCode ?? "<null>", "prep", "[us@в]: без контекста берётся default пака, предлог не считается неизвестным");
+
+            // --- числительные (pack.json -> numeralNouns) ---
+            True(ruPack.NumeralNouns.Count >= 20, "numeralNouns прочитан: не меньше 20 слов");
+            Eq(NumeralAgreement.FormIndex(1).ToString(), "0", "число 1 -> форма 'одно'");
+            Eq(NumeralAgreement.FormIndex(2).ToString(), "1", "число 2 -> форма 'два-четыре'");
+            Eq(NumeralAgreement.FormIndex(4).ToString(), "1", "число 4 -> форма 'два-четыре'");
+            Eq(NumeralAgreement.FormIndex(5).ToString(), "2", "число 5 -> форма 'много'");
+            Eq(NumeralAgreement.FormIndex(11).ToString(), "2", "число 11 -> 'много' (исключение 11-14)");
+            Eq(NumeralAgreement.FormIndex(14).ToString(), "2", "число 14 -> 'много' (исключение 11-14)");
+            Eq(NumeralAgreement.FormIndex(21).ToString(), "0", "число 21 -> 'одно'");
+            Eq(NumeralAgreement.FormIndex(22).ToString(), "1", "число 22 -> 'два-четыре'");
+            Eq(NumeralAgreement.FormIndex(111).ToString(), "2", "число 111 -> 'много'");
+            Eq(NumeralAgreement.FormIndex(0).ToString(), "2", "число 0 -> 'много'");
+            string noun;
+            True(NumeralAgreement.TryPick(ruPack.NumeralNouns, 1, "скрипов", out noun), "1 скрипов: форма найдена");
+            Eq(noun ?? "<null>", "скрип", "1 -> 'скрип'");
+            Eq(NumeralAgreement.TryPick(ruPack.NumeralNouns, 3, "скрипов", out noun) ? noun : "<null>", "скрипа", "3 -> 'скрипа'");
+            Eq(NumeralAgreement.TryPick(ruPack.NumeralNouns, 5, "скрипов", out noun) ? noun : "<null>", "скрипов", "5 -> 'скрипов'");
+            Eq(NumeralAgreement.TryPick(ruPack.NumeralNouns, 21, "скрипов", out noun) ? noun : "<null>", "скрип", "21 -> 'скрип'");
+            Eq(NumeralAgreement.TryPick(ruPack.NumeralNouns, 12, "скрипов", out noun) ? noun : "<null>", "скрипов", "12 -> 'скрипов'");
+            True(!NumeralAgreement.TryPick(ruPack.NumeralNouns, 2, "неизвестное", out noun), "слово вне таблицы: формы нет");
+            True(!NumeralAgreement.TryPick(null, 2, "скрипов", out noun), "null-таблица: формы нет, исключения нет");
+
+            // --- контекст движения и одушевлённость ---
+            True(ruPack.MotionVerbs.Contains("goes"), "motionVerbs содержит 'goes'");
+            True(ruPack.MotionVerbs.Contains("enters") || ruPack.MotionVerbs.Contains("walks"), "motionVerbs содержит глагол движения");
+            True(ruPack.AnimateConds.Contains("IsHuman"), "animateConds содержит 'IsHuman'");
+            True(ruPack.AnimateConds.Contains("IsRobot"), "animateConds содержит 'IsRobot'");
+        }
+
+        Console.WriteLine("Вид и императив глагола, эвристическое склонение");
+        {
+            var pack = GrammarPackLoader.Load(System.IO.Path.Combine(langsDir, "ru"));
+
+            // --- пометки на глагольном токене ---
+            string mod;
+            Eq(VerbModifiers.SplitKey("goes@pf", out mod) ?? "<null>", "goes", "[us-goes@pf]: базовый ключ 'goes'");
+            Eq(mod ?? "<null>", "pf", "[us-goes@pf]: пометка 'pf'");
+            Eq(VerbModifiers.SplitKey("goes@IMP", out mod) ?? "<null>", "goes", "регистр пометки не важен");
+            Eq(mod ?? "<null>", "imp", "[us-goes@IMP]: пометка приведена к 'imp'");
+            Eq(VerbModifiers.SplitKey("3rd@у", out mod) ?? "<null>", "3rd@у", "падежная @-форма не считается глагольной пометкой");
+            True(mod == null, "у падежной @-формы пометки нет");
+            Eq(VerbModifiers.SplitKey("goes", out mod) ?? "<null>", "goes", "ключ без пометки не меняется");
+            True(mod == null, "ключ без '@' пометки не даёт");
+            True(VerbModifiers.SplitKey(null, out mod) == null, "null-ключ не роняет разбор (возвращается null)");
+
+            // --- видовая пара (verbs.json -> aspect/aspectKind) ---
+            Eq(VerbModifiers.ResolveAspectKey(pack.Verbs, "takes", VerbModifiers.Perfective) ?? "<null>", "takesPf",
+                "@pf у несовершенного -> парная совершенная пара");
+            Eq(VerbModifiers.ResolveAspectKey(pack.Verbs, "takes", VerbModifiers.Imperfective) ?? "<null>", "takes",
+                "@ipf у несовершенного -> он же");
+            Eq(VerbModifiers.ResolveAspectKey(pack.Verbs, "takesPf", VerbModifiers.Imperfective) ?? "<null>", "takes",
+                "@ipf у совершенного -> парная несовершенная пара");
+            Eq(VerbModifiers.ResolveAspectKey(pack.Verbs, "takesPf", VerbModifiers.Perfective) ?? "<null>", "takesPf",
+                "@pf у совершенного -> он же");
+            Eq(VerbModifiers.ResolveAspectKey(pack.Verbs, "goes", VerbModifiers.Perfective) ?? "<null>", "goesPf",
+                "@pf для 'goes' -> 'goesPf'");
+            Eq(VerbModifiers.ResolveAspectKey(pack.Verbs, "sits", VerbModifiers.Perfective) ?? "<null>", "sits",
+                "глагол без пары: вид не меняется, текст не портится");
+            Eq(VerbModifiers.ResolveAspectKey(null, "takes", VerbModifiers.Perfective) ?? "<null>", "takes",
+                "null-таблица: ключ возвращается как есть");
+            True(pack.Verbs.ContainsKey("takesPf") && pack.Verbs.ContainsKey("goesPf"), "совершенные ключи загружены из verbs.json");
+
+            // --- повелительное наклонение ---
+            string impForm;
+            True(VerbModifiers.TryImperative(pack.Verbs["takes"], false, out impForm), "'takes': форма к одному найдена");
+            Eq(impForm ?? "<null>", "возьми", "'takes' к одному -> 'возьми'");
+            Eq(VerbModifiers.TryImperative(pack.Verbs["takes"], true, out impForm) ? impForm : "<null>", "возьмите",
+                "'takes' к нескольким -> 'возьмите'");
+            Eq(VerbModifiers.TryImperative(pack.Verbs["goes"], true, out impForm) ? impForm : "<null>", "идите",
+                "'goes' к нескольким -> 'идите'");
+            True(!VerbModifiers.TryImperative(pack.Verbs["sits"] is object ? new VerbForms() : null, false, out impForm),
+                "глагол без 'imp' в verbs.json: формы нет (движок берёт настоящее время)");
+            True(!VerbModifiers.TryImperative(null, false, out impForm), "null-парадигма: формы нет, исключения нет");
+            True(pack.Verbs["takes"].Imp != null && pack.Verbs["takes"].Imp.Length == 2, "у 'takes' две формы императива из пака");
+
+            // --- эвристическое склонение (NounFallback) ---
+            string nounForm;
+            True(NounFallback.TryDecline("стол", "gen", false, null, out nounForm), "'стол': gen найдён эвристикой");
+            Eq(nounForm ?? "<null>", "стола", "стол -> стола");
+            Eq(NounFallback.TryDecline("стол", "ins", false, null, out nounForm) ? nounForm : "<null>", "столом", "стол -> столом");
+            Eq(NounFallback.TryDecline("стол", "prep", false, null, out nounForm) ? nounForm : "<null>", "столе", "стол -> столе");
+            Eq(NounFallback.TryDecline("стол", "acc", false, null, out nounForm) ? nounForm : "<null>", "стол",
+                "неодушевлённый 'стол' в acc = именительный");
+            Eq(NounFallback.TryDecline("стол", "acc", true, null, out nounForm) ? nounForm : "<null>", "стола",
+                "одушевлённый 'стол' в acc = родительный (D-09)");
+            Eq(NounFallback.TryDecline("корабль", "gen", false, null, out nounForm) ? nounForm : "<null>", "корабля", "корабль -> корабля");
+            Eq(NounFallback.TryDecline("корабль", "ins", false, null, out nounForm) ? nounForm : "<null>", "кораблем", "корабль -> кораблем");
+            Eq(NounFallback.TryDecline("край", "gen", false, null, out nounForm) ? nounForm : "<null>", "края", "край -> края");
+            Eq(NounFallback.TryDecline("карта", "gen", false, null, out nounForm) ? nounForm : "<null>", "карты", "карта -> карты");
+            Eq(NounFallback.TryDecline("книга", "gen", false, null, out nounForm) ? nounForm : "<null>", "книги",
+                "книга -> книги (после 'г' пишется 'и')");
+            Eq(NounFallback.TryDecline("карта", "ins", false, null, out nounForm) ? nounForm : "<null>", "картой", "карта -> картой");
+            Eq(NounFallback.TryDecline("неделя", "acc", false, null, out nounForm) ? nounForm : "<null>", "неделю", "неделя -> неделю");
+            Eq(NounFallback.TryDecline("станция", "prep", false, null, out nounForm) ? nounForm : "<null>", "станции",
+                "станция -> станции");
+            Eq(NounFallback.TryDecline("поле", "gen", false, null, out nounForm) ? nounForm : "<null>", "поля", "поле -> поля");
+            Eq(NounFallback.TryDecline("окно", "ins", false, null, out nounForm) ? nounForm : "<null>", "окном", "окно -> окном");
+            Eq(NounFallback.TryDecline("окно", "acc", false, null, out nounForm) ? nounForm : "<null>", "окно", "окно: acc = имен.");
+            Eq(NounFallback.TryDecline("ночь", "gen", false, null, out nounForm) ? nounForm : "<null>", "ночи", "ночь (ж.р.) -> ночи");
+            Eq(NounFallback.TryDecline("ночь", "ins", false, null, out nounForm) ? nounForm : "<null>", "ночью", "ночь -> ночью");
+            True(!NounFallback.TryDecline("Table", "gen", false, null, out nounForm), "латиница не склоняется эвристикой");
+            True(!NounFallback.TryDecline("ножницы", "gen", false, null, out nounForm), "множественное число ('ножницы') не склоняется");
+            True(!NounFallback.TryDecline("быстрый", "gen", false, null, out nounForm), "прилагательное ('быстрый') не склоняется здесь");
+            True(!NounFallback.TryDecline("стол", "nom", false, null, out nounForm), "nom эвристике не нужен");
+            True(!NounFallback.TryDecline("бэ", "gen", false, null, out nounForm), "слово на -э не склоняется");
+            True(!NounFallback.TryDecline(null, "gen", false, null, out nounForm), "null-слово: формы нет, исключения нет");
+
+            // Сквозной путь резолвера: неизвестное слово получает форму, а не именительный.
+            var fallbackResolver = TokenResolver.Load(langsDir, "ru");
+            var missBeforeResolve = fallbackResolver.MissCount;
+            var fallbackBefore = fallbackResolver.FallbackCount;
+            Eq(fallbackResolver.Resolve("QA_UNKNOWN_STOL", "стол", "gen") ?? "<null>", "стола",
+                "резолвер: слово вне таблицы склонён эвристикой");
+            True(fallbackResolver.MissCount == missBeforeResolve, "резолвер: именительный не вернулся -- промах не засчитан");
+            Eq(fallbackResolver.MissCount.ToString(), missBeforeResolve.ToString(),
+                "резолвер: промах не засчитан, форма подставлена");
+        }
+
         Console.WriteLine(failed == 0 ? "ALL PASS" : failed + " FAILED");
         return failed == 0 ? 0 : 1;
     }

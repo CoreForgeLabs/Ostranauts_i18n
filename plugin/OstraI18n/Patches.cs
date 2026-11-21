@@ -44,6 +44,38 @@ namespace OstraI18n
             if (LangPack.Active) __result = LangPack.Lang;
         }
 
+        // Готовая строка: единственное место, где рядом стоят предлог (обычный
+        // текст перевода) и слово за ним. Здесь применяются текстовые правила
+        // пака: «о этом» -> «об этом», «с мной» -> «со мной», плюс гигиена
+        // пробелов и пунктуации. Вызывается на КАЖДУЮ отрендеренную строку,
+        // поэтому дорогих операций внутри нет: Normalize выходит сразу, если
+        // таблица вариантов пуста.
+        public static void GetInflectedStringPostfix(ref string __result)
+        {
+            if (!LangPack.Active || string.IsNullOrEmpty(__result)) return;
+            try
+            {
+                __result = OstraI18n.Core.TextNormalizer.Normalize(__result, LangPack.Variants);
+            }
+            catch (Exception ex) { WarnOnce("normalize", "[i18n] TextNormalizer: " + ex.Message); }
+        }
+
+        // Одушевлённость для винительного падежа имён: список состояний в
+        // pack.json -> animateConds (по умолчанию IsHuman). Животные и
+        // именованные роботы склоняются как одушевлённые: «вижу Бипа».
+        private static bool IsAnimate(CondOwner co)
+        {
+            if (co == null) return false;
+            try
+            {
+                if (LangPack.AnimateConds.Count == 0) return co.HasCond("IsHuman");
+                for (int i = 0; i < LangPack.AnimateConds.Count; i++)
+                    if (co.HasCond(LangPack.AnimateConds[i])) return true;
+            }
+            catch { }
+            return false;
+        }
+
         // After tokens are unpacked: force-override pronoun tables, and register
         // every pronoun category the pack declares in DataHandler.categories so the
         // game's own token parser (PrepareToken) recognizes e.g. [them-gen] as a
@@ -188,9 +220,15 @@ namespace OstraI18n
             try
             {
                 if (!GrammarUtils.entityMap.TryGetValue(tokenData.alias, out var ent)) return false;
-                var key = (tokenData.verbForms != null && tokenData.verbForms.Length > 0) ? tokenData.verbForms[0] : null;
-                if (key == null) return false;
+                var rawKey = (tokenData.verbForms != null && tokenData.verbForms.Length > 0) ? tokenData.verbForms[0] : null;
+                if (rawKey == null) return false;
 
+                // [us-goes@pf] / [us-goes@imp]: пометка в ключе, снятая до
+                // поиска парадигмы. Вид уводит на парный ключ (verbs.json ->
+                // "aspect"), императив берёт отдельную пару форм ("imp").
+                string modifier;
+                var key = OstraI18n.Core.VerbModifiers.SplitKey(rawKey, out modifier);
+                RememberVerb(key);
                 if (!LangPack.Verbs.TryGetValue(key, out var vf))
                 {
                     WarnOnce("verb:" + key, "[i18n] no RU paradigm for verb: " + key);
@@ -199,12 +237,40 @@ namespace OstraI18n
                     return false;
                 }
 
+                // Вид: пометка @pf/@ipf уводит на парную парадигму из verbs.json.
+                // Пары не объявлено -- остаёмся на своих формах, текст не портится.
+                if (modifier != null && (modifier == OstraI18n.Core.VerbModifiers.Perfective
+                    || modifier == OstraI18n.Core.VerbModifiers.Imperfective))
+                {
+                    var aspectKey = OstraI18n.Core.VerbModifiers.ResolveAspectKey(LangPack.Verbs, key, modifier);
+                    if (aspectKey != key && LangPack.Verbs.TryGetValue(aspectKey, out var aspectVf))
+                        vf = aspectVf;
+                    else
+                        WarnOnce("aspect:" + key, "[i18n] у глагола '" + key
+                            + "' нет видовой пары в verbs.json (\"aspect\") -- беру его же формы");
+                }
+
                 var idx = (ent.CondOwner == null && tokenData.alias == "us")
                     ? (int)GrammarUtils.PronounInflection.Second
                     : (int)ent.InflectionIndex;
 
                 var form = "";
-                if (vf.Kind == "copula" && vf.OmitPresent)
+                if (modifier != null && modifier == OstraI18n.Core.VerbModifiers.Imperative)
+                {
+                    // Повелительное наклонение: «возьми / возьмите». Множественное
+                    // число берётся при обращении на «вы» и для NPC (вежливо).
+                    string imp;
+                    if (OstraI18n.Core.VerbModifiers.TryImperative(vf,
+                            AddressedInPlural() || idx != (int)GrammarUtils.PronounInflection.Second, out imp))
+                        form = imp;
+                    else
+                    {
+                        WarnOnce("imp:" + key, "[i18n] у глагола '" + key
+                            + "' нет форм повелительного наклонения в verbs.json (\"imp\") -- беру настоящее время");
+                        form = vf.Present != null ? vf.Present[Math.Min(SlotSecond, vf.Present.Length - 1)] : "";
+                    }
+                }
+                else if (vf.Kind == "copula" && vf.OmitPresent)
                 {
                     form = ""; // Russian drops present-tense copula
                 }
@@ -246,6 +312,32 @@ namespace OstraI18n
         // его длины -- это признак новой строки и повод забыть подлежащее.
         private static string lastSubjectAlias;
         private static int lastSubjectOutputLen = -1;
+
+        // Ключ последнего глагола в этой же строке: подсказка для двояких
+        // предлогов (в/на/за/под). «вошли в корабль» (винительный) против
+        // «сидите в корабле» (предложный). Буфер interactionOutput чистится
+        // перед каждой строкой, поэтому падение его длины забывает и глагол.
+        private static string lastVerbKey;
+        private static int lastVerbOutputLen = -1;
+
+        private static void RememberVerb(string key)
+        {
+            lastVerbKey = key;
+            lastVerbOutputLen = GrammarUtils.interactionOutput.Length;
+        }
+
+        /// Контекст направления: true -- в строке уже есть глагол движения,
+        /// false -- есть другой глагол, null -- глагола ещё не было.
+        private static bool? MotionContext()
+        {
+            if (lastVerbKey == null) return null;
+            if (GrammarUtils.interactionOutput.Length < lastVerbOutputLen)
+            {
+                lastVerbKey = null;   // буфер очистили -- это другая строка
+                return null;
+            }
+            return LangPack.MotionVerbs.Count > 0 && LangPack.MotionVerbs.Contains(lastVerbKey);
+        }
 
         private static void RememberSubject(string alias)
         {
@@ -356,6 +448,51 @@ namespace OstraI18n
 
         // ---- Задача A: сахар автопадежа по предлогу ("[us@у]", "[them@с]", "[3rd@для]") ----
 
+        // [x-num]: находит число и слово перед токеном и ставит правильную
+        // форму («1 скрип», «2 скрипа», «5 скрипов»). Слово берётся из
+        // pack.json -> numeralNouns; нет слова -- текст не портится, пишется
+        // одно предупреждение на слово за запуск.
+        private static void AppendNumeralNoun()
+        {
+            var sb = GrammarUtils.interactionOutput;
+            var end = sb.Length;
+            var i = end - 1;
+            while (i >= 0 && sb[i] == ' ') i--;
+            var numEnd = i + 1;
+            while (i >= 0 && char.IsDigit(sb[i])) i--;
+            var numStart = i + 1;
+            long number;
+            if (numStart >= numEnd || !long.TryParse(sb.ToString(numStart, numEnd - numStart), out number))
+            {
+                WarnOnce("num:nodigits", "[i18n] [x-num]: перед токеном нет числа -- форма слова не подставлена");
+                return;
+            }
+            if (i >= 0 && sb[i] == ' ') i--;
+            var wordEnd = i + 1;
+            while (i >= 0 && (char.IsLetter(sb[i]) || sb[i] == '-')) i--;
+            var wordStart = i + 1;
+            if (wordStart >= wordEnd)
+            {
+                WarnOnce("num:noun", "[i18n] [x-num]: перед числом нет слова -- форма не подставлена");
+                return;
+            }
+            var word = sb.ToString(wordStart, wordEnd - wordStart);
+            string picked;
+            if (!OstraI18n.Core.NumeralAgreement.TryPick(LangPack.NumeralNouns, number, word, out picked))
+            {
+                WarnOnce("num:" + word.ToLowerInvariant(), "[i18n] [x-num]: слова '" + word
+                    + "' нет в pack.json -> numeralNouns (число " + number + "), форма оставлена как написана");
+                return;
+            }
+            if (char.IsUpper(word[0])) picked = char.ToUpperInvariant(picked[0]) + picked.Substring(1);
+            var text = sb.ToString();
+            sb.Clear();
+            sb.Append(text, 0, wordStart);
+            sb.Append(picked);
+            sb.Append(text, wordEnd, text.Length - wordEnd);
+            GrammarUtils.caret = wordStart + picked.Length - 1;
+        }
+
         // Единственное место, где такое пишет одна и та же ошибка: неизвестный
         // предлог. Ключ -- сам предлог, поэтому WarnOnce срабатывает на КАЖДЫЙ
         // предлог один раз за запуск, а не на каждый токен.
@@ -392,7 +529,10 @@ namespace OstraI18n
             if (!OstraI18n.Core.PrepositionCase.IsMarked(cat)) return cat;
             var preposition = cat.Substring(1);
             string resolved;
-            if (LangPack.Prepositions.TryResolve(preposition, out resolved)) return resolved;
+            // TryResolve с контекстом: обычные предлоги (у/с/о) имеют один
+            // падеж и контекст игнорируют, двоякие (в/на/за/под) выбирают
+            // сторону по глаголу движения в этой же строке.
+            if (LangPack.Prepositions.TryResolve(preposition, MotionContext(), out resolved)) return resolved;
             WarnUnknownPreposition(tokenData.alias, preposition);
             return null;
         }
@@ -414,6 +554,42 @@ namespace OstraI18n
             try
             {
                 if (args == null || args.Length == 0) return true;
+                // [x-num]: согласование числительного с существительным.
+                // Ванильный PrepareToken такой категории не знает и выбросил
+                // бы токен, поэтому разбираем сами: дальше AttemptSubstitution
+                // подставит нужную форму слова по числу.
+                if (args.Length == 2 && string.Equals(args[1], "num", StringComparison.OrdinalIgnoreCase))
+                {
+                    if (DataHandler.aliases == null || !DataHandler.aliases.Contains(args[0])) return true;
+                    t.alias = args[0];
+                    t.category = "num";
+                    t.output = (TokenData.Output)GrammarUtils.AttemptSubstitution;
+                    if (t.args == null) t.args = new List<string>(args);
+                    return false;
+                }
+                // Глагольные пометки вида [us-goes@pf] / [us-goes@imp]: вид и
+                // повелительное наклонение. Ванильный PrepareToken такого
+                // ключа в dictVerbs не найдёт и токен выбросит, поэтому
+                // собираем токен сами и направляем его в GrammarUtils.Verb --
+                // дальнейший выбор формы делает VerbPrefix по пометке в ключе.
+                if (args.Length == 2 && args[1].IndexOf(OstraI18n.Core.PrepositionCase.Marker) > 0
+                    && DataHandler.aliases != null && DataHandler.aliases.Contains(args[0]))
+                {
+                    string vmod;
+                    var vbase = OstraI18n.Core.VerbModifiers.SplitKey(args[1], out vmod);
+                    if (vmod != null && DataHandler.dictVerbs != null && DataHandler.dictVerbs.ContainsKey(vbase))
+                    {
+                        var forms = DataHandler.dictVerbs[vbase];
+                        var tagged = new string[Math.Max(2, forms.Length)];
+                        tagged[0] = vbase + OstraI18n.Core.PrepositionCase.Marker + vmod;
+                        tagged[1] = forms.Length > 1 ? forms[1] : vbase;
+                        t.alias = args[0];
+                        t.verbForms = tagged;
+                        t.output = (TokenData.Output)GrammarUtils.Verb;
+                        if (t.args == null) t.args = new List<string>(args);
+                        return false;
+                    }
+                }
                 // PrepareToken получает УЖЕ разрезанный по '-' массив, поэтому
                 // собираем строку обратно: "[3rd@из-за]" пришёл как ["3rd@из","за"],
                 // и обратная склейка даёт исходный текст токена без потерь.
@@ -470,6 +646,14 @@ namespace OstraI18n
                 var fromPreposition = OstraI18n.Core.PrepositionCase.IsMarked(tokenData.category);
                 var category = PrepositionCaseCode(tokenData);
 
+                // [x-num]: подставить форму слова по числу, которое уже стоит
+                // в строке перед ним («3 скрипов[x-num]» -> «3 скрипа»).
+                if (string.Equals(category, "num", StringComparison.Ordinal))
+                {
+                    AppendNumeralNoun();
+                    return false;
+                }
+
                 if (!ent.named && ent.CondOwner != null && ent.InflectionIndex != GrammarUtils.PronounInflection.Second)
                 {
                     string text = ent.CondOwner.ShortName;
@@ -488,7 +672,7 @@ namespace OstraI18n
                         string entityGender = null;
                         try
                         {
-                            if (ent.CondOwner.HasCond("IsHuman")) animate = true;
+                            animate = IsAnimate(ent.CondOwner);
                             if (ent.CondOwner.HasCond("IsFemale")) entityGender = "f";
                             else if (ent.CondOwner.HasCond("IsMale")) entityGender = "m";
                         }

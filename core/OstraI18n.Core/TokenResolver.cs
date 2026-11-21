@@ -35,6 +35,11 @@ namespace OstraI18n.Core
         /// автоматически (счётчик копится за время жизни резолвера).
         public int MissCount { get; private set; }
 
+        /// Слово склонено эвристикой NounFallback, а не таблицей и не правилами.
+        /// Отдельный счётчик, потому что такие формы в тексте есть, но точности
+        /// таблицы у них нет: частые слова по нему уводятся в named_forms.json.
+        public int FallbackCount { get; private set; }
+
         public TokenResolver(Dictionary<string, NamedFormEntry> namedForms, MorphRules rules)
         {
             _table = namedForms ?? new Dictionary<string, NamedFormEntry>(StringComparer.Ordinal);
@@ -135,6 +140,14 @@ namespace OstraI18n.Core
 
             // Слой B: суффиксное правило по реальному тексту.
             if (_rules.TryDecline(text, caseCode, animate, entityGender, out var declined)) return declined;
+
+            // Слой B2: продуктивное окончание (NounFallback). Последний шанс перед
+            // именительным: «взять Стеллажа» лучше, чем «взять Стеллаж».
+            if (NounFallback.TryDecline(text, caseCode, animate, entityGender, out var guessed))
+            {
+                FallbackCount++;
+                return guessed;
+            }
 
             // Слой C: именительный без изменений + учёт промаха.
             MissCount++;
