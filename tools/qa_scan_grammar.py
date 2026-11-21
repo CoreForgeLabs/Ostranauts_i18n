@@ -36,6 +36,20 @@ OUT = os.path.join(ROOT, "docs", "qa_grammar_report.json")
 ALLOW_POS = os.path.join(ROOT, "tools", "qa_pos_allowlist.json")
 ALLOW_POS_LEGACY = os.path.join(ROOT, "docs", "qa_pos_allowlist.json")
 
+# tools/* в .gitignore -- файл добавлен в git принудительно (git add -f).
+# Второй путь оставлен на случай, если список положат рядом с POS-списком.
+ALLOW_VERB = (os.path.join(ROOT, "tools", "qa_verb_allowlist.json"),
+              os.path.join(ROOT, "docs", "qa_verb_allowlist.json"))
+
+def _verb_allowlist():
+    for path in ALLOW_VERB:
+        try:
+            with io.open(path, encoding="utf-8-sig") as f:
+                return set(json.load(f).get("allow", {}).keys())
+        except Exception:
+            continue
+    return set()
+
 def _pos_allowlist():
     for path in (ALLOW_POS, ALLOW_POS_LEGACY):
         try:
@@ -260,6 +274,12 @@ def main():
     exempt = [f for f in all_f if f["kind"] == "POS_TOKEN" and f.get("id") in allow]
     if exempt:
         all_f = [f for f in all_f if not (f["kind"] == "POS_TOKEN" and f.get("id") in allow)]
+    # Осознанные замены глагола ([switches] -> [turns_on]): по-русски нужен
+    # другой ключ, парадигма которого есть в verbs.json.
+    allow_verb = _verb_allowlist()
+    exempt_verb = [f for f in all_f if f["kind"] == "VERB_SWAPPED" and f.get("id") in allow_verb]
+    if exempt_verb:
+        all_f = [f for f in all_f if not (f["kind"] == "VERB_SWAPPED" and f.get("id") in allow_verb)]
     by_kind = collections.Counter(f["kind"] for f in all_f)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with io.open(OUT, "w", encoding="utf-8") as f:
@@ -267,6 +287,8 @@ def main():
     print("находок:", len(all_f))
     if exempt:
         print("  POS_TOKEN снято по allowlist (обладатель = подлежащее / идиома):", len(exempt))
+    if exempt_verb:
+        print("  VERB_SWAPPED снято по allowlist (осознанная замена глагола):", len(exempt_verb))
     order = ["VERB_SWAPPED", "FROZEN_AUX", "FROZEN_VERB", "BAD_TOKEN", "BAD_PREP",
              "POSSESSIVE_LOST", "POS_TOKEN", "UNTRANSLATED"]
     for k in order:

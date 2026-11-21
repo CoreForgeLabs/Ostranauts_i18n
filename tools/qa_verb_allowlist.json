@@ -1,0 +1,23 @@
+{
+  "_comment": "VERB_SWAPPED-исключения: в RU осознанно взят другой ключ глагола. Парадигма ключа проверена (verbs.json), текст читается верно: '[us] [turns_on].' -> 'Вы включаете.' Ядро скан-проверки см. tools/qa_scan_grammar.py.",
+  "allow": {
+    "MSLightSwitchOrangeOnCustomAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSLightSwitchOnCustomAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSLightSwitchOnOrangeCustomAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSLightSwitchOnRedCustomAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSLightSwitchOnVibrantPurpleCustomAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSLightSwitchOnVibrantGreenCustomAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSElectricalBox01SwitchOnAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSEVASwitchOnAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSHeavyLiftRotor01SwitchOnAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSJukeboxSwitchOnAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSLightSwitchOnAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSLightSwitchOnOrangeAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSLightSwitchOnRedAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSLightSwitchOnVibrantPurpleAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSLightSwitchOnVibrantGreenAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSStationNavSwitchOnAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSSwitchSwitchOnAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "MSSwitchSwitchOnAllowTut": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть"
+  }
+}

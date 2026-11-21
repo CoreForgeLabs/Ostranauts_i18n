@@ -29,6 +29,12 @@ namespace OstraI18n
         internal static ConfigEntry<string> DataDir;
         internal static ConfigEntry<bool> FormalYou;
         internal static ConfigEntry<bool> QaMode;
+        internal static ConfigEntry<bool> Diagnostics;
+
+        // Отладочные отчёты (selftest_*, modprobe, fontprobe, untranslated_dump,
+        // ui_fit_report) -- инструмент разработки. У игрока в папке плагина они
+        // не появляются: без Diagnostics=true ничего не пишется на диск.
+        internal static bool Diag { get { return Diagnostics != null && Diagnostics.Value; } }
         private static SynchronizationContext unitySync;
 
         private void Awake()
@@ -41,6 +47,8 @@ namespace OstraI18n
             DataDir = Config.Bind("General", "DataDir", Path.Combine(Paths.PluginPath, "OstraI18n"), "Folder with language packs.");
             FormalYou = Config.Bind("General", "FormalYou", false, "true = vy-form for player address.");
             QaMode = Config.Bind("General", "QaMode", false, "true = псевдоязык ⟦...⟧ поверх переводов, для поиска непокрытых строк.");
+            Diagnostics = Config.Bind("General", "Diagnostics", false,
+                "true = писать отладочные отчёты (selftest_*, modprobe, fontprobe, untranslated_dump, ui_fit_report) в папку плагина.");
 
             // RUNSAVE.bat: если рядом с плагином лежит autoload.flag, после появления
             // главного меню грузим самое свежее сохранение. Работает и при Enabled=false —
@@ -58,6 +66,7 @@ namespace OstraI18n
             VersionGuard.CheckAndLog(Log);
             try
             {
+                I18n.Diagnostics = Diagnostics.Value;   // ДО Init: от него зависит untranslated_dump.txt
                 I18n.Init(DataDir.Value, LangPack.Code);
                 I18n.QaMode = QaMode.Value;
                 if (LiteralPatcher.LoadCatalog(DataDir.Value) > 0)
@@ -91,17 +100,23 @@ namespace OstraI18n
             unitySync = SynchronizationContext.Current;
             Log.LogInfo("[i18n] unity sync context: " + (unitySync != null ? unitySync.GetType().FullName : "NULL"));
 
-            var th = new Thread(Orchestrator) { IsBackground = true, Name = "OstraI18nOrchestrator" };
-            th.Start();
+            // Фоновый прогон self-тестов нужен только при диагностике: он пишет
+            // файлы в папку плагина и держит поток.
+            if (Diag)
+            {
+                var th = new Thread(Orchestrator) { IsBackground = true, Name = "OstraI18nOrchestrator" };
+                th.Start();
+            }
         }
 
         private void Update()
         {
-            try { FontDiag.Tick(); } catch { }
+            if (Diag) try { FontDiag.Tick(); } catch { }
         }
 
         private void Start()
         {
+            if (!Diag) return;
             try { File.WriteAllText(Path.Combine(DataDir.Value, "start_marker.txt"), "Start() ok " + DateTime.Now.ToString("HH:mm:ss")); }
             catch { }
             Log.LogInfo("[i18n] Start() fired");
@@ -230,7 +245,57 @@ namespace OstraI18n
                 GrammarUtils.interactionOutput.Clear(); GrammarUtils.caret = -1;
                 GrammarUtils.AttemptProperName(new TokenData { alias = "us" });
                 sw.AppendLine("ProperName[you] -> '" + GrammarUtils.interactionOutput + "'");
+                // --- новые механизмы: словарь основ кратких прилагательных,
+                // правило "ы"->"и" после шипящих, @-сахар и предложные формы "н-".
+                // Словарь основ (adjStems) проверяем напрямую: окончание "а" к
+                // маскулинной форме без основы даёт "радиоактивена", и никакой
+                // лицо-зависимый прогон этого не покажет.
+                foreach (var pair in new[] {
+                    new[] { "радиоактивен", "радиоактивн" },
+                    new[] { "доволен", "довольн" },
+                    new[] { "полон", "полн" },
+                    new[] { "склонен", "склонн" },   // не должен совпасть с "преклонен"
+                    new[] { "ухожен", "ухожен" },    // причастие: основа не меняется
+                })
+                {
+                    var sbStem = new System.Text.StringBuilder(pair[0]);
+                    bool replaced = Patches.TryReplaceAdjStemEnding(sbStem);
+                    var stemGot = sbStem.ToString();
+                    sw.AppendLine("stem[" + pair[0] + "] -> '" + stemGot + "' replaced=" + replaced +
+                        (stemGot == pair[1] ? " OK" : " ОЖИДАЛОСЬ '" + pair[1] + "'"));
+                }
+
+                var endingProbes = new[] {
+                    new object[] { "сведущ", GrammarUtils.PronounInflection.Second, "сведущи" },
+                    new object[] { "хорош",  GrammarUtils.PronounInflection.Second, "хороши" },
+                };
+                foreach (var probe in endingProbes)
+                {
+                    ent.InflectionIndex = (GrammarUtils.PronounInflection)probe[1];
+                    ent.named = true;
+                    GrammarUtils.insertNoLonger = false;
+                    GrammarUtils.interactionOutput.Clear(); GrammarUtils.caret = -1;
+                    GrammarUtils.interactionOutput.Append((string)probe[0]);
+                    GrammarUtils.AttemptSubstitution(new TokenData { alias = "us", category = "endsadj" });
+                    var got = GrammarUtils.interactionOutput.ToString();
+                    var want = (string)probe[2];
+                    sw.AppendLine("endsadj[" + probe[0] + "] -> '" + got + "'" + (got == want ? " OK" : " ОЖИДАЛОСЬ '" + want + "'"));
+                }
                 ent.Reset();
+
+                // @-сахар: падеж из предлога и предложные формы 3-го лица.
+                sw.AppendLine("prepCases: " + LangPack.PrepCases.Count + " (у -> " +
+                    (LangPack.PrepCases.TryGetValue("у", out var cU) ? cU : "НЕТ") + ")");
+                string pAlias, pCase, pPrep;
+                bool parsed = LangPack.Prepositions.TryParse("3rd@у", out pAlias, out pCase, out pPrep);
+                sw.AppendLine("parse[3rd@у] -> " + parsed + " alias=" + pAlias + " case=" + pCase + " prep=" + pPrep);
+                foreach (var c in new[] { "gen", "dat", "acc", "ins", "prep" })
+                {
+                    string baseForm, prepForm; bool missed;
+                    OstraI18n.Core.PronounForms.TryResolve(LangPack.Pronouns, c, 2, false, out baseForm, out missed);
+                    OstraI18n.Core.PronounForms.TryResolve(LangPack.Pronouns, c, 2, true, out prepForm, out missed);
+                    sw.AppendLine("3rd[" + c + "] без предлога='" + baseForm + "' с предлогом='" + prepForm + "'");
+                }
                 sw.AppendLine("STATIC DONE");
             }
             catch (Exception ex) { sw.AppendLine("STATIC ERROR: " + ex); }

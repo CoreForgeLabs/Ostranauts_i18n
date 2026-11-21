@@ -155,8 +155,24 @@ namespace OstraI18n
             return SlotSecond;
         }
 
+        // Пак обращается к игроку на «вы» (pack.json -> you). По-русски при
+        // обращении на «вы» прошедшее время и краткие прилагательные стоят во
+        // множественном числе: «вы были», «вы повреждены», «вы повысили». Род
+        // персонажа тут ни при чём -- он работает только в 3-м лице («она
+        // повреждена»). При паке на «ты» род обязателен («ты была»), поэтому
+        // правило читает слово из пака, а не зашивает «вы» в код.
+        private static bool AddressedInPlural()
+        {
+            var you = LangPack.YouWord;
+            if (string.IsNullOrEmpty(you)) return false;
+            you = you.Trim().TrimEnd('.', '!', ',');
+            return you.Equals("вы", StringComparison.OrdinalIgnoreCase);
+        }
+
         private static int GenderSlotForSecondPerson(OstraI18n.Core.VerbForms vf, GrammarUtils.SentenceEntity ent)
         {
+            // «вы» -- всегда множественное, даже если персонаж женского пола.
+            if (AddressedInPlural()) return SlotSecond;
             if (vf.Present == null || vf.Present.Length < 4) return SlotSecond;
             // Родовая парадигма опознаётся по данным: в русском настоящем времени род
             // не различается, значит Present[он] != Present[она] бывает только у прошедшего.
@@ -293,7 +309,7 @@ namespace OstraI18n
         // Заменяет хвост interactionOutput основой, если текст кончается одной из
         // маскулинных форм словаря. Регистр первого символа сохраняется
         // ("Радиоактивен" + "а" -> "Радиоактивна", а не "радиоактивна").
-        private static bool TryReplaceAdjStemEnding(System.Text.StringBuilder sb)
+        internal static bool TryReplaceAdjStemEnding(System.Text.StringBuilder sb)
         {
             if (sb == null || sb.Length == 0 || LangPack.AdjStems.Count == 0) return false;
             var keys = AdjStemKeysByLengthDesc();
@@ -499,7 +515,9 @@ namespace OstraI18n
                 if (GenderAgreementCategories.Contains(category)
                     && idx == SlotSecond)
                 {
-                    idx = GenderSlot(ent);
+                    // При обращении на «вы» окончание обязано быть множественным
+                    // («вы повреждены»); род подставляется только при «ты».
+                    if (!AddressedInPlural()) idx = GenderSlot(ent);
                 }
 
                 if (category == "obj" && IsSameAsSubject(tokenData.alias)
@@ -805,6 +823,7 @@ namespace OstraI18n
         private static void ReportFit(string original, string translated, float w, float h,
                                       float baseSize, float finalSize, bool wrapped, bool overflows)
         {
+            if (!Plugin.Diag) return;   // ui_fit_report.txt -- диагностика, а не часть поставки
             try
             {
                 if (_fitReportPath == null)

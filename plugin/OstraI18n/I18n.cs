@@ -14,6 +14,9 @@ namespace OstraI18n
         public static int Applied;
         public static int Drifted;
         public static bool QaMode;
+        // true = писать untranslated_dump.txt (диагностика; по умолчанию выключено,
+        // чтобы у игрока в папке плагина не появлялись служебные файлы).
+        public static bool Diagnostics;
 
         private static readonly System.Collections.Concurrent.ConcurrentDictionary<string, bool> _untranslatedDump =
             new System.Collections.Concurrent.ConcurrentDictionary<string, bool>();
@@ -24,10 +27,10 @@ namespace OstraI18n
         internal static void Init(string pluginDir, string languageCode)
         {
             Language = languageCode;
-            _dumpFilePath = Path.Combine(pluginDir, "untranslated_dump.txt");
+            if (Diagnostics) _dumpFilePath = Path.Combine(pluginDir, "untranslated_dump.txt");
             try
             {
-                if (!File.Exists(_dumpFilePath))
+                if (Diagnostics && !File.Exists(_dumpFilePath))
                 {
                     File.WriteAllText(_dumpFilePath, "# OstraI18n Live Untranslated Dump\n# Format: [TYPE] Text (context)\n\n");
                 }
