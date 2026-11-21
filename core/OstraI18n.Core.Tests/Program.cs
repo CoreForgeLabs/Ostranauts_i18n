@@ -626,6 +626,24 @@ static class Program
             True(!NumeralAgreement.TryPick(ruPack.NumeralNouns, 2, "неизвестное", out noun), "слово вне таблицы: формы нет");
             True(!NumeralAgreement.TryPick(null, 2, "скрипов", out noun), "null-таблица: формы нет, исключения нет");
 
+            // --- согласование числительного в готовой строке (без токена) ---
+            Eq(NumeralAgreement.Agree("1 скрипов", ruPack.NumeralNouns), "1 скрип", "текст: 1 скрипов -> 1 скрип");
+            Eq(NumeralAgreement.Agree("3 скрипов", ruPack.NumeralNouns), "3 скрипа", "текст: 3 скрипов -> 3 скрипа");
+            Eq(NumeralAgreement.Agree("5 скрипов", ruPack.NumeralNouns), "5 скрипов", "текст: 5 -> форма 'много' остаётся");
+            Eq(NumeralAgreement.Agree("21 скрипов", ruPack.NumeralNouns), "21 скрип", "текст: 21 -> 'скрип'");
+            Eq(NumeralAgreement.Agree("У вас 3 скрипов в трюме.", ruPack.NumeralNouns),
+                "У вас 3 скрипа в трюме.", "текст: согласование в середине фразы");
+            Eq(NumeralAgreement.Agree("3 скрипа", ruPack.NumeralNouns), "3 скрипа",
+                "уже правильную форму таблица не знает -- не трогаем");
+            Eq(NumeralAgreement.Agree("3 ящиков", ruPack.NumeralNouns), "3 ящиков",
+                "слова нет в numeralNouns -- текст не меняется");
+            Eq(NumeralAgreement.Agree("3скрипов", ruPack.NumeralNouns), "3скрипов",
+                "без пробела число и слово не считаются парой");
+            Eq(NumeralAgreement.Agree("Вен Фан 3", ruPack.NumeralNouns), "Вен Фан 3",
+                "число без слова не трогается");
+            Eq(NumeralAgreement.Agree(null, ruPack.NumeralNouns) ?? "<null>", "", "null-текст: возвращается пусто");
+            Eq(NumeralAgreement.Agree("3 скрипов", null) ?? "<null>", "3 скрипов", "null-таблица: текст не меняется");
+
             // --- контекст движения и одушевлённость ---
             True(ruPack.MotionVerbs.Contains("goes"), "motionVerbs содержит 'goes'");
             True(ruPack.MotionVerbs.Contains("enters") || ruPack.MotionVerbs.Contains("walks"), "motionVerbs содержит глагол движения");

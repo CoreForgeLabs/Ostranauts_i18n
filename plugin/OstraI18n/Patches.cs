@@ -55,6 +55,10 @@ namespace OstraI18n
             if (!LangPack.Active || string.IsNullOrEmpty(__result)) return;
             try
             {
+                // Числительное: «3 скрипов» -> «3 скрипа» -- автоматически, без
+                // токена. Слово должно стоять в numeralNouns пака; форма, которой
+                // в таблице нет, считается уже правильной и не трогается.
+                __result = OstraI18n.Core.NumeralAgreement.Agree(__result, LangPack.NumeralNouns);
                 __result = OstraI18n.Core.TextNormalizer.Normalize(__result, LangPack.Variants);
             }
             catch (Exception ex) { WarnOnce("normalize", "[i18n] TextNormalizer: " + ex.Message); }
@@ -243,11 +247,21 @@ namespace OstraI18n
                     || modifier == OstraI18n.Core.VerbModifiers.Imperfective))
                 {
                     var aspectKey = OstraI18n.Core.VerbModifiers.ResolveAspectKey(LangPack.Verbs, key, modifier);
-                    if (aspectKey != key && LangPack.Verbs.TryGetValue(aspectKey, out var aspectVf))
+                    // Пара найдена и это другая сторона -- переключаемся. Если
+                    // вернулся тот же ключ, значит вид уже тот, который просили:
+                    // это норма, а не отсутствие данных (предупреждение только
+                    // когда в verbs.json вообще нет "aspect").
+                    if (aspectKey == key)
+                    {
+                        if (string.IsNullOrEmpty(vf.AspectKey))
+                            WarnOnce("aspect:" + key, "[i18n] у глагола '" + key
+                                + "' нет видовой пары в verbs.json (\"aspect\") -- беру его же формы");
+                    }
+                    else if (LangPack.Verbs.TryGetValue(aspectKey, out var aspectVf))
                         vf = aspectVf;
                     else
-                        WarnOnce("aspect:" + key, "[i18n] у глагола '" + key
-                            + "' нет видовой пары в verbs.json (\"aspect\") -- беру его же формы");
+                        WarnOnce("aspect:" + key, "[i18n] видовая пара '" + aspectKey
+                            + "' не загружена из verbs.json -- беру формы '" + key + "'");
                 }
 
                 var idx = (ent.CondOwner == null && tokenData.alias == "us")
@@ -493,6 +507,32 @@ namespace OstraI18n
             GrammarUtils.caret = wordStart + picked.Length - 1;
         }
 
+        /// Текст предлога из @-категории ("@у" -> "у").
+        private static string PrepositionText(TokenData tokenData)
+        {
+            var cat = tokenData.category;
+            if (string.IsNullOrEmpty(cat)) return string.Empty;
+            var at = cat.IndexOf(OstraI18n.Core.PrepositionCase.Marker);
+            return at < 0 ? string.Empty : cat.Substring(at + 1);
+        }
+
+        /// Последнее слово в буфере уже равно этому предлогу? Значит переводчик
+        /// написал предлог словами ("у [us@у]") и добавлять его второй раз нельзя.
+        private static bool EndsWithWord(string word)
+        {
+            if (string.IsNullOrEmpty(word)) return false;
+            var sb = GrammarUtils.interactionOutput;
+            var end = sb.Length;
+            var i = end - 1;
+            while (i >= 0 && sb[i] == ' ') i--;
+            var wordEnd = i + 1;
+            while (i >= 0 && (char.IsLetter(sb[i]) || sb[i] == '-')) i--;
+            var wordStart = i + 1;
+            if (wordStart >= wordEnd) return false;
+            var last = sb.ToString(wordStart, wordEnd - wordStart);
+            return string.Equals(last, word, StringComparison.OrdinalIgnoreCase);
+        }
+
         // Единственное место, где такое пишет одна и та же ошибка: неизвестный
         // предлог. Ключ -- сам предлог, поэтому WarnOnce срабатывает на КАЖДЫЙ
         // предлог один раз за запуск, а не на каждый токен.
@@ -560,7 +600,8 @@ namespace OstraI18n
                 // подставит нужную форму слова по числу.
                 if (args.Length == 2 && string.Equals(args[1], "num", StringComparison.OrdinalIgnoreCase))
                 {
-                    if (DataHandler.aliases == null || !DataHandler.aliases.Contains(args[0])) return true;
+                    // Алиаса у [x-num] нет: число и слово берутся из текста перед
+                    // токеном, поэтому проверять DataHandler.aliases нечего.
                     t.alias = args[0];
                     t.category = "num";
                     t.output = (TokenData.Output)GrammarUtils.AttemptSubstitution;
@@ -646,13 +687,14 @@ namespace OstraI18n
                 var fromPreposition = OstraI18n.Core.PrepositionCase.IsMarked(tokenData.category);
                 var category = PrepositionCaseCode(tokenData);
 
-                // [x-num]: подставить форму слова по числу, которое уже стоит
-                // в строке перед ним («3 скрипов[x-num]» -> «3 скрипа»).
-                if (string.Equals(category, "num", StringComparison.Ordinal))
-                {
-                    AppendNumeralNoun();
-                    return false;
-                }
+                // [x-num] перехвачен в начале метода (алиаса у токена нет).
+
+                // Сам предлог: @-токен отвечает за всю фразу -- «[us@у]» ->
+                // «у вас», а не просто «вас». Регистр ставит SetCase (в начале
+                // предложения -- «У»). Если переводчик уже написал предлог
+                // словами перед токеном («у [us@у]»), второй раз не добавляем.
+                if (fromPreposition && category != null && !EndsWithWord(PrepositionText(tokenData)))
+                    GrammarUtils.interactionOutput.Append(GrammarUtils.SetCase(PrepositionText(tokenData) + " "));
 
                 if (!ent.named && ent.CondOwner != null && ent.InflectionIndex != GrammarUtils.PronounInflection.Second)
                 {

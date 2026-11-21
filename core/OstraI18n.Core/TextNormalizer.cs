@@ -23,6 +23,54 @@ namespace OstraI18n.Core
             return 2;
         }
 
+        /// Согласование числительного прямо в готовой строке: «3 скрипов» ->
+        /// «3 скрипа», «1 скрипов» -> «1 скрип», «5 скрипов» -> «5 скрипов».
+        /// Работает без токена: слово берётся из таблицы пака, поэтому
+        /// переводчик пишет обычную фразу, а движок сам ставит нужную форму.
+        /// Уже правильную форму («3 скрипа») таблица не знает -- не трогаем.
+        public static string Agree(string text, IReadOnlyDictionary<string, string[]> table)
+        {
+            if (string.IsNullOrEmpty(text) || table == null || table.Count == 0) return text ?? string.Empty;
+            System.Text.StringBuilder sb = null;
+            var last = 0;
+            var i = 0;
+            while (i < text.Length)
+            {
+                if (!char.IsDigit(text[i])) { i++; continue; }
+                var numStart = i;
+                while (i < text.Length && char.IsDigit(text[i])) i++;
+                var numEnd = i;
+                long number;
+                if (!long.TryParse(text.Substring(numStart, numEnd - numStart), out number) || number > 999999999L) continue;
+
+                // Между числом и словом -- хотя бы один пробел, иначе это не пара
+                // («3скрипов» пишут как идентификатор, а не как существительное).
+                var j = numEnd;
+                while (j < text.Length && text[j] == ' ') j++;
+                if (j == numEnd) continue;
+                var wordStart = j;
+                while (j < text.Length && (char.IsLetter(text[j]) || text[j] == '-')) j++;
+                if (wordStart >= j) continue;
+                var word = text.Substring(wordStart, j - wordStart);
+                string form;
+                if (!TryPick(table, number, word, out form) || string.IsNullOrEmpty(form) || form == word)
+                {
+                    i = numEnd;
+                    continue;
+                }
+                if (char.IsUpper(word[0])) form = char.ToUpperInvariant(form[0]) + form.Substring(1);
+
+                if (sb == null) sb = new System.Text.StringBuilder(text.Length + 16);
+                sb.Append(text, last, wordStart - last);
+                sb.Append(form);
+                last = j;
+                i = j;
+            }
+            if (sb == null) return text;
+            sb.Append(text, last, text.Length - last);
+            return sb.ToString();
+        }
+
         /// Подбирает форму слова по числу. Таблица -- «любая известная форма
         /// -> три формы по порядку [одно, два-четыре, много]», поэтому в
         /// паке ключом может быть та форма, которую удобнее писать в
