@@ -60,6 +60,9 @@ FILENAME_RE = re.compile(r"[A-Za-z0-9_\- ]+\.(?:TXT|PNG|JPG|PDF|WAV|OGG|JSON)$",
 IDENT_RE = re.compile(r"[A-Za-z][A-Za-z0-9_.\-]*$")
 QUOTED_RE = re.compile(r"'[^']{0,160}'|\"[^\"]{0,160}\"|«[^»]{0,160}»|:[A-Za-z_0-9]{2,30}:")
 ITALIC_RE = re.compile(r"<(i|b)>(.*?)</\1>", re.S)
+# ␞Действие␞ -- не разметка: движок подставляет вместо него текущую клавишу по
+# ИМЕНИ действия. Переведённое имя -> подстановка не находит действие -> «--».
+ESC_RE = re.compile(r"␞([^␞]{1,60})␞")
 DIACRITIC_RE = re.compile(r"[^\x00-\x7F]")
 
 # Множители денежных и прочих величин: «50k», «2,5 тыс.», «$5 млн» -- одно и то же.
@@ -212,6 +215,7 @@ def quoted_spans(s):
     """Цитаты, курсив/жирный (названия, команды) и эмодзи-коды -- не переводим."""
     spans = [(m.start(), m.end()) for m in QUOTED_RE.finditer(s)]
     spans += [(m.start(), m.end()) for m in ITALIC_RE.finditer(s)]
+    spans += [(m.start(), m.end()) for m in ESC_RE.finditer(s)]
     return spans
 
 
@@ -285,6 +289,11 @@ for cat, key, field, ru, en in records:
         if low in en_words and low not in LATIN_KEEP and w[0].islower() and len(w) >= 4 \
                 and not re.search(r"['\-]$", w):
             add("latin_word", cat, key, field, ru, en, w)
+    # 2b. переведённое имя действия внутри ␞...␞: клавиша не подставится
+    for m in ESC_RE.finditer(ru):
+        if CYR.search(m.group(1)):
+            add("escaped_action_translated", cat, key, field, ru, en, m.group(1))
+
     # 3. ты + прошедшее мужского рода
     for m in re.finditer(r"(?<![А-Яа-яЁё])(Ты|ты)\s+([а-яё]{2,}(?:л|лся|лса))\b", ru):
         v = m.group(2)
