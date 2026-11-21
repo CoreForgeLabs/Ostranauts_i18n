@@ -470,6 +470,14 @@ namespace OstraI18n
                 null, M(nameof(Patches.LocalisationGetPostfix)), ref ok, ref failed);
             TryPatch(h, typeof(DataHandler), "UnpackTokens", flagsPriv,
                 null, M(nameof(Patches.UnpackTokensPostfix)), ref ok, ref failed);
+            // Задача A (сахар автопадежа "[us@у]"): ванильный PrepareToken режет
+            // токен по '-' и выбрасывает его, если ни одна часть не алиас и не
+            // категория ("token made without output") -- "@" как раз такой случай.
+            // Поэтому падеж подставляем ДО ванильного разбора; сигнатура берётся
+            // явно, т.к. первый параметр -- ref-структура TokenData.
+            TryPatch(h, typeof(DataHandler), "PrepareToken", flagsPriv,
+                M(nameof(Patches.PrepareTokenPrepositionPrefix)), null, ref ok, ref failed,
+                new Type[] { typeof(TokenData).MakeByRefType(), typeof(string[]) });
             TryPatch(h, typeof(GrammarUtils), "Verb", flagsPub,
                 M(nameof(Patches.VerbPrefix)), null, ref ok, ref failed);
             TryPatch(h, typeof(GrammarUtils), "AttemptSubstitution", flagsPub,

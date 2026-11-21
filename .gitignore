@@ -47,6 +47,8 @@ tools/*
 !tools/game_path.py
 !tools/validate_content_overlay.py
 !tools/import_old_translation.py
+!tools/grammar_verify.py
+!tools/token_vocab_check.py
 tools_cs/
 docs/
 patches/

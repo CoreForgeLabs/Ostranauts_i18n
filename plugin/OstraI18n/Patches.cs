@@ -263,6 +263,159 @@ namespace OstraI18n
                 GrammarUtils.interactionOutput.Append(GrammarUtils.SetCase(text));
         }
 
+        // ---- Родовое окончание для кратких прилагательных (ends/endsadj/endsrefl) ----
+
+        // Орфографическое правило: после г, к, х, ж, ч, ш, щ пишется "и", а не "ы"
+        // ("сведущ"+"ы" -> "сведущи", "слаб"+"ы" -> "слабы").
+        private const string HushingConsonants = "гкхжчшщ";
+
+        // Краткие прилагательные с беглой гласной или вставочным "ь": перед приклейкой
+        // родового окончания хвост-маскулинная форма из уже выведенного текста
+        // заменяется на основу из pack.json -> "adjStems" ("радиоактивен" ->
+        // "радиоактивн", "доволен" -> "довольн"). Правило строго по словарю, а НЕ по
+        // окончанию "-ен": краткие причастия ("ухожен" -> "ухожена", "накормлен" ->
+        // "накормлена") обязаны остаться нетронутыми. Пустой словарь -> прежнее
+        // поведение (слово просто получает окончание).
+        private static string[] _adjStemKeys;
+        private static int _adjStemKeysVersion = -1;
+
+        private static string[] AdjStemKeysByLengthDesc()
+        {
+            if (_adjStemKeys != null && _adjStemKeysVersion == LangPack.AdjStemsVersion) return _adjStemKeys;
+            var keys = new List<string>(LangPack.AdjStems.Keys);
+            // Длинные формы первыми: "недоволен" должен проверяться раньше "доволен".
+            keys.Sort((a, b) => b.Length.CompareTo(a.Length));
+            _adjStemKeys = keys.ToArray();
+            _adjStemKeysVersion = LangPack.AdjStemsVersion;
+            return _adjStemKeys;
+        }
+
+        // Заменяет хвост interactionOutput основой, если текст кончается одной из
+        // маскулинных форм словаря. Регистр первого символа сохраняется
+        // ("Радиоактивен" + "а" -> "Радиоактивна", а не "радиоактивна").
+        private static bool TryReplaceAdjStemEnding(System.Text.StringBuilder sb)
+        {
+            if (sb == null || sb.Length == 0 || LangPack.AdjStems.Count == 0) return false;
+            var keys = AdjStemKeysByLengthDesc();
+            for (int k = 0; k < keys.Length; k++)
+            {
+                var key = keys[k];
+                if (key.Length == 0 || sb.Length < key.Length) continue;
+                int start = sb.Length - key.Length;
+                // Форма должна быть целым словом: "преклонен" не должен совпасть со
+                // "склонен", поэтому перед совпадением не может стоять буква.
+                if (start > 0 && char.IsLetter(sb[start - 1])) continue;
+                bool match = true;
+                for (int j = 0; j < key.Length; j++)
+                {
+                    if (char.ToLowerInvariant(sb[start + j]) != char.ToLowerInvariant(key[j])) { match = false; break; }
+                }
+                if (!match) continue;
+
+                var stem = LangPack.AdjStems[key];
+                if (string.IsNullOrEmpty(stem)) return false;   // битые данные: слово не трогаем
+                bool upper = char.IsUpper(sb[start]);
+                sb.Length = start;                              // срезаем маскулинную форму
+                sb.Append(upper ? char.ToUpperInvariant(stem[0]) + stem.Substring(1) : stem);
+                return true;
+            }
+            return false;
+        }
+
+        // Приклеивает родовое окончание к предыдущему слову: (1) усечение основы по
+        // словарю "adjStems", (2) орфографическая замена "ы"->"и" после шипящих/
+        // заднеязычных, (3) собственно окончание. Вызывается только для непустого
+        // окончания, то есть мужской род (пустая строка) слова не меняет.
+        private static void AppendGenderEnding(string ending)
+        {
+            var sb = GrammarUtils.interactionOutput;
+            TryReplaceAdjStemEnding(sb);
+            if (ending.Length > 0 && char.ToLowerInvariant(ending[0]) == 'ы' && sb.Length > 0
+                && HushingConsonants.IndexOf(char.ToLowerInvariant(sb[sb.Length - 1])) >= 0)
+            {
+                ending = "и" + ending.Substring(1);   // "сведущ"+"ы" -> "сведущи"
+            }
+            sb.Append(ending);
+        }
+
+        // ---- Задача A: сахар автопадежа по предлогу ("[us@у]", "[them@с]", "[3rd@для]") ----
+
+        // Единственное место, где такое пишет одна и та же ошибка: неизвестный
+        // предлог. Ключ -- сам предлог, поэтому WarnOnce срабатывает на КАЖДЫЙ
+        // предлог один раз за запуск, а не на каждый токен.
+        private static void WarnUnknownPreposition(string alias, string preposition)
+        {
+            WarnOnce("prep:" + preposition,
+                "[i18n] токен [" + alias + "@" + preposition + "]: предлога '" + preposition
+                + "' нет в pack.json -> prepCases, падеж не определён (подставлен именительный). "
+                + "Добавь предлог в prepCases или напиши падеж явно: [" + alias + "-gen]");
+        }
+
+        // Задача A: строка категории "@у"/"@из-за" -> код падежа из таблицы
+        // pack.json -> prepCases ("у" -> "gen"). Обычная категория
+        // ("subj"/"obj"/"gen"/"endsadj") возвращается КАК ЕСТЬ, поэтому старый
+        // синтаксис [us], [them-gen], [us-obj], [us-custom-...] ведёт себя
+        // ровно как раньше. null означает "предлог известен, но не в таблице":
+        // вызывающий код ставит именительный, а не теряет слово.
+        private static string PrepositionCaseCode(TokenData tokenData)
+        {
+            var cat = tokenData.category;
+            if (cat == null || cat.Length == 0 || cat[0] != OstraI18n.Core.PrepositionCase.Marker) return cat;
+            var preposition = cat.Substring(1);
+            string resolved;
+            if (LangPack.Prepositions.TryResolve(preposition, out resolved)) return resolved;
+            WarnUnknownPreposition(tokenData.alias, preposition);
+            return null;
+        }
+
+        // Ванильный PrepareToken (decompiled/DataHandler.cs:3122) режет токен по
+        // '-' и проверяет каждую часть на алиас/категорию/глагол. "[us@у]" не
+        // совпадает ни с чем, t.output остаётся null, и токен ВЫБРАСЫВАЕТСЯ
+        // ("token made without output") -- до AttemptSubstitution он вообще не
+        // доходит. Поэтому @-форму разбираем здесь, ДО ванильного цикла, и
+        // превращаем её в обычный падеж: alias -> t.alias, падеж из prepCases ->
+        // t.category. Дальше работает тот же AttemptSubstitutionPrefix, что и для
+        // рукописного [us-gen]. Позиции токена (start/end) считает
+        // PrepareInflectedString по исходной строке -- их не трогаем.
+        public static bool PrepareTokenPrepositionPrefix(ref TokenData t, string[] args)
+        {
+            // Не активный язык (English) -> @-токенов в его данных нет, и
+            // подставлять "gen"/"ins" в ванильный английский разбор нельзя.
+            if (!LangPack.Active) return true;
+            try
+            {
+                if (args == null || args.Length == 0) return true;
+                // PrepareToken получает УЖЕ разрезанный по '-' массив, поэтому
+                // собираем строку обратно: "[3rd@из-за]" пришёл как ["3rd@из","за"],
+                // и обратная склейка даёт исходный текст токена без потерь.
+                var raw = args.Length == 1 ? args[0] : string.Join("-", args);
+                if (raw == null || raw.IndexOf(OstraI18n.Core.PrepositionCase.Marker) < 0) return true;
+
+                string alias, caseCode, preposition;
+                if (!LangPack.Prepositions.TryParse(raw, out alias, out caseCode, out preposition)) return true;
+                // Алиас обязан быть игровым ("us"/"them"/"3rd"); всё остальное с "@"
+                // внутри -- не наш случай, отдаём ванильному разбору как есть.
+                if (alias == null || DataHandler.aliases == null || !DataHandler.aliases.Contains(alias)) return true;
+
+                t.alias = alias;
+                // Падеж подставляется как обычная категория: "[us@у]" ведёт себя
+                // точно так же, как рукописный "[us-gen]" (местоимения -- таблица
+                // pronounCategories, имена -- TokenResolver).
+                t.category = caseCode;
+                t.output = caseCode != null
+                    ? (TokenData.Output)GrammarUtils.AttemptSubstitution
+                    : (TokenData.Output)GrammarUtils.AttemptProperName;
+                if (t.args == null) t.args = new List<string>(args);
+                if (caseCode == null) WarnUnknownPreposition(alias, preposition);
+                return false;   // ванильный цикл не нужен: токен разобран полностью
+            }
+            catch (Exception ex)
+            {
+                Plugin.Log.LogError("[i18n] PrepareTokenPrepositionPrefix: " + ex);
+                return true;
+            }
+        }
+
         // GrammarUtils.AttemptSubstitution -> Russian pronouns; English 's possessive removed
         public static bool AttemptSubstitutionPrefix(TokenData tokenData)
         {
@@ -272,6 +425,12 @@ namespace OstraI18n
                 if (tokenData.alias.IsNullOrEmpty() || tokenData.category.IsNullOrEmpty()) return false;
                 if (!GrammarUtils.entityMap.TryGetValue(tokenData.alias, out var ent)) return false;
 
+                // Задача A: @-токен уже превращён PrepareTokenPrepositionPrefix в
+                // обычный падеж, но если @-форма дошла сюда другим путём (иной
+                // парсер строк/мод), падеж подставляем здесь же -- ДО остальной
+                // логики. Для обычных токенов category == tokenData.category.
+                var category = PrepositionCaseCode(tokenData);
+
                 if (!ent.named && ent.CondOwner != null && ent.InflectionIndex != GrammarUtils.PronounInflection.Second)
                 {
                     string text = ent.CondOwner.ShortName;
@@ -279,8 +438,8 @@ namespace OstraI18n
                     // ему соответствует винительный падеж. Для местоимений своя
                     // таблица (меня/тебя/его), а вот именованная сущность до сих
                     // пор оставалась в именительном: "Я вижу Вен Фан".
-                    var declineAs = tokenData.category == "obj" ? "acc" : tokenData.category;
-                    if (DeclinableCases.Contains(declineAs) && LangPack.Resolver != null)
+                    var declineAs = category == "obj" ? "acc" : category;
+                    if (declineAs != null && DeclinableCases.Contains(declineAs) && LangPack.Resolver != null)
                     {
                         // D-09: падеж зависит не только от строки, но и от сущности.
                         // Одушевлённый мужской род в винительном требует формы
@@ -300,7 +459,7 @@ namespace OstraI18n
                     }
 
                     AppendEntityText(ent, text);
-                    if (tokenData.category == "subj")
+                    if (category == "subj")
                     {
                         ent.lastSubjectiveWasPronoun = false;
                         RememberSubject(tokenData.alias);
@@ -314,36 +473,46 @@ namespace OstraI18n
                     ? (int)GrammarUtils.PronounInflection.Second
                     : (int)ent.InflectionIndex;
 
-                if (GenderAgreementCategories.Contains(tokenData.category)
+                if (GenderAgreementCategories.Contains(category)
                     && idx == SlotSecond)
                 {
                     idx = GenderSlot(ent);
                 }
 
-                var category = tokenData.category;
                 if (category == "obj" && IsSameAsSubject(tokenData.alias)
                     && LangPack.Pronouns.ContainsKey("objrefl"))
                 {
                     category = "objrefl";   // "он хочет его" -> "он хочет себя"
                 }
 
-                if (LangPack.Pronouns.TryGetValue(category, out var forms))
+                if (category != null && LangPack.Pronouns.TryGetValue(category, out var forms))
                 {
                     var ending = forms[Math.Min(idx, forms.Length - 1)];
                     // Окончание приклеивается к предыдущему слову, поэтому ни SetCase,
                     // ни пустую строку сюда пускать нельзя.
+                    // Пустое окончание (мужской род) слово не трогает: "он радиоактивен".
                     if (ending.Length > 0)
                     {
-                        GrammarUtils.interactionOutput.Append(
-                            GenderAgreementCategories.Contains(tokenData.category)
-                                ? ending : GrammarUtils.SetCase(ending));
+                        if (GenderAgreementCategories.Contains(category))
+                            AppendGenderEnding(ending);
+                        else
+                            GrammarUtils.interactionOutput.Append(GrammarUtils.SetCase(ending));
                     }
                 }
-                else if (GrammarUtils.partsOfSpeechStr.TryGetValue(category, out var vanilla))
+                else if (category != null && GrammarUtils.partsOfSpeechStr.TryGetValue(category, out var vanilla))
                 {
                     GrammarUtils.interactionOutput.Append(GrammarUtils.SetCase(vanilla[Math.Min(idx, vanilla.Length - 1)]));
                 }
-                if (tokenData.category == "subj")
+                else if (category == null && LangPack.Pronouns.TryGetValue("subj", out var nominativeForms))
+                {
+                    // @-токен с предлогом вне prepCases: падеж не определён. Слово
+                    // не должно исчезнуть из фразы -- ставим именительный (для
+                    // игрока это "вы", для третьего лица "он/она/они").
+                    var nominative = nominativeForms[Math.Min(idx, nominativeForms.Length - 1)];
+                    if (!string.IsNullOrEmpty(nominative))
+                        GrammarUtils.interactionOutput.Append(GrammarUtils.SetCase(nominative));
+                }
+                if (category == "subj")
                 {
                     ent.lastSubjectiveWasPronoun = true;
                     RememberSubject(tokenData.alias);

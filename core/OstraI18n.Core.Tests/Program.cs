@@ -266,8 +266,16 @@ static class Program
             Console.WriteLine("GrammarPackLoader overlay (Task 5.4)");
             True(!oldPack.OverlayValid, "старая раскладка (grammar.json) не содержит overlay -> OverlayValid=false");
             True(newPack.OverlayValid, "новая раскладка (pack.json) содержит overlay -> OverlayValid=true");
-            Eq(newPack.OverlayCategoryToField.Count.ToString(), "26", "categoryToField: 26 записей");
-            Eq(newPack.OverlayTranslatableFields.Count.ToString(), "21", "translatableFields: 21 запись");
+            True(newPack.OverlayCategoryToField.Count >= 26,
+                 "categoryToField: не меньше 26 записей (сейчас " + newPack.OverlayCategoryToField.Count + ")");
+            // Состав, а не магическое число: поля добавлялись по ходу проекта
+            // (strLookup -- вместе с infoNodes), поэтому замороженный счётчик
+            // ломался при каждом законном расширении.
+            foreach (var requiredField in new[] { "strDesc", "strTitle", "strTooltip", "strNameFriendly", "strArticleBody", "strLookup" })
+                True(newPack.OverlayTranslatableFields.Contains(requiredField),
+                     "translatableFields содержит '" + requiredField + "'");
+            True(newPack.OverlayTranslatableFields.Count >= 21,
+                 "translatableFields: не меньше 21 (сейчас " + newPack.OverlayTranslatableFields.Count + ")");
         }
 
         Console.WriteLine("PathKey");
@@ -322,6 +330,91 @@ static class Program
             // Доп. проверки устойчивости: пустой/null вход не должен падать с исключением.
             Eq(resolver.Resolve(null, null, "gen"), "", "null strName и null shortName не роняют резолвер, отдают пустую строку");
             Eq(resolver.Resolve("QA_EMPTY", "", "gen"), "", "пустая строка ShortName возвращается как есть, без исключения");
+        }
+
+        Console.WriteLine("PrepositionCase / @-сахар (Задача A)");
+        {
+            // Таблица читается из НАСТОЯЩЕГО langs/ru/pack.json через тот же
+            // GrammarPackLoader, которым пользуется игра: тест доказывает и
+            // поддержку ключа загрузчиком, и фактическое наличие данных.
+            var ruPack = GrammarPackLoader.Load(System.IO.Path.Combine(langsDir, "ru"));
+
+            // (а) production pack.json реально содержит prepCases с нужными предлогами.
+            var expectedPrepCases = new[]
+            {
+                "у=gen", "от=gen", "для=gen", "без=gen", "из=gen", "до=gen", "около=gen",
+                "после=gen", "кроме=gen", "против=gen", "ради=gen", "из-за=gen",
+                "к=dat", "по=dat", "благодаря=dat", "согласно=dat",
+                "с=ins", "со=ins", "над=ins", "перед=ins", "между=ins",
+                "о=prep", "об=prep", "при=prep"
+            };
+            foreach (var pair in expectedPrepCases)
+            {
+                var eq = pair.IndexOf('=');
+                var prep = pair.Substring(0, eq);
+                var expected = pair.Substring(eq + 1);
+                string actual;
+                True(ruPack.PrepCases.TryGetValue(prep, out actual), "prepCases содержит предлог '" + prep + "'");
+                Eq(actual ?? "<null>", expected, "prepCases['" + prep + "'] = " + expected);
+            }
+            // Двоякие предлоги (направление ИЛИ место) в таблицу НЕ входят:
+            // для них переводчик пишет [them-acc]/[them-prep] явно.
+            foreach (var ambiguous in new[] { "в", "на", "за", "под" })
+                True(!ruPack.PrepCases.ContainsKey(ambiguous), "prepCases намеренно НЕ содержит двоякий предлог '" + ambiguous + "'");
+
+            var prepCases = PrepositionCase.FromPack(ruPack);
+            True(prepCases.Count >= 24, "@-таблица собрана из пака (предлогов: " + prepCases.Count + ")");
+
+            string alias, caseCode, preposition;
+
+            // (б) "[us@у]" -> alias=us, падеж=gen.
+            True(prepCases.TryParse("us@у", out alias, out caseCode, out preposition), "[us@у] разобран как @-токен");
+            Eq(alias ?? "<null>", "us", "[us@у]: алиас");
+            Eq(preposition ?? "<null>", "у", "[us@у]: предлог");
+            Eq(caseCode ?? "<null>", "gen", "[us@у]: падеж из prepCases");
+
+            // (в) "[them@с]" -> them/ins.
+            prepCases.TryParse("them@с", out alias, out caseCode, out preposition);
+            Eq(alias ?? "<null>", "them", "[them@с]: алиас");
+            Eq(caseCode ?? "<null>", "ins", "[them@с]: падеж ins");
+
+            // (г) "[3rd@из-за]": дефис ВНУТРИ предлога не ломает разбор.
+            prepCases.TryParse("3rd@из-за", out alias, out caseCode, out preposition);
+            Eq(alias ?? "<null>", "3rd", "[3rd@из-за]: алиас");
+            Eq(preposition ?? "<null>", "из-за", "[3rd@из-за]: предлог с дефисом разобран целиком");
+            Eq(caseCode ?? "<null>", "gen", "[3rd@из-за]: падеж gen");
+
+            // (д) старый синтаксис не изменился.
+            prepCases.TryParse("us-obj", out alias, out caseCode, out preposition);
+            Eq(alias ?? "<null>", "us", "[us-obj]: алиас");
+            Eq(caseCode ?? "<null>", "obj", "[us-obj]: категория obj (как раньше)");
+            Eq(preposition ?? "<null>", "<null>", "[us-obj]: предлога нет");
+            prepCases.TryParse("us", out alias, out caseCode, out preposition);
+            True(alias == "us" && caseCode == null && preposition == null, "[us]: алиас без категории (именительный)");
+
+            // (е) неизвестный предлог -> null-падеж, а не исключение.
+            var unknownParsed = false;
+            try { unknownParsed = prepCases.TryParse("us@вжух", out alias, out caseCode, out preposition); }
+            catch (Exception ex) { Console.WriteLine("  (неожиданное исключение: " + ex.Message + ")"); }
+            True(unknownParsed, "[us@вжух]: разобран, исключения нет");
+            Eq(alias ?? "<null>", "us", "[us@вжух]: алиас всё равно известен");
+            Eq(preposition ?? "<null>", "вжух", "[us@вжух]: предлог сохранён для лога");
+            Eq(caseCode ?? "<null>", "<null>", "[us@вжух]: падеж null (предлога нет в prepCases)");
+            True(!PrepositionCase.Empty.TryResolve("у", out var emptyCase), "пустая таблица (старая раскладка): TryResolve('у') = false");
+            Eq(PrepositionCase.Empty.Count.ToString(), "0", "пустая таблица не содержит предлогов");
+
+            // (ж) составной ванильный токен не считается @-токеном и не падает.
+            var compoundParsed = true;
+            try { compoundParsed = prepCases.TryParse("us-custom-characterGenderCond|его|ее|их", out alias, out caseCode, out preposition); }
+            catch (Exception ex) { Console.WriteLine("  (неожиданное исключение: " + ex.Message + ")"); }
+            True(!compoundParsed, "[us-custom-characterGenderCond|...]: не @-токен, разбор остаётся ванильному парсеру");
+            True(!prepCases.TryParse("us@", out alias, out caseCode, out preposition), "[us@]: пустой предлог не разбирается");
+            True(!prepCases.TryParse("", out alias, out caseCode, out preposition), "пустой токен не разбирается");
+            True(!prepCases.TryParse(null, out alias, out caseCode, out preposition), "null-токен не разбирается");
+
+            // Регистр предлога в токене не важен: "[us@У]" == "[us@у]".
+            prepCases.TryParse("us@У", out alias, out caseCode, out preposition);
+            Eq(caseCode ?? "<null>", "gen", "[us@У]: падеж находится независимо от регистра");
         }
 
         Console.WriteLine(failed == 0 ? "ALL PASS" : failed + " FAILED");

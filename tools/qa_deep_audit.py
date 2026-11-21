@@ -234,6 +234,54 @@ IMP2_RE = re.compile(
     r"Скажи|Подожди|Пойми|Слушай|Подумай|Возьми|Стой|Вспомни|Забудь|Ответь|Объясни|Отпусти|"
     r"Брось|Оставь|Беги|Прячься)(?![А-Яа-яЁё])")
 
+# --- Копула и грамматические токены -----------------------------------------
+# [is]/[is.cop] в русском настоящем ОПУСКАЮТСЯ (kind=copula, omitPresent), [was] --
+# прошедшее время. Значит, сразу после копулы не может стоять «живая» финитная
+# форма: глагол обязан быть токеном парадигмы ([plans], [seeks], ...), иначе
+# форма не согласуется с полом/числом подлежащего и «[them-subj] [is] держит в
+# руках [us]» навсегда остаётся формой 3-го лица ед.ч.
+FIN_AFTER_COPULA = re.compile(
+    r"\[(?:is|was|is\.cop)\]\s+([А-Яа-яЁё][а-яё]*(?:ет|ит|ёт|ут|ют|ат|ят))(?![А-Яа-яЁё])")
+# Существительные с «глагольным» окончанием: после копулы это именная часть
+# сказуемого («убийца [is] фанат команды»), а не забытый глагольный токен.
+COPULA_NOUN_OK = {
+    "фанат", "аэростат", "автомат", "агрегат", "адвокат", "аппарат", "аттестат",
+    "билет", "бюджет", "делегат", "депутат", "канат", "комбинат", "концерт",
+    "координат", "ответ", "предмет", "результат", "формат",
+}
+# Краткое прилагательное/причастие м.р. в конце клаузы после копулы (конец клаузы --
+# знак препинания, конец строки или граница следующего токена). Без
+# родового окончания ([us-endsadj]) форма не перестраивается под ж.р./мн.ч.:
+# «[us] [is] залатан.» -- дефект, «[us] [is] уничтожен[us-endsadj].» -- норма.
+SHORT_ADJ_AFTER_COPULA = re.compile(
+    r"\[(?:is|was|is\.cop)\]\s+([А-Яа-яЁё][а-яё]*(?:ен|ан|ян|т))"
+    r"(?=\s*(?:[.,!?;:…»)\]>]|\[|$))")
+GENDER_ENDS_RE = re.compile(r"\[(?:us|them|3rd)-endsadj\]")
+# Финитная форма 3-го лица: такие слова ловит первая проверка, и незачем
+# выводить их второй раз как «причастие» («[them] [is] ищет»).
+FINITE3_RE = re.compile(r"[а-яё]*(?:[еиё]т|[ую]т|[ая]т)$")
+
+# Предлоги, требующие косвенного падежа. Голый [us]/[them]/[3rd] -- это
+# ИМЕНИТЕЛЬНЫЙ: «с [3rd]» даст «с он» вместо «с ним». Падежные токены
+# ([3rd-gen], [us-dat], [them-ins], [3rd-prep], ...) -- законны и не ругаются.
+PREP_CASE_STRICT = (
+    "у", "от", "для", "без", "из", "до", "около", "после", "кроме", "против",
+    "к", "по", "благодаря", "согласно", "с", "со", "над", "перед", "между",
+    "о", "об", "при",
+)
+# в/на/за/под управляют двумя падежами (куда? где?), поэтому здесь предупреждение
+# слабее -- в записи отчёта ставится ambiguous=true.
+PREP_CASE_AMBIG = ("в", "на", "за", "под")
+BARE_PRON = r"(\[(?:us|them|3rd)\])"
+
+
+def _prep_re(preps):
+    return re.compile(r"(?<![А-Яа-яЁё-])(%s)\s+%s" % ("|".join(preps), BARE_PRON), re.I)
+
+
+PREP_STRICT_RE = _prep_re(PREP_CASE_STRICT)
+PREP_AMBIG_RE = _prep_re(PREP_CASE_AMBIG)
+
 records = []      # (category, key, field, ru, en)
 cats = {}
 pack_cfg = json.loads(io.open(os.path.join(ROOT, "langs", "ru", "pack.json"), encoding="utf-8-sig").read())
@@ -279,8 +327,10 @@ json.dump({"records": len(records), "cats": cats}, io.open(os.path.join(ROOT, "d
 findings = collections.defaultdict(list)
 latin_freq = collections.Counter()
 
-def add(check, cat, key, field, ru, en, detail=""):
-    findings[check].append({"cat": cat, "key": key, "field": field, "ru": ru, "en": en, "detail": detail})
+def add(check, cat, key, field, ru, en, detail="", **extra):
+    rec = {"cat": cat, "key": key, "field": field, "ru": ru, "en": en, "detail": detail}
+    rec.update(extra)          # у prep_case_mismatch это ambiguous; прочие проверки не меняются
+    findings[check].append(rec)
 
 for cat, key, field, ru, en in records:
     rs, es = skeleton(ru), skeleton(en)
@@ -408,6 +458,31 @@ for cat, key, field, ru, en in records:
             missing_ok = not missing or (spelled and not extra)
             if not (joined_ok or spelled_ok or (extra_ok and missing_ok)):
                 add("numbers", cat, key, field, ru, en, "%s vs %s" % (d_ru, d_en))
+
+    # 12b. после копулы осталась «живая» финитная форма: глагол не токен парадигмы
+    for m in FIN_AFTER_COPULA.finditer(ru):
+        word = m.group(1)
+        if word.lower() in COPULA_NOUN_OK:
+            continue
+        # ...[us-endsadj]: род/число уже подставляется токеном -- строка корректна
+        if re.match(r"\[(?:us|them|3rd)-ends", ru[m.end():m.end() + 16]):
+            continue
+        add("hard_verb_after_copula", cat, key, field, ru, en, word)
+    # 12c. краткое прилагательное/причастие м.р. без родового окончания
+    if not GENDER_ENDS_RE.search(ru):
+        m = SHORT_ADJ_AFTER_COPULA.search(ru)
+        if m and not FINITE3_RE.match(m.group(1).lower()):
+            add("participle_without_gender", cat, key, field, ru, en, m.group(1))
+    # 12d. предлог + голый [us]/[them]/[3rd] (именительный) вместо падежного токена
+    m = PREP_STRICT_RE.search(ru)
+    if m:
+        add("prep_case_mismatch", cat, key, field, ru, en,
+            "%s + %s" % (m.group(1).lower(), m.group(2)), ambiguous=False)
+    else:
+        m = PREP_AMBIG_RE.search(ru)
+        if m:
+            add("prep_case_mismatch", cat, key, field, ru, en,
+                "%s + %s" % (m.group(1).lower(), m.group(2)), ambiguous=True)
 
 # 13. Строки интерфейса (langs/ru/strings.json) -- отдельная плоскость: у них
 # нет пары «объект+поле», зато есть ␞Действие␞: это НЕ текст, а ссылка на текущую

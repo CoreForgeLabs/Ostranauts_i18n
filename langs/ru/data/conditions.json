@@ -392,15 +392,15 @@
     "strNameFriendly": "Отдохнувший"
   },
   "DcSleep02": {
-    "strDesc": "[us] [is] устал и готов ко сну после целого дня бодрствования.",
+    "strDesc": "[us] [is] устал[us-endsadj] и готов ко сну после целого дня бодрствования.",
     "strNameFriendly": "Усталость"
   },
   "DcSleep03": {
-    "strDesc": "[us] [is] сонный, словно [us-contractHas] не спал всю ночь.",
+    "strDesc": "[us] [suffers] от сонливости, словно [us-contractHas] не спал всю ночь.",
     "strNameFriendly": "Сонливость"
   },
   "DcSleep04": {
-    "strDesc": "[us] [is] измотан сильным недосыпом и, вероятно, видит галлюцинации.",
+    "strDesc": "[us] [is] измотан[us-endsadj] сильным недосыпом и, вероятно, видит галлюцинации.",
     "strNameFriendly": "Истощение"
   },
   "DcSleep05": {
@@ -1805,7 +1805,7 @@
     "strNameFriendly": "Тренировка: Вооруженный ближний бой 0%"
   },
   "IsPlanter": {
-    "strDesc": "[us] [is] предназначен для хранения растений.",
+    "strDesc": "[us] [is] предназначен[us-endsadj] для хранения растений.",
     "strNameFriendly": "Кашпо"
   },
   "IsPlastic": {
@@ -1946,7 +1946,7 @@
   },
   "IsPurple": {
     "strNameFriendly": "Фиолетовый",
-    "strDesc": "[us] [is] фиолетовый."
+    "strDesc": "[us] [has] фиолетовый цвет."
   },
   "IsQuality": {
     "strNameFriendly": "Высокое качество",
@@ -2030,7 +2030,7 @@
   },
   "IsRadioactive": {
     "strNameFriendly": "Радиоактивный",
-    "strDesc": "[us] [is] радиоактивен."
+    "strDesc": "[us] [is] радиоактивен[us-endsadj]."
   },
   "IsRakow": {
     "strNameFriendly": "Rakow",
@@ -2074,43 +2074,43 @@
   },
   "IsReadyFilterCO2": {
     "strNameFriendly": "Готовый фильтр CO2",
-    "strDesc": "[us] [is] готов к фильтрации CO2."
+    "strDesc": "[us] [is] готов[us-endsadj] к фильтрации CO2."
   },
   "IsReadyFusion": {
     "strNameFriendly": "Готов к синтезу",
-    "strDesc": "[us] [is] готов продолжить термоядерный синтез."
+    "strDesc": "[us] [is] готов[us-endsadj] продолжить термоядерный синтез."
   },
   "IsReadyFusionIgnition": {
     "strNameFriendly": "Готов к поджигу синтеза",
-    "strDesc": "[us] [is] готов инициировать термоядерный синтез."
+    "strDesc": "[us] [is] готов[us-endsadj] инициировать термоядерный синтез."
   },
   "IsReadyHeat": {
     "strNameFriendly": "Готов к нагреву",
-    "strDesc": "[us] [is] готов нагревать окружение."
+    "strDesc": "[us] [is] готов[us-endsadj] нагревать окружение."
   },
   "IsReadyPressureSense": {
     "strNameFriendly": "Готов к измерению давления",
-    "strDesc": "[us] [is] готов считывать давление."
+    "strDesc": "[us] [is] готов[us-endsadj] считывать давление."
   },
   "IsReadyPumpAir": {
     "strNameFriendly": "Готов к накачке воздуха",
-    "strDesc": "[us] [is] готов накачивать воздух."
+    "strDesc": "[us] [is] готов[us-endsadj] накачивать воздух."
   },
   "IsReadyRecharge": {
     "strNameFriendly": "Готов к перезарядке",
-    "strDesc": "[us] [is] готов перезаряжать энергию."
+    "strDesc": "[us] [is] готов[us-endsadj] перезаряжать энергию."
   },
   "IsReadyRestock": {
     "strNameFriendly": "Готов к пополнению",
-    "strDesc": "[us] [is] готов пополнить торговые запасы."
+    "strDesc": "[us] [is] готов[us-endsadj] пополнить торговые запасы."
   },
   "IsReadyTransponder": {
     "strNameFriendly": "Готов к ответу транспондеру",
-    "strDesc": "[us] [is] готов отвечать на запросы транспондера."
+    "strDesc": "[us] [is] готов[us-endsadj] отвечать на запросы транспондера."
   },
   "IsReadyUsePower": {
     "strNameFriendly": "Готов к потреблению энергии",
-    "strDesc": "[us] [is] готов использовать энергию."
+    "strDesc": "[us] [is] готов[us-endsadj] использовать энергию."
   },
   "IsRecVidGame": {
     "strNameFriendly": "Развлекательная игра",
@@ -2126,7 +2126,7 @@
   },
   "IsRed": {
     "strNameFriendly": "Красный",
-    "strDesc": "[us] [is] красный."
+    "strDesc": "[us] [has] красный цвет."
   },
   "IsRefuelKiosk": {
     "strNameFriendly": "Киоск дозаправки",
@@ -2134,7 +2134,7 @@
   },
   "IsReserved": {
     "strNameFriendly": "Зарезервировано",
-    "strDesc": "[us] [is] зарезервирован для использования кем-то особенным."
+    "strDesc": "[us] [is] зарезервирован[us-endsadj] для использования кем-то особенным."
   },
   "IsReverse": {
     "strNameFriendly": "Реверс",
@@ -2142,7 +2142,7 @@
   },
   "IsRigid": {
     "strNameFriendly": "Жесткий",
-    "strDesc": "[us] [is] жесткий."
+    "strDesc": "[us] [has] жёсткость."
   },
   "IsRobberRobbing": {
     "strNameFriendly": "Грабящий бандит",
@@ -2202,7 +2202,7 @@
   },
   "IsSanDiegoClothes": {
     "strNameFriendly": "Одежда Сан-Диего",
-    "strDesc": "[us] [is] связан с торговцем одеждой Сан-Диего"
+    "strDesc": "[us] [is] связан[us-endsadj] с торговцем одеждой Сан-Диего"
   },
   "IsSanDiegoTraderShoes": {
     "strNameFriendly": "Торговец обувью Сан-Диего",
@@ -2210,7 +2210,7 @@
   },
   "IsSanDiegoShoes": {
     "strNameFriendly": "Обувь Сан-Диего",
-    "strDesc": "[us] [is] связан с торговцем обувью Сан-Диего"
+    "strDesc": "[us] [is] связан[us-endsadj] с торговцем обувью Сан-Диего"
   },
   "IsSanDiegoTraderCollectiveElectric": {
     "strNameFriendly": "Торговец Collective Electric Сан-Диего",
@@ -2318,7 +2318,7 @@
   },
   "IsSlotted": {
     "strNameFriendly": "В слоте",
-    "strDesc": "[us] [is] экипирован в слот."
+    "strDesc": "[us] [is] экипирован[us-endsadj] в слот."
   },
   "IsSlowMode": {
     "strNameFriendly": "Медленный",
@@ -2446,7 +2446,7 @@
   },
   "IsBrittle": {
     "strNameFriendly": "Хрупкий",
-    "strDesc": "[us] [is] хрупкий."
+    "strDesc": "[us] [has] хрупкость."
   },
   "IsBrown": {
     "strNameFriendly": "Коричневый",
@@ -2466,19 +2466,19 @@
   },
   "IsCargoBasic": {
     "strNameFriendly": "Стандартный грузовой отсек",
-    "strDesc": "[us] [is] предназначен для перевозки грузов со стандартными удобствами."
+    "strDesc": "[us] [is] предназначен[us-endsadj] для перевозки грузов со стандартными удобствами."
   },
   "IsCargoClimateControlled": {
     "strNameFriendly": "С климат-контролем",
-    "strDesc": "[us] [is] предназначен для поддержания заданной температуры, давления или влажности."
+    "strDesc": "[us] [is] предназначен[us-endsadj] для поддержания заданной температуры, давления или влажности."
   },
   "IsCargoRad": {
     "strNameFriendly": "С радиационной защитой",
-    "strDesc": "[us] [is] предназначен для защиты от радиации."
+    "strDesc": "[us] [is] предназначен[us-endsadj] для защиты от радиации."
   },
   "IsCargoSpec": {
     "strNameFriendly": "Обработка специальных грузов",
-    "strDesc": "[us] [is] предназначен для специальной обработки, включая как радиационную защиту, так и климат-контроль."
+    "strDesc": "[us] [is] предназначен[us-endsadj] для специальной обработки, включая как радиационную защиту, так и климат-контроль."
   },
   "IsCargoWeb": {
     "strNameFriendly": "Грузовая сеть",
@@ -2662,27 +2662,27 @@
   },
   "IsChambered45": {
     "strNameFriendly": "Под патроны.45 ACP",
-    "strDesc": "[us] [is] рассчитан на патроны.45 ACP."
+    "strDesc": "[us] [is] рассчитан[us-endsadj] на патроны.45 ACP."
   },
   "IsChambered38": {
     "strNameFriendly": "Под патроны.38 Special",
-    "strDesc": "[us] [is] рассчитан на патроны.38 Special."
+    "strDesc": "[us] [is] рассчитан[us-endsadj] на патроны.38 Special."
   },
   "IsChambered556": {
     "strNameFriendly": "Под патроны 5.56 мм",
-    "strDesc": "[us] [is] рассчитан на патроны 5.56 мм."
+    "strDesc": "[us] [is] рассчитан[us-endsadj] на патроны 5.56 мм."
   },
   "IsChambered9mm": {
     "strNameFriendly": "Под патроны 9 мм",
-    "strDesc": "[us] [is] рассчитан на патроны 9 мм."
+    "strDesc": "[us] [is] рассчитан[us-endsadj] на патроны 9 мм."
   },
   "IsChambered12Gauge": {
     "strNameFriendly": "Под патроны 12 калибра",
-    "strDesc": "[us] [is] рассчитан на патроны 12 калибра."
+    "strDesc": "[us] [is] рассчитан[us-endsadj] на патроны 12 калибра."
   },
   "IsChamberedRiP": {
     "strNameFriendly": "Под патроны RiP",
-    "strDesc": "[us] [is] рассчитан на патроны RiP."
+    "strDesc": "[us] [is] рассчитан[us-endsadj] на патроны RiP."
   },
   "IsChargerDrill01": {
     "strNameFriendly": "Зарядное устройство Gott",
@@ -2706,7 +2706,7 @@
   },
   "IsClear": {
     "strNameFriendly": "Прозрачный",
-    "strDesc": "[us] [is] бесцветный и прозрачный."
+    "strDesc": "[us] [has] бесцветность и прозрачность."
   },
   "IsClippable": {
     "strNameFriendly": "Пристегиваемый",
@@ -2734,7 +2734,7 @@
   },
   "IsComfortable": {
     "strNameFriendly": "Комфортный",
-    "strDesc": "[us] [is] эргономичный, уютный или удобный для тела."
+    "strDesc": "[us] [has] эргономичную форму, уютную и удобную для тела."
   },
   "IsCommsKiosk": {
     "strNameFriendly": "Киоск связи",
@@ -2822,7 +2822,7 @@
   },
   "IsCrooked": {
     "strNameFriendly": "Продажный",
-    "strDesc": "[us] [is] продажен или работает вопреки своей официальной должности."
+    "strDesc": "[us] [is] продажен[us-endsadj] или работает вопреки своей официальной должности."
   },
   "IsCross": {
     "strNameFriendly": "Крестообразный",
@@ -2978,7 +2978,7 @@
   },
   "IsDead": {
     "strNameFriendly": "Мертв",
-    "strDesc": "[us] [is] мертв."
+    "strDesc": "[us] [is] мертв[us-endsadj]."
   },
   "IsDeltec": {
     "strNameFriendly": "Deltec",
@@ -2994,7 +2994,7 @@
   },
   "IsDirty": {
     "strNameFriendly": "Грязный",
-    "strDesc": "[us] [is] грязный."
+    "strDesc": "[us] [has] грязь."
   },
   "IsDisembarkCommand": {
     "strNameFriendly": "Команда на высадку",
@@ -3130,7 +3130,7 @@
   },
   "IsIdentified": {
     "strNameFriendly": "Опознано",
-    "strDesc": "[us] [is] идентифицирован."
+    "strDesc": "[us] [is] идентифицирован[us-endsadj]."
   },
   "IsIgniter": {
     "strNameFriendly": "Воспламенитель",
@@ -3158,15 +3158,15 @@
   },
   "IsImmuneHepatitis4": {
     "strNameFriendly": "Иммунитет к гепатиту",
-    "strDesc": "[us] [is] невосприимчив к вирусу гепатита."
+    "strDesc": "[us] [is] невосприимчив[us-endsadj] к вирусу гепатита."
   },
   "IsImmunePneumonia1": {
     "strNameFriendly": "Иммунитет к пневмонии",
-    "strDesc": "[us] [is] невосприимчив к бактерии пневмонии."
+    "strDesc": "[us] [is] невосприимчив[us-endsadj] к бактерии пневмонии."
   },
   "IsImmunePneumonia2": {
     "strNameFriendly": "Иммунитет к пневмонии",
-    "strDesc": "[us] [is] невосприимчив к бактерии пневмонии."
+    "strDesc": "[us] [is] невосприимчив[us-endsadj] к бактерии пневмонии."
   },
   "IsImprisoned": {
     "strNameFriendly": "В заключении",
@@ -3182,7 +3182,7 @@
   },
   "IsInfinite": {
     "strNameFriendly": "Бесконечный",
-    "strDesc": "[us] [is] бесконечен."
+    "strDesc": "[us] [is] бесконечен[us-endsadj]."
   },
   "IsInfiniteContainer": {
     "strNameFriendly": "Бесконечный контейнер",
@@ -3390,7 +3390,7 @@
   },
   "IsERTH": {
     "strNameFriendly": "Относится к ERTH",
-    "strDesc": "[us] [is] связан с Землёй."
+    "strDesc": "[us] [is] связан[us-endsadj] с Землёй."
   },
   "IsJATL": {
     "strNameFriendly": "Относится к JATL",
@@ -3402,31 +3402,31 @@
   },
   "IsJPTN": {
     "strNameFriendly": "Относится к JPTN",
-    "strDesc": "[us] [is] связан с ДЖПТН (Порто-Нуэво, Европа)."
+    "strDesc": "[us] [is] связан[us-endsadj] с ДЖПТН (Порто-Нуэво, Европа)."
   },
   "IsMHNG": {
     "strNameFriendly": "Относится к MHNG",
-    "strDesc": "[us] [is] связан с МХНГ (Орбитальная станция Ханчжоу, Марс L5)."
+    "strDesc": "[us] [is] связан[us-endsadj] с МХНГ (Орбитальная станция Ханчжоу, Марс L5)."
   },
   "IsMVOL": {
     "strNameFriendly": "Относится к MVOL",
-    "strDesc": "[us] [is] связан с МВОЛ (Вольтер, Деймос)."
+    "strDesc": "[us] [is] связан[us-endsadj] с МВОЛ (Вольтер, Деймос)."
   },
   "IsMLAB": {
     "strNameFriendly": "Относится к MLAB",
-    "strDesc": "[us] [is] связан с МЛАБ (Лабиринт, Марс)."
+    "strDesc": "[us] [is] связан[us-endsadj] с МЛАБ (Лабиринт, Марс)."
   },
   "IsMTRS": {
     "strNameFriendly": "Относится к MTRS",
-    "strDesc": "[us] [is] связан с МТРС (Фарсид-Лендинг, Марс)."
+    "strDesc": "[us] [is] связан[us-endsadj] с МТРС (Фарсид-Лендинг, Марс)."
   },
   "IsHQCH": {
     "strNameFriendly": "Относится к HQCH",
-    "strDesc": "[us] [is] связан с ХКЧ (Станция Циньчэн, Меркурий)."
+    "strDesc": "[us] [is] связан[us-endsadj] с ХКЧ (Станция Циньчэн, Меркурий)."
   },
   "IsSVIR": {
     "strNameFriendly": "Относится к SVIR",
-    "strDesc": "[us] [is] связан со СВИР (Вирджиния, Титан)."
+    "strDesc": "[us] [is] связан[us-endsadj] со СВИР (Вирджиния, Титан)."
   },
   "IsMilSpec": {
     "strNameFriendly": "Военный стандарт",
@@ -3473,7 +3473,7 @@
     "strDesc": "[us] — игроком, впервые запустившим игру."
   },
   "IsNotValidDrop": {
-    "strDesc": "Брошенные в зоне предметы не должны попадать в [us].",
+    "strDesc": "Брошенные в зоне предметы не должны попадать в [us-acc].",
     "strNameFriendly": "Недопустимое место для автосброса"
   },
   "IsNotTrafficAI": {
@@ -3670,7 +3670,7 @@
   },
   "IsEmbarkCommand": {
     "strNameFriendly": "Команда на посадку",
-    "strDesc": "[us] [is] получил команду на посадку."
+    "strDesc": "[us] [is] получил[us-ends] команду на посадку."
   },
   "IsEmergencyO2": {
     "strNameFriendly": "Аварийный кислород",
@@ -3682,7 +3682,7 @@
   },
   "IsPatrolCommand": {
     "strNameFriendly": "Команда на патрулирование",
-    "strDesc": "[us] [is] получил команду на патрулирование."
+    "strDesc": "[us] [is] получил[us-ends] команду на патрулирование."
   },
   "IsENCFirstDockOKLG": {
     "strNameFriendly": "Просмотрено вступление ОКЛГ",
@@ -3842,11 +3842,11 @@
   },
   "IsEquipmentTowing": {
     "strNameFriendly": "Буксировочное оборудование",
-    "strDesc": "[us] [is] промышленное буксировочное оборудование."
+    "strDesc": "[us] — промышленное буксировочное оборудование."
   },
   "IsTowingSecured": {
     "strNameFriendly": "Буксируемое судно закреплено",
-    "strDesc": "[us] [is] закреплен на другом судне."
+    "strDesc": "[us] [is] закреплен[us-endsadj] на другом судне."
   },
   "IsEVAHelmet": {
     "strNameFriendly": "Шлем для ВКД",
@@ -3894,7 +3894,7 @@
   },
   "IsFerryFinished": {
     "strNameFriendly": "Закончил использование парома",
-    "strDesc": "[us] [is] закончил использование услуг парома."
+    "strDesc": "[us] [is] закончил[us-ends] использование услуг парома."
   },
   "IsFerryKiosk": {
     "strNameFriendly": "Киоск парома",
@@ -3938,7 +3938,7 @@
   },
   "IsFireproof": {
     "strNameFriendly": "Огнестойкий",
-    "strDesc": "[us] [is] огнестойкий."
+    "strDesc": "[us] [has] огнестойкость."
   },
   "IsFixture": {
     "strNameFriendly": "Оборудование",
@@ -3950,7 +3950,7 @@
   },
   "IsFlexible": {
     "strNameFriendly": "Гибкий",
-    "strDesc": "[us] [is] гибкий или пружинистый."
+    "strDesc": "[us] [has] гибкость и упругость."
   },
   "IsFloor": {
     "strNameFriendly": "Пол",
@@ -3990,7 +3990,7 @@
   },
   "IsFollowCommand": {
     "strNameFriendly": "Команда следовать",
-    "strDesc": "[us] [is] получил команду следовать."
+    "strDesc": "[us] [is] получил[us-ends] команду следовать."
   },
   "IsFood": {
     "strNameFriendly": "Еда",
@@ -4002,7 +4002,7 @@
   },
   "IsFoodPrepared": {
     "strNameFriendly": "Приготовленная еда",
-    "strDesc": "[us] [is] теплая, вкусная и в любой день обойдет Тренчеров."
+    "strDesc": "[us] — тёплая и вкусная еда, которая в любой день обойдёт Тренчеров."
   },
   "IsFridge01": {
     "strNameFriendly": "Холодильник",
@@ -4102,15 +4102,15 @@
   },
   "IsGoatEye": {
     "strNameFriendly": "Глаз",
-    "strDesc": "[us] [is] козий глаз."
+    "strDesc": "[us] — козий глаз."
   },
   "IsGoatHoof": {
     "strNameFriendly": "Копыто",
-    "strDesc": "[us] [is] козье копыто."
+    "strDesc": "[us] — козье копыто."
   },
   "IsGoatHorn": {
     "strNameFriendly": "Рог",
-    "strDesc": "[us] [is] козий рог."
+    "strDesc": "[us] — козий рог."
   },
   "IsGold": {
     "strNameFriendly": "Золото",
@@ -4126,11 +4126,11 @@
   },
   "IsGray": {
     "strNameFriendly": "Серый",
-    "strDesc": "[us] [is] серый."
+    "strDesc": "[us] [has] серый цвет."
   },
   "IsGreen": {
     "strNameFriendly": "Зеленый",
-    "strDesc": "[us] [is] зеленый."
+    "strDesc": "[us] [has] зелёный цвет."
   },
   "IsHacked": {
     "strNameFriendly": "Взломан",
@@ -4142,7 +4142,7 @@
   },
   "IsHandheld": {
     "strNameFriendly": "Ручной",
-    "strDesc": "[us] [is] ручной."
+    "strDesc": "[us] — ручной инструмент."
   },
   "IsHarness": {
     "strNameFriendly": "Страховочная привязь",
@@ -4170,7 +4170,7 @@
   },
   "IsHiddenInv": {
     "strNameFriendly": "Скрытый инв.",
-    "strDesc": "[us] [is] скрыт из инвентаря."
+    "strDesc": "[us] [is] скрыт[us-endsadj] из инвентаря."
   },
   "IsHire2FFDiscount": {
     "strNameFriendly": "Есть скидка на найм Д&С",
@@ -4301,7 +4301,7 @@
     "strNameFriendly": "Альтруизм: Полезность"
   },
   "DcAltruism03": {
-    "strDesc": "[us] [is] холоден и отстранен.",
+    "strDesc": "[us] [is] холоден[us-endsadj] и отстранен.",
     "strNameFriendly": "Альтруизм: Отстраненность"
   },
   "DcAltruism04": {
@@ -4441,7 +4441,7 @@
     "strNameFriendly": "Сильная гиперкапния"
   },
   "DcCO2Poisoning06": {
-    "strDesc": "[us] [suffers] от мышечной дрожите, и тело [is] отказывает из-за гиперкапнии.",
+    "strDesc": "[us] [suffers] от мышечной дрожи, и тело отказывает из-за гиперкапнии.",
     "strNameFriendly": "Критическая гиперкапния"
   },
   "DcCO2Poisoning07": {
@@ -4517,7 +4517,7 @@
     "strNameFriendly": "Каловый завал"
   },
   "DcEncumbrance01": {
-    "strDesc": "[us] [is] не обременен тем, что [us-contractIs] несет.",
+    "strDesc": "[us] [is] не обременен[us-endsadj] тем, что [us-contractIs] несет.",
     "strNameFriendly": "Не обременен"
   },
   "DcEncumbrance02": {
@@ -4577,11 +4577,11 @@
     "strNameFriendly": "Отдохнувший"
   },
   "DcFatigue02": {
-    "strDesc": "[us] [is] запыхался.",
+    "strDesc": "[us] [is] запыха[us-endsrefl].",
     "strNameFriendly": "Запыхался"
   },
   "DcFatigue03": {
-    "strDesc": "[us] [is] устал от длительного напряжения.",
+    "strDesc": "[us] [is] устал[us-endsadj] от длительного напряжения.",
     "strNameFriendly": "Утомлен"
   },
   "DcFatigue04": {
@@ -4597,7 +4597,7 @@
     "strNameFriendly": "Сыт"
   },
   "DcFood02": {
-    "strDesc": "[us] [is] накормлен.",
+    "strDesc": "[us] [is] накормлен[us-endsadj].",
     "strNameFriendly": "Не голоден"
   },
   "DcFood03": {
@@ -4711,11 +4711,11 @@
     "strNameFriendly": "Нормальная гравитация"
   },
   "DcGrav03": {
-    "strDesc": "[us] [is] подвержен риску потери сознания от перегрузки.",
+    "strDesc": "[us] [is] подвержен[us-endsadj] риску потери сознания от перегрузки.",
     "strNameFriendly": "G-LOC"
   },
   "DcGrav04": {
-    "strDesc": "[us] [is] раздавлен гравитационными силами.",
+    "strDesc": "[us] [is] раздавлен[us-endsadj] гравитационными силами.",
     "strNameFriendly": "Супергравитация"
   },
   "DcGrav05": {
@@ -4731,7 +4731,7 @@
     "strNameFriendly": "Жажда"
   },
   "DcHydration03": {
-    "strDesc": "[us] [is] слаб от жажды.",
+    "strDesc": "[us] [is] слаб[us-endsadj] от жажды.",
     "strNameFriendly": "Сильная жажда"
   },
   "DcHydration04": {
@@ -4743,7 +4743,7 @@
     "strNameFriendly": "Умер от обезвоживания"
   },
   "DcHygiene01": {
-    "strDesc": "[us] [is] ухожен.",
+    "strDesc": "[us] [is] ухожен[us-endsadj].",
     "strNameFriendly": "Ухожен"
   },
   "DcHygiene02": {
@@ -5056,11 +5056,11 @@
   },
   "IsTempInsulator": {
     "strNameFriendly": "Термоизолятор",
-    "strDesc": "[us] [is] изолирован от внешней температуры."
+    "strDesc": "[us] [is] изолирован[us-endsadj] от внешней температуры."
   },
   "IsThread": {
     "strNameFriendly": "Нить",
-    "strDesc": "[us] [is] нитевидный."
+    "strDesc": "[us] [has] нитевидную структуру."
   },
   "IsTile": {
     "strNameFriendly": "Плитка",
@@ -5264,7 +5264,7 @@
   },
   "IsUnhirable": {
     "strNameFriendly": "Ненаемный",
-    "strDesc": "[us] [is] недоступен для найма."
+    "strDesc": "[us] [is] недоступен[us-endsadj] для найма."
   },
   "IsVendorShip": {
     "strNameFriendly": "Торговый корабль",
@@ -5400,11 +5400,11 @@
   },
   "IsWet": {
     "strNameFriendly": "Мокрое",
-    "strDesc": "[us] [is] мокрое."
+    "strDesc": "[us] [has] влажную поверхность."
   },
   "IsWhite": {
     "strNameFriendly": "Белое",
-    "strDesc": "[us] [is] белое."
+    "strDesc": "[us] [has] белый цвет."
   },
   "IsWieldingRanged": {
     "strNameFriendly": "Держит оружие дальнего боя",
@@ -5412,7 +5412,7 @@
   },
   "IsWood": {
     "strNameFriendly": "Дерево",
-    "strDesc": "[us] [is] деревянный."
+    "strDesc": "[us] [has] деревянную структуру."
   },
   "DcTrainingMeleeArmed01": {
     "strDesc": "[us] [has] навык вооруженного ближнего боя, повышенный более чем на 1%.",
@@ -5705,7 +5705,7 @@
     "strNameFriendly": "Поведение: Ручное"
   },
   "IsAIThinking": {
-    "strDesc": "У [us-gen] [has] ИИ, который [is] думает."
+    "strDesc": "У [us-gen] [has] ИИ, который сам думает."
   },
   "IsAmbitious": {
     "strDesc": "[us] [is] более целеустремлен[us-endsadj], чем большинство.",
@@ -5728,7 +5728,7 @@
     "strNameFriendly": "Чувствует апатию"
   },
   "IsArrogant": {
-    "strDesc": "[us] [is] слишком самоуверен.",
+    "strDesc": "[us] [is] слишком самоуверен[us-endsadj].",
     "strNameFriendly": "Высокомерие"
   },
   "IsAutoClose": {
@@ -6398,7 +6398,7 @@
   },
   "IsAbsorbent": {
     "strNameFriendly": "Впитывающий",
-    "strDesc": "[us] [is] впитывающий."
+    "strDesc": "[us] [has] впитывающую поверхность."
   },
   "IsActive": {
     "strNameFriendly": "Активен",
@@ -6426,7 +6426,7 @@
   },
   "IsAirtight": {
     "strNameFriendly": "Герметичный",
-    "strDesc": "[us] [is] герметичен."
+    "strDesc": "[us] [is] герметичен[us-endsadj]."
   },
   "IsAirtightFake": {
     "strNameFriendly": "Ложная герметичность",
@@ -6502,7 +6502,7 @@
   },
   "IsAngry": {
     "strNameFriendly": "Злой",
-    "strDesc": "[us] [is] недоволен и враждебен."
+    "strDesc": "[us] [is] недоволен[us-endsadj] и враждебен."
   },
   "IsAntibiotic": {
     "strNameFriendly": "Антибиотик",
@@ -6534,7 +6534,7 @@
   },
   "IsAutomated": {
     "strNameFriendly": "Автоматический",
-    "strDesc": "[us] [is] способен совершать автоматические действия."
+    "strDesc": "[us] [is] способен[us-endsadj] совершать автоматические действия."
   },
   "IsAutopilotAborted": {
     "strNameFriendly": "Автопилот отменен",
@@ -6550,7 +6550,7 @@
   },
   "IsAwkward": {
     "strNameFriendly": "Неудобный",
-    "strDesc": "[us] [is] неудобен или сложен в использовании."
+    "strDesc": "[us] [is] неудобен[us-endsadj] или сложен в использовании."
   },
   "IsBackpack": {
     "strNameFriendly": "Рюкзак",
@@ -6614,7 +6614,7 @@
   },
   "IsBlack": {
     "strNameFriendly": "Черный",
-    "strDesc": "[us] [is] черный."
+    "strDesc": "[us] [has] чёрный цвет."
   },
   "IsBlackBull": {
     "strNameFriendly": "Чёрный бык",
@@ -6922,7 +6922,7 @@
   },
   "TutorialNavSeriesInProgress": {
     "strNameFriendly": "Серия обучения навигации в процессе",
-    "strDesc": "[us] в настоящее время [is] проходит серию обучений по навигации."
+    "strDesc": "[us] в настоящее время на серии обучающих занятий по навигации."
   },
   "TutorialNavTargetDerelictShow": {
     "strNameFriendly": "Показ обучения: Выбор брошенного корабля целью",
@@ -7198,7 +7198,7 @@
   },
   "IsYellow": {
     "strNameFriendly": "Желтый",
-    "strDesc": "[us] [is] желтый."
+    "strDesc": "[us] [has] жёлтый цвет."
   },
   "IsNicotine": {
     "strNameFriendly": "Никотин",
@@ -7978,7 +7978,7 @@
   },
   "SkillAcrobatics": {
     "strNameFriendly": "Навык: Акробатика",
-    "strDesc": "[us] [is] искусен в сложных физических движениях и воздушных трюках."
+    "strDesc": "[us] [is] искусен[us-endsadj] в сложных физических движениях и воздушных трюках."
   },
   "SkillActing": {
     "strNameFriendly": "Навык: Актерское мастерство",
@@ -7986,7 +7986,7 @@
   },
   "SkillAdmin": {
     "strNameFriendly": "Навык: Бизнес-администрирование",
-    "strDesc": "[us] [is] искусен в ведении бизнеса."
+    "strDesc": "[us] [is] искусен[us-endsadj] в ведении бизнеса."
   },
   "SkillAnimalHandling": {
     "strNameFriendly": "Навык: Обращение с животными",
@@ -8106,11 +8106,11 @@
   },
   "SkillNavigationSpace": {
     "strNameFriendly": "Навык: Космическая навигация",
-    "strDesc": "[us] [is] искусен в космической навигации."
+    "strDesc": "[us] [is] искусен[us-endsadj] в космической навигации."
   },
   "SkillNavigationSurface": {
     "strNameFriendly": "Навык: Наземная навигация",
-    "strDesc": "[us] [is] искусен в наземной навигации."
+    "strDesc": "[us] [is] искусен[us-endsadj] в наземной навигации."
   },
   "SkillOpsComms": {
     "strNameFriendly": "Навык: Работа со связью",
@@ -8174,7 +8174,7 @@
   },
   "SkillScienceBiology": {
     "strNameFriendly": "Навык: Биология",
-    "strDesc": "[us] [is] сведущ в биологии."
+    "strDesc": "[us] [is] сведущ[us-endsadj] в биологии."
   },
   "SkillScienceChemistry": {
     "strNameFriendly": "Навык: Химия",
@@ -8182,7 +8182,7 @@
   },
   "SkillScienceForensic": {
     "strNameFriendly": "Навык: Криминалистика",
-    "strDesc": "[us] [is] сведущ в криминалистике."
+    "strDesc": "[us] [is] сведущ[us-endsadj] в криминалистике."
   },
   "SkillScienceGenetics": {
     "strNameFriendly": "Навык: Генетика",
@@ -8230,15 +8230,15 @@
   },
   "SkillTacticsFleet": {
     "strNameFriendly": "Навык: Тактика флота",
-    "strDesc": "[us] [is] искусен в ведении боевых действий флотом космических кораблей."
+    "strDesc": "[us] [is] искусен[us-endsadj] в ведении боевых действий флотом космических кораблей."
   },
   "SkillTacticsGround": {
     "strNameFriendly": "Навык: Наземная тактика",
-    "strDesc": "[us] [is] искусен в ведении боевых действий наземными подразделениями."
+    "strDesc": "[us] [is] искусен[us-endsadj] в ведении боевых действий наземными подразделениями."
   },
   "SkillTacticsSpaceship": {
     "strNameFriendly": "Навык: Тактика корабля",
-    "strDesc": "[us] [is] искусен в ведении боевых действий на отдельном космическом корабле."
+    "strDesc": "[us] [is] искусен[us-endsadj] в ведении боевых действий на отдельном космическом корабле."
   },
   "SkillTracking": {
     "strNameFriendly": "Навык: Слежка",
@@ -8449,7 +8449,7 @@
     "strNameFriendly": "Иммуносупрессия"
   },
   "IsImpatient": {
-    "strDesc": "[us] [is] не способен ждать.",
+    "strDesc": "[us] [is] не способен[us-endsadj] ждать.",
     "strNameFriendly": "Нетерпеливый"
   },
   "IsImpatientTemp": {
@@ -8537,7 +8537,7 @@
     "strNameFriendly": "Чувствует невнимательность"
   },
   "IsObservant": {
-    "strDesc": "[us] [is] способен замечать детали лучше, чем большинство.",
+    "strDesc": "[us] [is] способен[us-endsadj] замечать детали лучше, чем большинство.",
     "strNameFriendly": "Наблюдательный"
   },
   "IsObservantTemp": {
@@ -8585,7 +8585,7 @@
     "strNameFriendly": "Переопределение вкл"
   },
   "IsPatient": {
-    "strDesc": "[us] [is] готов ждать дольше, чем большинство, не расстраиваясь.",
+    "strDesc": "[us] [is] готов[us-endsadj] ждать дольше, чем большинство, не расстраиваясь.",
     "strNameFriendly": "Терпеливый"
   },
   "IsPatientTemp": {
@@ -8621,7 +8621,7 @@
     "strNameFriendly": "Капитулянт"
   },
   "IsReadyCheck": {
-    "strDesc": "[us] [is] готов к проверке экипажем.",
+    "strDesc": "[us] [is] готов[us-endsadj] к проверке экипажем.",
     "strNameFriendly": "Готов к проверке"
   },
   "IsReadyNAVReveals": {
@@ -8777,7 +8777,7 @@
     "strNameFriendly": "Изучает взлом"
   },
   "IsSubdued": {
-    "strDesc": "[us] [is] подавлен и уязвим.",
+    "strDesc": "[us] [is] подавлен[us-endsadj] и уязвим.",
     "strNameFriendly": "Подавленный"
   },
   "IsSuspicious": {
@@ -8813,7 +8813,7 @@
     "strNameFriendly": "Крепкий"
   },
   "IsToughArtificial": {
-    "strDesc": "[us] [is] искусственный и может выдержать больше, чем большинство.",
+    "strDesc": "[us] [has] искусственную структуру и выдержит больше, чем большинство.",
     "strNameFriendly": "Крепкий: Искусственный"
   },
   "IsToyDinoCooldown": {
@@ -8853,7 +8853,7 @@
     "strNameFriendly": "Мелкий период отстыковки"
   },
   "IsVengeful": {
-    "strDesc": "[us] [is] крайне склонен таить обиду и искать возмездия.",
+    "strDesc": "[us] [is] крайне склонен[us-endsadj] таить обиду и искать возмездия.",
     "strNameFriendly": "Мстительный"
   },
   "IsVengefulTemp": {
@@ -8877,7 +8877,7 @@
     "strNameFriendly": "Удерживается в правой руке"
   },
   "IsWristSlotted": {
-    "strDesc": "[us] [is] закреплен на левом запястье.",
+    "strDesc": "[us] [is] закреплен[us-endsadj] на левом запястье.",
     "strNameFriendly": "Закреплен на левом запястье"
   },
   "IsSeekFoodCooldown": {
@@ -9645,7 +9645,7 @@
     "strNameFriendly": "Отчаяние"
   },
   "IsDecoratedAmorously": {
-    "strDesc": "[us] [is] украшен как минимум одной амурной или соблазнительной фигурой.",
+    "strDesc": "[us] [is] украшен[us-endsadj] как минимум одной амурной или соблазнительной фигурой.",
     "strNameFriendly": "Амурный декор"
   },
   "ReplyLoverCooldown": {
@@ -12249,11 +12249,11 @@
     "strNameFriendly": "Враг общества Венеры"
   },
   "IsReportingCrimeArrestEnd": {
-    "strDesc": "[us] [is] закончил сообщать о преступлении, караемом арестом.",
+    "strDesc": "[us] [is] закончил[us-ends] сообщать о преступлении, караемом арестом.",
     "strNameFriendly": "Сообщение о преступлении завершено"
   },
   "IsReportingCrimeThreatEnd": {
-    "strDesc": "[us] [is] закончил сообщать об угрозе.",
+    "strDesc": "[us] [is] закончил[us-ends] сообщать об угрозе.",
     "strNameFriendly": "Сообщение об угрозе завершено"
   },
   "IsReportingCrimeImmune": {
@@ -12593,7 +12593,7 @@
     "strNameFriendly": "Острый гепатит"
   },
   "Hepatitis3": {
-    "strDesc": "[us] [has] жар и [is] испытывает ломоту во всем теле.",
+    "strDesc": "[us] [has] жар и ломоту во всём теле.",
     "strNameFriendly": "Острый гепатит"
   },
   "Hepatitis4": {
@@ -12829,7 +12829,7 @@
     "strNameFriendly": "Острая гиперкапния"
   },
   "DcCOPoisoning06": {
-    "strDesc": "[us] [is] охвачен мышечной дрожью, и тело [is] в процессе отказа из-за гиперкапнии.",
+    "strDesc": "[us] [is] охвачен[us-endsadj] мышечной дрожью, и тело [is] в процессе отказа из-за гиперкапнии.",
     "strNameFriendly": "Критическая гиперкапния"
   },
   "DcCOPoisoning07": {
@@ -12857,7 +12857,7 @@
     "strNameFriendly": "Пожарная химия: Средне"
   },
   "DcFireChem04": {
-    "strDesc": "[us] [is] полон сухого химического агента.",
+    "strDesc": "[us] [is] полон[us-endsadj] сухого химического агента.",
     "strNameFriendly": "Пожарная химия: Полно"
   },
   "DcGasPpCO": {
@@ -13261,11 +13261,11 @@
     "strNameFriendly": "Горящий тайл"
   },
   "SkillEngExcavation": {
-    "strDesc": "[us] [is] квалифицирован в добыче, перемещении и переработке небесных тел.",
+    "strDesc": "[us] [is] квалифицирован[us-endsadj] в добыче, перемещении и переработке небесных тел.",
     "strNameFriendly": "Навык раскопок"
   },
   "SkillOpsSpaceship": {
-    "strDesc": "[us] [is] квалифицирован в пилотировании космических аппаратов.",
+    "strDesc": "[us] [is] квалифицирован[us-endsadj] в пилотировании космических аппаратов.",
     "strNameFriendly": "Навык пилотирования кораблей"
   },
   "StatFireChem": {
@@ -14520,7 +14520,7 @@
     "strDesc": "Насколько сильно [us] [is] пьян[us-endsadj]."
   },
   "StatEncumbrance": {
-    "strDesc": "Насколько сильно [us] [is] обременен несомыми предметами."
+    "strDesc": "Насколько сильно [us] [is] обременен[us-endsadj] несомыми предметами."
   },
   "StatEsteem": {
     "strNameFriendly": "Уважение",
@@ -14893,15 +14893,15 @@
     "strNameFriendly": "Никотиновый спад"
   },
   "Nicotine4": {
-    "strDesc": "В будущем [us] [is] почувствует тягу к никотину.",
+    "strDesc": "В будущем у [us-gen] появится тяга к никотину.",
     "strNameFriendly": "Никотиновая передышка"
   },
   "Nicotine4Heavy": {
-    "strDesc": "В будущем [us] [is] почувствует тягу к никотину.",
+    "strDesc": "В будущем у [us-gen] появится тяга к никотину.",
     "strNameFriendly": "Тяжелая никотиновая передышка"
   },
   "Nicotine4Stress": {
-    "strDesc": "Скоро [us] [is] почувствует тягу к никотину.",
+    "strDesc": "Скоро у [us-gen] появится тяга к никотину.",
     "strNameFriendly": "Стресс никотиновой передышки"
   },
   "Nicotine5": {
@@ -15057,7 +15057,7 @@
     "strNameFriendly": "Количество доз АнтиГипо-V"
   },
   "Greeted": {
-    "strDesc": "[us] [is] рад, что его недавно приветствовали.",
+    "strDesc": "[us] [is] рад[us-endsadj], что его недавно приветствовали.",
     "strNameFriendly": "Приветствие от друга"
   },
   "GreetCooldown": {
@@ -15065,7 +15065,7 @@
     "strNameFriendly": "Недавно приветствовал друга"
   },
   "GreetedByCrew": {
-    "strDesc": "[us] [is] рад, что экипаж недавно выразил ему уважение.",
+    "strDesc": "[us] [is] рад[us-endsadj], что экипаж недавно выразил ему уважение.",
     "strNameFriendly": "Приветствие от члена экипажа"
   },
   "GreetCaptainCooldown": {
@@ -15077,7 +15077,7 @@
     "strNameFriendly": "Приветствие от врага"
   },
   "GreetEnemyCooldown": {
-    "strDesc": "[us] [is] рад, что недавно отшил врага.",
+    "strDesc": "[us] [is] рад[us-endsadj], что недавно отшил врага.",
     "strNameFriendly": "Отшил врага"
   },
   "GreetLoverCooldown": {
@@ -15085,7 +15085,7 @@
     "strNameFriendly": "Недавно целовал возлюбленного"
   },
   "Kissed": {
-    "strDesc": "[us] [is] рад, что его недавно поцеловали.",
+    "strDesc": "[us] [is] рад[us-endsadj], что его недавно поцеловали.",
     "strNameFriendly": "Поцелован"
   },
   "RecentlyInstalled": {

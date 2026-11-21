@@ -53,6 +53,25 @@ namespace OstraI18n
         internal static readonly List<string> OverlayTranslatableFields = new List<string>();
         internal static bool OverlayValid;
 
+        // pack.json -> "adjStems": краткие прилагательные с беглой гласной в основе
+        // ("радиоактивен" -> "радиоактивн", "доволен" -> "довольн"). Нужен там, где
+        // родовое окончание ([us-endsadj]) приклеивается к уже выведенному слову:
+        // без усечения основы получается "радиоактивена" вместо "радиоактивна".
+        // Пусто (ключа в паке нет) -> прежнее поведение, слово не трогаем.
+        internal static readonly Dictionary<string, string> AdjStems = new Dictionary<string, string>(StringComparer.Ordinal);
+        // Растёт на каждом Load(): Patches кэширует по ней массив ключей,
+        // отсортированный по длине (длинные первыми), чтобы не сортировать на токен.
+        internal static int AdjStemsVersion;
+
+        // Задача A: pack.json -> "prepCases" (предлог -> код падежа) и его
+        // индекс для разбора @-токенов. Перевод пишет "[us@у]", движок сам
+        // берёт падеж gen из этой таблицы. Сама таблица живёт в Core
+        // (PrepositionCase) -- здесь только данные пака, как и AdjStems.
+        // Пусто (ключа в паке нет) -> @-токен даёт null-падеж + WarnOnce,
+        // текст не теряется (см. Patches.PrepositionCaseCode).
+        internal static readonly Dictionary<string, string> PrepCases = new Dictionary<string, string>(StringComparer.Ordinal);
+        internal static PrepositionCase Prepositions = PrepositionCase.Empty;
+
         // Task 6.4: table/rule/fallback declension for NAMED objects (e.g. condowners
         // like "стеллаж"), built from langs/<code>/named_forms.json (Task 6.2) +
         // morph_rules.json (Task 6.3's MorphRules) via Core's TokenResolver (Task
@@ -74,6 +93,9 @@ namespace OstraI18n
             OverlayCategoryToField.Clear();
             OverlayTranslatableFields.Clear();
             OverlayValid = false;
+            AdjStems.Clear();
+            PrepCases.Clear();
+            Prepositions = PrepositionCase.Empty;
             YouWord = "you";
             Resolver = null;
 
@@ -177,6 +199,13 @@ namespace OstraI18n
             else if (Active) Plugin.Log.LogWarning("[i18n] " + packDir + ": pack has no \"you\" field - keeping placeholder '"
                 + YouWord + "' (grammar output for 2nd person will look wrong until pack.json is fixed)");
             foreach (var kv in result.Pronouns) Pronouns[kv.Key] = kv.Value;
+            foreach (var kv in result.AdjStems) AdjStems[kv.Key] = kv.Value;
+            AdjStemsVersion++;
+            foreach (var kv in result.PrepCases) PrepCases[kv.Key] = kv.Value;
+            Prepositions = PrepositionCase.FromDefinitions(PrepCases);
+            if (PrepCases.Count == 0 && Active)
+                Plugin.Log.LogWarning("[i18n] " + packDir + ": pack has no \"prepCases\" table - [us@prep] tokens "
+                    + "will resolve to no case at all (written nominative, logged once); add \"prepCases\" to pack.json");
             int missingNoLonger = 0;
             foreach (var kv in result.Verbs)
             {

@@ -49,6 +49,26 @@ namespace OstraI18n.Core
         public readonly Dictionary<string, string> OverlayCategoryToField = new Dictionary<string, string>(StringComparer.Ordinal);
         public readonly List<string> OverlayTranslatableFields = new List<string>();
         public bool OverlayValid;
+
+        // Краткие прилагательные с беглой гласной/вставочным "ь" (pack.json ->
+        // "adjStems"): маскулинная форма -> основа, к которой приклеивается родовое
+        // окончание. "радиоактивен" + [us-endsadj] -> "радиоактивна" (без основы
+        // вышло бы "радиоактивена"), "доволен" -> "довольна" (вставочный "ь").
+        // Правило строго по этому словарю, а НЕ по окончанию "-ен": краткие
+        // причастия ("ухожен" -> "ухожена") терять "ен" не должны.
+        // Пустой словарь (ключа в паке нет) -> прежнее поведение.
+        public readonly Dictionary<string, string> AdjStems = new Dictionary<string, string>(StringComparer.Ordinal);
+
+        // Задача A: pack.json -> "prepCases" -- предлог -> код падежа
+        // ("у" -> "gen", "с" -> "ins", "о" -> "prep"). Включает сахар
+        // автопадежа "[us@у]": переводчик пишет предлог, падеж подставляет
+        // движок (core PrepositionCase + Patches.PrepareToken...).
+        // Двоякие предлоги (в/на/за/под: направление ИЛИ место) в таблицу
+        // намеренно НЕ входят -- для них падеж пишут явно ([them-acc]/
+        // [them-prep]), иначе движок угадывал бы и ошибался.
+        // Пустой словарь (ключа в паке нет, старая раскладка) -> @-токены
+        // дают null-падеж и логируются один раз, а не падают.
+        public readonly Dictionary<string, string> PrepCases = new Dictionary<string, string>(StringComparer.Ordinal);
     }
 
     /// Читает языковой пакет из каталога `dir`, поддерживая обе раскладки:
@@ -74,6 +94,34 @@ namespace OstraI18n.Core
                 if (root.TryGetProperty("pronounCategories", out var cats) && cats.ValueKind == JsonValueKind.Object)
                     foreach (var kv in cats.EnumerateObject())
                         result.Pronouns[kv.Name] = ToStrArray(kv.Value);
+
+                // "adjStems": маскулинная форма -> основа ("радиоактивен" -> "радиоактивн").
+                // Ключи на "_" — комментарии данных (как в pronous/_notes), форм не дают.
+                if (root.TryGetProperty("adjStems", out var stems) && stems.ValueKind == JsonValueKind.Object)
+                {
+                    foreach (var kv in stems.EnumerateObject())
+                    {
+                        if (kv.Name.Length == 0 || kv.Name[0] == '_') continue;
+                        if (kv.Value.ValueKind != JsonValueKind.String) continue;
+                        var stem = kv.Value.GetString();
+                        if (!string.IsNullOrEmpty(stem)) result.AdjStems[kv.Name] = stem;
+                    }
+                }
+
+                // "prepCases": предлог -> код падежа ("у" -> "gen"). Ключи на "_" --
+                // комментарии данных, форм не дают. Пустое/нестроковое значение
+                // пропускается: неполная таблица лучше падения загрузки.
+                if (root.TryGetProperty("prepCases", out var prepCases) && prepCases.ValueKind == JsonValueKind.Object)
+                {
+                    foreach (var kv in prepCases.EnumerateObject())
+                    {
+                        if (kv.Name.Length == 0 || kv.Name[0] == '_') continue;
+                        if (kv.Value.ValueKind != JsonValueKind.String) continue;
+                        var caseCode = kv.Value.GetString();
+                        if (string.IsNullOrEmpty(caseCode)) continue;
+                        result.PrepCases[kv.Name.Trim().ToLowerInvariant()] = caseCode.Trim();
+                    }
+                }
 
                 if (root.TryGetProperty("overlay", out var overlay) && overlay.ValueKind == JsonValueKind.Object)
                 {
