@@ -28,7 +28,12 @@ CUR_DATA = os.path.join(GAME, GAME_MARKER)
 TRANSLATABLE = ("strTitle", "strDesc", "strTooltip", "strNameFriendly", "strNameShort", "strFriendlyName",
                  "strArticleBody", "strArticleTitle", "strNodeLabel", "strBody", "strDescription",
                  "strRequirementDescription", "strFriendlyDescription", "description", "strTutorialKey",
-                 "strColonyName", "strMetonym", "designation", "model", "make", "origin", "aPhaseTitles")
+                 "strColonyName", "strMetonym", "designation", "model", "make", "origin", "aPhaseTitles",
+                 # strLookup — поисковая строка статьи кодекса: её видит игрок в
+                 # списке статей и в перекрёстных ссылках, поэтому переводится
+                 # (в pack.json она уже в translatableFields). strTutorialKey выше
+                 # остаётся английским ключом: по нему игра ищет этап обучения.
+                 "strLookup")
 
 
 # ЛЮБОЕ слово в квадратных скобках — грамматический токен (не только [us]/[them]/

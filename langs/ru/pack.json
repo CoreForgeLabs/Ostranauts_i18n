@@ -1,4 +1,4 @@
-﻿{
+{
   "code": "ru",
   "name": "Russian",
   "_notes": {
@@ -169,7 +169,8 @@
       "model",
       "make",
       "origin",
-      "aPhaseTitles"
+      "aPhaseTitles",
+      "strLookup"
     ]
   }
 }

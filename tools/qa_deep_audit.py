@@ -219,6 +219,21 @@ def quoted_spans(s):
     return spans
 
 
+# Обращение «вы»: слипшееся местоимение («тыдолжны»), форма 2-го лица ед.ч.
+# после замены ты->вы («Вы садишься») и императив ед.ч. («Посмотри на нас») --
+# три класса дефектов, которые не ловятся проверкой смешения ты/вы, потому что
+# в тексте остаётся ровно одно местоимение.
+GLUED_RE = re.compile(r"(?<![А-Яа-яЁё])(ты|тебе|тебя|тобой|твой|твоя|твоё|твои|твое)([а-яё]{2,})(?![А-Яа-яЁё])", re.I)
+# «тыл», «тыква», «тысяча», «тычинка», «тычок» -- обычные слова, а не прилипание
+GLUED_OK = re.compile(r"^ты(л|кв|сяч|чин|ч|к)", re.I)
+SING2_RE = re.compile(r"(?<![А-Яа-яЁё])([а-яё]{2,}(?:ешь|ишь|ёшь)(?:ся)?)(?![А-Яа-яЁё])")
+# существительные, оканчивающиеся на -ишь/-ешь: не глагол
+SING2_OK = {"тишь", "глушь", "мышь", "брошь", "тушь", "чушь", "роскошь", "помощь"}
+IMP2_RE = re.compile(
+    r"(?<![А-Яа-яЁё])(Перестань|Посмотри|Убери|Перебори|Заткнись|Успокойся|Расскажи|Сделай|"
+    r"Скажи|Подожди|Пойми|Слушай|Подумай|Возьми|Стой|Вспомни|Забудь|Ответь|Объясни|Отпусти|"
+    r"Брось|Оставь|Беги|Прячься)(?![А-Яа-яЁё])")
+
 records = []      # (category, key, field, ru, en)
 cats = {}
 pack_cfg = json.loads(io.open(os.path.join(ROOT, "langs", "ru", "pack.json"), encoding="utf-8-sig").read())
@@ -226,13 +241,24 @@ c2f = (pack_cfg.get("overlay") or {}).get("categoryToField") or {}
 applied = {c.replace("/", "_") for c in c2f}
 applied |= {V.output_category_for(s).replace("/", "_") for s in V.SIMPLE_SCHEMAS}
 
-for fn in sorted(os.listdir(RU_DATA)):
-    if not fn.endswith(".json"):
-        continue
-    category = fn[:-5]
+def _overlay_files():
+    """Все json-файлы оверлея, включая вложенные каталоги категорий
+    (info/infoNodes.json, manpages/manpages.json): иначе целые категории
+    выпадают из аудита и дефекты в них не видны."""
+    for root, dirs, files in os.walk(RU_DATA):
+        if any(x in root for x in ("data_translated", "data_archived")):
+            continue
+        for fn in sorted(files):
+            if fn.endswith(".json"):
+                rel = os.path.relpath(os.path.join(root, fn), RU_DATA).replace("\\", "/")
+                yield rel, os.path.join(root, fn)
+
+for rel, path in _overlay_files():
+    category = rel.split("/")[0] if "/" in rel else rel[:-5]
+    category = category[:-5] if category.endswith(".json") else category
     if applied and category not in applied:
         continue
-    overlay = json.loads(io.open(os.path.join(RU_DATA, fn), encoding="utf-8-sig").read())
+    overlay = json.loads(io.open(path, encoding="utf-8-sig").read())
     real = V.FILENAME_TO_CATEGORY.get(category, category)
     cur = V.load_category(CUR_DATA, real)
     for sc in V.MERGE_SOURCES.get(real, []):
@@ -304,6 +330,19 @@ for cat, key, field, ru, en in records:
     if re.search(r"(?<![А-Яа-яЁё])(ты|тебе|тебя|тобой|твой|твоя|твоё|твои)\b", ru, re.I) and \
        re.search(r"(?<![А-Яа-яЁё])(вы|вам|вас|вами|ваш|ваша|ваше|ваши)\b", ru, re.I):
         add("ty_vy_mix", cat, key, field, ru, en)
+    # 4b. слипшееся местоимение: «тыдолжны» вместо «вы должны»
+    for m in GLUED_RE.finditer(ru):
+        if GLUED_OK.match(m.group(0)):
+            continue
+        add("pronoun_glued", cat, key, field, ru, en, m.group(0))
+    # 4c. форма 2-го лица ед.ч.: после перехода на «вы» осталось «Вы садишься»
+    for m in SING2_RE.finditer(ru):
+        if m.group(1).lower() in SING2_OK:
+            continue
+        add("verb_singular", cat, key, field, ru, en, m.group(1))
+    # 4d. императив 2-го лица ед.ч.: «Посмотри на нас» вместо «Посмотрите»
+    for m in IMP2_RE.finditer(ru):
+        add("imperative_singular", cat, key, field, ru, en, m.group(1))
     # 5. двойной пробел / пробел перед знаком / нет пробела после
     if "  " in rs:
         add("double_space", cat, key, field, ru, en)
