@@ -351,6 +351,19 @@ namespace OstraI18n
                 + "Добавь предлог в prepCases или напиши падеж явно: [" + alias + "-gen]");
         }
 
+        // Задача A2: старый пак без предложных таблиц ("genPrep"/...). Ровно
+        // одно предупреждение на падеж за запуск: перевод не ломается (текст
+        // выйдет с прежней формой -- «у его»), но в логе видно, что пак
+        // устарел и что именно добавить.
+        private static void WarnMissingPrepositionalPronouns(string caseCode)
+        {
+            WarnOnce("pronprep:" + caseCode,
+                "[i18n] в паке нет предложных форм местоимений для падежа '" + caseCode
+                + "' (ожидалась категория '" + OstraI18n.Core.PronounForms.PrepositionalCategory(caseCode)
+                + "' в pack.json -> pronounCategories): после предлога 3-е лицо подставлено БЕЗ «н-» "
+                + "(«у его» вместо «у него»). Обнови языковой пак.");
+        }
+
         // Задача A: строка категории "@у"/"@из-за" -> код падежа из таблицы
         // pack.json -> prepCases ("у" -> "gen"). Обычная категория
         // ("subj"/"obj"/"gen"/"endsadj") возвращается КАК ЕСТЬ, поэтому старый
@@ -360,7 +373,7 @@ namespace OstraI18n
         private static string PrepositionCaseCode(TokenData tokenData)
         {
             var cat = tokenData.category;
-            if (cat == null || cat.Length == 0 || cat[0] != OstraI18n.Core.PrepositionCase.Marker) return cat;
+            if (!OstraI18n.Core.PrepositionCase.IsMarked(cat)) return cat;
             var preposition = cat.Substring(1);
             string resolved;
             if (LangPack.Prepositions.TryResolve(preposition, out resolved)) return resolved;
@@ -399,9 +412,15 @@ namespace OstraI18n
 
                 t.alias = alias;
                 // Падеж подставляется как обычная категория: "[us@у]" ведёт себя
-                // точно так же, как рукописный "[us-gen]" (местоимения -- таблица
-                // pronounCategories, имена -- TokenResolver).
-                t.category = caseCode;
+                // так же, как рукописный "[us-gen]" (местоимения -- таблица
+                // pronounCategories, имена -- TokenResolver), НО маркер "@"
+                // сохраняется в категории: это единственный явный признак
+                // «падеж пришёл из предлога». По нему 3-е лицо берёт предложные
+                // формы с «н-» («у него», «с ним»), а [3rd-gen] остаётся «его»
+                // (Patches.AttemptSubstitutionPrefix + Core PronounForms).
+                t.category = caseCode != null
+                    ? OstraI18n.Core.PrepositionCase.Marker + preposition
+                    : caseCode;
                 t.output = caseCode != null
                     ? (TokenData.Output)GrammarUtils.AttemptSubstitution
                     : (TokenData.Output)GrammarUtils.AttemptProperName;
@@ -429,6 +448,10 @@ namespace OstraI18n
                 // обычный падеж, но если @-форма дошла сюда другим путём (иной
                 // парсер строк/мод), падеж подставляем здесь же -- ДО остальной
                 // логики. Для обычных токенов category == tokenData.category.
+                // fromPreposition -- явный признак (маркер "@" в категории),
+                // а не догадка по коду падежа: от него зависит выбор
+                // предложных форм 3-го лица («у него» против «его»).
+                var fromPreposition = OstraI18n.Core.PrepositionCase.IsMarked(tokenData.category);
                 var category = PrepositionCaseCode(tokenData);
 
                 if (!ent.named && ent.CondOwner != null && ent.InflectionIndex != GrammarUtils.PronounInflection.Second)
@@ -485,9 +508,21 @@ namespace OstraI18n
                     category = "objrefl";   // "он хочет его" -> "он хочет себя"
                 }
 
-                if (category != null && LangPack.Pronouns.TryGetValue(category, out var forms))
+                // Задача A2 («н-»): после @-предлога 3-е лицо требует приставки
+                // -- "у него", "с ним", "о нём". Базовые категории пака такие
+                // формы хранить не могут (они же нужны без предлога: "его нет"),
+                // поэтому выбор таблицы ("gen" или "genPrep") делает
+                // Core.PronounForms по явному признаку fromPreposition -- здесь
+                // только чтение данных пака и лог о старом паке.
+                string pronounForm = null;
+                bool prepositionalTableMissing = false;
+                var hasPronounForm = category != null && OstraI18n.Core.PronounForms.TryResolve(
+                    LangPack.Pronouns, category, idx, fromPreposition, out pronounForm, out prepositionalTableMissing);
+                if (prepositionalTableMissing) WarnMissingPrepositionalPronouns(category);
+
+                if (hasPronounForm)
                 {
-                    var ending = forms[Math.Min(idx, forms.Length - 1)];
+                    var ending = pronounForm ?? string.Empty;
                     // Окончание приклеивается к предыдущему слову, поэтому ни SetCase,
                     // ни пустую строку сюда пускать нельзя.
                     // Пустое окончание (мужской род) слово не трогает: "он радиоактивен".

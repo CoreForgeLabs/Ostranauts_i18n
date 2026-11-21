@@ -417,6 +417,129 @@ static class Program
             Eq(caseCode ?? "<null>", "gen", "[us@У]: падеж находится независимо от регистра");
         }
 
+        Console.WriteLine("Предложные формы 3-го лица («н-», Задача A2)");
+        {
+            // Таблицы читаются из НАСТОЯЩЕГО langs/ru/pack.json тем же
+            // GrammarPackLoader, что и в игре: проверяем и поддержку ключа
+            // загрузчиком, и фактическое наличие данных.
+            var ruPack = GrammarPackLoader.Load(System.IO.Path.Combine(langsDir, "ru"));
+            var cats = ruPack.Pronouns;
+
+            // (а) пак содержит предложные таблицы для всех падежей, где они нужны.
+            foreach (var prepCase in new[] { "gen", "dat", "acc", "ins", "prep" })
+            {
+                var prepCat = PronounForms.PrepositionalCategory(prepCase);
+                True(cats.ContainsKey(prepCat), "pack.json -> pronounCategories содержит '" + prepCat + "'");
+                string[] forms;
+                True(cats.TryGetValue(prepCat, out forms) && forms != null && forms.Length == 6,
+                     "'" + prepCat + "': 6 форм по лицам (я, вы, он, она, они, оно)");
+            }
+            Eq(PronounForms.PrepositionalCategory("gen"), "genPrep", "PrepositionalCategory(gen) = genPrep");
+            Eq(PronounForms.PrepositionalCategory(null) ?? "<null>", "<null>", "PrepositionalCategory(null) = null");
+
+            // «н-» стоит ровно там, где нужно: слоты 2..5 (он/она/они/оно), а у
+            // «я»/«вы» приставки не бывает никогда.
+            Eq(cats["genPrep"][0], "меня", "genPrep[я]  = меня (без «н-»)");
+            Eq(cats["genPrep"][1], "вас",  "genPrep[вы] = вас (без «н-»)");
+            Eq(cats["genPrep"][2], "него", "genPrep[он] = него");
+            Eq(cats["genPrep"][3], "неё",  "genPrep[она] = неё");
+            Eq(cats["genPrep"][4], "них",  "genPrep[они] = них");
+            Eq(cats["genPrep"][5], "него", "genPrep[оно] = него");
+            Eq(cats["datPrep"][2], "нему", "datPrep[он] = нему");
+            Eq(cats["datPrep"][4], "ним",  "datPrep[они] = ним");
+            Eq(cats["accPrep"][3], "неё",  "accPrep[она] = неё");
+            Eq(cats["insPrep"][2], "ним",  "insPrep[он] = ним");
+            Eq(cats["insPrep"][3], "ней",  "insPrep[она] = ней");
+            Eq(cats["insPrep"][4], "ними", "insPrep[они] = ними");
+            Eq(cats["prepPrep"][2], "нём", "prepPrep[он] = нём");
+            Eq(cats["prepPrep"][4], "них", "prepPrep[они] = них");
+
+            // Базовые таблицы не тронуты: те же формы нужны БЕЗ предлога.
+            Eq(cats["gen"][2], "его", "базовая gen[он] осталась 'его' (без «н-»: 'его нет')");
+            Eq(cats["dat"][2], "ему", "базовая dat[он] осталась 'ему' ('сказать ему')");
+            Eq(cats["ins"][2], "им",  "базовая ins[он] осталась 'им'");
+            Eq(cats["acc"][4], "их",  "базовая acc[они] осталась 'их'");
+
+            // Явный признак предложного падежа -- маркер "@" в категории.
+            True(PrepositionCase.IsMarked(PrepositionCase.Marker + "у"), "IsMarked('@у') = true");
+            True(!PrepositionCase.IsMarked("gen"), "IsMarked('gen') = false (рукописный падеж)");
+            True(!PrepositionCase.IsMarked(null), "IsMarked(null) = false");
+            True(!PrepositionCase.IsMarked(""), "IsMarked('') = false");
+
+            // Сквозной путь движка: разбор "[3rd@предлог]" -> падеж -> форма.
+            var prepCases = PrepositionCase.FromPack(ruPack);
+            string alias, caseCode, preposition, form;
+            bool missing;
+
+            // (б) "[3rd@у]" -> gen -> "него" ("у него").
+            True(prepCases.TryParse("3rd@у", out alias, out caseCode, out preposition), "[3rd@у] разобран");
+            True(PrepositionCase.IsMarked(PrepositionCase.Marker + preposition), "[3rd@у]: категория помечена как @-форма");
+            Eq(caseCode ?? "<null>", "gen", "[3rd@у]: падеж gen");
+            True(PronounForms.TryResolve(cats, caseCode, 2, true, out form, out missing), "[3rd@у]: форма найдена");
+            Eq(form ?? "<null>", "него", "[3rd@у] для 'он' -> 'него'");
+            Eq((preposition + " " + form) ?? "<null>", "у него", "[3rd@у]: полная строка 'у него'");
+            True(!missing, "[3rd@у]: предложная таблица есть, фолбэка не было");
+
+            // (в) "[3rd@с]" -> ins -> "ним" ("с ним").
+            True(prepCases.TryParse("3rd@с", out alias, out caseCode, out preposition), "[3rd@с] разобран");
+            Eq(caseCode ?? "<null>", "ins", "[3rd@с]: падеж ins");
+            True(PronounForms.TryResolve(cats, caseCode, 2, true, out form, out missing), "[3rd@с]: форма найдена");
+            Eq(form ?? "<null>", "ним", "[3rd@с] для 'он' -> 'ним'");
+            Eq((preposition + " " + form) ?? "<null>", "с ним", "[3rd@с]: полная строка 'с ним'");
+
+            // (г) "[3rd@для]" -> gen -> "него" ("для него").
+            True(prepCases.TryParse("3rd@для", out alias, out caseCode, out preposition), "[3rd@для] разобран");
+            Eq(caseCode ?? "<null>", "gen", "[3rd@для]: падеж gen");
+            True(PronounForms.TryResolve(cats, caseCode, 2, true, out form, out missing), "[3rd@для]: форма найдена");
+            Eq(form ?? "<null>", "него", "[3rd@для] для 'он' -> 'него'");
+
+            // (д) обычный падеж БЕЗ предлога обязан остаться без «н-».
+            True(PronounForms.TryResolve(cats, "gen", 2, false, out form, out missing), "[3rd-gen] без предлога: форма найдена");
+            Eq(form ?? "<null>", "его", "[3rd-gen] без предлога -> 'его' (без «н-»)");
+            True(!missing, "[3rd-gen] без предлога: предложная таблица не запрашивалась");
+            True(PronounForms.TryResolve(cats, "prep", 2, false, out form, out missing), "[3rd-prep] без предлога: форма найдена");
+            Eq(form ?? "<null>", "нём", "[3rd-prep] без предлога: базовая prep-форма как была");
+
+            // (е) [us@...] и [them@...] не затронуты: у «вы» приставки нет.
+            True(prepCases.TryParse("us@у", out alias, out caseCode, out preposition), "[us@у] разобран");
+            Eq(caseCode ?? "<null>", "gen", "[us@у]: падеж gen");
+            True(PronounForms.TryResolve(cats, caseCode, 1, true, out form, out missing), "[us@у]: форма найдена");
+            Eq(form ?? "<null>", "вас", "[us@у] -> 'вас' (" + "у вас" + ")");
+            True(!missing, "[us@у]: предложная таблица для 2-го лица не требуется");
+            True(prepCases.TryParse("them@с", out alias, out caseCode, out preposition), "[them@с] разобран");
+            Eq(caseCode ?? "<null>", "ins", "[them@с]: падеж ins");
+            True(PronounForms.TryResolve(cats, caseCode, 1, true, out form, out missing), "[them@с]: форма найдена");
+            Eq(form ?? "<null>", "вами", "[them@с] -> 'вами' (" + "с вами" + ")");
+            True(PronounForms.TakesPrepositionalForm("gen", 1) == false, "TakesPrepositionalForm(gen, 2-е лицо) = false");
+            True(PronounForms.TakesPrepositionalForm("gen", 2), "TakesPrepositionalForm(gen, 3-е лицо) = true");
+            True(!PronounForms.TakesPrepositionalForm("subj", 2), "роль subj (не падеж) предложных форм не имеет");
+
+            // (ж) старый пак без предложных таблиц -> прежняя форма + признак
+            // «не хватило данных», БЕЗ исключения (движок по этому признаку
+            // пишет одно предупреждение в лог).
+            var oldCats = new Dictionary<string, string[]>();
+            foreach (var kv in cats) if (!kv.Key.EndsWith(PronounForms.PrepositionalSuffix)) oldCats[kv.Key] = kv.Value;
+            Eq(oldCats.ContainsKey("genPrep") ? "yes" : "no", "no", "фолбэк-фикстура: предложных категорий нет");
+
+            var threw = false;
+            var found = false;
+            var fallbackMissing = false;
+            var fallbackForm = (string)null;
+            try { found = PronounForms.TryResolve(oldCats, "gen", 2, true, out fallbackForm, out fallbackMissing); }
+            catch (Exception ex) { threw = true; Console.WriteLine("  (неожиданное исключение: " + ex.Message + ")"); }
+            True(!threw, "старый пак без 'genPrep': исключения нет");
+            True(found, "старый пак без 'genPrep': форма всё равно подставлена");
+            Eq(fallbackForm ?? "<null>", "его", "старый пак без 'genPrep': фолбэк на базовую форму 'его'");
+            True(fallbackMissing, "старый пак без 'genPrep': признак «не хватило данных» выставлен (для предупреждения)");
+
+            // Пустые/битые данные не роняют выбор формы.
+            True(!PronounForms.TryResolve(null, "gen", 2, true, out form, out missing), "null-таблица: формы нет, исключения нет");
+            True(!PronounForms.TryResolve(cats, null, 2, true, out form, out missing), "null-падеж: формы нет, исключения нет");
+            True(!PronounForms.TryResolve(cats, "nosuchcase", 2, true, out form, out missing),
+                 "неизвестная категория: формы нет, фолбэк-признак не выставлен");
+            True(!missing, "неизвестная категория: фолбэк-признак не выставлен (это не «старый пак»)");
+        }
+
         Console.WriteLine(failed == 0 ? "ALL PASS" : failed + " FAILED");
         return failed == 0 ? 0 : 1;
     }

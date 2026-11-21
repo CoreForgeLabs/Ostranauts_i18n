@@ -11,6 +11,7 @@ QA-скан качества RU-перевода по шаблонам взаи�
   FROZEN_AUX   -- [is] + вписанное "собирается": лицо застыло в 3-м ("Ты собирается")
   FROZEN_VERB  -- глагольный токен EN потерян, вместо него намертво вписан глагол
   BAD_TOKEN    -- в RU выдуман токен, которого движок не знает -> в игру уйдёт как есть
+  BAD_PREP     -- @-сахар с предлогом не из pack.json prepCases ("[us@вжух]")
   POSSESSIVE_LOST -- EN "[X]'s" -> RU оставил [X] в именительном ("панель обогреватель")
   POS_TOKEN    -- [*-pos] даёт "твой/его" без согласования с предметом обладания
   UNTRANSLATED -- в строке есть переводимый текст, но она совпала с оригиналом
@@ -18,6 +19,11 @@ QA-скан качества RU-перевода по шаблонам взаи�
 Выход: docs/qa_grammar_report.json + сводка в stdout.
 """
 import json, io, os, re, sys, collections
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+# Единый разбор токена (алиас / алиас-категория / алиас@предлог) — см.
+# tools/token_spec.py; повторяет core/OstraI18n.Core/PrepositionCase.cs.
+import token_spec as TS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EN_DIR = os.path.join(ROOT, "langs", "en", "data")
@@ -84,7 +90,26 @@ def _mod_suffixes():
 
 MOD_SUFFIXES = _mod_suffixes()
 
+def token_problem(t):
+    """Внятная причина, почему движок не поймёт @-токен, либо None.
+
+    "[us@у]" -- не «выдуманный токен»: предлог внутри токена сам задаёт падеж
+    из pack.json -> "prepCases", поэтому отдельного суффикса у него нет и
+    дефисный разбор к нему не применяется. Отдельно от BAD_TOKEN, чтобы
+    сообщение говорило про предлог, а не про алиас."""
+    spec = TS.parse_token(t)
+    if spec is None or not spec.has_preposition or not spec.alias_known:
+        return None
+    if not spec.case_known:
+        return ("неизвестный предлог @%s в токене [%s] (нет в pack.json prepCases: "
+                "падеж не определится)" % (spec.preposition, t))
+    return None
+
+
 def known_token(t):
+    spec = TS.parse_token(t)
+    if spec is not None and spec.has_preposition and spec.alias_known:
+        return spec.case_known          # известный предлог -> падеж детерминирован
     if t in EN_TOKENS or t in VERB_KEYS or t.split(".")[0] in VERB_KEYS:
         return True
     # [them-gen] и подобные: базу знаем из EN, падеж добавлен модом.
@@ -153,7 +178,18 @@ def scan_file(name):
                 % ", ".join("[%s]" % t for t in sorted(set(lost_verbs))[:3]))
 
         # 3. Выдуманные токены: движок их не резолвит, уйдут в игру как есть.
-        bad = [t for t in ru_tokens if not known_token(t)]
+        #    @-сахар с предлогом не из prepCases -- отдельный вид находки:
+        #    токен легален по синтаксису, но падеж не выведется.
+        bad_prep = []
+        bad = []
+        for t in ru_tokens:
+            problem = token_problem(t)
+            if problem:
+                bad_prep.append(problem)
+            elif not known_token(t):
+                bad.append(t)
+        if bad_prep:
+            add("BAD_PREP", "; ".join(sorted(set(bad_prep))[:3]))
         if bad:
             add("BAD_TOKEN", "движок не знает: %s"
                 % ", ".join("[%s]" % t for t in sorted(set(bad))[:3]))
@@ -231,7 +267,7 @@ def main():
     print("находок:", len(all_f))
     if exempt:
         print("  POS_TOKEN снято по allowlist (обладатель = подлежащее / идиома):", len(exempt))
-    order = ["VERB_SWAPPED", "FROZEN_AUX", "FROZEN_VERB", "BAD_TOKEN",
+    order = ["VERB_SWAPPED", "FROZEN_AUX", "FROZEN_VERB", "BAD_TOKEN", "BAD_PREP",
              "POSSESSIVE_LOST", "POS_TOKEN", "UNTRANSLATED"]
     for k in order:
         if by_kind.get(k):

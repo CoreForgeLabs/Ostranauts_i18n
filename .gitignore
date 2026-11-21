@@ -49,8 +49,13 @@ tools/*
 !tools/import_old_translation.py
 !tools/grammar_verify.py
 !tools/token_vocab_check.py
+!tools/token_spec.py
 tools_cs/
-docs/
+docs/*
+!docs/notes/
+# в истории нужен только справочник по грамматике, остальные заметки локальные
+docs/notes/*
+!docs/notes/GRAMMAR_RULES.md
 patches/
 memory*.txt
 analyze_*.py

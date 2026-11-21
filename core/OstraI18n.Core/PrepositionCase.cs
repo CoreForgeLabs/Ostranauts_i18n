@@ -36,6 +36,19 @@ namespace OstraI18n.Core
         /// Маркер сахара в токене: "[us@у]" -> "us" + Marker + "у".
         public const char Marker = '@';
 
+        /// Явный признак «падеж пришёл из @-предлога», а не написан руками.
+        ///
+        /// Движок сохраняет маркер "@" прямо в категории токена
+        /// (Patches.PrepareTokenPrepositionPrefix: "[3rd@у]" -> category
+        /// "@у"), и этот признак переживает путь до подстановки. По нему
+        /// 3-е лицо берёт предложные формы («у него»), а обычный
+        /// "[3rd-gen]" остаётся «его». Угадывать по коду падежа нельзя:
+        /// один и тот же "gen" приходит и от "@у", и от рукописного падежа.
+        public static bool IsMarked(string category)
+        {
+            return !string.IsNullOrEmpty(category) && category[0] == Marker;
+        }
+
         private static readonly Dictionary<string, string> SharedEmpty =
             new Dictionary<string, string>(StringComparer.Ordinal);
 

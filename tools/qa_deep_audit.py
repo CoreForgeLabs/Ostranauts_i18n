@@ -12,6 +12,8 @@ import io, json, os, re, sys, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import validate_content_overlay as V
+# Единый разбор токена (@-сахар "[us@у]" / старый "[us-gen]") — tools/token_spec.py.
+import token_spec as TS
 
 ROOT = V.ROOT
 RU_DATA = V.RU_DATA
@@ -264,11 +266,17 @@ FINITE3_RE = re.compile(r"[а-яё]*(?:[еиё]т|[ую]т|[ая]т)$")
 # Предлоги, требующие косвенного падежа. Голый [us]/[them]/[3rd] -- это
 # ИМЕНИТЕЛЬНЫЙ: «с [3rd]» даст «с он» вместо «с ним». Падежные токены
 # ([3rd-gen], [us-dat], [them-ins], [3rd-prep], ...) -- законны и не ругаются.
-PREP_CASE_STRICT = (
+# Таблица живёт в данных (pack.json -> "prepCases", см. tools/token_spec.py), а
+# не в коде: список ниже -- только резерв на случай старой раскладки без
+# prepCases (как PrepositionCase.Empty в движке).
+_FALLBACK_PREPS = (
     "у", "от", "для", "без", "из", "до", "около", "после", "кроме", "против",
     "к", "по", "благодаря", "согласно", "с", "со", "над", "перед", "между",
     "о", "об", "при",
 )
+# Длинные предлоги первыми: иначе "из" съест "из-за" (дефис в предлоге --
+# штатный случай @-сахара, "[3rd@из-за]").
+PREP_CASE_STRICT = tuple(sorted(TS.PREP_CASES, key=len, reverse=True)) or _FALLBACK_PREPS
 # в/на/за/под управляют двумя падежами (куда? где?), поэтому здесь предупреждение
 # слабее -- в записи отчёта ставится ambiguous=true.
 PREP_CASE_AMBIG = ("в", "на", "за", "под")
@@ -281,6 +289,20 @@ def _prep_re(preps):
 
 PREP_STRICT_RE = _prep_re(PREP_CASE_STRICT)
 PREP_AMBIG_RE = _prep_re(PREP_CASE_AMBIG)
+
+
+def _first_outside_at_token(value, regex):
+    """Первое совпадение регулярки, НЕ попавшее внутрь @-токена.
+
+    У "[us@у]" предлог стоит внутри самого токена и падеж из него уже выведен
+    (prepCases), поэтому «предлог + голое подлежащее» на нём -- ложная
+    находка: отдельного слова-предлога в тексте нет."""
+    spans = TS.prep_token_spans(value)
+    for m in regex.finditer(value):
+        if TS.in_spans(m.start(), spans):
+            continue
+        return m
+    return None
 
 records = []      # (category, key, field, ru, en)
 cats = {}
@@ -474,15 +496,24 @@ for cat, key, field, ru, en in records:
         if m and not FINITE3_RE.match(m.group(1).lower()):
             add("participle_without_gender", cat, key, field, ru, en, m.group(1))
     # 12d. предлог + голый [us]/[them]/[3rd] (именительный) вместо падежного токена
-    m = PREP_STRICT_RE.search(ru)
+    m = _first_outside_at_token(ru, PREP_STRICT_RE)
     if m:
         add("prep_case_mismatch", cat, key, field, ru, en,
             "%s + %s" % (m.group(1).lower(), m.group(2)), ambiguous=False)
     else:
-        m = PREP_AMBIG_RE.search(ru)
+        m = _first_outside_at_token(ru, PREP_AMBIG_RE)
         if m:
             add("prep_case_mismatch", cat, key, field, ru, en,
                 "%s + %s" % (m.group(1).lower(), m.group(2)), ambiguous=True)
+    # 12e. @-сахар: падеж детерминирован предлогом (prepCases). Если предлога в
+    #      таблице нет, падеж НЕ выводится (движок молча поставит именительный) --
+    #      это отдельная находка unknown_preposition, а не «несовпадение падежа»,
+    #      чтобы её не путали с 12d и чтобы аудит не падал на незнакомых данных.
+    for mt, spec in TS.iter_prep_tokens(ru):
+        if spec.alias_known and not spec.case_known:
+            add("unknown_preposition", cat, key, field, ru, en,
+                "неизвестный предлог @%s в токене %s (нет в pack.json prepCases)"
+                % (spec.preposition, mt.group(0)))
 
 # 13. Строки интерфейса (langs/ru/strings.json) -- отдельная плоскость: у них
 # нет пары «объект+поле», зато есть ␞Действие␞: это НЕ текст, а ссылка на текущую

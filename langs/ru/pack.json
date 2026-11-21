@@ -2,7 +2,8 @@
   "code": "ru",
   "name": "Russian",
   "_notes": {
-    "pronounCategories.gen": "Task 6.4: deliberately IDENTICAL to 'obj'. Russian personal pronouns are syncretic for accusative/genitive (меня/вас/его/её/их/его serve BOTH cases) -- this is not a placeholder or a copy/paste mistake, do not 'fix' it into separate data. This category only fires for the PRONOUN branch of Patches.AttemptSubstitutionPrefix (subsequent mentions of an entity); the first-mention/named-object branch instead calls LangPack.Resolver (TokenResolver, Task 6.3) against named_forms.json for real per-noun genitive declension (e.g. Стеллаж -> Стеллажа). This key is ignored by GrammarPackLoader (only known top-level fields are read)."
+    "pronounCategories.gen": "Task 6.4: deliberately IDENTICAL to 'obj'. Russian personal pronouns are syncretic for accusative/genitive (меня/вас/его/её/их/его serve BOTH cases) -- this is not a placeholder or a copy/paste mistake, do not 'fix' it into separate data. This category only fires for the PRONOUN branch of Patches.AttemptSubstitutionPrefix (subsequent mentions of an entity); the first-mention/named-object branch instead calls LangPack.Resolver (TokenResolver, Task 6.3) against named_forms.json for real per-noun genitive declension (e.g. Стеллаж -> Стеллажа). This key is ignored by GrammarPackLoader (only known top-level fields are read).",
+    "pronounCategories.genPrep": "Задача A2: предложные формы личных местоимений 3-го лица ('н-': у него / к нему / с ним / о нём / в него). Парные к gen/dat/acc/ins/prep категории, те же 6 слотов по лицам (я, вы, он, она, они, оно). Нужны потому, что базовые таблицы хранят формы БЕЗ 'н-' -- они же обязаны работать без предлога ('его нет', 'сказать ему'). Берутся ТОЛЬКО когда падеж пришёл из @-предлога (движок сохраняет маркер '@' в категории токена) и только для 3-го лица; [3rd-gen] без предлога по-прежнему даёт 'его'. Старый пак без этих ключей -> прежние формы + одно предупреждение в лог, без исключения."
   },
   "you": "вы",
   "cases": [
@@ -121,6 +122,46 @@
       "им"
     ],
     "prep": [
+      "мне",
+      "вас",
+      "нём",
+      "ней",
+      "них",
+      "нём"
+    ],
+    "genPrep": [
+      "меня",
+      "вас",
+      "него",
+      "неё",
+      "них",
+      "него"
+    ],
+    "datPrep": [
+      "мне",
+      "вам",
+      "нему",
+      "ней",
+      "ним",
+      "нему"
+    ],
+    "accPrep": [
+      "меня",
+      "вас",
+      "него",
+      "неё",
+      "них",
+      "него"
+    ],
+    "insPrep": [
+      "мной",
+      "вами",
+      "ним",
+      "ней",
+      "ними",
+      "ним"
+    ],
+    "prepPrep": [
       "мне",
       "вас",
       "нём",

@@ -21,6 +21,10 @@ from import_old_translation import (  # noqa: E402
     load_category, load_simple_category, CUR_DATA, GAME, TRANSLATABLE, SIMPLE_SCHEMAS, output_category_for,
     PLACEHOLDER_RE, TAG_RE,
 )
+# Task A (@-сахар): разбор токена (алиас / алиас-категория / алиас@предлог)
+# вынесен в общий tools/token_spec.py — тот же разбор, что в движке
+# (core/OstraI18n.Core/PrepositionCase.cs), и тот же, что у остальных QA-скриптов.
+import token_spec as TS  # noqa: E402
 
 # category simple-формата (например "conditions_simple") -> категория, в файл которой
 # она сливается ("conditions") — обратная сторона той же карты, что и в
@@ -84,8 +88,17 @@ TOKEN_RE = re.compile(r"\[([^\[\]]+)\]")
 def _is_token_candidate(content):
     """True если содержимое скобок ВООБЩЕ может быть игровым токеном (ASCII-
     идентификаторного вида), а не просто декоративными квадратными скобками
-    вокруг обычного RU-текста (см. TOKEN_RE)."""
-    return bool(content) and all(ord(ch) < 128 for ch in content)
+    вокруг обычного RU-текста (см. TOKEN_RE).
+
+    Исключение — @-сахар: "[us@у]" состоит из ASCII-алиаса И кириллического
+    предлога, поэтому проверка "все символы < 128" отбрасывала его как
+    декоративные скобки, и такой токен вообще не доходил до token_check().
+    Условие «алиас известен движку» обязательно: иначе "[user@games]" в
+    ремарке стал бы токеном и дал бы ложную ошибку."""
+    if TS.is_ascii_token(content):
+        return True
+    spec = TS.parse_token(content, aliases=ALIASES)
+    return bool(spec is not None and spec.has_preposition and spec.alias_known)
 
 
 # Функциональные литералы из PrepareToken() (decompiled/DataHandler.cs:3146-3211)
@@ -198,6 +211,12 @@ def token_check(ru_val, en_val):
         английский fallback в рантайме — VerbPrefix в Patches.cs, WARNING,
         не ERROR), ИЛИ
       - токен из ОДНОЙ части и эта часть — alias (голый '[them]').
+    Для @-сахара ('[us@у]', '[them@с]', '[3rd@из-за]') действует отдельное
+    правило: дефисного разбора тут нет вовсе, падеж выводится из pack.json ->
+    "prepCases" (см. tools/token_spec.py и PrepositionCase.cs). Предлог из
+    таблицы = падеж детерминирован, ошибки нет; предлога нет в таблице — ERROR
+    «неизвестный предлог @X в токене» (раньше такое сообщалось бы как
+    «неизвестный алиас us@у», что уводило переводчика не туда).
     Иначе — ERROR (ни alias, ни category, ни verb, ни functional-литерал не
     матчат ни одну часть токена — движок оставит битые квадратные скобки
     видимыми в UI, см. PrepareInflectedString's "token made without output").
@@ -212,6 +231,20 @@ def token_check(ru_val, en_val):
             continue  # декоративные скобки вокруг обычного RU-текста, не токен
         if content in en_tokens_raw:
             continue  # не тронуто переводчиком — унаследованная проблема EN, не наша
+
+        # @-сахар ("[us@у]", "[them@с]", "[3rd@из-за]"): падеж выводится из
+        # таблицы prepCases, а НЕ из "-", поэтому дефисный разбор к нему не
+        # применяется — иначе "us@у" выглядел бы неизвестным алиасом.
+        spec = TS.parse_token(content, aliases=ALIASES)
+        if spec is not None and spec.has_preposition:
+            if not spec.case_known:
+                errors.append(
+                    "неизвестный предлог @%s в токене '[%s]': его нет в prepCases "
+                    "(langs/ru/pack.json), поэтому падеж не определится и слово получит "
+                    "именительный. Добавь предлог в prepCases или напиши падеж явно "
+                    "('[%s-gen]' и т.п.)"
+                    % (spec.preposition, content, spec.alias))
+            continue  # предлог известен -> падеж детерминирован, ошибки нет
 
         parts = content.split("-")
         kinds = [_classify_part(p) for p in parts]
