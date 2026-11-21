@@ -2,24 +2,12 @@
   "_comment": "RU verb paradigms v1. Key=EN template token. present=[I,you,he,she,they,it]",
   "is": {
     "kind": "copula",
-    "omitPresent": true,
-    "past": [
-      "был",
-      "была",
-      "было",
-      "были"
-    ]
+    "omitPresent": true
   },
   "is.cop": {
     "_comment": "Task 6.5: explicit pure-copula sense, identical paradigm to 'is'. New translations that specifically mean 'to be [adjective/noun]' (not 'to be about to X') should prefer this key over the overloaded plain 'is' so intent is unambiguous in the source text; existing '[is]' usages are untouched.",
     "kind": "copula",
-    "omitPresent": true,
-    "past": [
-      "был",
-      "была",
-      "было",
-      "были"
-    ]
+    "omitPresent": true
   },
   "is.aux": {
     "_comment": "Task 6.5: 'to be going to / to be about to' auxiliary sense. Unlike 'is'/'is.cop' this is a REAL present-tense verb ('собираться'), not an omitted copula -- English 'is going to demolish' needs an actual Russian verb, not silence.",

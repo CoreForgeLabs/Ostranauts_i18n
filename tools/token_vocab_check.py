@@ -43,6 +43,15 @@ print("наших грамматических:", sorted({s for s in pron} | cas
 # 2) что используем мы
 bad = collections.defaultdict(list); used = collections.Counter()
 bad_note = {}; prep_used = collections.Counter()
+# 3) данные глаголов: поле "past" движок не читает (GRAMMAR_RULES.md 4.1).
+# Прошедшее время задаётся отдельным ключом (was/had) + [X-ends]/[X-endsrefl],
+# поэтому "past" в verbs.json -- мёртвые данные: без этой проверки прошедшее
+# время молча не применится, и никто не заметит.
+for _key, _vf in (VERBS or {}).items():
+    if isinstance(_vf, dict) and ("past" in _vf or "Past" in _vf):
+        bad["past-field:" + _key].append("verbs.json")
+        bad_note["past-field:" + _key] = ("поле past не читается движком; "
+                                          "прошедшее время -- ключ was/had + [X-ends]")
 for root, _, files in os.walk(os.path.join(BASE, "data")):
     for f in files:
         if not f.endswith(".json"): continue
