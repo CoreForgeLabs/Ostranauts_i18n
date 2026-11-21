@@ -409,6 +409,33 @@ for cat, key, field, ru, en in records:
             if not (joined_ok or spelled_ok or (extra_ok and missing_ok)):
                 add("numbers", cat, key, field, ru, en, "%s vs %s" % (d_ru, d_en))
 
+# 13. Строки интерфейса (langs/ru/strings.json) -- отдельная плоскость: у них
+# нет пары «объект+поле», зато есть ␞Действие␞: это НЕ текст, а ссылка на текущую
+# привязку клавиши. Если перевод потерял токен или вписал вместо него «[Esc]»,
+# игра не подставит клавишу и в подсказке останется пустота или «--».
+def _audit_ui_strings():
+    en_path = os.path.join(V.CUR_DATA, "strings", "strings.json")
+    ru_path = os.path.join(ROOT, "langs", "ru", "strings.json")
+    if not (os.path.exists(en_path) and os.path.exists(ru_path)):
+        return
+    en_raw = json.loads(io.open(en_path, encoding="utf-8-sig").read())
+    vals = en_raw[0]["aValues"] if isinstance(en_raw, list) and en_raw else []
+    en_pairs = dict(zip(vals[0::2], vals[1::2]))
+    ru_pairs = json.loads(io.open(ru_path, encoding="utf-8-sig").read())
+    for key, en in en_pairs.items():
+        if not isinstance(en, str) or "\u241e" not in en:
+            continue
+        ru = ru_pairs.get(key)
+        if not isinstance(ru, str):
+            add("hotkey_token", "strings", key, "strings", "", en, "нет перевода")
+            continue
+        et, rt = ESC_RE.findall(en), ESC_RE.findall(ru)
+        if et != rt:
+            add("hotkey_token", "strings", key, "strings", ru, en,
+                "EN %s vs RU %s" % (et, rt))
+
+_audit_ui_strings()
+
 # Принятые исключения: расхождение заложено в САМИХ EN-данных игры, перевод
 # повторяет ключ, а не опечатку оригинала. Такие записи не считаем дефектом,
 # но и не прячем: они уходят в отдельный блок отчёта "acknowledged".
