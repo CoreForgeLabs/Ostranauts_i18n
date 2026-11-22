@@ -586,6 +586,22 @@ namespace OstraI18n
                     + " | nonhuman " + (nonhuman != null ? nonhuman.ShortName : "NULL")
                     + " | you " + (you != null ? you.ShortName : "NULL"));
 
+                // Живая сверка: что РЕАЛЬНО лежит в dictConds после оверлея.
+                // Без этого нельзя понять, почему подсказка в окне создания
+                // персонажа показывает английский текст при русском файле данных.
+                try
+                {
+                    string Probe(string id)
+                    {
+                        if (DataHandler.dictConds == null) return id + "=<нет словаря>";
+                        if (!DataHandler.dictConds.TryGetValue(id, out var jc) || jc == null) return id + "=<нет записи>";
+                        return id + "={" + jc.strNameFriendly + " | " + jc.strDesc + "}";
+                    }
+                    sb.AppendLine("LIVE " + Probe("IsGregarious"));
+                    sb.AppendLine("LIVE " + Probe("IsShy"));
+                    sb.AppendLine("LIVE " + Probe("IsTidy"));
+                }
+                catch (Exception ex) { sb.AppendLine("LIVE probe error: " + ex.Message); }
                 var src = Path.Combine(DataDir.Value, "langs", LangPack.Code, "data", "conditions.json");
                 if (!File.Exists(src)) { sb.AppendLine("ABORT: no " + src); File.WriteAllText(outPath, sb.ToString()); return; }
                 var doc = LitJson.JsonMapper.ToObject(File.ReadAllText(src));
@@ -705,6 +721,11 @@ namespace OstraI18n
                         if (row == null || !row.IsObject) continue;
                         foreach (var field in new string[] { "strTitle", "strDesc" })
                         {
+                            // LitJson-индексатор бросает KeyNotFoundException на
+                            // отсутствующем поле -- сначала проверяем ключ.
+                            bool hasField = false;
+                            foreach (var k in row.Keys) { if (k == field) { hasField = true; break; } }
+                            if (!hasField) continue;
                             var dv = row[field];
                             if (dv == null || !dv.IsString) continue;
                             var text = (string)dv;

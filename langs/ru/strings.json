@@ -881,7 +881,7 @@
  "GUI_SHIPEDIT_EYEDROPPER2": " + Л-Клик",
  "GUI_SHIPEDIT_REPLACE_FLOORS": "Заменить XXX выбранных полов курсором.",
  "GUI_SHIPEDIT_REPLACE_WALLS": "Заменить XXX выбранных стен курсором.",
- "GUI_SOCIAL_END_CONVERSATION": "<align=\"center\"><s>—                              -</s></align>",
+ "GUI_SOCIAL_END_CONVERSATION": "<align=\"center\"><s>-                              -</s></align>",
  "GUI_SOCIAL_NONE_REVEALED": "Пока ничего не раскрыто",
  "GUI_SOCIAL_WARN_EXIT_BODY": "Принудительно завершает разговор. Может иметь негативные последствия или сломать некоторые диалоги.\nТолько для экстренных случаев.",
  "GUI_SOCIAL_WARN_EXIT_TITLE": "ВНИМАНИЕ",

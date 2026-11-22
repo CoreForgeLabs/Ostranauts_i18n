@@ -2491,6 +2491,30 @@ namespace OstraI18n
             return false;
         }
 
+        // Английские глаголы, которые игра пишет в лог словами. Последний шанс:
+        // если движок не отдал ни предметов, ни цели, шаблон собрать нельзя, но
+        // глагол всё равно обязан стать русским.
+        private static readonly string[,] _logVerbFragments =
+        {
+            { " gains ", "gain" }, { " gives ", "give" },
+            { " takes ", "take" }, { " loses ", "lose" },
+        };
+
+        private static string ReplaceLogVerbFragments(string msg, CondOwner subj)
+        {
+            if (string.IsNullOrEmpty(msg)) return msg;
+            for (int i = 0; i < _logVerbFragments.GetLength(0); i++)
+            {
+                string en = _logVerbFragments[i, 0];
+                if (msg.IndexOf(en, StringComparison.Ordinal) < 0) continue;
+                if (!TryGetVerb(_logVerbFragments[i, 1], out var vf) || vf.Present == null || vf.Present.Length == 0) continue;
+                bool isYou = subj != null && string.Equals(subj.ShortName, LangPack.YouWord, StringComparison.OrdinalIgnoreCase);
+                string form = GrammarUtils.SetCase(vf.Present[isYou ? 1 : Math.Min(2, vf.Present.Length - 1)]);
+                msg = msg.Replace(en, " " + form + " ");
+            }
+            return msg;
+        }
+
         private static string ProcessI18nTags(string text, CondOwner subject)
         {
             text = System.Text.RegularExpressions.Regex.Replace(text, @"<verb:(.*?)>", m =>
@@ -2587,24 +2611,49 @@ namespace OstraI18n
 
                     if (templateKey != null)
                     {
+                        // Английская строка — единственный источник деталей, когда движок
+                        // не собрал список предметов. Разбираем её ВСЕГДА: пустой itemsStr
+                        // давал в логе обрубок («Вен Фан получает .»), из-за которого строки
+                        // выглядели пропавшими.
+                        string rxSubj = null, rxItem = null, rxTgt = null;
+                        var m = System.Text.RegularExpressions.Regex.Match(
+                            strMsg, @"^(.*?) (gains|gives|takes|loses) (.*?)(?: (to|from) (.*?))?\.$");
+                        if (m.Success)
+                        {
+                            rxSubj = m.Groups[1].Value;
+                            rxItem = m.Groups[3].Value;
+                            if (m.Groups[5].Success) rxTgt = m.Groups[5].Value;
+                        }
+
                         string itemsStr = "";
                         if (items != null && items.Count > 0)
-                        {
                             itemsStr = string.Join(", ", items.Select(i => (i.strName ?? "") + "|" + (i.ShortName ?? "")));
-                        }
-                        else
-                        {
-                            var match = System.Text.RegularExpressions.Regex.Match(strMsg, @"^(.*?) (gains|gives|takes|loses) (.*?)(?: (to|from) (.*?))?\.$");
-                            if (match.Success) itemsStr = match.Groups[3].Value;
-                        }
+                        if (itemsStr.Length == 0) itemsStr = rxItem ?? "";
 
                         string targetStr = "";
                         if (target != null) targetStr = (target.strName ?? "") + "|" + (target.ShortName ?? "");
+                        if (targetStr.Length == 0) targetStr = rxTgt ?? "";
+
+                        string subjStr = (subject != null && !string.IsNullOrEmpty(subject.ShortName))
+                            ? subject.ShortName : (rxSubj ?? "");
+                        var subjCO = subject ?? __instance;
+
+                        bool needsTarget = templateKey == "InteractionLog_Gives" || templateKey == "InteractionLog_Takes";
+                        if (subjStr.Length == 0 || itemsStr.Length == 0 || (needsTarget && targetStr.Length == 0))
+                        {
+                            // Детали восстановить не удалось: не сочиняем обрубок, а
+                            // переводим хотя бы глагол — строка остаётся видимой целиком,
+                            // а в дамп попадает для следующего прохода по данным.
+                            I18n.RecordMixed("LOG_INCOMPLETE", strMsg);
+                            strMsg = ReplaceLogVerbFragments(strMsg, subjCO);
+                            return true;
+                        }
 
                         string template = LangPack.Strings.TryGetValue(templateKey, out var t) ? t : defaultTemplate;
-                        string formatted = string.Format(template, subject.ShortName, itemsStr, targetStr);
+                        string formatted = string.Format(template, subjStr, itemsStr, targetStr);
 
-                        strMsg = ProcessI18nTags(formatted, subject);
+                        strMsg = ProcessI18nTags(formatted, subjCO);
+                        I18n.RecordMixed("LOG_RESULT", strMsg);
                         return true;
                     }
                 }
@@ -2633,6 +2682,9 @@ namespace OstraI18n
                     if (strMsg.IndexOf(' ') >= 0)
                     {
                         try { I18n.RecordUntranslated("LOG", strMsg); } catch { }
+                        // Заодно ловим смешанные строки: одна кириллица в них уже есть,
+                        // поэтому RecordUntranslated их молча выбрасывал.
+                        try { I18n.RecordMixed("LOG_MIXED", strMsg); } catch { }
                     }
                 }
             }

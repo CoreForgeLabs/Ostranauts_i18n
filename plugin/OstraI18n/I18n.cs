@@ -76,6 +76,35 @@ namespace OstraI18n
             }
         }
 
+        /// Записывает в дамп строку, которая осталась СМЕШАННОЙ: русский текст с
+        /// английским словом внутри. RecordUntranslated такие отбрасывает (в них есть
+        /// кириллица), а именно они и выдают утечки вроде «Вен Фан gains стимулятор».
+        public static void RecordMixed(string type, string text)
+        {
+            if (string.IsNullOrEmpty(text) || string.IsNullOrEmpty(_dumpFilePath)) return;
+            var clean = text.Trim();
+            if (clean.Length < 3 || !HasLatinWord(clean)) return;
+
+            var key = type + "\t" + clean;
+            if (!_untranslatedDump.TryAdd(key, true)) return;
+            try { File.AppendAllText(_dumpFilePath, "[" + type + "] " + clean + "\n"); } catch { }
+        }
+
+        private static bool HasLatinWord(string s)
+        {
+            int run = 0;
+            for (int i = 0; i < s.Length; i++)
+            {
+                char c = s[i];
+                if ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z'))
+                {
+                    if (++run >= 3) return true;
+                }
+                else run = 0;
+            }
+            return false;
+        }
+
         /// Вызывается из подменённого IL. Никогда не бросает исключений.
         public static string Get(string key)
         {
