@@ -3194,7 +3194,7 @@
   },
   "IsIntelligentBeing": {
     "strNameFriendly": "Разумное существо",
-    "strDesc": "[us] — разумным существом и может понимать назначение инструментов, намерения и т. д. То есть не животное, насекомое и т. п. Используется в ИИ боя."
+    "strDesc": "[us] — разумное существо и может понимать назначение инструментов, намерения и т. д. То есть не животное, насекомое и т. п. Используется в ИИ боя."
   },
   "IsInUse": {
     "strNameFriendly": "Используется",
@@ -3854,7 +3854,7 @@
   },
   "IsEVAHUD": {
     "strNameFriendly": "HUD для ВКД",
-    "strDesc": "[us] can иметь включенный HUD для ВКД."
+    "strDesc": "[us] [can] иметь включённый HUD для ВКД."
   },
   "IsEVASuit": {
     "strNameFriendly": "Скафандр для ВКД",
@@ -4836,7 +4836,7 @@
   },
   "IsSpriteSheetAffect": {
     "strNameFriendly": "Влияет на спрайт-листы",
-    "strDesc": "[us] — спрайт-лист или может изменять окружающие объекты спрайт-листов."
+    "strDesc": "[us] — спрайт-лист, который может изменять окружающие объекты спрайт-листов."
   },
   "IsStabilizerActive": {
     "strNameFriendly": "Стабилизатор",
@@ -5992,11 +5992,11 @@
     "strNameFriendly": "Чувствует общительность"
   },
   "IsHealerFast": {
-    "strDesc": "[us] — быстро заживает.",
+    "strDesc": "[us] [recovers] быстро.",
     "strNameFriendly": "Быстрое заживление"
   },
   "IsHealerSlow": {
-    "strDesc": "[us] — медленно заживает.",
+    "strDesc": "[us] [recovers] медленно.",
     "strNameFriendly": "Медленное заживление"
   },
   "IsHeartbeat": {
@@ -8713,11 +8713,11 @@
     "strNameFriendly": "Чувствует застенчивость"
   },
   "IsSleeperHeavy": {
-    "strDesc": "[us] — крепко спит.",
+    "strDesc": "[us] [has] крепкий сон.",
     "strNameFriendly": "Крепкий сон"
   },
   "IsSleeperLight": {
-    "strDesc": "[us] — чутко спит.",
+    "strDesc": "[us] [has] чуткий сон.",
     "strNameFriendly": "Чуткий сон"
   },
   "IsSlovenly": {

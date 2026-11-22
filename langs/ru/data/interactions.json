@@ -4536,7 +4536,7 @@
   },
   "PLOT_MessengerRomantic_StartTrigger": {
     "strTitle": "Триггер начала сюжета романтических проблем Messenger",
-    "strDesc": "[them] [reaches] out к [us-dat], ища помощи в поиске пары. «Загляни ко мне, когда будет свободная минутка»"
+    "strDesc": "[them] [reaches] к [us-dat], ища помощи в поиске пары. «Загляни ко мне, когда будет свободная минутка»"
   },
   "PLOT_MessengerRomantic_StartTriggerRepeat": {
     "strTitle": "Триггер начала сюжета романтических проблем Messenger",
@@ -4544,7 +4544,7 @@
   },
   "PLOT_MessengerRomantic_StartTriggerFirst": {
     "strTitle": "Триггер начала сюжета романтических проблем Messenger",
-    "strDesc": "[them] [reaches] out к [us-dat], ища помощи в поиске пары. «Загляни ко мне, когда будет свободная минутка»"
+    "strDesc": "[them] [reaches] к [us-dat], ища помощи в поиске пары. «Загляни ко мне, когда будет свободная минутка»"
   },
   "PLOT_MessengerRomantic_StartTriggerFollow": {
     "strTitle": "Триггер продолжения начала сюжета романтических проблем Messenger"
@@ -4768,7 +4768,7 @@
   },
   "PLOT_MessengerTechnical_StartTrigger": {
     "strTitle": "Триггер начала сюжета технических проблем Messenger",
-    "strDesc": "[them] [reaches] out к [us-dat], ища помощи с технической проблемой. [them-subj] с нетерпением ждет встречи, когда вы будете в одном районе."
+    "strDesc": "[them] [reaches] к [us-dat], ища помощи с технической проблемой. [them-subj] с нетерпением ждет встречи, когда вы будете в одном районе."
   },
   "PLOT_MessengerTechnical_StartTriggerRepeat": {
     "strTitle": "Триггер начала сюжета юридических проблем Messenger",
@@ -4776,7 +4776,7 @@
   },
   "PLOT_MessengerTechnical_StartTriggerFirst": {
     "strTitle": "Триггер начала сюжета юридических проблем Messenger",
-    "strDesc": "[them] [reaches] out к [us-dat], ища помощи с технической проблемой. [them-subj] с нетерпением ждет встречи, когда вы будете в одном районе."
+    "strDesc": "[them] [reaches] к [us-dat], ища помощи с технической проблемой. [them-subj] с нетерпением ждет встречи, когда вы будете в одном районе."
   },
   "PLOT_MessengerTechnical_Offer": {
     "strTitle": "Спросить о технических проблемах",
@@ -5056,7 +5056,7 @@
   },
   "Plot_Whodunnit_ReportMurderToOKLGLEODeadPirate": {
     "strTitle": "Скатертью дорога",
-    "strDesc": "[us] [exults], что [3rd] больше не [is] угрозой, и с радостью выплачивает [them-dat] причитающуюся награду.\nЗакройте расследование через файл дела."
+    "strDesc": "[us] [exults], что [3rd] больше не [is] угроза, и с радостью выплачивает [them-dat] причитающуюся награду.\nЗакройте расследование через файл дела."
   },
   "Plot_Whodunnit_ReportMurderToOKLGLEODeadPirateShim": {
     "strTitle": "Шим отчета об инциденте",
@@ -18179,7 +18179,7 @@
   },
   "PLOT_MedHeist_StartTriggerShim": {
     "strTitle": "Триггер начала сюжета Медицинского Ограбления",
-    "strDesc": "[us] [reaches] out и [says], что [us-subj] скоро [will] лично подойдет к [them-dat] по поводу чего-то важного."
+    "strDesc": "[us] [reaches] и [says], что [us-subj] скоро [will] лично подойдет к [them-dat] по поводу чего-то важного."
   },
   "PLOT_MedHeist_ApproachTrigger": {
     "strTitle": "Триггер сцены подхода Medheist",
@@ -18203,7 +18203,7 @@
   },
   "PLOT_MedHeist_SupportReturn_FailTrigger": {
     "strTitle": "Триггер сцены провала возврата Medheist",
-    "strDesc": "[us] [finds] out, как прошел план для [them-gen]."
+    "strDesc": "[us] [learns], как прошёл план для [them-gen]."
   },
   "STKShipSurrender_PlayerDemand_Gambit_DemandMoney_Allow_1M": {
     "strTitle": "Дать $1 млн",

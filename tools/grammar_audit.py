@@ -23,9 +23,17 @@ PACK = json.load(open(os.path.join(RU, 'pack.json'), encoding='utf-8-sig'))
 PREP_CASES = {k.lower() for k in PACK.get('prepCases', {}) if not k.startswith('_')}
 DUAL = {k.lower() for k in PACK.get('dualPrepCases', {}) if not k.startswith('_')}
 KNOWN_PREPS = PREP_CASES | DUAL
+# Слова, которые pymorphy3 разбирает как творительный падеж, но по роли
+# это предикативные наречия: "Вы родом из НК", "Вы женаты" -- не ошибка.
+# Намеренная латиница: имена префабов, бренды, названия гонок.
+LATIN_ALLOWED = {'bartop', 'mio', 'blank', 'adre', 'gig', 'nexus', 'neXus'.lower(), 'release', 'tension'}
+
+PREDICATIVE_ADVERBS = {'родом', 'женат', 'женаты', 'замужем', 'похож', 'похожа', 'похожи'}
 PREPS = {'в', 'во', 'на', 'с', 'со', 'к', 'ко', 'о', 'об', 'обо', 'от', 'до', 'из', 'у',
          'за', 'под', 'над', 'по', 'при', 'без', 'для', 'через', 'про', 'между', 'перед'}
 
+TOKEN_RE = re.compile(r'\[[^\]]*\]')
+TAG_RE = re.compile(r'<[^>]*>')
 WORD = re.compile(r'[А-Яа-яЁё-]+')
 
 def norm_case(tag):
@@ -104,8 +112,13 @@ for path in files:
             # сказуемое ("Вы — мужчина") нормально и не флажится.
             m_dash = re.search(r'\[us(?:\|[^\]]*)?\]\s*[—–-]\s*(.+)$', raw)
             if m_dash:
-                for w in WORD.findall(m_dash.group(1)):
+                clause = re.split(r'[,;:]', m_dash.group(1))[0]
+                for w in WORD.findall(clause):
                     ps = M.parse(w)
+                    # Омонимы вроде «шлем» (шлем/слать) и «начала» (начало/начать)
+                    # дают ложную находку: если среди разборов есть NOUN, это имя,
+                    # а не конечный глагол.
+                    if any(p.tag.POS == 'NOUN' for p in ps[:5]): continue
                     if any(p.tag.POS == 'VERB' for p in ps[:3]):
                         add('D1_us_dash', rel, key, raw, w)
                         break
@@ -114,15 +127,29 @@ for path in files:
             for m in re.finditer(r'\[is[^\]]*\]\s+([А-Яа-яЁё][А-Яа-яЁё-]*)', raw):
                 w = m.group(1)
                 p = best_parse(w)
+                if w.lower() in PREDICATIVE_ADVERBS: continue
                 if p and 'ablt' in str(p.tag):
                     add('D2_copula_ablative', rel, key, raw, w)
 
-            # D3: творительный падеж сразу после отрицания
+            # D3: творительный СУЩЕСТВИТЕЛЬНОГО сразу после отрицания.
+            # Только NOUN: прилагательные и причастия в творительном после "не"
+            # почти всегда согласованы с другим словом ("оружием, не
+            # предназначенным для боя") и являются ложной находкой; кроме того
+            # у прилагательных женского рода творительный омонимичен
+            # родительному ("не имеет очевидной причины"). Творительный
+            # предикат-прилагательное ловит D2.
             for m in re.finditer(r'(?:больше\s+)?не\s+([А-Яа-яЁё][А-Яа-яЁё-]*)', text):
                 w = m.group(1)
                 p = best_parse(w)
-                if p and 'ablt' in str(p.tag):
-                    add('D3_neg_ablative', rel, key, raw, w)
+                if not (p and p.tag.POS == 'NOUN' and 'ablt' in str(p.tag)): continue
+                # "быть училкой, а не космонавтом" -- противопоставление при
+                # инфинитиве, творительный обязателен: это не ошибка.
+                before = text[:m.start()].rstrip()
+                before = text[:m.start()].rstrip().lower()
+                # "быть училкой, а не космонавтом" -- противопоставление при
+                # инфинитиве, творительный обязателен: это не ошибка.
+                if before.split()[-1:] in (['а'], ['но'], ['и'], ['не']): continue  # "а не X"
+                add('D3_neg_ablative', rel, key, raw, w)
 
             # D4: двойной предлог
             for m in re.finditer(r'\b(в|во|на|с|со|к|ко|о|об|обо|от|до|из|у|за|под|над|по|при|без|для|через|про)\s+\1\b', text, re.I):
@@ -131,7 +158,16 @@ for path in files:
             # D5: остатки английского. Только строчные слова: бренды и
             # аббревиатуры (Polaris, GDM-800, OKLG) пишутся с заглавной и
             # латиницей остаются намеренно.
-            for m in re.finditer(r'\b[a-z]{3,}\b', text):
+            # Токены ([them-acc], [us@у]) -- это разметка движка, а не текст;
+            # их содержимое латиницей -- норма.
+            # Разметка движка: <acc>..</acc>, <verb:say>, <color=#990000>. Это не
+            # текст, латиница внутри -- норма.
+            latin_text = TAG_RE.sub(' ', TOKEN_RE.sub(' ', text))
+            for m in re.finditer(r'(?<![A-Za-z])[a-z]{3,}(?![A-Za-z])', latin_text):
+                # "doesn't", "isn't", "hasn't": апостроф -- часть английского
+                # сокращения, а не отдельное латинское слово в переводе.
+                if m.end() < len(latin_text) and latin_text[m.end()] in "'\u2019": continue
+                if m.group(0).lower() in LATIN_ALLOWED: continue
                 add('D5_latin', rel, key, raw, m.group(0))
 
             # D6: именительный [us]/[them] после предлога. Только если предлога
