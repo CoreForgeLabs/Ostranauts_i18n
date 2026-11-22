@@ -384,11 +384,11 @@
     "strNameFriendly": "Самоуважение: Никчемность"
   },
   "DcSleep00": {
-    "strDesc": "[us] [is] очень хорошо отдохнул.",
+    "strDesc": "[us] [is] очень хорошо отдохнул[us-ends].",
     "strNameFriendly": "Отдохнувший"
   },
   "DcSleep01": {
-    "strDesc": "[us] [is] достаточно отдохнул.",
+    "strDesc": "[us] [is] достаточно отдохнул[us-ends].",
     "strNameFriendly": "Отдохнувший"
   },
   "DcSleep02": {
@@ -4573,7 +4573,7 @@
     "strNameFriendly": "Семья: Изгой"
   },
   "DcFatigue01": {
-    "strDesc": "[us] [is] полностью отдохнул.",
+    "strDesc": "[us] [is] полностью отдохнул[us-ends].",
     "strNameFriendly": "Отдохнувший"
   },
   "DcFatigue02": {

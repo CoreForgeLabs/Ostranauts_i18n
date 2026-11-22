@@ -692,9 +692,9 @@
     " Local Authority ship scan activity detected.": " — сканирование судна местными властями.",
     "Remote ship scan activity detected.": "Обнаружено сканирование судна на расстоянии.",
     " notices something is wrong with ": "<nom>{0}</nom> замечает неполадку с <ins>{1}</ins>.",
-    " is low on power.": "У <gen>{0}</gen> садится заряд.",
-    " powers off.": "<nom>{0}</nom> обесточивается.",
-    " no longer has power!": "У <gen>{0}</gen> больше нет питания!",
+    " is low on power.": "{0} — заряд на исходе.",
+    " powers off.": "{0} — обесточивается.",
+    " no longer has power!": "{0} — питание пропало!",
     " is suddenly more aware of their own meat and bone.": "<nom>{0}</nom> вдруг острее ощущает свою плоть и кости.",
     " has a meaty lump in their throat.": "У <gen>{0}</gen> в горле мясной ком.",
     " feels like a meaty smell lingers.": "<dat>{0}</dat> кажется, что мясной запах не выветривается.",
@@ -1144,7 +1144,11 @@
     "Docking with ": "Стыковка с ",
     "Targeting ": "Наведение на ",
     "Removing AI ": "Отключение ИИ ",
-    "Dodging incoming": "Уклонение"
+    "Dodging incoming": "Уклонение",
+    "Free": "Свободное время",
+    "Sleep": "Сон",
+    "Work": "Работа",
+    "Null Shift": "Нулевая смена"
   },
   "uiTemplates": {
     "_notes": "Строки интерфейса, куда игра подставляет обозначение клавиши или другую рантайм-часть: {G} в ключе -- одна группа, {0},{1} в переводе -- подстановка по порядку.",

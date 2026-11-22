@@ -724,7 +724,10 @@ static class Program
             Eq(NounFallback.TryDecline("ночь", "ins", false, null, out nounForm) ? nounForm : "<null>", "ночью", "ночь -> ночью");
             True(!NounFallback.TryDecline("Table", "gen", false, null, out nounForm), "латиница не склоняется эвристикой");
             True(!NounFallback.TryDecline("ножницы", "gen", false, null, out nounForm), "множественное число ('ножницы') не склоняется");
-            True(!NounFallback.TryDecline("быстрый", "gen", false, null, out nounForm), "прилагательное ('быстрый') не склоняется здесь");
+            Eq(NounFallback.TryDecline("быстрый", "gen", false, null, out nounForm) ? nounForm : "<null>", "быстрого", "прилагательное: быстрый -> быстрого");
+            Eq(NounFallback.TryDecline("знакомый", "ins", false, null, out nounForm) ? nounForm : "<null>", "знакомым", "прилагательное: знакомый -> знакомым");
+            Eq(NounFallback.TryDecline("опасная", "ins", false, null, out nounForm) ? nounForm : "<null>", "опасной", "прилагательное ж.р.: опасная -> опасной");
+            Eq(NounFallback.TryDecline("синий", "ins", false, null, out nounForm) ? nounForm : "<null>", "синим", "мягкая основа: синий -> синим");
             True(!NounFallback.TryDecline("стол", "nom", false, null, out nounForm), "nom эвристике не нужен");
             True(!NounFallback.TryDecline("бэ", "gen", false, null, out nounForm), "слово на -э не склоняется");
             True(!NounFallback.TryDecline(null, "gen", false, null, out nounForm), "null-слово: формы нет, исключения нет");

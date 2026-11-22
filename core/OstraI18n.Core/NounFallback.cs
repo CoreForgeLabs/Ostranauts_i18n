@@ -41,7 +41,13 @@ namespace OstraI18n.Core
             if (gender == "f" && !(word.EndsWith("а") || word.EndsWith("я"))) return false;   // D-09
 
             // Отсекаем то, что продуктивными окончаниями не описать.
-            if (word.EndsWith("ый") || word.EndsWith("ая") || word.EndsWith("ое") || word.EndsWith("ые") || word.EndsWith("э")) return false;
+            if (word.EndsWith("ые") || word.EndsWith("ие") || word.EndsWith("э")) return false;
+
+            // Прилагательные в роли существительных: игра так называет условия
+            // отношений ("знакомый", "друг", "враг") и свойства предметов
+            // ("ржавый"). Падеж им нужен тот же, что существительным, иначе в
+            // логе появляется "считает Ортегу знакомый".
+            if (TryAdjective(word, caseCode, animate, out form)) return true;
             if (!word.EndsWith("а") && !word.EndsWith("я") && !word.EndsWith("о") && !word.EndsWith("е")
                 && !word.EndsWith("ь") && !word.EndsWith("й") && !IsConsonant(word[word.Length - 1])) return false;
 
@@ -151,6 +157,55 @@ namespace OstraI18n.Core
                 case "prep": form = stem + "е"; return true;
                 default: return false;
             }
+        }
+
+        /// Прилагательное-существительное по продуктивным окончаниям:
+        /// -ый/-ий (м.р.), -ая/-яя (ж.р.), -ое/-ее (ср.р.). Мягкая основа
+        /// (-ий/-яя/-ее) даёт -его/-ему/-им/-ем, твёрдая -- -ого/-ому/-ым/-ом.
+        private static bool TryAdjective(string word, string caseCode, bool animate, out string form)
+        {
+            form = null;
+            if (word.Length < 4) return false;
+            string stem = word.Substring(0, word.Length - 2);
+            string end = word.Substring(word.Length - 2);
+            bool soft = end == "ий" || end == "яя" || end == "ее";
+            switch (end)
+            {
+                case "ый":
+                case "ий":
+                    switch (caseCode)
+                    {
+                        case "gen": form = stem + (soft ? "его" : "ого"); return true;
+                        case "acc": form = animate ? stem + (soft ? "его" : "ого") : word; return true;
+                        case "dat": form = stem + (soft ? "ему" : "ому"); return true;
+                        case "ins": form = stem + (soft ? "им" : "ым"); return true;
+                        case "prep": form = stem + (soft ? "ем" : "ом"); return true;
+                    }
+                    return false;
+                case "ая":
+                case "яя":
+                    switch (caseCode)
+                    {
+                        case "gen":
+                        case "dat":
+                        case "ins":
+                        case "prep": form = stem + (soft ? "ей" : "ой"); return true;
+                        case "acc": form = stem + (soft ? "юю" : "ую"); return true;
+                    }
+                    return false;
+                case "ое":
+                case "ее":
+                    switch (caseCode)
+                    {
+                        case "gen": form = stem + (soft ? "его" : "ого"); return true;
+                        case "dat": form = stem + (soft ? "ему" : "ому"); return true;
+                        case "ins": form = stem + (soft ? "им" : "ым"); return true;
+                        case "prep": form = stem + (soft ? "ем" : "ом"); return true;
+                        case "acc": form = word; return true;
+                    }
+                    return false;
+            }
+            return false;
         }
 
         private static bool IsConsonant(char c)

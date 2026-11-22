@@ -2532,6 +2532,22 @@ namespace OstraI18n
               "<nom>{a}</nom> становится <ins>{b}</ins> для <gen>{c}</gen>." },
             { @"^(?<a>.+?) replying to (?<b>.+?) \((?<c>.*)\):$",
               "<nom>{a}</nom> отвечает <dat>{b}</dat> ({c}):" },
+            // Смена работы: имя смены игра подставляет из JsonShift ("Sleep",
+            // "Work"), а глагол в русском зависит от рода владельца.
+            { @"^(?<a>.+?) изменил(?:а)? рабочую смену на: (?<s>.+?)\.$",
+              "{a} [g:сменил|сменила] рабочую смену: [ui:{s}]." },
+            // Отношения: игра склеивает "Имя now considers Имя a(n) знакомый!".
+            { @"^(?<a>.+?) no longer considers (?<b>.+?) a\(n\) (?<r>.+?)!$",
+              "{a} больше не считает {b} <ins>{r}</ins>." },
+            { @"^(?<a>.+?) now considers (?<b>.+?) a\(n\) (?<r>.+?)!$",
+              "{a} теперь считает {b} <ins>{r}</ins>." },
+            // Предлог + имя в именительном: игра склеивает "для " + FriendlyName.
+            { @"^(?<pre>Недостаточно места в инвентаре для|Нет прямой видимости до|Вне зоны досягаемости от) (?<item>.+?)\.$",
+              "{pre} <gen>{item}</gen>." },
+            // Список спецификаций: "Не хватает предмета: Is Ручной, Клин, and ...".
+            // "Is " -- начало RulesInfo (CondTrigger.cs), а не часть вашего текста.
+            { @"^(?<pre>.+?: )Is (?<list>.+?)\.$",
+              "{pre}{list}." },
         };
 
         private static string ApplyLogSentencePatterns(string msg, CondOwner co)
@@ -2600,8 +2616,60 @@ namespace OstraI18n
             return msg;
         }
 
+        // Падеж для склеенной фразы: игра подставляет имя предмета в именительном
+        // прямо в предлог ("для Огнетушитель Halvorson"). Склонять целую фразу
+        // резолвер не умеет -- он ищет лемму по всей строке. Поэтому склоняем
+        // пословно, а латиницу, цифры и хвостовую пунктуацию оставляем как есть.
+        private static string ResolvePhrase(string strName, string shortName, string caseCode)
+        {
+            if (string.IsNullOrEmpty(strName) || strName.IndexOf(' ') < 0)
+                return LangPack.Resolver.Resolve(strName, shortName, caseCode);
+
+            var words = strName.Split(' ');
+            for (int w = 0; w < words.Length; w++)
+            {
+                string word = words[w];
+                if (word.Length < 2) continue;
+
+                string tail = "";
+                int cut = word.Length;
+                while (cut > 0 && ".!?,:;»\"')".IndexOf(word[cut - 1]) >= 0) cut--;
+                if (cut > 0 && cut < word.Length)
+                {
+                    tail = word.Substring(cut);
+                    word = word.Substring(0, cut);
+                }
+                if (word.Length < 2) continue;
+
+                bool cyrillic = true;
+                for (int c = 0; c < word.Length; c++)
+                {
+                    char ch = word[c];
+                    if ((ch >= 'А' && ch <= 'я') || ch == 'ё' || ch == 'Ё' || ch == '-') continue;
+                    cyrillic = false;
+                    break;
+                }
+                if (!cyrillic) continue;
+
+                words[w] = LangPack.Resolver.Resolve(word, word, caseCode) + tail;
+            }
+            return string.Join(" ", words);
+        }
+
         private static string ProcessI18nTags(string text, CondOwner subject)
         {
+            // Род: прошедшее время русского глагола согласуется с подлежащим, а игра
+            // пишет одно сообщение и для Камилы, и для Спенсера. Шаблон несёт оба
+            // варианта: "сменил[g:|а]" -> "сменил" / "сменила".
+            bool female = subject != null && subject.HasCond("IsFemale");
+            text = System.Text.RegularExpressions.Regex.Replace(text, @"\[g:([^|\]]*)\|([^\]]*)\]",
+                m => female ? m.Groups[2].Value : m.Groups[1].Value);
+
+            // Перевод куска, который игра подставила сама: имена смен ("Sleep",
+            // "Work") живут в объектах JsonShift, а не в таблице строк.
+            text = System.Text.RegularExpressions.Regex.Replace(text, @"\[ui:([^\]]*)\]",
+                m => UiStrings.Translate(m.Groups[1].Value));
+
             text = System.Text.RegularExpressions.Regex.Replace(text, @"<verb:(.*?)>", m =>
             {
                 string verbKey = m.Groups[1].Value;
@@ -2632,10 +2700,15 @@ namespace OstraI18n
                         strName = s[0];
                         shortName = s[1];
                     }
-                    parts[i] = LangPack.Resolver.Resolve(strName, shortName, caseCode);
+                    parts[i] = ResolvePhrase(strName, shortName, caseCode);
                 }
                 return string.Join(", ", parts);
             });
+            // "Is Hand, Wedge, and Firm" -- RulesInfo склеивает имена условий
+            // английским союзом. В русском тексте ", and " не встречается никогда,
+            // поэтому замена безопасна и чинит все такие списки сразу.
+            text = text.Replace(", and ", " и ");
+
             return text;
         }
 
@@ -2764,16 +2837,18 @@ namespace OstraI18n
                     return true;
                 }
 
-                if (strMsg.Contains(" no longer "))
-                {
-                    strMsg = strMsg.Replace(" no longer ", LangPack.Strings.TryGetValue("no_longer", out var noLong) ? noLong : " больше не ");
-                }
-
                 // Склеенные строки: сначала шаблоны (целая фраза с падежами),
                 // потом фрагменты (короткие вставки вроде " gains "). Без этого
                 // английские глаголы в логе остаются на месте.
                 strMsg = ApplyLogTemplates(strMsg, __instance);
                 strMsg = ApplyStringFragments(strMsg);
+
+                // Союз "no longer" переводим ПОСЛЕ шаблонов: иначе английский ключ
+                // " no longer has power!" в шаблоне уже не найти.
+                if (strMsg.Contains(" no longer "))
+                {
+                    strMsg = strMsg.Replace(" no longer ", LangPack.Strings.TryGetValue("no_longer", out var noLong) ? noLong : " больше не ");
+                }
 
                 // Не нашли -- запишем в дамп, чтобы строка попала в следующий проход.
                 // Кроме служебных идентификаторов вроде "IsStartingLeftSneaker":
@@ -2975,9 +3050,16 @@ namespace OstraI18n
                     .Replace("Невозможно выполнить.", "Невозможно выполнить.")
                     .Replace("Can't do this.", "Невозможно выполнить.");
 
-                // Translate "Is <ConditionName>" -> just condition name (the "Is" is a condition prefix)
+                // "Is " -- префикс списка спецификаций из CondTrigger.RulesInfo, а не
+                // часть фразы. Раньше правило снимало его только перед латиницей,
+                // поэтому в панелях оставалось "Is Ручной, Клин".
                 __result = System.Text.RegularExpressions.Regex.Replace(
-                    __result, @"\bIs ([A-Z][a-zA-Z]+)", "$1");
+                    __result, @"\bIs (?=[А-Яа-яЁёA-Za-z])", "");
+                // Список спецификаций склеен английским союзом: "А, Б, and В".
+                __result = __result.Replace(", and ", " и ");
+                // Склейка частей оставляет двойные пробелы ("выполнить.  Не хватает"),
+                // в панели это видно как лишний отступ.
+                __result = System.Text.RegularExpressions.Regex.Replace(__result, @" {2,}", " ");
             }
             catch (Exception ex)
             {

@@ -1,4 +1,4 @@
-﻿{
+{
   "ItmKioskTestudo01EJDR": {
     "strNameShort": "Киоск",
     "strDesc": "Киоск корпорации Testudo, предлагающий головокружительный ассортимент разнообразных потребительских товаров, охватывающий весь спектр брендовой продукции, производимой этой вездесущей мегакорпорацией.",
@@ -762,47 +762,47 @@
     "strNameShort": "Киоск"
   },
   "DataTXTFusionManual01": {
-    "strNameFriendly": "FUSION_AO_MANUAL_1_PARTS.TXT"
+    "strNameFriendly": "РУКОВОДСТВО_ТЕРМОЯД_1_ЧАСТИ.TXT"
   },
   "DataTXTFusionManual02": {
-    "strNameFriendly": "FUSION_AO_MANUAL_2_OPS.TXT"
+    "strNameFriendly": "РУКОВОДСТВО_ТЕРМОЯД_2_РАБОТА.TXT"
   },
   "DataTXTFusionManual03": {
-    "strNameFriendly": "FUSION_AO_MANUAL_3_WARNINGS.TXT"
+    "strNameFriendly": "РУКОВОДСТВО_ТЕРМОЯД_3_ПРЕДУПРЕЖДЕНИЯ.TXT"
   },
   "DataTXTMeat01": {
-    "strNameFriendly": "PPP_History_01.TXT"
+    "strNameFriendly": "ППП_ИСТОРИЯ_01.TXT"
   },
   "DataTXTMeat02": {
-    "strNameFriendly": "PPP_History_02.TXT"
+    "strNameFriendly": "ППП_ИСТОРИЯ_02.TXT"
   },
   "DataTXTMeat03": {
-    "strNameFriendly": "PPP_History_03.TXT"
+    "strNameFriendly": "ППП_ИСТОРИЯ_03.TXT"
   },
   "DataTXTMeat04": {
-    "strNameFriendly": "PPP_History_04.TXT"
+    "strNameFriendly": "ППП_ИСТОРИЯ_04.TXT"
   },
   "DataTXTMeat05": {
-    "strNameFriendly": "PPP_History_05.TXT"
+    "strNameFriendly": "ППП_ИСТОРИЯ_05.TXT"
   },
   "DataTXTMeat06": {
-    "strNameFriendly": "PPP_History_06.TXT"
+    "strNameFriendly": "ППП_ИСТОРИЯ_06.TXT"
   },
   "DataTXTMeat07": {
-    "strNameFriendly": "PPP_History_07.TXT"
+    "strNameFriendly": "ППП_ИСТОРИЯ_07.TXT"
   },
   "DataTXTMeat08": {
-    "strNameFriendly": "PPP_History_08.TXT"
+    "strNameFriendly": "ППП_ИСТОРИЯ_08.TXT"
   },
   "DataTXTMeat09": {
-    "strNameFriendly": "PPP_History_09.TXT"
+    "strNameFriendly": "ППП_ИСТОРИЯ_09.TXT"
   },
   "DataIMGCryptid01": {
-    "strNameFriendly": "UFO_SIGHTING?!.IMG"
+    "strNameFriendly": "НЛО_ЗАМЕЧЕНО?!.IMG"
   },
   "DataIMGCryptid02": {
     "strDesc": "Ничем не примечательное изображение волосатого, темношерстного, очень мускулистого зверочеловека с длинной мордой, идущего на двух ногах по лесам и руинам Мичигана.\n\nХотя за пределами Земли нет ничего похожего на леса, некоторые легенды никогда не умирают.",
-    "strNameFriendly": "I_FOUND_BIGFOOT.IMG"
+    "strNameFriendly": "Я_НАШЁЛ_СНЕЖНОГО_ЧЕЛОВЕКА.IMG"
   },
   "DataIMGXinhua": {
     "strNameFriendly": "黄金周.IMG"
@@ -812,219 +812,219 @@
   },
   "DataVIDVlog01": {
     "strDesc": "Повседневный видеодневник космонавта, который надеется увидеть все достопримечательности Системы.",
-    "strNameFriendly": "VLOG.VID"
+    "strNameFriendly": "ВЛОГ.VID"
   },
   "DataVIDVlog02": {
     "strDesc": "Повседневный видеодневник неуклюжего космонавта, который пробует танцевальные челленджи в условиях микрогравитации и говорит о саморазвитии.",
-    "strNameFriendly": "VLOG.VID"
+    "strNameFriendly": "ВЛОГ.VID"
   },
   "DataVIDVlog03": {
     "strDesc": "Повседневный видеодневник жизнерадостного космонавта, который делится маленькими моментами радости в бескрайней пустоте.",
-    "strNameFriendly": "VLOG!.VID"
+    "strNameFriendly": "ВЛОГ!.VID"
   },
   "DataVIDVlog04": {
     "strDesc": "Повседневный видеодневник одинокого космонавта, который рассказывает о процессе создания крайне подробного фанфика о Далисей с добавлением себя.",
-    "strNameFriendly": "VIDEOLOG.VID"
+    "strNameFriendly": "ВИДЕОБЛОГ.VID"
   },
   "DataVIDVlog05": {
     "strDesc": "Повседневный видеодневник талантливого космонавта, который поет каверы на старые хиты середины и прошлого века.",
-    "strNameFriendly": "VLOG.VID"
+    "strNameFriendly": "ВЛОГ.VID"
   },
   "DataVIDVlog06": {
     "strDesc": "Повседневный видеодневник ярого последователя известного экстрасенса Филиппа Барри.\n\nПо большей части это одна большая реклама, призывающая всех пройти тест на экстрасенсорные способности, потому что это может «изменить вашу жизнь», как изменило его.",
-    "strNameFriendly": "VLOG.VID"
+    "strNameFriendly": "ВЛОГ.VID"
   },
   "DataVIDVlog07": {
     "strDesc": "Повседневный видеодневник подростка-космонавта, который рисует мрачные комиксы и жалуется на то, что его не понимают.",
-    "strNameFriendly": "VLOG.VID"
+    "strNameFriendly": "ВЛОГ.VID"
   },
   "DataVIDVlog08": {
     "strDesc": "Повседневный видеодневник модного космонавта, у которого не хватает нескольких зубов, но зато полно романтических партнеров среди многочисленного экипажа корабля.",
-    "strNameFriendly": "VLOG.VID"
+    "strNameFriendly": "ВЛОГ.VID"
   },
   "DataVIDVlog09": {
     "strDesc": "Повседневный видеодневник тату-мастера, который практикуется на стирофоме траншейников и ищет новых клиентов в каждом порту.",
-    "strNameFriendly": "VLOG.VID"
+    "strNameFriendly": "ВЛОГ.VID"
   },
   "DataVIDVlog10": {
-    "strNameFriendly": "VLOGYRINTH.VID"
+    "strNameFriendly": "ВЛОГИРИНТ.VID"
   },
   "DataVIDBlackmail": {
     "strDesc": "Компрометирующая скрытая съемка пикантного свидания с участием местного лидера.",
-    "strNameFriendly": "LEVERAGE.VID"
+    "strNameFriendly": "КОМПРОМАТ.VID"
   },
   "DataVIDMundane01": {
     "strDesc": "Пресное учебное видео нескольких десятилетней давности о протоколах обращения с серой водой. Ведущий говорит медленно и безэмоционально.",
-    "strNameFriendly": "GREYWATER_TRAINING.VID"
+    "strNameFriendly": "ОБУЧЕНИЕ_СЕРАЯ_ВОДА.VID"
   },
   "DataVIDMundane02": {
-    "strNameFriendly": "VISIT_TITAN.VID"
+    "strNameFriendly": "ВИЗИТ_НА_ТИТАН.VID"
   },
   "DataVIDMundane03": {
     "strDesc": "Серия озвученных уроков с каркасными моделями, охватывающая сценарии стыковки и различные «что, если» для множества нетипичных и, как правило, опасных для жизни ситуаций.",
-    "strNameFriendly": "DOCKING_PROCEDURES.VID"
+    "strNameFriendly": "ПРОЦЕДУРЫ_СТЫКОВКИ.VID"
   },
   "DataVIDMundane04": {
     "strDesc": "Тщательно подробный тур по интерьеру корабля или небольшой станции, включая содержимое каждого контейнера, стеллажа и ящика. Полезно, если вы на время беретесь за одиночную работу.",
-    "strNameFriendly": "INTERIOR_TOUR.VID"
+    "strNameFriendly": "ЭКСКУРСИЯ_ПО_ИНТЕРЬЕРУ.VID"
   },
   "DataVIDMundane05": {
     "strDesc": "Видеосериал с харизматичным шеф-поваром, демонстрирующим различные техники приготовления и подготовки еды в условиях микрогравитации.",
-    "strNameFriendly": "THE_ZERO-G_GOURMAND.VID"
+    "strNameFriendly": "ГУРМАН_В_НЕВЕСОМОСТИ.VID"
   },
   "DataVIDFilm01": {
-    "strNameFriendly": "THOSE_WITH_LOADED_GUNS.VID"
+    "strNameFriendly": "ТЕ_У_КОГО_ЗАРЯЖЕНЫ_ПУШКИ.VID"
   },
   "DataVIDFilm02": {
-    "strNameFriendly": "THE_DISCONNECT(CLEAN).VID"
+    "strNameFriendly": "РАЗЪЕДИНЕНИЕ(ЧИСТАЯ).VID"
   },
   "DataVIDFilm03": {
-    "strNameFriendly": "TIMELOCK1798_71215.VID"
+    "strNameFriendly": "ТАЙМЛОК1798_71215.VID"
   },
   "DataVIDFilm04": {
-    "strNameFriendly": "DIAMONDS_CENSORED.VID"
+    "strNameFriendly": "БРИЛЛИАНТЫ_ЦЕНЗУРА.VID"
   },
   "DataVIDFilm05": {
-    "strNameFriendly": "SOUTHERN_HIGHLAND.VID"
+    "strNameFriendly": "ЮЖНЫЙ_ХАЙЛЕНД.VID"
   },
   "DataVIDFilm06": {
-    "strNameFriendly": "FAST&FULMINATING.VID"
+    "strNameFriendly": "БЫСТРЫЙ_И_ГРОМОПОДОБНЫЙ.VID"
   },
   "DataTXTFanfic01": {
     "strDesc": "Посредственный рассказ в жанре крайне подробного фанфика о Далисей с добавлением себя, сочащийся штампами и тоской.",
-    "strNameFriendly": "DALISAY.TXT"
+    "strNameFriendly": "ДАЛИСАЙ.TXT"
   },
   "DataTXTFanfic02": {
-    "strNameFriendly": "LOCUSPOCUS.TXT"
+    "strNameFriendly": "ЛОКУСПОКУС.TXT"
   },
   "DataTXTFanfic03": {
     "strDesc": "Замаскированное хранилище эротики. Тщательно отсортировано по множеству неожиданных категорий.",
-    "strNameFriendly": "TAXINFO.TXT"
+    "strNameFriendly": "НАЛОГИ_ИНФО.TXT"
   },
   "DataTXTGame01": {
     "strDesc": "Фэнтезийная ролевая игра, разбивающая сердце, с тщательно проработанным авторским сеттингом и 523 страницами правил (213 из них — описания заклинаний).",
-    "strNameFriendly": "RETRO_RPG.TXT"
+    "strNameFriendly": "РЕТРО_РПГ.TXT"
   },
   "DataTXTGame02": {
     "strDesc": "Интерактивная книга-игра «Выбери свое приключение» с захватывающей интерактивной историей интриг, повествующей об Одинокой Звезде, нуарном антигерое, чье прошлое и способности определяются выбором читателя.",
-    "strNameFriendly": "LONE_STAR_GAMEBOOK.TXT"
+    "strNameFriendly": "КНИГА-ИГРА_ОДИНОКАЯ_ЗВЕЗДА.TXT"
   },
   "DataSNDSilversmythRIP": {
-    "strNameFriendly": "SILVERSMYTH_RIP.SND"
+    "strNameFriendly": "СИЛЬВЕРСМИТ_ПОСМЕРТНО.SND"
   },
   "DataSNDSilversmythAlbum": {
     "strDesc": "Торрент с полным альбомом «Gold» популярной кей-поп группы Silversmyth. Редкий коллекционный предмет, который может стоить денег для нужного покупателя.",
-    "strNameFriendly": "SILVERSMYTH_GOLD.SND"
+    "strNameFriendly": "СИЛЬВЕРСМИТ_ЗОЛОТО.SND"
   },
   "DataSNDSilversmythBloopers": {
     "strDesc": "Откровенная аудиозапись закулисных и концертных ляпов очаровательной музыкальной группы Silversmyth, базирующейся на станции Капьон.",
-    "strNameFriendly": "SILVERSMYTH_BLOOPERS.SND"
+    "strNameFriendly": "СИЛЬВЕРСМИТ_ЛЯПЫ.SND"
   },
   "DataSNDBreathing": {
     "strDesc": "АСМР-трек с белым шумом спокойного дыхания в герметичном вакуумном шлеме. Монотонность изредка прерывается мычанием, кашлем, ругательствами на разных языках или учащенным дыханием.",
-    "strNameFriendly": "BREATH.SND"
+    "strNameFriendly": "ДЫХАНИЕ.SND"
   },
   "DataSNDPercussion": {
     "strDesc": "АСМР-трек с близкой записью ревербераций от ударов по всем мыслимым повседневным предметам и материалам в обычной среде космонавта. Сам космонавт на протяжении всего трека спокойно и ободряюще комментирует происходящее красивым звучным голосом.",
-    "strNameFriendly": "BEATS.SND"
+    "strNameFriendly": "РИТМЫ.SND"
   },
   "DataSNDSakuraNoir": {
-    "strNameFriendly": "SAKURANOIR.SND"
+    "strNameFriendly": "САКУРА-НУАР.SND"
   },
   "DataSNDAttack": {
     "strDesc": "Параноидальный бортовой журнал капитана об обреченной экспедиции. На середине отчет прерывается звуками насилия, злыми голосами и корабельной тревогой.",
-    "strNameFriendly": "CAPTAIN_LOG.SND"
+    "strNameFriendly": "КАПИТАНСКИЙ_ЖУРНАЛ.SND"
   },
   "DataSNDAttack02": {
     "strDesc": "Запись с мостика в момент, когда нападавшие взламывают двери, последующей перестрелки, панической ругани и мрачного ликования выживших.",
-    "strNameFriendly": "MAYDAY.SND"
+    "strNameFriendly": "МЭЙДЭЙ.SND"
   },
   "DataSNDAttack03": {
     "strDesc": "Запись связи штурмовой группы, атакующей другое судно, пропитанная бравадой. Координация группы безжалостна, и они насмехаются над врагами, пока те падают перед ними.\n\nДисциплина, ритм и фоновая хэви-метал музыка указывают скорее на хорошо обученную ЧВК или пиратскую команду, чем на любые официальные военно-морские силы.",
-    "strNameFriendly": "BREACHINGTEAM.SND"
+    "strNameFriendly": "ШТУРМОВАЯ_ГРУППА.SND"
   },
   "DataSNDGhostStory": {
     "strDesc": "Испуганный космонавт описывает встречу с Моряком во время выхода в открытый космос. Он безрезультатно гадает, находится ли в его шлеме череп, и было бы это хуже или лучше, чем полное, немигающее человеческое лицо.",
-    "strNameFriendly": "GHOST.SND"
+    "strNameFriendly": "ПРИЗРАК.SND"
   },
   "DataSNDGhostStory02": {
     "strDesc": "В журнале инженера подробно описывается роковой рой неопределенных энергетических сигналов, которые вмешались и предотвратили абордаж пиратов. Рассказчик задается вопросом, не те ли это Светлячки, о которых он слышал в суевериях космонавтов.",
-    "strNameFriendly": "FIREFLIES.SND"
+    "strNameFriendly": "СВЕТЛЯЧКИ.SND"
   },
   "DataSNDGhostStory03": {
     "strDesc": "Быстроговорящий космонавт рассуждает о корпоративной халатности и подробных теориях о различных заговорах мегакорпораций, заканчивая длинной тирадой о мясе, устойчивом к вакууму и разложению, которое сводяще с ума шепчет и движется, когда на него не смотрите.",
-    "strNameFriendly": "WHY_DOESNT_IT_ROT?.SND"
+    "strNameFriendly": "ПОЧЕМУ_НЕ_ГНИЁТ?.SND"
   },
   "DataSNDNeverland": {
     "strDesc": "Ведущий разговорного радио яростно рассуждает о том, как неправильно, что вся колония Нетландия на карликовой планете Макемаке населена детьми. Жуткость и сомнительная человечность нетландцев долго обсуждаются без нюансов, сочувствия или извинений.",
-    "strNameFriendly": "CREEPYKIDS.SND"
+    "strNameFriendly": "ЖУТКИЕ_ДЕТИ.SND"
   },
   "DataSNDLovedOneVoice": {
     "strDesc": "Скрипучее, лоу-фай голосовое сообщение, сохраненное со старого устройства, в котором любимый человек тепло прощается на случай, если не выживет.",
-    "strNameFriendly": "LASTGOODBYE.SND"
+    "strNameFriendly": "ПОСЛЕДНЕЕ_ПРОЩАНИЕ.SND"
   },
   "DataSNDSavedApology": {
     "strDesc": "Краткая записанная запись с извинениями от человека, который захлебывается от эмоций в надежде на примирение.",
-    "strNameFriendly": "APOLOGY.SND"
+    "strNameFriendly": "ИЗВИНЕНИЯ.SND"
   },
   "DataSNDVoiceMemo": {
     "strDesc": "Голосовая заметка о различных рутинных задачах космонавта, требующих полурегулярных уведомлений и частого обращения.",
-    "strNameFriendly": "REMINDER.SND"
+    "strNameFriendly": "НАПОМИНАНИЕ.SND"
   },
   "DataSNDRoar": {
     "strDesc": "Чудовищный рев и цоканье когтистых шагов, эхом отражающиеся от переборок в узких коридорах корабля или станции. Человеческий шепот задается вопросом, ушло ли оно, прямо перед тем, как запись обрывается на середине крика.",
-    "strNameFriendly": "WHAT_IS_THIS.SND"
+    "strNameFriendly": "ЧТО_ЭТО.SND"
   },
   "DataSNDBarbershop": {
     "strDesc": "Серия старомодных песен барбершоп-квартета, спетых хорошо, но записанных плохо.",
-    "strNameFriendly": "THEGANGALLTOGETHER.SND"
+    "strNameFriendly": "ВСЯ_БАНДА_В_СБОРЕ.SND"
   },
   "DataSNDPoetry": {
     "strDesc": "Драматические чтения поэтических произведений Шекспира и других классиков.",
-    "strNameFriendly": "THE_BARD.SND"
+    "strNameFriendly": "БАРД.SND"
   },
   "DataSNDNigerianFolkLore": {
     "strDesc": "Старик рассказывает все истории и фольклор, которые может вспомнить о Старой Нигерии.",
-    "strNameFriendly": "UNCLE.SND"
+    "strNameFriendly": "ДЯДЯ.SND"
   },
   "DataSNDAudioWill": {
     "strDesc": "Последняя воля и завещание, казалось бы, обеспеченного гражданина. Непонятно, имеет ли такой формат юридическую силу в суде.",
-    "strNameFriendly": "TESTAMENT.SND"
+    "strNameFriendly": "ЗАВЕЩАНИЕ.SND"
   },
   "DataSNDCorporateSecret": {
     "strDesc": "Вероятно, незаконно записанное заседание совета директоров корпорации, на котором обсуждаются и принимаются решения, меняющие экономику.",
-    "strNameFriendly": "CONFIDENTIAL_BOARDMEETING.SND"
+    "strNameFriendly": "ЗАКРЫТОЕ_ЗАСЕДАНИЕ_СОВЕТА.SND"
   },
   "DataSNDConfession": {
     "strDesc": "Признание в тяжких преступлениях под интенсивным допросом частных военных подрядчиков. Вероятно, это не предназначено для публичного доступа.",
-    "strNameFriendly": "PLEA_DEAL.SND"
+    "strNameFriendly": "СДЕЛКА_СО_СЛЕДСТВИЕМ.SND"
   },
   "DataSNDConfession02": {
     "strDesc": "Полное раскаяния признание в ужасных преступлениях, которое встречают заверениями в том, что все это заглохнет.",
-    "strNameFriendly": "INTERNALAFFAIRS.SND"
+    "strNameFriendly": "ВНУТРЕННИЕ_РАССЛЕДОВАНИЯ.SND"
   },
   "DataSNDManifesto": {
-    "strNameFriendly": "MANIFESTO.SND"
+    "strNameFriendly": "МАНИФЕСТ.SND"
   },
   "DataSNDMundane01": {
     "strDesc": "Коллекция аудиотреков для медитации и снятия стресса с мантрами и электронно-этническими ритмами на фоне ровного, направляющего голоса. Банальности приятны, хоть и наивны.",
-    "strNameFriendly": "FOR_STRESS_RELIEF.SND"
+    "strNameFriendly": "ДЛЯ_СНЯТИЯ_СТРЕССА.SND"
   },
   "DataBINOstranauts": {
     "strDesc": "Нелегально полученный рип малопопулярного, но хитового космического симулятора начала 20-х годов, взятый из бэкапа русского сайта. Известен своими вопиющими багами и отсутствием «контента». Игроки все еще оценивают его положительно, хоть и считают слегка эзотерическим, даже в 70-х.",
-    "strNameFriendly": "SPACE_PROTOTYPE.BIN"
+    "strNameFriendly": "КОСМИЧЕСКИЙ_ПРОТОТИП.BIN"
   },
   "DataBINRobotOS01": {
     "strDesc": "Операционная система дрона и журнал поведения с некоторыми аномалиями в ИИ.",
-    "strNameFriendly": "DRONE_OS.BIN"
+    "strNameFriendly": "ОС_ДРОНА.BIN"
   },
   "DataBINRobotOS02": {
     "strDesc": "Операционная система дрона и журнал поведения.",
-    "strNameFriendly": "DRONE_OS.BIN"
+    "strNameFriendly": "ОС_ДРОНА.BIN"
   },
   "DataBINMundane01": {
     "strDesc": "Коллекция информационных панелей, визуализирующих данные мониторинга здоровья для горстки членов экипажа.\n\nВ целом возникает ощущение, что этот экипаж, надо признать, пытался предотвратить худшие последствия жизни в космосе, хотя в итоге и потерпел неудачу.\n\nПлохой сон, пренебрежение спортом, а также чрезмерное употребление алкоголя и курение кажутся до боли знакомыми.",
-    "strNameFriendly": "CREW_HEALTH_RECORDS.BIN"
+    "strNameFriendly": "МЕДКАРТЫ_ЭКИПАЖА.BIN"
   },
   "DataBIN79": {
     "strNameFriendly": "79.BIN"
@@ -1033,20 +1033,20 @@
     "strNameFriendly": "              .BIN"
   },
   "DataBINMergaParanoidGaps": {
-    "strNameFriendly": "DEADMAN_SWITCH.TXT"
+    "strNameFriendly": "ТРЕВОЖНАЯ_КНОПКА.TXT"
   },
   "DataIMGMergaLongFingerDeathMark": {
-    "strNameFriendly": "HAND_OF_DEATH.IMG"
+    "strNameFriendly": "РУКА_СМЕРТИ.IMG"
   },
   "DataTXTMergaLongFingerSerialKiller": {
-    "strNameFriendly": "BEWARE_THE_HAND.TXT"
+    "strNameFriendly": "БОЙСЯ_РУКИ.TXT"
   },
   "DataIMGMergaSingerObituary": {
-    "strNameFriendly": "DEATH_OF_A_LEGEND.TXT"
+    "strNameFriendly": "СМЕРТЬ_ЛЕГЕНДЫ.TXT"
   },
   "DataVIDVideotape3": {
     "strDesc": "Тщательно оцифрованная копия фильма с VHS-кассеты «Ингалянты 3».",
-    "strNameFriendly": "GOLDINHALANTS3.VID"
+    "strNameFriendly": "ЗОЛОТЫЕ_ИНГАЛЯНТЫ3.VID"
   },
   "ItmChair03": {
     "strDesc": "Сиденье, рассчитанное на ностальгирующую клиентуру Титана, отличающееся прочной конструкцией и простым, но культовым дизайном спинки с веретенообразными планками.",
@@ -4263,7 +4263,7 @@
   },
   "DataBINBreakout2K79Mods": {
     "strDesc": "Набор читов и модов для консольной игры Breakout 2K79: настраиваемая форма, режим зомби, режим мехов, реактивные ботинки, переменные настройки гравитации, питомцы игрока, добавляющие игре уникальные особые способности, и, необъяснимо, режим с более чем 100 видами огнестрельного оружия.",
-    "strNameFriendly": "БО2к79_МОДПАК.BIN"
+    "strNameFriendly": "МОДПАК_BO2K79.BIN"
   },
   "DataIMGRemoteControlCat": {
     "strDesc": "Изображение кота, который развалился, положив лапу на пульт от телевизора.",
@@ -4283,7 +4283,7 @@
   },
   "DataSNDJTSmoovPutItIn": {
     "strDesc": "Аудиофайл без потерь: «Put It In» исполнителя JT Smoov.",
-    "strNameFriendly": "JTSMOOV_PUTITIN.SND"
+    "strNameFriendly": "ДЖЕЙТИ_СМУВ_ВСТАВЬ_ЭТО.SND"
   },
   "DataTXTDebitAppOutdated": {
     "strDesc": "Предварительно авторизованная заявка на списание средств с устаревшего банковского счёта.",
@@ -4336,10 +4336,10 @@
     "strNameFriendly": "ГАРРИ_МЫШЦЫ.IMG"
   },
   "DataIMGThreeWolfMoons": {
-    "strNameFriendly": "3ВОЛЧЬИЛУНЫ.IMG"
+    "strNameFriendly": "3ВОЛЧЬИ_ЛУНЫ.IMG"
   },
   "DataIMGMeat01": {
-    "strNameFriendly": "PPP.IMG"
+    "strNameFriendly": "ППП.IMG"
   },
   "DataIMGMeat02": {
     "strNameFriendly": "ЗАРАЖЕНИЕ.IMG"
