@@ -30,6 +30,11 @@ namespace OstraI18n
         // logs a warning (matching how GrammarPackLoader/ContentOverlay already
         // log-and-fall-back rather than throw on other kinds of missing data).
         internal static string YouWord = "you";
+
+        // Литерал «больше не» этого языка. Движок вставляет его перед
+        // глаголом-токеном; когда в описании токенов-глаголов нет, тот же
+        // литерал вставляет постфикс GetInflectedString после подлежащего.
+        internal static string NoLongerWord = "больше не ";
         // Resolved short ISO code the active pack was actually loaded from
         // (e.g. "ru"), computed once in Load() below from the same manifest/
         // convention logic used to find the pack directory. Exposed so callers

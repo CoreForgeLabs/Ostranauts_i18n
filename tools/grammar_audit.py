@@ -93,6 +93,7 @@ def walk_strings(obj, cb):
 
 checked = 0
 for path in files:
+    # *_translated.json -- артефакты build_release.py, их источник уже проверяется
     rel = os.path.relpath(path, ROOT)
     try:
         obj = json.load(open(path, encoding='utf-8-sig'))

@@ -50,7 +50,7 @@ namespace OstraI18n
         // пробелов и пунктуации. Вызывается на КАЖДУЮ отрендеренную строку,
         // поэтому дорогих операций внутри нет: Normalize выходит сразу, если
         // таблица вариантов пуста.
-        public static void GetInflectedStringPostfix(ref string __result)
+        public static void GetInflectedStringPostfix(string target, object o, ref string __result)
         {
             if (!LangPack.Active || string.IsNullOrEmpty(__result)) return;
             try
@@ -58,10 +58,36 @@ namespace OstraI18n
                 // Числительное: «3 скрипов» -> «3 скрипа» -- автоматически, без
                 // токена. Слово должно стоять в numeralNouns пака; форма, которой
                 // в таблице нет, считается уже правильной и не трогается.
+                // Снятое условие: игра вставляет свой литерал «больше не» перед
+                // глаголом или связкой, а отрицание в шаблоне перевода может быть
+                // уже написано словом («не чувствует», «не подвержен»). Выходило
+                // «Вен Фан больше не не чувствует». Обе части видны только здесь,
+                // поэтому схлопывание живёт в этой точке и закрывает весь класс.
+                // Флаг insertNoLonger к моменту постфикса уже сброшен самим
+                // GetInflectedString, поэтому схлопывание делаем безусловно:
+                // «не больше не» и «больше не не» -- всегда ошибка.
+                if (noLongerRequested && !noLongerInserted)
+                    __result = InsertNoLongerAfterSubject(__result, o);
+                __result = CollapseDoubleNegation(__result);
                 __result = OstraI18n.Core.NumeralAgreement.Agree(__result, LangPack.NumeralNouns);
                 __result = OstraI18n.Core.TextNormalizer.Normalize(__result, LangPack.Variants);
             }
             catch (Exception ex) { WarnOnce("normalize", "[i18n] TextNormalizer: " + ex.Message); }
+        }
+
+        // «не больше не X» -> «больше не X»: так выходило, когда глагол-токен
+        // стоял после литерального «не» («ничего не [sees]»).
+        //
+        // Именно этот шаблон и только он. Общее правило «не не» -> «не» здесь
+        // нельзя: «Вы больше не нелегальный мигрант» -- правильный текст, а
+        // схлопывание сделало бы из него «больше не легальный», то есть
+        // перевернуло бы смысл.
+        internal static string CollapseDoubleNegation(string s)
+        {
+            if (string.IsNullOrEmpty(s) || s.IndexOf('н') < 0) return s;
+            if (s.IndexOf("не больше не ", StringComparison.Ordinal) >= 0)
+                s = s.Replace("не больше не ", "больше не ");
+            return s;
         }
 
         // Одушевлённость для винительного падежа имён: список состояний в
@@ -191,6 +217,19 @@ namespace OstraI18n
             return SlotSecond;
         }
 
+        // Имя собственное по-русски -- всегда единственное число, а у nb-персонажей
+        // игра отдаёт InflectionIndex = They, и текст выходил «Карес Галван
+        // нуждаются». Для подлежащего, названного по имени, сужаем слот до
+        // единственного: пол у nb не выражен, поэтому мужской (нейтральный для
+        // русского глагола выбор). Местоимение «они» остаётся множественным.
+        private static int SingularizeForNamedSubject(int slot, GrammarUtils.SentenceEntity ent)
+        {
+            if (slot != SlotPlural) return slot;
+            if (ent == null || ent.CondOwner == null) return slot;
+            if (ent.lastSubjectiveWasPronoun) return slot;
+            return SlotMasc;
+        }
+
         // Пак обращается к игроку на «вы» (pack.json -> you). По-русски при
         // обращении на «вы» прошедшее время и краткие прилагательные стоят во
         // множественном числе: «вы были», «вы повреждены», «вы повысили». Род
@@ -293,11 +332,13 @@ namespace OstraI18n
                     var slot = idx;
                     if (slot == (int)GrammarUtils.PronounInflection.Second)
                         slot = GenderSlotForSecondPerson(vf, ent);
+                    slot = SingularizeForNamedSubject(slot, ent);
                     form = vf.Present[Math.Min(slot, vf.Present.Length - 1)];
                 }
 
-                if (GrammarUtils.insertNoLonger)
+                if (GrammarUtils.insertNoLonger && TryBeginNoLonger(GrammarUtils.interactionOutput))
                 {
+                    noLongerInserted = true;
                     GrammarUtils.interactionOutput.Append(vf.NoLongerBefore);
                     GrammarUtils.caret = GrammarUtils.interactionOutput.Length - 1;
                 }
@@ -318,6 +359,68 @@ namespace OstraI18n
                 Plugin.Log.LogError("[i18n] VerbPrefix: " + ex);
                 return true;
             }
+        }
+
+        // Каждая строка движка начинается с GetInflectedString: сбрасываем
+        // признак «в этой строке «больше не» уже вставлено».
+        public static void GetInflectedStringPrefix()
+        {
+            noLongerGuardLen = -1;
+            noLongerRequested = GrammarUtils.insertNoLonger;
+            noLongerInserted = false;
+        }
+
+        // «Больше не» ставится один раз на предложение. В строке бывает
+        // несколько глаголов ("[us] [is] занят и не [can] двигаться"), и
+        // вставка у каждого давала «больше не ... больше не ...». Новая строка
+        // узнаётся по падению длины буфера: он очищается перед каждой строкой.
+        private static int noLongerGuardLen = -1;
+
+        // Строка рендерится как снятое условие (игра просит литерал «больше не»),
+        // но ни один глагол-токен в ней не встретился -- описание написано
+        // литеральным русским текстом («[us] посетил одну локацию»). Тогда
+        // литерал вставляется здесь, сразу после подлежащего, если строка с него
+        // и начинается: «Вен Фан больше не посетил...». Если подлежащее стоит не
+        // первым («У вас есть...», «Внутри вы...»), вставка была бы бессмыслицей,
+        // и строка остаётся как есть -- такие места чинятся в данных.
+        private static bool noLongerRequested;
+        private static bool noLongerInserted;
+
+        private static string InsertNoLongerAfterSubject(string s, object o)
+        {
+            // Подлежащее могло быть написано и коротким именем («Капитан»), и
+            // полным («Капитан Дюрант»), и словом пака («Вы»). Берём самое
+            // длинное совпадение с начала строки.
+            int len = -1;
+            void Try(string w)
+            {
+                if (string.IsNullOrEmpty(w)) return;
+                w = w.Trim();
+                if (w.Length <= len) return;
+                if (s.Length > w.Length + 1 && s[w.Length] == ' '
+                    && s.StartsWith(w, StringComparison.OrdinalIgnoreCase)) len = w.Length;
+            }
+            Try(LangPack.YouWord);
+            if (o is CondOwner co)
+            {
+                Try(co.ShortName);
+                Try(co.strName);
+            }
+            if (len <= 0) return s;
+            var rest = s.Substring(len + 1);
+            // Отрицание уже в тексте: «больше не не посетил» -- не по-русски,
+            // такие описания переписываются в данных, движок их не трогает.
+            if (rest.StartsWith("не ", StringComparison.Ordinal) || rest.StartsWith("ни", StringComparison.Ordinal)
+                || rest.StartsWith("нет", StringComparison.Ordinal)) return s;
+            return s.Substring(0, len) + " " + LangPack.NoLongerWord + rest;
+        }
+
+        private static bool TryBeginNoLonger(System.Text.StringBuilder sb)
+        {
+            if (sb == null) return false;
+            if (noLongerGuardLen >= 0 && sb.Length > noLongerGuardLen) return false;
+            noLongerGuardLen = sb.Length + 1;
+            return true;
         }
 
         // Кто был подлежащим в строке, которую движок собирает прямо сейчас.
@@ -771,12 +874,15 @@ namespace OstraI18n
                     ? (int)GrammarUtils.PronounInflection.Second
                     : (int)ent.InflectionIndex;
 
-                if (GenderAgreementCategories.Contains(category)
-                    && idx == SlotSecond)
+                if (GenderAgreementCategories.Contains(category))
                 {
-                    // При обращении на «вы» окончание обязано быть множественным
-                    // («вы повреждены»); род подставляется только при «ты».
-                    if (!AddressedInPlural()) idx = GenderSlot(ent);
+                    if (idx == SlotSecond)
+                    {
+                        // При обращении на «вы» окончание обязано быть множественным
+                        // («вы повреждены»); род подставляется только при «ты».
+                        if (!AddressedInPlural()) idx = GenderSlot(ent);
+                    }
+                    idx = SingularizeForNamedSubject(idx, ent);
                 }
 
                 if (category == "obj" && IsSameAsSubject(tokenData.alias)

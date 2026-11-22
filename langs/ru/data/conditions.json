@@ -1,6 +1,6 @@
 {
   "DcMerga01": {
-    "strDesc": "[us] не [feels] ничего экзистенциально особенного.",
+    "strDesc": "[us] [is] равнодушен[us-endsadj] к экзистенциально особенному.",
     "strNameFriendly": "Мерга: Незамеченная"
   },
   "DcMerga02": {
@@ -176,35 +176,35 @@
     "strNameFriendly": "Отравлен насмерть"
   },
   "DcPopulation01": {
-    "strDesc": "Внутри [us] никого нет.",
+    "strDesc": "[us] [is] пуст[us-endsadj] внутри.",
     "strNameFriendly": "Нет людей"
   },
   "DcPopulation02": {
-    "strDesc": "Внутри [us] один человек.",
+    "strDesc": "[us] [is] с одним человеком внутри.",
     "strNameFriendly": "Одиночка"
   },
   "DcPopulation03": {
-    "strDesc": "Внутри [us] два человека.",
+    "strDesc": "[us] [is] с двумя людьми внутри.",
     "strNameFriendly": "Пара"
   },
   "DcPopulation04": {
-    "strDesc": "Внутри [us] несколько человек.",
+    "strDesc": "[us] [is] с несколькими людьми внутри.",
     "strNameFriendly": "Тесный круг"
   },
   "DcPopulation05": {
-    "strDesc": "Внутри [us] тесно.",
+    "strDesc": "[us] [is] битком набит[us-endsadj].",
     "strNameFriendly": "Толпа"
   },
   "DcPrivacy01": {
-    "strDesc": "У [us-gen] есть все необходимое личное пространство.",
+    "strDesc": "[us] [has] всё необходимое личное пространство.",
     "strNameFriendly": "Приватность: Уединение"
   },
   "DcPrivacy02": {
-    "strDesc": "У [us-gen] есть личное пространство для [us-gen].",
+    "strDesc": "[us] [has] личное пространство для себя.",
     "strNameFriendly": "Приватность: Спокойствие"
   },
   "DcPrivacy03": {
-    "strDesc": "У [us-gen] достаточно личного пространства.",
+    "strDesc": "[us] [has] достаточно личного пространства.",
     "strNameFriendly": "Приватность: Просторно"
   },
   "DcPrivacy04": {
@@ -729,7 +729,7 @@
     "strNameFriendly": "Картридж PDA"
   },
   "IsDusty": {
-    "strDesc": "Производительность [us] снижена из-за пыли.",
+    "strDesc": "[us] [is] покрыт[us-endsadj] пылью: производительность снижена.",
     "strNameFriendly": "Пыльный"
   },
   "IsPlotContactCooldown": {
@@ -1866,7 +1866,7 @@
   },
   "IsPortAuthority": {
     "strNameFriendly": "Работает на администрацию порта",
-    "strDesc": "[us] работает на администрацию порта станции."
+    "strDesc": "[us] [works] на администрацию порта станции."
   },
   "IsPowerConduit": {
     "strNameFriendly": "Силовой кабель",
@@ -1890,7 +1890,7 @@
   },
   "IsPowerInputIgnore": {
     "strNameFriendly": "Игнорировать ввод энергии",
-    "strDesc": "[us] [doesn't] требует иконок ввода энергии при размещении."
+    "strDesc": "[us] [doesn't] [demands] иконок ввода энергии при размещении."
   },
   "IsPowerObjective": {
     "strNameFriendly": "Энергетическая цель",
@@ -2414,7 +2414,7 @@
   },
   "IsBoarding": {
     "strNameFriendly": "Абордаж",
-    "strDesc": "[us] [is] в данный момент совершает абордаж корабля."
+    "strDesc": "[us] [is] на абордаже корабля прямо сейчас."
   },
   "IsBodySealed": {
     "strNameFriendly": "Тело запечатано",
@@ -2650,7 +2650,7 @@
   },
   "IsInChargen": {
     "strNameFriendly": "В создании персонажа",
-    "strDesc": "[us] [is] все еще находится на этапе создания персонажа."
+    "strDesc": "[us] [is] всё ещё на этапе создания персонажа."
   },
   "IsCheckRoom": {
     "strDesc": "Добавление/удаление [us] на корабле требует повторной проверки отсека.",
@@ -2726,7 +2726,7 @@
   },
   "IsCombatActive": {
     "strNameFriendly": "Активен в бою",
-    "strDesc": "[us] — в бою. Используется для проверок лидерства ИИ."
+    "strDesc": "[us] [is] в бою."
   },
   "IsCombatPassive": {
     "strNameFriendly": "Пассивен в бою",
@@ -2822,7 +2822,7 @@
   },
   "IsCrooked": {
     "strNameFriendly": "Продажный",
-    "strDesc": "[us] [is] продажен[us-endsadj] или работает вопреки своей официальной должности."
+    "strDesc": "[us] [is] продажен[us-endsadj] или [works] вопреки своей официальной должности."
   },
   "IsCross": {
     "strNameFriendly": "Крестообразный",
@@ -3194,7 +3194,7 @@
   },
   "IsIntelligentBeing": {
     "strNameFriendly": "Разумное существо",
-    "strDesc": "[us] — разумное существо и может понимать назначение инструментов, намерения и т. д. То есть не животное, насекомое и т. п. Используется в ИИ боя."
+    "strDesc": "[us] [is] разумное существо и [can] понимать назначение инструментов, намерения и т. д. То есть не животное, насекомое и т. п. Используется в ИИ боя."
   },
   "IsInUse": {
     "strNameFriendly": "Используется",
@@ -3430,7 +3430,7 @@
   },
   "IsMilSpec": {
     "strNameFriendly": "Военный стандарт",
-    "strDesc": "[us] соответствует военным спецификациям и поэтому часто [is] незаконн[us-endsadj] для гражданского использования."
+    "strDesc": "[us] [is] изделие военного назначения и потому часто незаконно для гражданского использования."
   },
   "IsMSHG": {
     "strNameFriendly": "Миньшэн",
@@ -3478,7 +3478,7 @@
   },
   "IsNotTrafficAI": {
     "strNameFriendly": "Не ИИ трафика",
-    "strDesc": "[us] не используется для ИИ праздного трафика."
+    "strDesc": "[us] [is] не для ИИ праздного трафика."
   },
   "IsNourishing": {
     "strNameFriendly": "Питательный",
@@ -3946,7 +3946,7 @@
   },
   "IsFlammable": {
     "strNameFriendly": "Легковоспламеняющийся",
-    "strDesc": "[us] [is] легко воспламеняется."
+    "strDesc": "[us] [is] огнеопасен[us-endsadj]."
   },
   "IsFlexible": {
     "strNameFriendly": "Гибкий",
@@ -4178,7 +4178,7 @@
   },
   "IsNonHighlightable": {
     "strNameFriendly": "Без подсветки",
-    "strDesc": "[us] не подсвечивается горячей клавишей."
+    "strDesc": "[us] [is] без подсветки горячей клавишей."
   },
   "IsHomeAtlantis": {
     "strNameFriendly": "Из Атлантиды",
@@ -4281,11 +4281,11 @@
     "strNameFriendly": "Молодость"
   },
   "DcAging03": {
-    "strDesc": "[us] [has] достиг половины ожидаемой продолжительности жизни для своей демографической группы и больше не [feels] себя молодым.",
+    "strDesc": "[us] [is] старше половины ожидаемой продолжительности жизни для своей демографической группы.",
     "strNameFriendly": "Зрелость"
   },
   "DcAging04": {
-    "strDesc": "[us] [feels] себя старым и приближается к концу отведенного срока.",
+    "strDesc": "[us] [feels] себя старым и [is] близко к концу отведённого срока.",
     "strNameFriendly": "Старость"
   },
   "DcAging05": {
@@ -4489,7 +4489,7 @@
     "strNameFriendly": "Контакт: Нормально"
   },
   "DcContact04": {
-    "strDesc": "[us] [isn't] говорит ни с кем.",
+    "strDesc": "[us] [is] в ссоре со всеми.",
     "strNameFriendly": "Контакт: Незамеченный"
   },
   "DcContact05": {
@@ -4517,7 +4517,7 @@
     "strNameFriendly": "Каловый завал"
   },
   "DcEncumbrance01": {
-    "strDesc": "[us] [is] не обременен[us-endsadj] тем, что [us-contractIs] несет.",
+    "strDesc": "[us] [is] не обременён ношей.",
     "strNameFriendly": "Не обременен"
   },
   "DcEncumbrance02": {
@@ -4529,7 +4529,7 @@
     "strNameFriendly": "Изнемогает"
   },
   "DcEncumbrance04": {
-    "strDesc": "[us] [carries] слишком большой вес и не может двигаться.",
+    "strDesc": "[us] [carries] слишком большой вес и не [can] двигаться.",
     "strNameFriendly": "Перегружен"
   },
   "DcEsteem01": {
@@ -4545,7 +4545,7 @@
     "strNameFriendly": "Уважение: Незаметность"
   },
   "DcEsteem04": {
-    "strDesc": "[us] [doesn't] чувствует себя уважаемым другими.",
+    "strDesc": "[us] [is] неуважаем[us-endsadj] другими.",
     "strNameFriendly": "Уважение: Неуважение"
   },
   "DcEsteem05": {
@@ -4751,7 +4751,7 @@
     "strNameFriendly": "Неопрятен"
   },
   "DcHygiene03": {
-    "strDesc": "[us] [looks] неряшливо и плохо пахнет.",
+    "strDesc": "[us] [looks] неряшливо и неопрятн[us-endsadj].",
     "strNameFriendly": "Грязный"
   },
   "DcHygiene04": {
@@ -4791,7 +4791,7 @@
     "strNameFriendly": "Близость: Тоска"
   },
   "DcIntimacy05": {
-    "strDesc": "[us] [is] отчаянно нуждается в близости.",
+    "strDesc": "[us] [is] в отчаянной потребности в близости.",
     "strNameFriendly": "Близость: Отчаяние"
   },
   "DcMeaning01": {
@@ -4803,7 +4803,7 @@
     "strNameFriendly": "Смысл: Целеустремленность"
   },
   "DcMeaning03": {
-    "strDesc": "[us] [is] просто плывет по течению.",
+    "strDesc": "[us] [is] в бесцельном дрейфе по течению.",
     "strNameFriendly": "Смысл: По инерции"
   },
   "DcMeaning04": {
@@ -4948,11 +4948,11 @@
   },
   "IsStrataKLegIllegal": {
     "strNameFriendly": "Нелегал К-Лег",
-    "strDesc": "[us] — нелегальный мигрант на К-Лег."
+    "strDesc": "[us] [is] нелегальн[us-endsadj] мигрант на К-Лег."
   },
   "IsStrataKLegPermRes": {
     "strNameFriendly": "Постоянный житель К-Лег",
-    "strDesc": "[us] — легальный постоянный житель К-Лег."
+    "strDesc": "[us] [is] легальн[us-endsadj] постоянный житель К-Лег."
   },
   "IsStrataLunaSquatter": {
     "strNameFriendly": "Сквоттер Луны",
@@ -5252,7 +5252,7 @@
   },
   "IsUsed": {
     "strNameFriendly": "Б/у",
-    "strDesc": "[us] [is] не новое."
+    "strDesc": "[us] [is] в употреблении."
   },
   "IsUbiq": {
     "strNameFriendly": "Ubiq",
@@ -5360,7 +5360,7 @@
   },
   "IsWaterproof": {
     "strNameFriendly": "Водонепроницаемое",
-    "strDesc": "[us] удерживает воду и [is] не подвержен ее воздействию."
+    "strDesc": "[us] [is] водонепроницаем[us-endsadj]."
   },
   "IsWeapon": {
     "strNameFriendly": "Оружие",
@@ -5523,7 +5523,7 @@
     "strNameFriendly": "Странности: Суеверия"
   },
   "DcWeird03": {
-    "strDesc": "[us] [is] постоянно параноит насчет невидимых сил.",
+    "strDesc": "[us] [is] в постоянной паранойе насчёт невидимых сил.",
     "strNameFriendly": "Странности: Паранойя"
   },
   "DcWeird04": {
@@ -5607,7 +5607,7 @@
     "strNameFriendly": "Инфекция: Незначительная"
   },
   "DcWoundInfect03": {
-    "strDesc": "У [us-gen] начинается жжение и отек.",
+    "strDesc": "[us] [feels] жжение и отёк.",
     "strNameFriendly": "Инфекция: Умеренная"
   },
   "DcWoundInfect04": {
@@ -5615,15 +5615,15 @@
     "strNameFriendly": "Инфекция: Тяжелая"
   },
   "DcWoundPain02": {
-    "strDesc": "[us] вызывает слабую боль.",
+    "strDesc": "[us] [is] источник слабой боли.",
     "strNameFriendly": "Боль: Слабая"
   },
   "DcWoundPain03": {
-    "strDesc": "[us] вызывает умеренную боль.",
+    "strDesc": "[us] [is] источник умеренной боли.",
     "strNameFriendly": "Боль: Умеренная"
   },
   "DcWoundPain04": {
-    "strDesc": "[us] вызывает сильную боль.",
+    "strDesc": "[us] [is] источник сильной боли.",
     "strNameFriendly": "Боль: Сильная"
   },
   "Death": {
@@ -5732,7 +5732,7 @@
     "strNameFriendly": "Высокомерие"
   },
   "IsAutoClose": {
-    "strDesc": "[us] [is] автоматически закрывается.",
+    "strDesc": "[us] [is] с автозакрытием.",
     "strNameFriendly": "Автозакрытие"
   },
   "IsBarefoot": {
@@ -5744,7 +5744,7 @@
     "strNameFriendly": "Красота"
   },
   "IsBlinded": {
-    "strDesc": "[us] ничего не видит.",
+    "strDesc": "[us] ничего не [sees].",
     "strNameFriendly": "Ослепление"
   },
   "IsBrave": {
@@ -5760,11 +5760,11 @@
     "strNameFriendly": "Харизма"
   },
   "IsChaste": {
-    "strDesc": "[us] [disapproves] интимные отношения.",
+    "strDesc": "[us] [is] против интимных отношений.",
     "strNameFriendly": "Целомудрие"
   },
   "IsChasteTemp": {
-    "strDesc": "[us] [disapproves] интимные отношения.",
+    "strDesc": "[us] [is] против интимных отношений.",
     "strNameFriendly": "Чувствует целомудрие"
   },
   "IsBustedCooldown": {
@@ -5832,7 +5832,7 @@
     "strNameFriendly": "Чувствует себя комиком"
   },
   "IsComplacent": {
-    "strDesc": "[us] [is] не заинтересован[us-endsadj] в личном продвижении.",
+    "strDesc": "[us] [is] безразличен[us-endsadj] к личному продвижению.",
     "strNameFriendly": "Самоуспокоенность"
   },
   "IsComplacentTemp": {
@@ -5864,7 +5864,7 @@
     "strNameFriendly": "Искра экипажного инструмента"
   },
   "IsCruel": {
-    "strDesc": "[us] наслаждается причинением боли другим.",
+    "strDesc": "[us] [is] жесток[us-endsadj] к другим.",
     "strNameFriendly": "Жестокость"
   },
   "IsCultist": {
@@ -5892,7 +5892,7 @@
     "strNameFriendly": "Отвлечен приманкой"
   },
   "IsDragged": {
-    "strDesc": "[us] [is] в данный момент тащат.",
+    "strDesc": "[us] [is] в состоянии волочения прямо сейчас.",
     "strNameFriendly": "Тащат"
   },
   "IsDragging": {
@@ -5912,7 +5912,7 @@
     "strNameFriendly": "Кардиотренировка"
   },
   "IsExercisingCardioHot": {
-    "strDesc": "[us] [is] усердно работает над улучшением своей сердечно-сосудистой системы.",
+    "strDesc": "[us] [is] усердно [works] над улучшением своей сердечно-сосудистой системы.",
     "strNameFriendly": "Интенсивная кардиотренировка"
   },
   "IsExercisingStrength": {
@@ -5921,10 +5921,10 @@
   },
   "IsExercisingStrengthHot": {
     "strNameFriendly": "Интенсивная силовая тренировка",
-    "strDesc": "[us] [is] усердно работает над улучшением своей силы мышц и костей."
+    "strDesc": "[us] [is] усердно [works] над улучшением своей силы мышц и костей."
   },
   "IsFactoryReset": {
-    "strDesc": "[us] в настоящее время находится в состоянии сброса к заводским настройкам, ожидая новый PIN-код. Текущий PIN-код: 0000",
+    "strDesc": "[us] [is] в состоянии сброса к заводским настройкам, ожидая новый PIN-код. Текущий PIN-код: 0000.",
     "strNameFriendly": "Сброс к заводским настройкам"
   },
   "IsFeeble": {
@@ -5944,7 +5944,7 @@
     "strNameFriendly": "Физическая форма"
   },
   "IsFollower": {
-    "strDesc": "[us] [feels] дискомфорт при принятии решений и предпочитает следовать за другими.",
+    "strDesc": "[us] [feels] дискомфорт при принятии решений и [prefers] следовать за другими.",
     "strNameFriendly": "Последователь"
   },
   "IsFoodie": {
@@ -5984,7 +5984,7 @@
     "strNameFriendly": "Обжора"
   },
   "IsGregarious": {
-    "strDesc": "[us] [is] значительно больше любит компанию, чем большинство.",
+    "strDesc": "[us] [loves] компанию значительно больше, чем большинство.",
     "strNameFriendly": "Общительность"
   },
   "IsGregariousTemp": {
@@ -7305,7 +7305,7 @@
     "strNameFriendly": "Отдохнувший"
   },
   "Refreshed3": {
-    "strDesc": "[us] [is] в состоянии прилива сил после продолжительного сна. Это ощущение может длиться час или два.",
+    "strDesc": "[us] [is] в состоянии прилива сил после продолжительного сна. Это ощущение [can] длиться час или два.",
     "strNameFriendly": "Прилив сил"
   },
   "Refreshed4": {
@@ -7942,7 +7942,7 @@
   },
   "RELEnemy": {
     "strNameFriendly": "Враг",
-    "strDesc": "[us] [is] чей-то враг и будет мешать ему при удобном случае."
+    "strDesc": "[us] [is] чей-то враг и помеха при удобном случае."
   },
   "RELFriend": {
     "strNameFriendly": "Друг",
@@ -7958,7 +7958,7 @@
   },
   "RELNemesis": {
     "strNameFriendly": "Заклятый враг",
-    "strDesc": "[us] [is] чей-то заклятый враг и будет активно искать способы ему помешать."
+    "strDesc": "[us] [is] чей-то заклятый враг, активно ищущий способы помешать."
   },
   "RELPartner": {
     "strNameFriendly": "Напарник по петле",
@@ -7982,7 +7982,7 @@
   },
   "SkillActing": {
     "strNameFriendly": "Навык: Актерское мастерство",
-    "strDesc": "[us] [is] мастерски изображает других людей с помощью слов и движений."
+    "strDesc": "[us] [is] мастер перевоплощения в других людей с помощью слов и движений."
   },
   "SkillAdmin": {
     "strNameFriendly": "Навык: Бизнес-администрирование",
@@ -8010,7 +8010,7 @@
   },
   "SkillEnglish": {
     "strNameFriendly": "Навык: Английский язык",
-    "strDesc": "[us] [is] свободно говорит по-английски."
+    "strDesc": "[us] [speaks] свободно по-английски."
   },
   "SkillEngMachining": {
     "strNameFriendly": "Навык: Механообработка",
@@ -8066,7 +8066,7 @@
   },
   "SkillMandarin": {
     "strNameFriendly": "Навык: Мандаринский язык",
-    "strDesc": "[us] [is] свободно говорит на мандаринском."
+    "strDesc": "[us] [speaks] свободно на мандаринском."
   },
   "SkillMarketing": {
     "strNameFriendly": "Навык: Маркетинг",
@@ -8309,47 +8309,47 @@
     "strNameFriendly": "Максимальный прогресс установки"
   },
   "StatInstallRateAPPS": {
-    "strDesc": "Скорость, с которой [us] устанавливает/ремонтирует APPS.",
+    "strDesc": "Скорость установки и ремонта APPS.",
     "strNameFriendly": "Модификатор скорости установки APPS"
   },
   "StatInstallRateCTRL": {
-    "strDesc": "Скорость, с которой [us] устанавливает/ремонтирует CTRL.",
+    "strDesc": "Скорость установки и ремонта: CTRL.",
     "strNameFriendly": "Модификатор скорости установки CTRL"
   },
   "StatInstallRateFURN": {
-    "strDesc": "Скорость, с которой [us] устанавливает/ремонтирует FURN.",
+    "strDesc": "Скорость установки и ремонта: FURN.",
     "strNameFriendly": "Модификатор скорости установки FURN"
   },
   "StatInstallRateHULL": {
-    "strDesc": "Скорость, с которой [us] устанавливает/ремонтирует HULL.",
+    "strDesc": "Скорость установки и ремонта: HULL.",
     "strNameFriendly": "Модификатор скорости установки HULL"
   },
   "StatInstallRateHVAC": {
-    "strDesc": "Скорость, с которой [us] устанавливает/ремонтирует HVAC.",
+    "strDesc": "Скорость установки и ремонта: HVAC.",
     "strNameFriendly": "Модификатор скорости установки HVAC"
   },
   "StatInstallRateMISC": {
-    "strDesc": "Скорость, с которой [us] устанавливает/ремонтирует MISC.",
+    "strDesc": "Скорость установки и ремонта: MISC.",
     "strNameFriendly": "Модификатор скорости установки MISC"
   },
   "StatInstallRatePOWR": {
-    "strDesc": "Скорость, с которой [us] устанавливает/ремонтирует POWR.",
+    "strDesc": "Скорость установки и ремонта: POWR.",
     "strNameFriendly": "Модификатор скорости установки POWR"
   },
   "StatInstallRateSENS": {
-    "strDesc": "Скорость, с которой [us] устанавливает/ремонтирует SENS.",
+    "strDesc": "Скорость установки и ремонта: SENS.",
     "strNameFriendly": "Модификатор скорости установки SENS"
   },
   "StatInstallRateSoftware": {
-    "strDesc": "Скорость, с которой [us] устанавливает/ремонтирует ПО.",
+    "strDesc": "Скорость установки и ремонта: ПО.",
     "strNameFriendly": "Модификатор скорости установки ПО"
   },
   "StatInstallRateSUIT": {
-    "strDesc": "Скорость, с которой [us] устанавливает/ремонтирует SUIT.",
+    "strDesc": "Скорость установки и ремонта: SUIT.",
     "strNameFriendly": "Модификатор скорости установки SUIT"
   },
   "StatInstallRateWPNS": {
-    "strDesc": "Скорость, с которой [us] устанавливает/ремонтирует оружие.",
+    "strDesc": "Скорость установки и ремонта: ремонтирует оружие.",
     "strNameFriendly": "Модификатор скорости установки оружия"
   },
   "StationIsDerelictSpawner": {
@@ -8437,7 +8437,7 @@
     "strNameFriendly": "Без чувства юмора"
   },
   "IsHumorlessTemp": {
-    "strDesc": "[us] [is] не ощущает чувства юмора.",
+    "strDesc": "[us] [is] без чувства юмора.",
     "strNameFriendly": "Чувствует себя без юмора"
   },
   "IsHypovolemic2": {
@@ -8449,7 +8449,7 @@
     "strNameFriendly": "Иммуносупрессия"
   },
   "IsImpatient": {
-    "strDesc": "[us] [is] не способен[us-endsadj] ждать.",
+    "strDesc": "[us] [is] неспособен[us-endsadj] ждать.",
     "strNameFriendly": "Нетерпеливый"
   },
   "IsImpatientTemp": {
@@ -8497,15 +8497,15 @@
     "strNameFriendly": "Лгун"
   },
   "IsLiarTemp": {
-    "strDesc": "[us] не [feels] угрызений совести по поводу лжи.",
+    "strDesc": "[us] [is] без угрызений совести по поводу лжи.",
     "strNameFriendly": "Чувствует себя лгуном"
   },
   "IsLoyal": {
-    "strDesc": "[us] [is] скорее останется со своей командой в трудные времена, чем другие.",
+    "strDesc": "[us] [is] верен[us-endsadj] своей команде в трудные времена, в отличие от большинства.",
     "strNameFriendly": "Преданный"
   },
   "IsLustful": {
-    "strDesc": "[us] [is] свободно идет на интимную близость в своих отношениях.",
+    "strDesc": "[us] [is] раскован[us-endsadj] в интимной близости.",
     "strNameFriendly": "Похотливый"
   },
   "IsLustfulTemp": {
@@ -8525,11 +8525,11 @@
     "strNameFriendly": "Медленный метаболизм"
   },
   "IsModeSwitching": {
-    "strDesc": "[us] переключает режимы на месте",
+    "strDesc": "[us] [is] в процессе переключения режимов.",
     "strNameFriendly": "Переключение режимов"
   },
   "IsOblivious": {
-    "strDesc": "[us] [is] совершенно не осознает свое окружение и детали.",
+    "strDesc": "[us] [is] совершенно невнимателен[us-endsadj] к окружению и деталям.",
     "strNameFriendly": "Невнимательный"
   },
   "IsObliviousTemp": {
@@ -8545,7 +8545,7 @@
     "strNameFriendly": "Чувствует наблюдательность"
   },
   "IsObtuse": {
-    "strDesc": "[us] [is] медленно устанавливает связи и учится новому.",
+    "strDesc": "[us] [learns] новое медленно и с трудом.",
     "strNameFriendly": "Несообразительный"
   },
   "IsObtuseTemp": {
@@ -8553,7 +8553,7 @@
     "strNameFriendly": "Чувствует несообразительность"
   },
   "IsOccupied": {
-    "strDesc": "[us] [is] в данный момент занят и не может быть использован кем-либо еще.",
+    "strDesc": "[us] [is] занят[us-endsadj] прямо сейчас и не [can] быть использован[us-endsadj] кем-либо ещё.",
     "strNameFriendly": "Занят"
   },
   "IsOgisoPosted": {
@@ -8573,7 +8573,7 @@
     "strNameFriendly": "Переопределение выкл"
   },
   "IsTurningOff": {
-    "strDesc": "[us] выключается.",
+    "strDesc": "[us] [switches].",
     "strNameFriendly": "Выключается"
   },
   "IsSignalOff": {
@@ -8613,11 +8613,11 @@
     "strNameFriendly": "Плохой слух"
   },
   "IsPushover": {
-    "strDesc": "[us] редко защищает себя или свои убеждения.",
+    "strDesc": "[us] [is] уступчив[us-endsadj] и мягок[us-endsadj].",
     "strNameFriendly": "Мягкотелый"
   },
   "IsQuitter": {
-    "strDesc": "[us] [is] с большей вероятностью сдастся, чем большинство, столкнувшись с трудностями.",
+    "strDesc": "[us] [is] склон[us-endsadj] сдаваться при трудностях чаще большинства.",
     "strNameFriendly": "Капитулянт"
   },
   "IsReadyCheck": {
@@ -8645,7 +8645,7 @@
     "strNameFriendly": "Перезарядка недавнего техобслуживания"
   },
   "IsDecorCooldown": {
-    "strDesc": "[us] недавно восхищался красотой или декором и не может делать это снова в течение некоторого времени.",
+    "strDesc": "[us] недавно восхищался красотой или декором и не [can] делать это снова в течение некоторого времени.",
     "strNameFriendly": "Недавно созерцал красоту"
   },
   "IsPDALoggedIn": {
@@ -8665,7 +8665,7 @@
     "strNameFriendly": "Перезарядка релиза"
   },
   "IsRepulsive": {
-    "strDesc": "[us] вызывает сильную неприязнь у других.",
+    "strDesc": "[us] [is] источник сильной неприязни у других.",
     "strNameFriendly": "Отталкивающий"
   },
   "IsReverseOn": {
@@ -8693,7 +8693,7 @@
     "strNameFriendly": "Перезарядка обыска"
   },
   "IsShakedownModeActive": {
-    "strDesc": "[us] в данный момент может проводить обыски.",
+    "strDesc": "[us] в данный момент [can] проводить обыски.",
     "strNameFriendly": "Режим обыска активен"
   },
   "IsSharpHearing": {
@@ -8733,47 +8733,47 @@
     "strNameFriendly": "Сильный"
   },
   "IsStubborn": {
-    "strDesc": "[us] [is] вряд ли передумает, даже если ему докажут, что он неправ.",
+    "strDesc": "[us] [is] упрям[us-endsadj] до упора, даже когда неправ.",
     "strNameFriendly": "Упрямый"
   },
   "IsSkillStudyingAdmin": {
-    "strDesc": "[us] [is] в данный момент изучает бизнес-администрирование.",
+    "strDesc": "[us] [studies] бизнес-администрирование прямо сейчас.",
     "strNameFriendly": "Изучает бизнес-администрирование"
   },
   "IsSkillStudyingEngConstruction": {
-    "strDesc": "[us] [is] в данный момент изучает строительную инженерию.",
+    "strDesc": "[us] [is] в данный момент [studies] строительную инженерию.",
     "strNameFriendly": "Изучает строительную инженерию"
   },
   "IsSkillStudyingEngCivil": {
-    "strDesc": "[us] [is] в данный момент изучает гражданское строительство.",
+    "strDesc": "[us] [is] в данный момент [studies] гражданское строительство.",
     "strNameFriendly": "Изучает гражданское строительство"
   },
   "IsSkillStudyingEngCombat": {
-    "strDesc": "[us] [is] в данный момент изучает военно-инженерное дело.",
+    "strDesc": "[us] [is] в данный момент [studies] военно-инженерное дело.",
     "strNameFriendly": "Изучает военно-инженерное дело"
   },
   "IsSkillStudyingEngElectronic": {
-    "strDesc": "[us] [is] в данный момент изучает электротехнику.",
+    "strDesc": "[us] [is] в данный момент [studies] электротехнику.",
     "strNameFriendly": "Изучает электротехнику"
   },
   "IsSkillStudyingEngMechanical": {
-    "strDesc": "[us] [is] в данный момент изучает машиностроение.",
+    "strDesc": "[us] [is] в данный момент [studies] машиностроение.",
     "strNameFriendly": "Изучает машиностроение"
   },
   "IsSkillStudyingEngRobotics": {
-    "strDesc": "[us] [is] в данный момент изучает робототехнику.",
+    "strDesc": "[us] [is] в данный момент [studies] робототехнику.",
     "strNameFriendly": "Изучает робототехнику"
   },
   "IsSkillStudyingEngSoftware": {
-    "strDesc": "[us] [is] в данный момент изучает разработку программного обеспечения.",
+    "strDesc": "[us] [is] в данный момент [studies] разработку программного обеспечения.",
     "strNameFriendly": "Изучает разработку ПО"
   },
   "IsSkillStudyingEngSpaceship": {
-    "strDesc": "[us] [is] в данный момент изучает космическую инженерию.",
+    "strDesc": "[us] [is] в данный момент [studies] космическую инженерию.",
     "strNameFriendly": "Изучает космическую инженерию"
   },
   "IsSkillStudyingHacking": {
-    "strDesc": "[us] [is] в данный момент изучает взлом.",
+    "strDesc": "[us] [is] в данный момент [studies] взлом.",
     "strNameFriendly": "Изучает взлом"
   },
   "IsSubdued": {
@@ -8781,7 +8781,7 @@
     "strNameFriendly": "Подавленный"
   },
   "IsSuspicious": {
-    "strDesc": "[us] не [trusts] другим людям.",
+    "strDesc": "[us] [is] недоверчив[us-endsadj] к другим людям.",
     "strNameFriendly": "Подозрительный"
   },
   "IsSuspiciousTemp": {
@@ -8797,7 +8797,7 @@
     "strNameFriendly": "Временно призван"
   },
   "IsTemperate": {
-    "strDesc": "[us] [is] вряд ли будет предаваться удовольствиям ради самих удовольствий.",
+    "strDesc": "[us] [is] вряд ли склон[us-endsadj] предаваться удовольствиям ради самих удовольствий.",
     "strNameFriendly": "Умеренный"
   },
   "IsTensionCooldown": {
@@ -8805,7 +8805,7 @@
     "strNameFriendly": "Перезарядка напряжения"
   },
   "IsTidy": {
-    "strDesc": "[us] [has] с трудом удерживается от уборки беспорядка, особенно своего собственного.",
+    "strDesc": "[us] [is] болезненно аккуратен[us-endsadj], особенно насчёт своего беспорядка.",
     "strNameFriendly": "Аккуратный"
   },
   "IsTough": {
@@ -8813,7 +8813,7 @@
     "strNameFriendly": "Крепкий"
   },
   "IsToughArtificial": {
-    "strDesc": "[us] [has] искусственную структуру и выдержит больше, чем большинство.",
+    "strDesc": "[us] [is] прочнее большинства благодаря искусственной структуре.",
     "strNameFriendly": "Крепкий: Искусственный"
   },
   "IsToyDinoCooldown": {
@@ -8821,11 +8821,11 @@
     "strNameFriendly": "Перезарядка игрушечного динозавра"
   },
   "IsTreacherous": {
-    "strDesc": "[us] [harbors] не испытывает преданности никому, кроме себя.",
+    "strDesc": "[us] [harbors] не [experiences] преданности никому, кроме себя.",
     "strNameFriendly": "Вероломный"
   },
   "IsTrusting": {
-    "strDesc": "[us] [has] мало боится довериться другим.",
+    "strDesc": "[us] [is] доверчив[us-endsadj] к другим.",
     "strNameFriendly": "Доверчивый"
   },
   "IsTrustingTemp": {
@@ -9034,7 +9034,7 @@
     "strDesc": "Сколько раз [us] [has] пил кровь."
   },
   "StatBloodRate": {
-    "strDesc": "Скорость, с которой [us] [loses] кровь."
+    "strDesc": "Скорость установки и ремонта:  кровь."
   },
   "StatCannabisUsedMax": {
     "strDesc": "Максимальное количество каннабиса, которое [us] [can] употребить до срабатывания Destructable.",
@@ -9633,7 +9633,7 @@
     "strNameFriendly": "Жизненно важная рана"
   },
   "StatRateMING": {
-    "strDesc": "Скорость, с которой [us] ведет добычу.",
+    "strDesc": "Скорость добычи.",
     "strNameFriendly": "Модификатор скорости добычи"
   },
   "DcPlotLonesome03": {
@@ -9921,7 +9921,7 @@
     "strNameFriendly": "Макс. размер сгустка Мяса"
   },
   "IsMeatModerate": {
-    "strDesc": "[us] прагматично относится к биоинженерии и генетическим экспериментам над живыми организмами.",
+    "strDesc": "[us] [is] прагматичен[us-endsadj] в вопросе биоинженерии и генетических экспериментов над живыми организмами.",
     "strNameFriendly": "Эко-прагматик"
   },
   "IsReadyEvolveTimer": {
@@ -9993,19 +9993,19 @@
     "strNameFriendly": "Легенда гонок"
   },
   "GuiltLeadDetective": {
-    "strDesc": "[us] попадает под еще большее подозрение по делу Камелии Миддлмист.",
+    "strDesc": "[us] [is] под ещё большим подозрением по делу Камелии Миддлмист.",
     "strNameFriendly": "Вина_Ведущего_детектива"
   },
   "GuiltSuperfan": {
-    "strDesc": "[us] попадает под еще большее подозрение по делу Камелии Миддлмист.",
+    "strDesc": "[us] [is] под ещё большим подозрением по делу Камелии Миддлмист.",
     "strNameFriendly": "Вина_Суперфаната"
   },
   "GuiltMogul": {
-    "strDesc": "[us] попадает под еще большее подозрение по делу Камелии Миддлмист.",
+    "strDesc": "[us] [is] под ещё большим подозрением по делу Камелии Миддлмист.",
     "strNameFriendly": "Вина_Магната"
   },
   "GuiltJournalist": {
-    "strDesc": "[us] попадает под еще большее подозрение по делу Камелии Миддлмист.",
+    "strDesc": "[us] [is] под ещё большим подозрением со стороны журналистов.",
     "strNameFriendly": "Вина_Таблоидного_журналиста"
   },
   "GuiltMiddlemist": {
@@ -10013,7 +10013,7 @@
     "strNameFriendly": "Вина_Миддлмист"
   },
   "GuiltRacingIcon": {
-    "strDesc": "[us] попадает под еще большее подозрение по делу Камелии Миддлмист.",
+    "strDesc": "[us] [is] под ещё большим подозрением по делу Камелии Миддлмист.",
     "strNameFriendly": "Вина_Легенды_гонок"
   },
   "GuiltTanner": {
@@ -10718,7 +10718,7 @@
     "strNameFriendly": "Разыскивается живым"
   },
   "IsBountyTargetShip": {
-    "strDesc": "[us] принадлежит цели для охотников за головами.",
+    "strDesc": "[us] [is] собственность цели охотников за головами.",
     "strNameFriendly": "Корабль цели для охотников за головами"
   },
   "BountyStatCaptured": {
@@ -11306,7 +11306,7 @@
     "strNameFriendly": "Агама в вентиляции"
   },
   "PlotOKLGCritter05Cooldown": {
-    "strDesc": "[us] недавно играл с существом и не сможет получить от этого пользу еще час.",
+    "strDesc": "[us] [is] в перерыве: недавняя игра с существом не даст пользы ещё час.",
     "strNameFriendly": "Задержка существа"
   },
   "PlotOKLGCritter05Hungry": {
@@ -12185,7 +12185,7 @@
     "strNameFriendly": "Включен по сигналу"
   },
   "IsInCombat": {
-    "strDesc": "[us] [is] в данный момент участвует в бою.",
+    "strDesc": "[us] [is] в бою прямо сейчас.",
     "strNameFriendly": "В бою"
   },
   "IsSurrenderDemand": {
@@ -12197,11 +12197,11 @@
     "strNameFriendly": "Предлагает капитуляцию"
   },
   "IsAutoMode": {
-    "strDesc": "[us] находится в автоматическом режиме.",
+    "strDesc": "[us] [is] в автоматическом режиме.",
     "strNameFriendly": "Автоматический режим"
   },
   "IsTurbo": {
-    "strDesc": "[us] находится в турбо-режиме.",
+    "strDesc": "[us] [is] в турбо-режиме.",
     "strNameFriendly": "Турбо-режим"
   },
   "IsSolidState": {
@@ -12273,7 +12273,7 @@
     "strNameFriendly": "Телепортация вверх в зону LA"
   },
   "IsTeleportLAExpress": {
-    "strDesc": "[us] [is] экспресс-телепортируется в зону строительства LA.",
+    "strDesc": "[us] [is] в экспресс-телепорте в зону строительства LA.",
     "strNameFriendly": "Экспресс-телепортация в зону LA"
   },
   "IsTeleportPrison": {
@@ -12557,7 +12557,7 @@
     "strNameFriendly": "Гастроэнтерит"
   },
   "G-LOC1": {
-    "strDesc": "[us] скоро потеряет сознание от перегрузок.",
+    "strDesc": "[us] [is] на грани потери сознания от перегрузок.",
     "strNameFriendly": "Предупреждение о G-LOC"
   },
   "G-LOC2": {
@@ -12569,7 +12569,7 @@
     "strDesc": "[us] [experiences] судороги и покалывание в своих нижних конечностях."
   },
   "HackedRebooting": {
-    "strDesc": "[us] взломан и не может двигаться до перезагрузки.",
+    "strDesc": "[us] взломан и не [can] двигаться до перезагрузки.",
     "strNameFriendly": "Перезагрузка"
   },
   "Headache": {
@@ -12797,7 +12797,7 @@
     "strNameFriendly": "Анти-ГипоВ, дозы: 4"
   },
   "DcAntiHypoVDose05": {
-    "strDesc": "[us] принял[us-ends] 5 из 5 доз препарата Анти-ГипоВ и будет полностью излечен, когда эта доза подействует.",
+    "strDesc": "[us] принял[us-ends] 5 из 5 доз препарата Анти-ГипоВ и [is] полностью излечен[us-endsadj], когда эта доза подействует.",
     "strNameFriendly": "Анти-ГипоВ, дозы: 5"
   },
   "DcAntiHypoVDose06": {
@@ -12845,11 +12845,11 @@
     "strNameFriendly": "Смертельное отравление дымом"
   },
   "DcFireChem01": {
-    "strDesc": "[us] не [contains] сухого химического агента.",
+    "strDesc": "[us] [is] без сухого химического агента.",
     "strNameFriendly": "Пожарная химия: Пусто"
   },
   "DcFireChem02": {
-    "strDesc": "[us] [is] почти не содержит сухого химического агента.",
+    "strDesc": "[us] [is] почти не [contains] сухого химического агента.",
     "strNameFriendly": "Пожарная химия: Мало"
   },
   "DcFireChem03": {
@@ -12997,7 +12997,7 @@
     "strNameFriendly": "Тренировка: Раскопки 100%"
   },
   "IsSocialGreeted": {
-    "strDesc": "[us] [has] успешно поприветствовал и может общаться.",
+    "strDesc": "[us] [has] успешно поприветствовал и [can] общаться.",
     "strNameFriendly": "Социальное приветствие"
   },
   "IsCombatBoardingDone": {
@@ -13005,219 +13005,219 @@
     "strNameFriendly": "Боевой абордаж завершен"
   },
   "MemViolenceDeeperClobber": {
-    "strDesc": "[us] подавляет воспоминание о насилии.",
+    "strDesc": "[us] [suppresses] воспоминание о насилии.",
     "strNameFriendly": "Исследование подавления воспоминания о насилии"
   },
   "MemViolenceDeeperRevisit": {
-    "strDesc": "[us] снова подавляет воспоминание о насилии.",
+    "strDesc": "[us] снова [suppresses] воспоминание о насилии.",
     "strNameFriendly": "Повторное посещение подавления воспоминания о насилии"
   },
   "MemViolenceDeeperFinal": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание о насилии.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание о насилии.",
     "strNameFriendly": "Финальное подавление воспоминания о насилии"
   },
   "MemDeadFriendDeeperClobber": {
-    "strDesc": "[us] подавляет воспоминание о мертвом друге.",
+    "strDesc": "[us] [suppresses] воспоминание о мертвом друге.",
     "strNameFriendly": "Исследование подавления воспоминания о смерти"
   },
   "MemDeadFriendDeeperRevisit": {
-    "strDesc": "[us] снова подавляет воспоминание о мертвом друге.",
+    "strDesc": "[us] снова [suppresses] воспоминание о мертвом друге.",
     "strNameFriendly": "Повторное посещение подавления воспоминания о смерти"
   },
   "MemDeadFriendDeeperFinal": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание о мертвом друге.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание о мертвом друге.",
     "strNameFriendly": "Финальное подавление воспоминания о смерти"
   },
   "MemChildhoodDeeperClobber": {
-    "strDesc": "[us] подавляет воспоминание о детстве.",
+    "strDesc": "[us] [suppresses] воспоминание о детстве.",
     "strNameFriendly": "Исследование подавления воспоминания о детстве"
   },
   "MemChildhoodDeeperRevisit": {
-    "strDesc": "[us] снова подавляет воспоминание о детстве.",
+    "strDesc": "[us] снова [suppresses] воспоминание о детстве.",
     "strNameFriendly": "Повторное посещение подавления воспоминания о детстве"
   },
   "MemChildhoodDeeperFinal": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание о детстве.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание о детстве.",
     "strNameFriendly": "Финальное подавление воспоминания о детстве"
   },
   "MemFoliageDeeperClobber": {
-    "strDesc": "[us] подавляет воспоминание о листве.",
+    "strDesc": "[us] [suppresses] воспоминание о листве.",
     "strNameFriendly": "Исследование подавления воспоминания о листве"
   },
   "MemFoliageDeeperRevisit": {
-    "strDesc": "[us] снова подавляет воспоминание о листве.",
+    "strDesc": "[us] снова [suppresses] воспоминание о листве.",
     "strNameFriendly": "Повторное посещение подавления воспоминания о листве"
   },
   "MemFoliageDeeperFinal": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание о листве.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание о листве.",
     "strNameFriendly": "Финальное подавление воспоминания о листве"
   },
   "MemDumbDeeperClobber": {
-    "strDesc": "[us] подавляет воспоминание о глупости.",
+    "strDesc": "[us] [suppresses] воспоминание о глупости.",
     "strNameFriendly": "Исследование подавления воспоминания о глупости"
   },
   "MemDumbDeeperRevisit": {
-    "strDesc": "[us] снова подавляет воспоминание о глупости.",
+    "strDesc": "[us] снова [suppresses] воспоминание о глупости.",
     "strNameFriendly": "Повторное посещение подавления воспоминания о глупости"
   },
   "MemDumbDeeperFinal": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание о глупости.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание о глупости.",
     "strNameFriendly": "Финальное подавление воспоминания о глупости"
   },
   "MemProjectDeeperClobber": {
-    "strDesc": "[us] подавляет воспоминание о проекте.",
+    "strDesc": "[us] [suppresses] воспоминание о проекте.",
     "strNameFriendly": "Исследование подавления воспоминания о проекте"
   },
   "MemProjectDeeperRevisit": {
-    "strDesc": "[us] снова подавляет воспоминание о проекте.",
+    "strDesc": "[us] снова [suppresses] воспоминание о проекте.",
     "strNameFriendly": "Повторное посещение подавления воспоминания о проекте"
   },
   "MemProjectDeeperFinal": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание о проекте.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание о проекте.",
     "strNameFriendly": "Финальное подавление воспоминания о проекте"
   },
   "MemLoveDeeperClobber": {
-    "strDesc": "[us] подавляет воспоминание о любви.",
+    "strDesc": "[us] [suppresses] воспоминание о любви.",
     "strNameFriendly": "Исследование подавления воспоминания о любви"
   },
   "MemLoveDeeperRevisit": {
-    "strDesc": "[us] снова подавляет воспоминание о любви.",
+    "strDesc": "[us] снова [suppresses] воспоминание о любви.",
     "strNameFriendly": "Повторное посещение подавления воспоминания о любви"
   },
   "MemLoveDeeperFinal": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание о любви.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание о любви.",
     "strNameFriendly": "Финальное подавление воспоминания о любви"
   },
   "MemBetrayalDeeperClobber": {
-    "strDesc": "[us] подавляет воспоминание о предательстве.",
+    "strDesc": "[us] [suppresses] воспоминание о предательстве.",
     "strNameFriendly": "Исследование подавления воспоминания о предательстве"
   },
   "MemBetrayalDeeperRevisit": {
-    "strDesc": "[us] снова подавляет воспоминание о предательстве.",
+    "strDesc": "[us] снова [suppresses] воспоминание о предательстве.",
     "strNameFriendly": "Повторное посещение подавления воспоминания о предательстве"
   },
   "MemBetrayalDeeperFinal": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание о предательстве.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание о предательстве.",
     "strNameFriendly": "Финальное подавление воспоминания о предательстве"
   },
   "MemMassesDeeperClobber": {
-    "strDesc": "[us] подавляет воспоминание о массах.",
+    "strDesc": "[us] [suppresses] воспоминание о массах.",
     "strNameFriendly": "Исследование подавления воспоминания о массах"
   },
   "MemMassesDeeperRevisit": {
-    "strDesc": "[us] снова подавляет воспоминание о массах.",
+    "strDesc": "[us] снова [suppresses] воспоминание о массах.",
     "strNameFriendly": "Повторное посещение подавления воспоминания о массах"
   },
   "MemMassesDeeperFinal": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание о массах.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание о массах.",
     "strNameFriendly": "Финальное подавление воспоминания о массах"
   },
   "MemSuppressFirst": {
-    "strDesc": "[us] подавляет воспоминание.",
+    "strDesc": "[us] [suppresses] воспоминание.",
     "strNameFriendly": "Подавление воспоминания"
   },
   "MemSuppressSecond": {
-    "strDesc": "[us] снова подавляет воспоминание.",
+    "strDesc": "[us] снова [suppresses] воспоминание.",
     "strNameFriendly": "Повторное подавление воспоминания"
   },
   "MemSuppressThird": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание.",
     "strNameFriendly": "Очередное подавление воспоминания"
   },
   "MemSuppressLoveFirst": {
-    "strDesc": "[us] подавляет воспоминание.",
+    "strDesc": "[us] [suppresses] воспоминание.",
     "strNameFriendly": "Подавление воспоминания"
   },
   "MemSuppressLoveSecond": {
-    "strDesc": "[us] снова подавляет воспоминание.",
+    "strDesc": "[us] снова [suppresses] воспоминание.",
     "strNameFriendly": "Повторное подавление воспоминания"
   },
   "MemSuppressLoveThird": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание.",
     "strNameFriendly": "Очередное подавление воспоминания"
   },
   "MemSuppressChildhoodFirst": {
-    "strDesc": "[us] подавляет воспоминание.",
+    "strDesc": "[us] [suppresses] воспоминание.",
     "strNameFriendly": "Подавление воспоминания"
   },
   "MemSuppressChildhoodSecond": {
-    "strDesc": "[us] снова подавляет воспоминание.",
+    "strDesc": "[us] снова [suppresses] воспоминание.",
     "strNameFriendly": "Повторное подавление воспоминания"
   },
   "MemSuppressChildhoodThird": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание.",
     "strNameFriendly": "Очередное подавление воспоминания"
   },
   "MemSuppressFoliageFirst": {
-    "strDesc": "[us] подавляет воспоминание.",
+    "strDesc": "[us] [suppresses] воспоминание.",
     "strNameFriendly": "Подавление воспоминания"
   },
   "MemSuppressFoliageSecond": {
-    "strDesc": "[us] снова подавляет воспоминание.",
+    "strDesc": "[us] снова [suppresses] воспоминание.",
     "strNameFriendly": "Повторное подавление воспоминания"
   },
   "MemSuppressFoliageThird": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание.",
     "strNameFriendly": "Очередное подавление воспоминания"
   },
   "MemSuppressDeadFriendFirst": {
-    "strDesc": "[us] подавляет воспоминание.",
+    "strDesc": "[us] [suppresses] воспоминание.",
     "strNameFriendly": "Подавление воспоминания"
   },
   "MemSuppressDeadFriendSecond": {
-    "strDesc": "[us] снова подавляет воспоминание.",
+    "strDesc": "[us] снова [suppresses] воспоминание.",
     "strNameFriendly": "Повторное подавление воспоминания"
   },
   "MemSuppressDeadFriendThird": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание.",
     "strNameFriendly": "Очередное подавление воспоминания"
   },
   "MemSuppressProjectFirst": {
-    "strDesc": "[us] подавляет воспоминание.",
+    "strDesc": "[us] [suppresses] воспоминание.",
     "strNameFriendly": "Подавление воспоминания"
   },
   "MemSuppressProjectSecond": {
-    "strDesc": "[us] снова подавляет воспоминание.",
+    "strDesc": "[us] снова [suppresses] воспоминание.",
     "strNameFriendly": "Повторное подавление воспоминания"
   },
   "MemSuppressProjectThird": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание.",
     "strNameFriendly": "Очередное подавление воспоминания"
   },
   "MemSuppressMassesFirst": {
-    "strDesc": "[us] подавляет воспоминание.",
+    "strDesc": "[us] [suppresses] воспоминание.",
     "strNameFriendly": "Подавление воспоминания"
   },
   "MemSuppressMassesSecond": {
-    "strDesc": "[us] снова подавляет воспоминание.",
+    "strDesc": "[us] снова [suppresses] воспоминание.",
     "strNameFriendly": "Повторное подавление воспоминания"
   },
   "MemSuppressMassesThird": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание.",
     "strNameFriendly": "Очередное подавление воспоминания"
   },
   "MemSuppressBetrayalFirst": {
-    "strDesc": "[us] подавляет воспоминание.",
+    "strDesc": "[us] [suppresses] воспоминание.",
     "strNameFriendly": "Подавление воспоминания"
   },
   "MemSuppressBetrayalSecond": {
-    "strDesc": "[us] снова подавляет воспоминание.",
+    "strDesc": "[us] снова [suppresses] воспоминание.",
     "strNameFriendly": "Повторное подавление воспоминания"
   },
   "MemSuppressBetrayalThird": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание.",
     "strNameFriendly": "Очередное подавление воспоминания"
   },
   "MemSuppressDumbFirst": {
-    "strDesc": "[us] подавляет воспоминание.",
+    "strDesc": "[us] [suppresses] воспоминание.",
     "strNameFriendly": "Подавление воспоминания"
   },
   "MemSuppressDumbSecond": {
-    "strDesc": "[us] снова подавляет воспоминание.",
+    "strDesc": "[us] снова [suppresses] воспоминание.",
     "strNameFriendly": "Повторное подавление воспоминания"
   },
   "MemSuppressDumbThird": {
-    "strDesc": "[us] в очередной раз подавляет воспоминание.",
+    "strDesc": "[us] в очередной раз [suppresses] воспоминание.",
     "strNameFriendly": "Очередное подавление воспоминания"
   },
   "IsAngryCeasefireViolated": {
@@ -13249,11 +13249,11 @@
     "strNameFriendly": "Краткосрочный резерв"
   },
   "IsSkillStudyingEngExcavation": {
-    "strDesc": "[us] [is] в настоящее время учится, чтобы практиковать раскопки.",
+    "strDesc": "[us] в настоящее время [studies] раскопки.",
     "strNameFriendly": "Изучение раскопок"
   },
   "IsStudyUsedShort": {
-    "strDesc": "[us] в настоящее время используется кем-то для учебы.",
+    "strDesc": "[us] [is] сейчас чьим-то учебным материалом.",
     "strNameFriendly": "Пользователь учится"
   },
   "IsTileBurning": {
@@ -13453,7 +13453,7 @@
     "strNameFriendly": "Враг жертвы"
   },
   "Plot_Whodunnit_VictimKinBody": {
-    "strDesc": "[us] как жертва имеет близкого человека, которому было бы важно узнать об этой смерти.",
+    "strDesc": "[us] [is] жертва, у которой есть близкий человек, которому важно узнать об этой смерти.",
     "strNameFriendly": "У жертвы есть близкий человек"
   },
   "Plot_Whodunnit_VictimKinEnemyBody": {
@@ -13953,7 +13953,7 @@
     "strNameFriendly": "Норма"
   },
   "DcPlotLonesome02": {
-    "strDesc": "[us] [wonders], сколько времени прошло с тех пор, как [us-subj] действительно к кому-то прикасался. [us-contractHas] ложится спать в одиночестве и просыпается с желанием. Если ничего не изменится, станет только хуже, верно?",
+    "strDesc": "[us] [wonders], сколько времени прошло с тех пор, как было последнее прикосновение к другому человеку. Одиночество и желание ночью. Если ничего не изменится, станет только хуже, верно?",
     "strNameFriendly": "Нуждающийся"
   },
   "StationMaxFactionNavy": {
@@ -14350,7 +14350,7 @@
   },
   "MedHeistPlan": {
     "strNameFriendly": "План кражи медикаментов",
-    "strDesc": "[us] осуществляет план по краже ценных медикаментов."
+    "strDesc": "[us] [is] в процессе плана по краже ценных медикаментов."
   },
   "IsSTKShipSurrender_AIOffer_Cooldown": {
     "strDesc": "[us] недавно предложил[us-ends] капитуляцию.",
@@ -14381,7 +14381,7 @@
     "strNameFriendly": "Черта беседы использована"
   },
   "IsDeadUniverse": {
-    "strDesc": "[us] находится в концовке «мертвая вселенная».",
+    "strDesc": "[us] [is] в концовке «мёртвая вселенная».",
     "strNameFriendly": "Мертвая вселенная"
   },
   "IsMSUZ": {
@@ -14534,14 +14534,14 @@
     "strDesc": "Скорость накопления усталости у [us-gen] по сравнению с нормой."
   },
   "StatFatigueHealRate": {
-    "strDesc": "Скорость, с которой [us] восстанавливается от усталости."
+    "strDesc": "Скорость установки и ремонта:  от усталости."
   },
   "StatFightFear": {
     "strNameFriendly": "Отладка: Страх в бою",
     "strDesc": "Отладочное значение, показывающее уровень страха [us] в этом бою."
   },
   "StatFoodRate": {
-    "strDesc": "Скорость, с которой [us] нуждается в пище."
+    "strDesc": "Скорость, с которой [us] [needs] в пище."
   },
   "StatGasMolCH4": {
     "strDesc": "Количество окружающего [us-gen] газа CH4 (в молях).",
@@ -14596,10 +14596,10 @@
     "strDesc": "Сколько земных g [us] сейчас [experiences]."
   },
   "StatHydrationRate": {
-    "strDesc": "Скорость, с которой [us] [loses] влагу."
+    "strDesc": "Скорость установки и ремонта:  влагу."
   },
   "StatHygieneRate": {
-    "strDesc": "Скорость, с которой [us] [loses] чистоту."
+    "strDesc": "Скорость установки и ремонта:  чистоту."
   },
   "StatIntimacy": {
     "strDesc": "Уровень потребности в близости, которую [us] [experiences].",
@@ -14673,7 +14673,7 @@
     "strNameFriendly": "Безопасность"
   },
   "StatSecurityHealRate": {
-    "strDesc": "Скорость, с которой [us] [recovers] от страха или стресса из-за чувства небезопасности."
+    "strDesc": "Скорость установки и ремонта:  от страха или стресса из-за чувства небезопасности."
   },
   "StatSelfRespect": {
     "strNameFriendly": "Самоценность",
@@ -14873,7 +14873,7 @@
     "strNameFriendly": "Бонус за подписание"
   },
   "PayDeath": {
-    "strDesc": "[us] [gets] такую сумму при начале работы и возвращает ее при увольнении по собственному желанию или по статье, если только не погибнет при исполнении.",
+    "strDesc": "Сумма, которую [us] [gets] при начале работы; возвращается при увольнении по собственному желанию или по статье, если только не наступит гибель при исполнении.",
     "strNameFriendly": "Выплата в случае смерти"
   },
   "PoliceBribe": {
@@ -14905,7 +14905,7 @@
     "strNameFriendly": "Стресс никотиновой передышки"
   },
   "Nicotine5": {
-    "strDesc": "[us] [is] сильно хочет никотина.",
+    "strDesc": "[us] [is] сильно [wants] никотина.",
     "strNameFriendly": "Никотиновый зуд"
   },
   "Nicotine6": {
@@ -14945,7 +14945,7 @@
     "strNameFriendly": "Спад от индики"
   },
   "IsSmoker": {
-    "strDesc": "[us] [is] регулярно тянется к никотину, что иногда приводит к раздражительности при задержке курения.",
+    "strDesc": "[us] [is] регулярно [reaches] к никотину, что иногда приводит к раздражительности при задержке курения.",
     "strNameFriendly": "Курильщик"
   },
   "IsHeavySmoker": {
@@ -15141,7 +15141,7 @@
     "strNameFriendly": "Недавно смотрел драму"
   },
   "BlackingOutRepeater": {
-    "strDesc": "[us] [is] периодически теряет сознание из-за чего-то."
+    "strDesc": "[us] [is] периодически [loses] сознание из-за чего-то."
   },
   "BlackingOutEffect": {
     "strDesc": "[us] сейчас [loses] сознание."

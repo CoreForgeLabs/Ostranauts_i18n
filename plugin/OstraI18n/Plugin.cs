@@ -146,6 +146,8 @@ namespace OstraI18n
                 Thread.Sleep(5000); waited += 5000;
             }
             PostToMain("live-self-test", LiveTestBody);
+            PostToMain("conditions-dump", DumpConditionDescriptions, true);
+            PostToMain("data-dump", DumpDataStrings, true);
         }
 
         private static void PostToMain(string label, Action body, bool quiet = false)
@@ -522,6 +524,224 @@ namespace OstraI18n
             try { return GrammarUtils.GetInflectedString(t, co); }
             catch (Exception ex) { return "ERROR: " + ex.Message; }
         }
+
+        // Дамп ОПИСАНИЙ УСЛОВИЙ через настоящий движок. Берём все условия из
+        // langs/<code>/data/conditions.json и рендерим каждое для мужчины,
+        // женщины, небинарного, неживого предмета и (когда есть) игрока -- в двух
+        // состояниях: условие присутствует и условие снято (insertNoLonger, то
+        // есть движок сам вставляет «больше не» там, где его вставит игра).
+        // Зачем: экран создания персонажа показывает десятки таких строк, а
+        // ошибку видно только в собранном виде ("Вы больше не мужчиной").
+        // Файл разбирает tools/live_desc_scan.py -- он прогоняет те же детекторы
+        // по ЖИВОМУ тексту, а не по исходным шаблонам.
+        private static void DumpConditionDescriptions()
+        {
+            if (!Diag) return;
+            var outPath = Path.Combine(DataDir.Value, "selftest_conditions.txt");
+            var sb = new System.Text.StringBuilder();
+            try
+            {
+                sb.AppendLine("=== condition descriptions through the live engine ===");
+                sb.AppendLine("t0 " + DateTime.Now.ToString("HH:mm:ss"));
+
+                CondOwner male = null, female = null, nb = null, nonhuman = null;
+                int coCount = 0;
+                try
+                {
+                    if (DataHandler.mapCOs != null)
+                    {
+                        coCount = DataHandler.mapCOs.Count;
+                        foreach (var co in DataHandler.mapCOs.Values)
+                        {
+                            try
+                            {
+                                if (male == null && co.HasCond("IsMale")) male = co;
+                                else if (female == null && co.HasCond("IsFemale")) female = co;
+                                else if (nb == null && co.HasCond("IsNB")) nb = co;
+                                else if (nonhuman == null && !co.HasCond("IsHuman")) nonhuman = co;
+                            }
+                            catch { }
+                            if (male != null && female != null && nb != null && nonhuman != null) break;
+                        }
+                    }
+                }
+                catch (Exception ex) { sb.AppendLine("mapCOs error: " + ex.Message); }
+                // На старте игры таблица CondOwner ещё не заполнена (в замере
+                // было 107 записей вместо тысяч), и половина вариантов выходила
+                // NULL. Пробуем ещё раз через 15 с -- до 20 попыток.
+                if ((male == null || female == null || nb == null) && dumpAttempts < 20)
+                {
+                    dumpAttempts++;
+                    Log.LogInfo("[i18n] condition dump: таблица ещё не готова (mapCOs " + coCount
+                        + "), попытка " + dumpAttempts);
+                    try { Instance.StartCoroutine(DumpConditionRetry(15f)); } catch { }
+                    return;
+                }
+                dumpAttempts = 0;
+                CondOwner you = null;
+                try { you = CrewSim.coPlayer; } catch { }
+                sb.AppendLine("mapCOs " + coCount + " | male " + (male != null ? male.ShortName : "NULL")
+                    + " | female " + (female != null ? female.ShortName : "NULL")
+                    + " | nb " + (nb != null ? nb.ShortName : "NULL")
+                    + " | nonhuman " + (nonhuman != null ? nonhuman.ShortName : "NULL")
+                    + " | you " + (you != null ? you.ShortName : "NULL"));
+
+                var src = Path.Combine(DataDir.Value, "langs", LangPack.Code, "data", "conditions.json");
+                if (!File.Exists(src)) { sb.AppendLine("ABORT: no " + src); File.WriteAllText(outPath, sb.ToString()); return; }
+                var doc = LitJson.JsonMapper.ToObject(File.ReadAllText(src));
+                var dict = doc as IDictionary;
+                if (dict == null) { sb.AppendLine("ABORT: conditions.json is not an object"); File.WriteAllText(outPath, sb.ToString()); return; }
+
+                int nDesc = 0, nLines = 0, nNeg = 0;
+                foreach (string id in dict.Keys)
+                {
+                    string desc = null;
+                    try
+                    {
+                        var row = doc[id];
+                        if (row != null)
+                        {
+                            var dv = row["strDesc"];
+                            if (dv != null) desc = (string)dv;
+                        }
+                    }
+                    catch { }
+                    if (string.IsNullOrEmpty(desc) || desc.IndexOf('[') < 0) continue;
+                    nDesc++;
+                    // «Больше не» пишется ТОЛЬКО в лог снятия условия
+                    // (CondOwner.cs: bLogConds && nDisplaySelf|nDisplayOther == 2).
+                    // Для остальных условий такая форма в игре не появляется, и
+                    // требовать от неё грамматичности -- значит править текст,
+                    // который никто не увидит.
+                    int nSelf = -1, nOther = -1;
+                    try
+                    {
+                        var cond = DataHandler.GetCond(id);
+                        if (cond != null) { nSelf = cond.nDisplaySelf; nOther = cond.nDisplayOther; }
+                    }
+                    catch { }
+                    var canLog = nSelf == 2 || nOther == 2;
+                    if (canLog) nNeg++;
+                    sb.AppendLine("== " + id + " [" + nSelf + "/" + nOther + "]");
+                    AppendLive(sb, desc, "male", male, canLog);
+                    AppendLive(sb, desc, "fem", female, canLog);
+                    AppendLive(sb, desc, "nb", nb, canLog);
+                    AppendLive(sb, desc, "it", nonhuman, canLog);
+                    AppendLive(sb, desc, "you", you, canLog);
+                    nLines++;
+                }
+                sb.AppendLine("conditions rendered: " + nLines + " (with tokens: " + nDesc
+                    + ", снимаемых с записью в лог: " + nNeg + ")");
+            }
+            catch (Exception ex) { sb.AppendLine("DUMP ERROR: " + ex); }
+            finally
+            {
+                try { File.WriteAllText(outPath, sb.ToString()); } catch { }
+                try { Log.LogInfo("[i18n] condition dump written: " + outPath); } catch { }
+            }
+        }
+
+        private static int dumpAttempts;
+
+        private static IEnumerator DumpConditionRetry(float seconds)
+        {
+            yield return new WaitForSeconds(seconds);
+            try { DumpConditionDescriptions(); }
+            catch (Exception ex) { try { Log.LogError("[i18n] dump retry: " + ex); } catch { } }
+        }
+
+        // Каждая строка данных пака (traits, interactions, items...) идёт через
+        // тот же движок, что и в игре. Условия проверяются отдельно, здесь --
+        // всё остальное: так сверка покрывает не только окно состояний.
+        private static void DumpDataStrings()
+        {
+            try
+            {
+                var sb = new System.Text.StringBuilder();
+                sb.AppendLine("=== data strings through the live engine ===").AppendLine("t0 " + DateTime.Now.ToString("HH:mm:ss"));
+                CondOwner male = null, female = null, nb = null, item = null;
+                try
+                {
+                    foreach (var kv in DataHandler.mapCOs)
+                    {
+                        var co = kv.Value;
+                        if (co == null) continue;
+                        if (item == null) item = co;
+                        if (male == null && co.HasCond("IsMale")) male = co;
+                        if (female == null && co.HasCond("IsFemale")) female = co;
+                        if (nb == null && co.HasCond("IsNB")) nb = co;
+                    }
+                }
+                catch { }
+                var you = male;
+                try { if (CrewSim.coPlayer != null) you = CrewSim.coPlayer; } catch { }
+                string[] files;
+                try
+                {
+                    var dataDirPath = System.IO.Path.Combine(DataDir.Value, "langs", LangPack.Code, "data");
+                    var list = new System.Collections.Generic.List<string>();
+                    foreach (var f in System.IO.Directory.GetFiles(dataDirPath, "*.json"))
+                    {
+                        var name = System.IO.Path.GetFileName(f);
+                        if (name.IndexOf("translated", StringComparison.OrdinalIgnoreCase) >= 0) continue;
+                        list.Add(name);
+                    }
+                    list.Sort(StringComparer.Ordinal);
+                    files = list.ToArray();
+                }
+                catch { files = new string[0]; }
+                int n = 0;
+                foreach (var file in files)
+                {
+                    var path = System.IO.Path.Combine(DataDir.Value, "langs", LangPack.Code, "data", file);
+                    if (!System.IO.File.Exists(path)) continue;
+                    LitJson.JsonData root;
+                    try { root = LitJson.JsonMapper.ToObject(System.IO.File.ReadAllText(path)); }
+                    catch (Exception ex) { sb.AppendLine("!! " + file + ": " + ex.Message); continue; }
+                    if (root == null || !root.IsObject) continue;
+                    foreach (var key in root.Keys)
+                    {
+                        var row = root[key];
+                        if (row == null || !row.IsObject) continue;
+                        foreach (var field in new string[] { "strTitle", "strDesc" })
+                        {
+                            var dv = row[field];
+                            if (dv == null || !dv.IsString) continue;
+                            var text = (string)dv;
+                            if (text == null || text.IndexOf('[') < 0) continue;
+                            sb.AppendLine("== " + file + " :: " + key + " :: " + field);
+                            AppendLive(sb, text, "male", male, false);
+                            AppendLive(sb, text, "fem", you, false);
+                            AppendLive(sb, text, "nb", nb, false);
+                            AppendLive(sb, text, "it", item, false);
+                            n++;
+                        }
+                    }
+                }
+                var outp = System.IO.Path.Combine(DataDir.Value, "selftest_data.txt");
+                System.IO.File.WriteAllText(outp, sb.ToString());
+                Log.LogInfo("[i18n] data strings dump: " + n + " -> " + outp);
+            }
+            catch (Exception ex) { Log.LogError("[i18n] DumpDataStrings: " + ex); }
+        }
+
+        private static void AppendLive(System.Text.StringBuilder sb, string desc, string label, CondOwner co, bool canLog)
+        {
+            if (co == null) return;
+            sb.AppendLine("  " + label + " : " + RenderNoLonger(desc, co, false));
+            if (canLog) sb.AppendLine("  " + label + "! : " + RenderNoLonger(desc, co, true));
+        }
+
+        // noLonger = true -> движок вставляет свой литерал «больше не» перед
+        // глаголом/связкой: именно так игра показывает СНЯТОЕ условие.
+        private static string RenderNoLonger(string t, CondOwner co, bool noLonger)
+        {
+            var prev = GrammarUtils.insertNoLonger;
+            GrammarUtils.insertNoLonger = noLonger;
+            try { return GrammarUtils.GetInflectedString(t, co); }
+            catch (Exception ex) { return "ERROR: " + ex.Message; }
+            finally { GrammarUtils.insertNoLonger = prev; }
+        }
     }
 
     // Applies every patch defensively: if a target method vanished in a game update,
@@ -584,7 +804,8 @@ namespace OstraI18n
             // пунктуация). Постфикс именно здесь: GetInflectedString --
             // единственный метод, который возвращает уже подставленную строку.
             TryPatch(h, typeof(GrammarUtils), "GetInflectedString", flagsPub,
-                null, M(nameof(Patches.GetInflectedStringPostfix)), ref ok, ref failed,
+                M(nameof(Patches.GetInflectedStringPrefix)),
+                M(nameof(Patches.GetInflectedStringPostfix)), ref ok, ref failed,
                 new Type[] { typeof(string), typeof(object) });
             TryPatch(h, typeof(GrammarUtils), "AttemptProperName", flagsPub,
                 M(nameof(Patches.AttemptProperNamePrefix)), null, ref ok, ref failed);
