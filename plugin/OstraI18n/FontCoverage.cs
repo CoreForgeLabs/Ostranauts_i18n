@@ -66,6 +66,16 @@ namespace OstraI18n
                     if (!ok) gaps.Add(ch);
                 }
             }
+            if (gaps != null && gaps.Count > 0)
+            {
+                try
+                {
+                    var missing = new string(new List<char>(gaps).ToArray());
+                    Plugin.Log.LogInfo("[i18n] font '" + fa.name + "': кириллицы " + (Ru.Length - gaps.Count)
+                        + "/" + Ru.Length + ", нет: " + missing);
+                }
+                catch { }
+            }
             _gaps[fa.name] = gaps;
             return gaps;
         }
@@ -84,12 +94,21 @@ namespace OstraI18n
             var text = t.text;
             if (string.IsNullOrEmpty(text)) return;
 
-            bool mixed = false;
+            // Было: подменяем шрифт, только если в строке есть САМ пропущенный
+            // символ. Этого мало: в статический атлас часть кириллицы попала ещё
+            // на этапе сборки -- из чужой гарнитуры цепочки fallback (у MuseoModerno,
+            // Jura, robotocondensed покрытие 25-50 из 66). Для такой буквы HasCharacter
+            // отвечает "есть", FontCoverage её пропускает, и слово снова собирается
+            // из двух гарнитур -- вплоть до одной буквы ("З" в заголовке).
+            // Поэтому: если шрифт вообще неполон по кириллице, ВЕСЬ русский текст
+            // уходит на шрифт пака. Полные шрифты (Noto) по-прежнему не трогаем.
+            bool cyrillic = false;
             for (int i = 0; i < text.Length; i++)
             {
-                if (gaps.Contains(text[i])) { mixed = true; break; }
+                char ch = text[i];
+                if ((ch >= 'А' && ch <= 'я') || ch == 'ё' || ch == 'Ё') { cyrillic = true; break; }
             }
-            if (!mixed) return;
+            if (!cyrillic) return;
 
             var target = FontFor(current, t.fontStyle);
             if (target == null) return;

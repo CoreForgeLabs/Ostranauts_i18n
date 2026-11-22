@@ -98,9 +98,15 @@ namespace OstraI18n
                 if (tmp != null)
                 {
                     string raw = tmp.text;
-                    if (string.IsNullOrEmpty(raw)) return;
-                    string ru = Translate(raw);
-                    if (!string.ReferenceEquals(ru, raw) && ru != raw) tmp.text = ru;
+                    if (!string.IsNullOrEmpty(raw))
+                    {
+                        string ru = Translate(raw);
+                        if (!string.ReferenceEquals(ru, raw) && ru != raw) tmp.text = ru;
+                    }
+                    // Текст, ЗАПЕЧЁННЫЙ в префабе по-русски, присваивания не получает,
+                    // поэтому патч покрытия (на setter text) его не видит, и отдельные
+                    // буквы рисует чужая гарнитура из цепочки fallback ("З" в заголовке).
+                    FontCoverage.Apply(tmp);
                     return;
                 }
                 var txt = __instance as UnityEngine.UI.Text;
