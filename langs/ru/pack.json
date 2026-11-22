@@ -597,6 +597,12 @@
   "Anim State: ": "Состояние анимации: ",
   "Condition Owners: ": "Владельцы состояний: ",
   "No legally owned ships could be found for Captain ": "Не найдено кораблей во владении капитана ",
-  "Estimated value: $": "Оценочная стоимость: $"
+  "Estimated value: $": "Оценочная стоимость: $",
+  "<b>Blocked By Opposite:</b> ": "<b>Может быть заблокировано противоположным:</b> ",
+  "Blocked By Opposite: ": "Может быть заблокировано противоположным: ",
+  "<b>Cost:</b> ": "<b>Стоимость:</b> ",
+  "Cost: ": "Стоимость: ",
+  "Wear:": "Износ:",
+  "<b>Age:</b> ": "<b>Возраст:</b> "
 }
 }

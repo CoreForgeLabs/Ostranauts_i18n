@@ -45,6 +45,7 @@ namespace OstraI18n
                 // Текст, который игра вписывает в интерфейс кодом (цели, подсказки),
                 // переводится на входе в TMP по таблице pack.json -> "uiText".
                 UiStrings.Init(new HarmonyLib.Harmony(Plugin.GUID + ".uitext"));
+                UiStrings.InitPrefabText(new HarmonyLib.Harmony(Plugin.GUID + ".prefabtext"));
             }
             catch (Exception ex)
             {

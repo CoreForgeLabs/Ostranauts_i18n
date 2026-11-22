@@ -58,6 +58,55 @@ namespace OstraI18n
             }
         }
 
+        // Третья дверь: текст, ЗАШИТЫЙ В ПРЕФАБ. Такие подписи не проходят ни
+        // через SetText, ни через GetString -- они лежат в Unity-ассетах
+        // (ресурсы на 50 МБ) и присваиваются компоненту при десериализации.
+        // Именно так осталась английской подсказка «Blocked By Opposite:» в окне
+        // карьеры. Ловим момент, когда компонент включился, и переводим его текст
+        // тем же словарём; незнакомое пишем в дамп как PREFAB_TEXT.
+        public static void InitPrefabText(Harmony harmony)
+        {
+            if (harmony == null) return;
+            var postfix = new HarmonyMethod(typeof(UiStrings).GetMethod(nameof(OnEnablePostfix), BindingFlags.Static | BindingFlags.NonPublic));
+            try
+            {
+                var tmpOnEnable = AccessTools.Method(typeof(TMP_Text), "OnEnable", Type.EmptyTypes);
+                if (tmpOnEnable != null) harmony.Patch(tmpOnEnable, postfix: postfix);
+                var uiOnEnable = AccessTools.Method(typeof(UnityEngine.UI.Text), "OnEnable", Type.EmptyTypes);
+                if (uiOnEnable != null) harmony.Patch(uiOnEnable, postfix: postfix);
+                Plugin.Log.LogInfo("[i18n] prefab text patch: TMP=" + (tmpOnEnable != null) + ", UIText=" + (uiOnEnable != null));
+            }
+            catch (Exception ex)
+            {
+                Plugin.Log.LogWarning("[i18n] prefab text patch failed: " + ex.Message);
+            }
+        }
+
+        private static void OnEnablePostfix(object __instance)
+        {
+            try
+            {
+                var tmp = __instance as TMP_Text;
+                if (tmp != null)
+                {
+                    string raw = tmp.text;
+                    if (string.IsNullOrEmpty(raw)) return;
+                    string ru = Translate(raw);
+                    if (!string.ReferenceEquals(ru, raw) && ru != raw) tmp.text = ru;
+                    return;
+                }
+                var txt = __instance as UnityEngine.UI.Text;
+                if (txt != null)
+                {
+                    string raw = txt.text;
+                    if (string.IsNullOrEmpty(raw)) return;
+                    string ru = Translate(raw);
+                    if (!string.ReferenceEquals(ru, raw) && ru != raw) txt.text = ru;
+                }
+            }
+            catch { }
+        }
+
         // Harmony передаёт первый аргумент метода под именем __0; ref позволяет
         // подменить текст до того, как TMP его разберёт.
         private static void Prefix(ref string __0)
