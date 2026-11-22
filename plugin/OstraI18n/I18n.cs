@@ -30,8 +30,12 @@ namespace OstraI18n
             if (Diagnostics) _dumpFilePath = Path.Combine(pluginDir, "untranslated_dump.txt");
             try
             {
-                if (Diagnostics && !File.Exists(_dumpFilePath))
+                // Дамп перезаписывается на каждом запуске: раньше заголовок писался
+                // только если файла нет, и в отчёте копились строки прошлых запусков --
+                // по такому файлу нельзя понять, что осталось непереведённым сейчас.
+                if (Diagnostics)
                 {
+                    _untranslatedDump.Clear();
                     File.WriteAllText(_dumpFilePath, "# OstraI18n Live Untranslated Dump\n# Format: [TYPE] Text (context)\n\n");
                 }
             }

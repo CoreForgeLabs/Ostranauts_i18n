@@ -63,6 +63,16 @@ namespace OstraI18n
     // Применяется на входе в TMP (UiStrings).
     internal static readonly Dictionary<string, string> UiText = new Dictionary<string, string>(StringComparer.Ordinal);
 
+    // Шаблоны интерфейса из pack.json -> "uiTemplates": ключ с {G} -- рантайм-часть
+    // (обозначение клавиши), значение -- русская строка с {0},{1}...
+    internal static readonly Dictionary<string, string> UiTemplates = new Dictionary<string, string>(StringComparer.Ordinal);
+
+    // Имена состояний (черт, болезней, настроений) EN -> RU. Нужны там, где игра
+    // пишет имя готовым текстом, а не берёт у объекта: подпись черты в подсказке
+    // создания персонажа выглядит как "<b>Gregarious</b>". Файл собирается
+    // из данных игры скриптом tools/gen_cond_names.py (1981 пара).
+    internal static readonly Dictionary<string, string> CondNames = new Dictionary<string, string>(StringComparer.Ordinal);
+
         // key = English template form as written in verbs.json / templates (e.g. "adds", "is")
         internal static readonly Dictionary<string, VerbForms> Verbs = new Dictionary<string, VerbForms>();
 
@@ -295,7 +305,27 @@ namespace OstraI18n
             }
 
             foreach (var kv in result.UiText) UiText[kv.Key] = kv.Value;
+            foreach (var kv in result.UiTemplates) UiTemplates[kv.Key] = kv.Value;
             Plugin.Log.LogInfo("[i18n] строк интерфейса (uiText): " + UiText.Count);
+            Plugin.Log.LogInfo("[i18n] шаблонов интерфейса (uiTemplates): " + UiTemplates.Count);
+
+            // Имена состояний EN -> RU (см. поле CondNames): подпись черты в
+            // подсказке приходит готовым текстом с разметкой, а не ссылкой на
+            // объект, поэтому переводим по имени.
+            CondNames.Clear();
+            try
+            {
+                string condPath = Path.Combine(packDir, "cond_names.json");
+                if (File.Exists(condPath))
+                {
+                    var cn = JsonMapper.ToObject(File.ReadAllText(condPath, System.Text.Encoding.UTF8));
+                    if (cn != null && cn.IsObject)
+                        foreach (string ck in cn.Keys)
+                            if (cn[ck] != null && cn[ck].IsString) CondNames[ck] = (string)cn[ck];
+                }
+                Plugin.Log.LogInfo("[i18n] имён состояний: " + CondNames.Count);
+            }
+            catch (Exception ex) { Plugin.Log.LogWarning("[i18n] cond_names.json: " + ex.Message); }
 
             // Собираем таблицу фрагментов один раз на загрузке пака.
             {

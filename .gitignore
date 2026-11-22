@@ -9,6 +9,7 @@
 .vscode/
 
 # Temp files & logs
+.git_commit_msg.txt
 *.zip
 *.log
 *.tmp
@@ -52,6 +53,7 @@ tools/*
 !tools/token_spec.py
 !tools/grammar_audit.py
 !tools/live_desc_scan.py
+!tools/gen_cond_names.py
 tools_cs/
 docs/*
 !docs/notes/

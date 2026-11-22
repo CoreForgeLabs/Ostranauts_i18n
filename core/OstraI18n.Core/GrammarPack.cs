@@ -81,6 +81,12 @@ namespace OstraI18n.Core
         // по точному совпадению на входе в надпись.
         public readonly Dictionary<string, string> UiText = new Dictionary<string, string>(StringComparer.Ordinal);
 
+        // pack.json -> "uiTemplates": текст, где игра подставляет ОБОЗНАЧЕНИЕ КЛАВИШИ
+        // или другую часть, известную только в рантайме: "Press the \"{G}\" key to reduce
+        // VREL...". {G} в ключе -- одна захватываемая группа, {0},{1}... в значении --
+        // подстановка по порядку. Так переводится и склейка, а не только целая строка.
+        public readonly Dictionary<string, string> UiTemplates = new Dictionary<string, string>(StringComparer.Ordinal);
+
         // Краткие прилагательные с беглой гласной/вставочным "ь" (pack.json ->
         // "adjStems"): маскулинная форма -> основа, к которой приклеивается родовое
         // окончание. "радиоактивен" + [us-endsadj] -> "радиоактивна" (без основы
@@ -184,6 +190,18 @@ namespace OstraI18n.Core
                         if (kv.Value.ValueKind != JsonValueKind.String) continue;
                         var tpl = kv.Value.GetString();
                         if (!string.IsNullOrEmpty(tpl)) result.LogTemplates[kv.Name] = tpl;
+                    }
+                }
+
+                // "uiTemplates": см. GrammarPackResult.UiTemplates.
+                if (root.TryGetProperty("uiTemplates", out var uiTpl) && uiTpl.ValueKind == JsonValueKind.Object)
+                {
+                    foreach (var kv in uiTpl.EnumerateObject())
+                    {
+                        if (kv.Name.Length == 0 || kv.Name[0] == '_') continue;
+                        if (kv.Value.ValueKind != JsonValueKind.String) continue;
+                        var ru = kv.Value.GetString();
+                        if (!string.IsNullOrEmpty(ru)) result.UiTemplates[kv.Name] = ru;
                     }
                 }
 

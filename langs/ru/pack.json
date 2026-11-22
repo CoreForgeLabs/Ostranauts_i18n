@@ -74,11 +74,24 @@
       "rules": [
         {
           "form": "обо",
-          "before": ["мн", "вс"]
+          "before": [
+            "мн",
+            "вс"
+          ]
         },
         {
           "form": "об",
-          "before": ["а", "е", "ё", "и", "о", "у", "э", "ю", "я"]
+          "before": [
+            "а",
+            "е",
+            "ё",
+            "и",
+            "о",
+            "у",
+            "э",
+            "ю",
+            "я"
+          ]
         }
       ]
     },
@@ -87,7 +100,18 @@
       "rules": [
         {
           "form": "со",
-          "before": ["мн", "вс", "ст", "зл", "шк", "жд", "чл", "сн", "зв", "жм"]
+          "before": [
+            "мн",
+            "вс",
+            "ст",
+            "зл",
+            "шк",
+            "жд",
+            "чл",
+            "сн",
+            "зв",
+            "жм"
+          ]
         }
       ]
     },
@@ -96,7 +120,12 @@
       "rules": [
         {
           "form": "ко",
-          "before": ["мн", "вс", "льд", "рт"]
+          "before": [
+            "мн",
+            "вс",
+            "льд",
+            "рт"
+          ]
         }
       ]
     },
@@ -105,7 +134,15 @@
       "rules": [
         {
           "form": "во",
-          "before": ["мн", "вс", "фр", "вт", "вл", "вх", "вш"]
+          "before": [
+            "мн",
+            "вс",
+            "фр",
+            "вт",
+            "вл",
+            "вх",
+            "вш"
+          ]
         }
       ]
     },
@@ -114,7 +151,14 @@
       "rules": [
         {
           "form": "изо",
-          "before": ["мн", "вс", "льд", "рт", "зл", "сн"]
+          "before": [
+            "мн",
+            "вс",
+            "льд",
+            "рт",
+            "зл",
+            "сн"
+          ]
         }
       ]
     },
@@ -123,7 +167,11 @@
       "rules": [
         {
           "form": "безо",
-          "before": ["вс", "мн", "льд"]
+          "before": [
+            "вс",
+            "мн",
+            "льд"
+          ]
         }
       ]
     },
@@ -132,7 +180,10 @@
       "rules": [
         {
           "form": "надо",
-          "before": ["мн", "вс"]
+          "before": [
+            "мн",
+            "вс"
+          ]
         }
       ]
     },
@@ -141,7 +192,11 @@
       "rules": [
         {
           "form": "подо",
-          "before": ["мн", "вс", "льд"]
+          "before": [
+            "мн",
+            "вс",
+            "льд"
+          ]
         }
       ]
     },
@@ -150,7 +205,13 @@
       "rules": [
         {
           "form": "ото",
-          "before": ["вс", "мн", "льд", "рт", "сн"]
+          "before": [
+            "вс",
+            "мн",
+            "льд",
+            "рт",
+            "сн"
+          ]
         }
       ]
     },
@@ -159,7 +220,10 @@
       "rules": [
         {
           "form": "предо",
-          "before": ["мн", "вс"]
+          "before": [
+            "мн",
+            "вс"
+          ]
         }
       ]
     }
@@ -204,39 +268,162 @@
     "puts",
     "places"
   ],
-  "animateConds": ["IsHuman", "IsRobot"],
+  "animateConds": [
+    "IsHuman",
+    "IsRobot"
+  ],
   "numeralNouns": {
     "_comment": "Слово -> [одно, два-четыре, много]. Движок выбирает форму по числу (Core.NumeralAgreement), поэтому шаблон «[amount] скрипов[amount-num]» даёт «1 скрип», «2 скрипа», «5 скрипов». Ключом бери ту форму, которая стоит в шаблоне; добавляй сюда только слова, которые реально встречаются после числа.",
-    "скрипов": ["скрип", "скрипа", "скрипов"],
-    "предметов": ["предмет", "предмета", "предметов"],
-    "предмет": ["предмет", "предмета", "предметов"],
-    "единиц": ["единица", "единицы", "единиц"],
-    "часов": ["час", "часа", "часов"],
-    "часа": ["час", "часа", "часов"],
-    "минут": ["минута", "минуты", "минут"],
-    "секунд": ["секунда", "секунды", "секунд"],
-    "дней": ["день", "дня", "дней"],
-    "месяцев": ["месяц", "месяца", "месяцев"],
-    "лет": ["год", "года", "лет"],
-    "года": ["год", "года", "лет"],
-    "долларов": ["доллар", "доллара", "долларов"],
-    "градусов": ["градус", "градуса", "градусов"],
-    "пользователей": ["пользователь", "пользователя", "пользователей"],
-    "доз": ["доза", "дозы", "доз"],
-    "литров": ["литр", "литра", "литров"],
-    "километров": ["километр", "километра", "километров"],
-    "калибров": ["калибр", "калибра", "калибров"],
-    "миллионов": ["миллион", "миллиона", "миллионов"],
-    "тысяч": ["тысяча", "тысячи", "тысяч"],
-    "очков": ["очко", "очка", "очков"],
-    "сигналов": ["сигнал", "сигнала", "сигналов"],
-    "символов": ["символ", "символа", "символов"],
-    "циклов": ["цикл", "цикла", "циклов"],
-    "контейнеров": ["контейнер", "контейнера", "контейнеров"],
-    "деталь": ["деталь", "детали", "деталей"],
-    "деталей": ["деталь", "детали", "деталей"],
-    "мест": ["место", "места", "мест"],
-    "комнат": ["комната", "комнаты", "комнат"]
+    "скрипов": [
+      "скрип",
+      "скрипа",
+      "скрипов"
+    ],
+    "предметов": [
+      "предмет",
+      "предмета",
+      "предметов"
+    ],
+    "предмет": [
+      "предмет",
+      "предмета",
+      "предметов"
+    ],
+    "единиц": [
+      "единица",
+      "единицы",
+      "единиц"
+    ],
+    "часов": [
+      "час",
+      "часа",
+      "часов"
+    ],
+    "часа": [
+      "час",
+      "часа",
+      "часов"
+    ],
+    "минут": [
+      "минута",
+      "минуты",
+      "минут"
+    ],
+    "секунд": [
+      "секунда",
+      "секунды",
+      "секунд"
+    ],
+    "дней": [
+      "день",
+      "дня",
+      "дней"
+    ],
+    "месяцев": [
+      "месяц",
+      "месяца",
+      "месяцев"
+    ],
+    "лет": [
+      "год",
+      "года",
+      "лет"
+    ],
+    "года": [
+      "год",
+      "года",
+      "лет"
+    ],
+    "долларов": [
+      "доллар",
+      "доллара",
+      "долларов"
+    ],
+    "градусов": [
+      "градус",
+      "градуса",
+      "градусов"
+    ],
+    "пользователей": [
+      "пользователь",
+      "пользователя",
+      "пользователей"
+    ],
+    "доз": [
+      "доза",
+      "дозы",
+      "доз"
+    ],
+    "литров": [
+      "литр",
+      "литра",
+      "литров"
+    ],
+    "километров": [
+      "километр",
+      "километра",
+      "километров"
+    ],
+    "калибров": [
+      "калибр",
+      "калибра",
+      "калибров"
+    ],
+    "миллионов": [
+      "миллион",
+      "миллиона",
+      "миллионов"
+    ],
+    "тысяч": [
+      "тысяча",
+      "тысячи",
+      "тысяч"
+    ],
+    "очков": [
+      "очко",
+      "очка",
+      "очков"
+    ],
+    "сигналов": [
+      "сигнал",
+      "сигнала",
+      "сигналов"
+    ],
+    "символов": [
+      "символ",
+      "символа",
+      "символов"
+    ],
+    "циклов": [
+      "цикл",
+      "цикла",
+      "циклов"
+    ],
+    "контейнеров": [
+      "контейнер",
+      "контейнера",
+      "контейнеров"
+    ],
+    "деталь": [
+      "деталь",
+      "детали",
+      "деталей"
+    ],
+    "деталей": [
+      "деталь",
+      "детали",
+      "деталей"
+    ],
+    "мест": [
+      "место",
+      "места",
+      "мест"
+    ],
+    "комнат": [
+      "комната",
+      "комнаты",
+      "комнат"
+    ]
   },
   "adjStems": {
     "радиоактивен": "радиоактивн",
@@ -518,91 +705,394 @@
     "Saving! Name: ": "Сохранение: ",
     "Unloading Crewsim": "Выгрузка симуляции экипажа.",
     "Crewsim Unloaded": "Симуляция экипажа выгружена."
+  },
+  "uiText": {
+    "_notes": "Текст, который игра вписывает в интерфейс прямо в коде: заголовки и описания целей, туториальные подсказки. Ключ -- английская строка ровно как в декомпиляции. Динамические строки с подстановкой -- в UiStrings._patterns.",
+    "Payments Due": "Платежи к оплате",
+    "Open the Cash UI to resolve any outstanding payments due.": "Откройте раздел наличных, чтобы погасить задолженность.",
+    "Open Zones Menu": "Откройте меню зон",
+    "Zone menu opened": "Меню зон открыто",
+    "Visit OKLG Commercial Port Authority": "Посетите портовую администрацию OKLG",
+    "Convince the clerk there to let you undock, or just pay your docking fees.": "Уговорите клерка отпустить вас или просто оплатите стыковочный сбор.",
+    "Low fuel! Refuel your ship": "Мало топлива! Заправьте корабль",
+    "Dock with a station and refuel your ship at a refueling kiosk": "Стыкуйтесь со станцией и заправьтесь у топливного киоска",
+    "Ship refueled": "Корабль заправлен",
+    "Open Player Finances": "Откройте финансы игрока",
+    "Click your money total button to see and pay your bills.": "Нажмите кнопку общей суммы, чтобы увидеть и оплатить счета.",
+    "Cycle to New Crew": "Переключитесь на нового члена экипажа",
+    "Crew Member Selected": "Член экипажа выбран",
+    "Replace Broken Transponder": "Замените сломанный транспондер",
+    "Create a Zone": "Создайте зону",
+    "Objective complete": "Цель выполнена",
+    "Select tiles on the ground and press the ADD NEW ZONE button": "Выделите клетки на полу и нажмите кнопку ДОБАВИТЬ ЗОНУ",
+    "Zone created": "Зона создана",
+    "Visit the ship broker on OKLG Commercial to replace your broken transponder.": "Посетите торговца кораблями в коммерческом секторе OKLG, чтобы заменить сломанный транспондер.",
+    "Replacement Transponder Purchased": "Новый транспондер куплен",
+    "Choose Another Qualification": "Выбрать другую специальность",
+    "At Large": "На свободе",
+    "Too Clean": "Слишком чистый",
+    "Too Dirty": "Слишком грязный",
+    "No Rich Friends": "Нет богатых друзей",
+    "No Ship": "Нет корабля",
+    "Coming Soon": "Скоро",
+    "Selected Skills": "Выбранные навыки",
+    "Undo Last": "Отменить последнее",
+    "Total cost cannot be negative": "Стоимость не может быть отрицательной",
+    "Career Details": "Подробности карьеры",
+    "Special Events": "Особые события",
+    "Return to Career": "Вернуться к карьере",
+    "Continue Career": "Продолжить карьеру",
+    "Take Ship": "Взять корабль",
+    "Quit Game?": "Выйти из игры?",
+    "No Save": "Нет сохранения",
+    "Dead or Alive": "Живым или мёртвым",
+    "No cargo to transfer": "Нет груза для передачи",
+    "Fetching cargopod data": "Получение данных грузового пода",
+    "No valid cargopods found": "Подходящих грузовых подов не найдено",
+    "NO LICENSE": "НЕТ ЛИЦЕНЗИИ",
+    "No Permit": "Нет разрешения",
+    "Not Wanted": "Не в розыске",
+    "Allowed items: all": "Разрешённые предметы: все",
+    "multiple ships selected": "выбрано несколько кораблей",
+    "Zone reduced": "Зона уменьшена",
+    "Zone expanded": "Зона увеличена",
+    "Zone not expanded. Tiles on different ship.": "Зона не увеличена: клетки на другом корабле.",
+    "Some time ago": "Некоторое время назад",
+    "No room specializations": "Нет специализаций помещений",
+    "VISIT STEAM": "ОТКРЫТЬ STEAM",
+    "OPEN FOLDER": "ОТКРЫТЬ ПАПКУ",
+    "Upload in progress, please wait": "Идёт загрузка, подождите",
+    "SKIPPED DUPLICATE": "ПРОПУЩЕН ДУБЛИКАТ",
+    "Please wait...": "Подождите...",
+    "Load Complete": "Загрузка завершена",
+    "View all": "Показать все",
+    "Can't save without a file name!": "Нельзя сохранить без имени файла!",
+    "Must input at least ONE character, were you born in a barn?": "Нужно ввести хотя бы ОДИН символ. Вы что, в сарае родились?",
+    "Output Desc": "Описание на выходе",
+    "New Text": "Новый текст",
+    "POINTS LEFT ": "ОСТАЛОСЬ ОЧКОВ: ",
+    "Welcome, ": "Добро пожаловать, ",
+    "ZOOM RANGE: ": "МАСШТАБ: ",
+    "NAV MODE: ": "РЕЖИМ НАВИГАЦИИ: ",
+    "Displaying ": "Показано ",
+    "Required Reputation: ": "Требуемая репутация: ",
+    "Construction Stage: ": "Этап постройки: ",
+    "Parts Count: ": "Деталей: ",
+    "Copied to Clipboard: ": "Скопировано в буфер: ",
+    "Error: ": "Ошибка: ",
+    "Loading ": "Загрузка ",
+    "Anim State: ": "Состояние анимации: ",
+    "Condition Owners: ": "Владельцы состояний: ",
+    "No legally owned ships could be found for Captain ": "Не найдено кораблей во владении капитана ",
+    "Estimated value: $": "Оценочная стоимость: $",
+    "<b>Blocked By Opposite:</b> ": "<b>Может быть заблокировано противоположным:</b> ",
+    "Blocked By Opposite: ": "Может быть заблокировано противоположным: ",
+    "<b>Cost:</b> ": "<b>Стоимость:</b> ",
+    "Cost: ": "Стоимость: ",
+    "Wear:": "Износ:",
+    "<b>Age:</b> ": "<b>Возраст:</b> ",
+    "Emptying Scene": "Очистка сцены",
+    "Init Star System": "Инициализация звёздной системы",
+    "Load Starting Area": "Загрузка стартовой зоны",
+    "Spawn Player Character": "Создание персонажа игрока",
+    "Init Plot Manager": "Инициализация сюжета",
+    "Update Game Objects": "Обновление игровых объектов",
+    "Toggle Power UI": "Включение интерфейса питания",
+    "Init AI Ship Manager": "Инициализация ИИ кораблей",
+    "Load Bounties": "Загрузка наград за головы",
+    "Set Camera": "Установка камеры",
+    "Load files": "Загрузка файлов",
+    "Load Ships": "Загрузка кораблей",
+    "Load star system": "Загрузка звёздной системы",
+    "Init system": "Инициализация системы",
+    "Load Market": "Загрузка рынка",
+    "Load ship": "Загрузка корабля",
+    "Load roster": "Загрузка ростера",
+    "Load plot": "Загрузка сюжета",
+    "Load ledger": "Загрузка счетов",
+    "Update COs": "Обновление существ",
+    "Load gigs": "Загрузка подработок",
+    "Load bounties": "Загрузка наград",
+    "Patching old save data": "Правка данных старого сохранения",
+    "Loading scene": "Загрузка сцены",
+    "Init ship manager": "Инициализация менеджера кораблей",
+    "Populate tiles": "Заполнение клеток",
+    "Parse System Bodies": "Разбор небесных тел",
+    "Parse Asteroid Fields": "Разбор астероидных полей",
+    "Parse System Body Hierarchy": "Разбор иерархии тел системы",
+    "Spawning System Bodies": "Создание небесных тел",
+    "Spawning System Companies": "Создание компаний системы",
+    "Spawning System Stations": "Создание станций системы",
+    "Spawning Asteroid Fields": "Создание астероидных полей",
+    "Spawning System Derelicts": "Создание остовов",
+    "Spawning System Ships": "Создание кораблей системы",
+    "Creating Oribtal Bodies": "Создание орбитальных тел",
+    "Creating Stations": "Создание станций",
+    "Creating Stations: Mercury": "Создание станций: Меркурий",
+    "Creating Stations: Venus": "Создание станций: Венера",
+    "Creating Stations: Luna": "Создание станций: Луна",
+    "Creating Stations: Mars": "Создание станций: Марс",
+    "Creating Stations: Deimos": "Создание станций: Деймос",
+    "Creating Stations: Ceres": "Создание станций: Церера",
+    "Creating Stations: 1036 Ganymed": "Создание станций: 1036 Ганимед",
+    "Creating Stations: Ganymede": "Создание станций: Ганимед",
+    "Creating Stations: Europa": "Создание станций: Европа",
+    "Creating Stations: Titan": "Создание станций: Титан",
+    "Init System: Creating Ships": "Инициализация системы: создание кораблей",
+    "Creating Stations: ": "Создание станций: ",
+    "Aim at OKLG": "Возьмите курс на OKLG",
+    "Use rotation controls until the ship is pointing towards OKLG (BRG near 0, with OKLG targeted).": "Пользуйтесь управлением поворота, пока корабль не будет направлен на OKLG (BRG около 0, цель — OKLG).",
+    "Aimed at OKLG.": "Наведено на OKLG.",
+    "Fill in the name of the Objective!": "Впишите название цели!",
+    "Fill in the description text of the objective!": "Впишите описание цели!",
+    "Fill in the completion text of the objective!": "Впишите текст о выполнении цели!",
+    "Calibrate Counter-Clockwise Thrust": "Откалибруйте тягу против часовой",
+    "Counter-Clockwise Thrust Calibrated": "Тяга против часовой откалибрована",
+    "Calibrate Clockwise Thrust": "Откалибруйте тягу по часовой",
+    "Clockwise Thrust Calibrated": "Тяга по часовой откалибрована",
+    "Collect Pressure Suit and Helmet": "Возьмите скафандр и шлем",
+    "Open the inventory of the nearby rack. Move the tote into your bag slot, then place the suit and helmet in the tote inventory.": "Откройте инвентарь ближайшего стеллажа. Переложите переноску в слот сумки, затем положите скафандр и шлем в инвентарь переноски.",
+    "Bag, suit, helmet, all present and correct.": "Сумка, скафандр, шлем — всё на месте.",
+    "Exploring The Station": "Исследуем станцию",
+    "This isn't the direct route to your ship. But sometimes venturing off the beaten path pays dividends.": "Это не прямой путь к вашему кораблю. Но иногда свернуть с проторенной дорожки окупается.",
+    "Hmm. What's that switch?": "Хм. Что это за переключатель?",
+    "Investigate Hallway Switch": "Изучите переключатель в коридоре",
+    "Try toggling the switch at the end of the hallway.": "Попробуйте щёлкнуть переключатель в конце коридора.",
+    "Curiosity sated.": "Любопытство утолено.",
+    "Investigate Further": "Продолжите исследование",
+    "Now the door is powered, pick up your reward on the far side.": "Теперь дверь под питанием — заберите награду на другой стороне.",
+    "Finally something to crow about.": "Наконец-то есть чем похвалиться.",
+    "Pry Open The Door": "Вскройте дверь",
+    "There's an unpowered door connecting back to the rest of K-LEG. Pry it open with the crowbar.": "Обесточенная дверь ведёт в остальную часть K-LEG. Подденьте её ломом.",
+    "Civic duty performed.": "Гражданский долг выполнен.",
+    "Switch to Comms (Again)": "Снова переключитесь на связь",
+    "Dismiss Note": "Уберите записку",
+    "Press on the paper Cheat Sheet note to move it aside.": "Нажмите на бумажную записку-памятку, чтобы отодвинуть её.",
+    "Cheat Sheet Dismissed": "Памятка убрана",
+    "Hide Wear & Tear Info": "Скройте данные об износе",
+    "Much better.": "Так-то лучше.",
+    "Toggle Wear & Tear Info": "Переключите данные об износе",
+    "Wear & Tear Leads to Broken Items.": "Износ ведёт к поломке предметов.",
+    "Dock with Derelict": "Стыкуйтесь с остовом",
+    "Use the same flight controls to approach the docking ring below 100 m/s VREL, RNG near zero, align docking rings, then press CLAMPS when the \"CLAMP ALIGN\" light is green.": "Подойдите к стыковочному кольцу при VREL ниже 100 м/с и RNG у нуля, выровняйте кольца и нажмите «ЗАЖИМЫ», когда индикатор «ВЫРАВН. ЗАЖИМ.» позеленеет.",
+    "Successfully Docked.": "Стыковка выполнена.",
+    "Expand Mega Tooltip": "Разверните мегаподсказку",
+    "Press 'Show more' to view additional information about the selected item, such as physical properties, and in the case of humans, their emotional state.": "Нажмите «Подробнее», чтобы увидеть дополнительную информацию о выбранном предмете: физические свойства, а у людей — ещё и душевное состояние.",
+    "MTT expanded.": "MTT развёрнута.",
+    "Explore Derelict": "Обследуйте остов",
+    "Move the handheld lamp into your hand, toggle it on. Step into the derelict.": "Возьмите ручной фонарь в руку и включите его. Зайдите в остов.",
+    "First derelict visited.": "Первый остов обследован.",
+    "Calibrate Forward Thrust": "Откалибруйте тягу вперёд",
+    "Forward Thrust Calibrated.": "Тяга вперёд откалибрована.",
+    "Gain Clearance to Dock": "Получите допуск к стыковке",
+    "Select \"Hail Ship\", choose the closest \"?\", and initiate docking procedure to dock with the derelict.": "Выберите «Вызвать корабль», укажите ближайший «?» и запустите процедуру стыковки с брошенным кораблём.",
+    "Gained Docking Clearance.": "Допуск к стыковке получен.",
+    "Get Dressed": "Оденьтесь",
+    "Move the yellow jumpsuit and shoes on the ground onto your character in the inventory screen.": "Перенесите жёлтый комбинезон и обувь с пола на персонажа в окне инвентаря.",
+    "Dressed and Ready.": "Одет и готов.",
+    "Hail Ship": "Вызвать корабль",
+    "Click the \"Hail Ship\" button on the right side of the Comms console. Select \"OKLG\" from the list of contacts.": "Нажмите кнопку «Вызвать корабль» в правой части консоли связи. Выберите «OKLG» из списка контактов.",
+    "Opened channel to OKLG.": "Канал связи с OKLG открыт.",
+    "Loose Conduit": "Отсоединённый кабель-канал",
+    "There's a loose conduit in the hallway. Reinstall it for a karmic reward. Start by pressing ": "В коридоре отходит кабель-канал. Верните его на место и получите кармическую награду. Для начала нажмите ",
+    "Conduit selected.": "Кабель-канал выбран.",
+    "Reinstall Conduit": "Верните кабель-канал на место",
+    "Select the Install action from the Quick Action Bar.": "Выберите действие «Установить» на панели быстрых действий.",
+    "Placeholder mode entered.": "Режим заполнителя включён.",
+    "Position Placeholder Conduit": "Разместите заполнитель кабель-канала",
+    "Overlay the Placeholder Conduit in its intended location, then press ": "Совместите заполнитель кабель-канала со штатным местом, затем нажмите ",
+    "Installing begun.": "Установка началась.",
+    "Complete Installation": "Завершите установку",
+    "Installation takes time. Remember you can speed up time when attempting long tasks.": "Установка требует времени. Помните: долгие задачи можно ускорять.",
+    "Time manipulated.": "Время изменено.",
+    "Open The Door": "Откройте дверь",
+    "Installing the Conduit restored power to the door. Search the room beyond for your reward.": "Установка кабель-канала вернула питание двери. Обыщите комнату за ней — там ваша награда.",
+    "Threshold crossed.": "Порог пройден.",
+    "Search The Rack": "Обыщите стеллаж",
+    "It's somewhere in the dark ...": "Это где-то в темноте…",
+    "Nyctophobia overcome.": "Никтофобия преодолена.",
+    "Take The Goods": "Заберите добро",
+    "Weld-done!": "Заварено на славу!",
+    "Continue To Your Ship": "Идите к своему кораблю",
+    "That was an instructive diversion. You've learned much. Continue onwards to your ship at the dock.": "Это было поучительное отвлечение. Вы многому научились. Продолжайте путь к своему кораблю в доке.",
+    "Loose Conduit - Hidden": "Отсоединённый кабель-канал — скрыт",
+    "HallwayConduit": "Кабель-канал коридора",
+    "Helmet Atmosphere Unsafe": "Атмосфера в шлеме небезопасна",
+    "Find a room with safe levels of O2 (20 kPa+) & CO2 (<1 kPa) and remove your helmet.": "Найдите отсек с безопасным уровнем кислорода (20 кПа и выше) и углекислого газа (менее 1 кПа) и снимите шлем.",
+    "Helmet Vented.": "Шлем снят.",
+    "Highlight Interactables & Hotkeys": "Подсветить интерактивные объекты и горячие клавиши",
+    "Hold ": "Удерживайте ",
+    "Interactables & hotkeys highlighted.": "Интерактивные объекты и горячие клавиши подсвечены.",
+    "Calibrate Left Thrust": "Откалибруйте левую тягу",
+    "Left Thrust Calibrated.": "Левая тяга откалибрована.",
+    "Loot The Bridge": "Обыскать мостик",
+    "Whoever's this was, they don't need it anymore. Take what you can from the lockers and bridge.": "Прежним владельцам это больше не нужно. Заберите всё, что сможете, из шкафчиков и с мостика.",
+    "When you're ready, return to KLEG.": "Когда будете готовы, возвращайтесь на K-LEG.",
+    "Match Speed": "Уравнять скорость",
+    "Toggle \"Match Speed\" (": "Переключите «Синхронизацию скорости» (",
+    "Toggled match speed.": "Синхр. скорости перекл.",
+    "Find Objective Target": "Найти цель задания",
+    "Press ": "Нажмите ",
+    "Objective targeted.": "Цель выбрана.",
+    "Use the Nav Station": "Использовать навигационную станцию",
+    "Strapped in.": "Ремни пристёгнуты.",
+    "Visit Your Ship": "Посетить свой корабль",
+    "Walk through OKLG station. Board your ship docked at the airlock.": "Пройти через станцию OKLG и сесть на свой корабль, пристыкованный к шлюзу.",
+    "Ship Found.": "Корабль найден.",
+    "Open Your Inventory": "Откройте инвентарь",
+    "Inventory viewed.": "Инвентарь открыт.",
+    "Pay Docking Fee": "Оплатите стыковку",
+    "Press the capsule button displaying your money and pay your docking fees through the finances window.": "Нажмите кнопку с суммой ваших денег и оплатите стыковочный сбор в окне финансов.",
+    "Docking fees paid.": "Стыковочный сбор оплачен.",
+    "Pick Up Permit": "Подберите разрешение",
+    "Pick up the yellow salvage permit on the ground. ": "Подберите жёлтое разрешение на сбор на полу. ",
+    "Retrieved permit.": "Разрешение получено.",
+    "Pick Up Your Toolbox": "Возьмите ящик с инструментами",
+    "Place the nearby yellow toolbox in your hand slot.": "Возьмите жёлтый ящик с инструментами рядом в слот руки.",
+    "Tools acquired.": "Инструменты получены.",
+    "Put on Pressure Suit": "Наденьте скафандр",
+    "Leave the nav station, open inventory, remove your jumpsuit and shoes, and put on your pressure suit and helmet.": "Отойдите от навигационной станции, откройте инвентарь, снимите комбинезон и обувь, наденьте скафандр и шлем.",
+    "Space safe and vacuum ready.": "Космос не страшен, вакуум по зубам.",
+    "Access The Bridge 2": "Проберитесь на мостик 2",
+    "Uninstall the Conduit via the QAB.": "Снимите кабель через панель быстрых действий.",
+    "Conduit uninstalled.": "Кабель снят.",
+    "Find Another Route": "Найдите другой путь",
+    "Alternatively, if you hunt around, there might be another way past the door ...": "Или поищите рядом — возможно, есть другой путь мимо двери ...",
+    "Now that's something to crow about.": "Вот это уже повод погордиться.",
+    "Access The Bridge 5": "Проберитесь на мостик 5",
+    "Use the Crowbar to Pry the Bridge door open.": "Используйте лом, чтобы вскрыть дверь мостика.",
+    "Bridge reached.": "Мостик достигнут.",
+    "Access The Bridge 4": "Проберитесь на мостик 4",
+    "Walk through door.": "Пройдите в дверь.",
+    "Access The Bridge 3": "Проберитесь на мостик 3",
+    "Open your vizor and identify the missing circuit link. Install the Loose Conduit to run power to the Bridge Door.": "Поднимите забрало и найдите недостающее звено цепи. Установите свободный кабель, чтобы подать питание на дверь мостика.",
+    "Bridge door powered.": "Дверь мостика под питанием.",
+    "Access The Bridge": "Проберитесь на мостик",
+    "Provide power to the door down the long hallway. \"Borrow\" excess conduit, if necessary.": "Подайте питание на дверь в конце длинного коридора. При необходимости «одолжите» лишний кабель.",
+    "That's the one.": "То, что нужно.",
+    "Calibrate Rear Thrust": "Откалибруйте тягу назад",
+    "Rear Thrust Calibrated.": "Тяга назад откалибрована.",
+    "Refuel at a Fuel Kiosk": "Заправьтесь у топливного киоска",
+    "Visit the orange \"Docking and Refuel Services\" kiosk and refuel your ship.": "Посетите оранжевый киоск «Стыковка и заправка» и заправьте корабль.",
+    "Ship refueled.": "Корабль заправлен.",
+    "Request Undocking Clearance": "Запросите разрешение на отстыковку",
+    "Select \"Request undocking clearance\". Finally, to undock, press the CLAMPS button.": "Выберите «Запросить разрешение на отстыковку». Затем, чтобы отстыковаться, нажмите кнопку стыковочных захватов.",
+    "Undocked from OKLG.": "Отстыковались от OKLG.",
+    "Restore Nav Station": "Восстановите навигацию",
+    "Restoring is important but takes time.": "Восстановление важно, но требует времени.",
+    "Install Conduit to provide door power.": "Установите кабель, чтобы подать питание на дверь.",
+    "Provide power to the door by installing the loose conduit into the gap nearby.": "Подайте питание на дверь: установите свободный кабель в разрыв рядом.",
+    "One door down.": "Одной дверью меньше.",
+    "Return to K-LEG": "Вернитесь на K-LEG",
+    "Fly back and dock with OKLG station in order to sell your salvage.": "Вернитесь и состыкуйтесь со станцией OKLG, чтобы продать добычу.",
+    "Returned to OKLG for salvage sale.": "Вернулись на OKLG, чтобы продать добычу.",
+    "Calibrate Right Thrust": "Откалибруйте тягу вправо",
+    "Right Thrust Calibrated.": "Тяга вправо откалибрована.",
+    "Change Roster Permissions": "Измените разрешения в ростере",
+    "Open the <color=#FFCC00>ROSTER</color> UI and change the airlock permissions": "Откройте <color=#FFCC00>ростер</color> и измените разрешения для шлюза",
+    "Permissions changed": "Разрешения изменены",
+    "Check Room Atmosphere": "Проверьте атмосферу в помещении",
+    "Compartment selected.": "Отсек выбран.",
+    "Open the Mega Tooltip.": "Откройте мега-подсказку.",
+    "MTT opened.": "MTT открыта.",
+    "Sell Salvage at a Kiosk": "Продайте утиль в киоске",
+    "Visit the yellow licensed kiosk, or gray scrap kiosk, and sell any item.": "Посетите жёлтый лицензированный киоск или серый киоск для лома и продайте любой предмет.",
+    "Salvage sale complete.": "Утиль продан.",
+    "Stop Spin": "Гасите вращение",
+    "Spin Stopped.": "Вращение остановлено.",
+    "Switch to Nav Screen": "Переключитесь на экран навигации",
+    "Click \"Switch to Nav Controls\" on the left side of the console to return to Nav controls.": "Нажмите «Переключиться на навигацию» слева на консоли, чтобы вернуться к навигационному управлению.",
+    "Switched to Nav Screen.": "Экран навигации открыт.",
+    "Switch to Comms Controls": "Переключитесь на управление связью",
+    "Switched to Comms Screen.": "Экран связи открыт.",
+    "Target the closest Derelict": "Выберите целью ближайший остов",
+    "Zoom out. Find the Nav contact marked TUTORIAL DERELICT in the boneyard. Select it.": "Отдалите карту. Найдите в свалке контакт с меткой УЧЕБНЫЙ ОСТОВ и выберите его.",
+    "TUTORIAL DERELICT Targeted.": "УЧЕБНЫЙ ОСТОВ выбран целью.",
+    "Target K-Leg Station": "Выберите целью станцию K-LEG",
+    "Press on the white diamond labeled OKLG to target it and get detailed info.": "Нажмите на белый ромб с меткой OKLG, чтобы взять станцию в цель и получить подробные сведения.",
+    "K-Leg Station Targeted": "Станция K-LEG взята в цель",
+    "Toggle the Switch": "Щёлкните выключатель",
+    "Lights On.": "Свет включён.",
+    "Toggle Off MatchSpeed": "Отключите согласование скорости",
+    "Remember to turn off match speed before moving the ship again.": "Не забудьте отключить согласование скорости, прежде чем снова двигать корабль.",
+    "Travel to Docking Range": "Дойдите до дистанции стыковки",
+    "Travel to within RNG < 5 km of your target, and slow down until VREL is below 100 m/s (with destination targeted).": "Подойдите к цели на расстояние RNG < 5 км и сбавьте скорость, пока VREL не опустится ниже 100 м/с (цель должна быть выбрана).",
+    "Traveled to Within Docking Range.": "Дистанция стыковки достигнута.",
+    "Tutorial Complete": "Обучение завершено",
+    "You have reached the end of the tutorial. From here, the stars your destination.": "Вы дошли до конца обучения. Теперь ваш дом — звёзды.",
+    "Good luck.": "Удачи.",
+    "Tutorial Stub": "Заглушка обучения",
+    "This is the end of the tutorial development sequence.": "Это конец отладочной последовательности обучения.",
+    "Huh?!": "Что?!",
+    "Unpaid Docking Fees": "Неоплаченные стыковочные сборы",
+    "Visit the Fuel kiosk to pay your docking fees": "Посетите топливный киоск, чтобы оплатить стыковочные сборы",
+    "Docking fees paid!": "Стыковочные сборы оплачены!",
+    "Unpause World": "Снимите паузу",
+    "World unpaused.": "Пауза снята.",
+    "Visualize Power Networks": "Покажите энергосети",
+    "Power networks visualized.": "Энергосети показаны.",
+    "Adjust the NAV Station Zoom": "Настройте масштаб навигационной станции",
+    "Zoom the NAV Station's view in or out with with the mouse scrollwheel. Hold the shift key to zoom faster.\n\nZoom in until the range is under 6km.": "Приближайте и отдаляйте вид навигационной станции колесом мыши. Удерживайте shift, чтобы масштабировать быстрее.\n\nПриблизьте, пока дальность не станет меньше 6 км.",
+    "Things are coming into focus.": "Картинка становится чётче.",
+    "Nav Console": "Навигационная консоль",
+    "Hull Patch": "Латка корпуса",
+    "Work Safety": "Охрана труда",
+    "Gameplay Tip:": "Совет:",
+    "Gameplay Tip": "Совет",
+    "Current Anim:": "Текущая анимация:",
+    "Current Anim": "Текущая анимация",
+    "Select Part:": "Выберите часть:",
+    "Current Ship:": "Текущий корабль:",
+    "Recently Used": "Недавние",
+    "MAIN MENU": "ГЛАВНОЕ МЕНЮ",
+    "Select Object": "Выбрать объект",
+    "Release Build: ": "Сборка: ",
+    "Spawning Ship: ": "Создание корабля: ",
+    "Spawning Derelicts": "Создание остовов",
+    "Finished reading ships/": "Прочитан файл корабля ",
+    "Select Object ": "Выбрать объект ",
+    "Sort By: ": "Сортировка: ",
+    "Crew Sim": "Симулятор команды",
+    "Clear Scene": "Очистить сцену",
+    "Current Ship: ": "Текущий корабль: ",
+    "Lore Snippet: ": "Фрагмент лора: ",
+    "Lore Snippet:": "Фрагмент лора:",
+    "Set in 2079!": "Действие происходит в 2079 году!",
+    "Select Part: ": "Выберите часть: ",
+    "Gameplay Tip: ": "Совет: ",
+    "Lore Snippet:\n\nSet in 2079!": "Фрагмент лора:\n\nДействие происходит в 2079 году!",
+    "Gameplay Tip:\n\nWater pouches can be refilled at sinks.\n\nSelect the sink whilst holding an empty pouch to get an option to dispense water.": "Совет:\n\nФляги можно наполнять у раковин.\n\nВозьмите пустую флягу и выберите раковину — появится возможность набрать воду.",
+    "Community Tip:\n\nEven the best players ask for help sometimes.\n\n Blue Bottle Games' social channels are open for players new and old alike!": "Совет сообщества:\n\nДаже лучшие игроки иногда просят помощи.\n\n Соцсети Blue Bottle Games открыты и для новичков, и для ветеранов!",
+    "Gameplay Tip:\n\nMost tool brands have an associated charger.\n\nBatteries recharge over time when left in the inventory of the charger.": "Совет:\n\nУ большинства марок инструментов есть своё зарядное устройство.\n\nБатареи заряжаются, если оставить их в инвентаре зарядного устройства."
+  },
+  "uiTemplates": {
+    "_notes": "Строки интерфейса, куда игра подставляет обозначение клавиши или другую рантайм-часть: {G} в ключе -- одна группа, {0},{1} в переводе -- подстановка по порядку.",
+    "Tap the \"{G}\" until it is spinning counter-clockwise.": "Жмите «{0}», пока корабль не начнёт вращаться против часовой стрелки.",
+    "Tap the \"{G}\" key to rotate your ship clockwise.": "Нажмите «{0}», чтобы развернуть корабль по часовой стрелке.",
+    "Press '{G}' and then the DEFAULT button to hide wear & damage overlay again.": "Нажмите «{0}», затем кнопку ПО УМОЛЧАНИЮ, чтобы снова скрыть слой износа и повреждений.",
+    "Press '{G}' and then the DAMAGE button to see how worn-out or damaged items are.": "Нажмите «{0}», затем кнопку ПОВРЕЖДЕНИЯ, чтобы увидеть, насколько вещи изношены.",
+    "Press the \"{G}\" key to reduce VREL below 10 m/s again (with OKLG targeted).": "Нажмите «{0}», чтобы снова снизить VREL ниже 10 м/с (OKLG в цели).",
+    "There's a loose conduit in the hallway. Reinstall it for a karmic reward. Start by pressing {G} on it.": "В коридоре болтается кабель. Поставьте его на место — карма отблагодарит. Для начала нажмите {0} на нём.",
+    "Overlay the Placeholder Conduit in its intended location, then press {G} to begin installation.": "Наложите заполнитель кабеля на нужное место, затем нажмите {0}, чтобы начать установку.",
+    "{G} the rack's contents to move each item from the rack to your inventory.": "Нажмите {0} на содержимом стеллажа, чтобы переложить каждый предмет в инвентарь.",
+    "Hold {G} to see hotkeys and nearby interactable objects.": "Удерживайте {0}, чтобы увидеть горячие клавиши и объекты рядом.",
+    "Press the \"{G}\" key to reduce VREL to below 100 m/s again (with OKLG targeted).": "Нажмите «{0}», чтобы снова снизить VREL ниже 100 м/с (OKLG в цели).",
+    "Toggle \"Match Speed\" ({G}) on to automatically match your targets speed and rotation.": "Включите «Согласование скорости» ({0}), чтобы автоматически повторять скорость и вращение цели.",
+    "Press {G} on this window to focus on the objective's target.": "Нажмите {0} по этому окну, чтобы перейти к цели задания.",
+    "{G} the Nav Station, then select Use.": "Нажмите {0} на навигационной станции и выберите «Использовать».",
+    "Press {G} on your portrait, or press '{G}' to take a look at the items you have.": "Нажмите {0} на своём портрете или «{1}», чтобы посмотреть, что у вас в вещах.",
+    "Pick up the yellow salvage permit on the ground. {G} it and select \"Read\".": "Поднимите жёлтое разрешение на спасение с пола. Нажмите на него {0} и выберите «Прочитать».",
+    "Press the \"{G}\" key to thrust backward up to 200 m/s VREL (with OKLG targeted).": "Нажмите «{0}», чтобы дать тягу назад до VREL 200 м/с (OKLG в цели).",
+    "{G} the nav station to RESTORE it, removing some wear & tear.": "Нажмите {0} на навигационной станции, чтобы ВОССТАНОВИТЬ её и убрать часть износа.",
+    "Press the \"{G}\" key to thrust right up to 200 m/s VREL (with OKLG targeted).": "Нажмите «{0}», чтобы дать тягу вправо до VREL 200 м/с (OKLG в цели).",
+    "{G} the same spot in the room repeatedly until the MTT displays 'Compartment'.": "Нажимайте {0} по одному месту в комнате, пока в МТТ не появится «Помещение».",
+    "{G} any object to open the Mega Tooltip (MTT).": "Нажмите {0} на любом предмете, чтобы открыть мегаподсказку (МТТ).",
+    "Hold \"{G}\" until the ship stops spinning.": "Удерживайте «{0}», пока корабль не перестанет вращаться.",
+    "{G} the \"Comms Controls\" button on the right side of the Nav console to see the Comms Controls.": "Нажмите {0} на кнопке «Управление связью» справа от навигационной консоли.",
+    "Press {G} on the nearby Power Switch. Select Toggle Power to turn on the lights.": "Нажмите {0} на выключателе рядом. Выберите «Переключить питание», чтобы включить свет.",
+    "Press '{G}' or the triangle \"play\" button in the lower right time bar.": "Нажмите «{0}» или треугольную кнопку «пуск» в правом нижнем углу шкалы времени.",
+    "Press {G} to bring up your vizor controls. Select the Power visualization.": "Нажмите {0}, чтобы открыть управление визором. Выберите визуализацию питания.",
+    "Finished reading ships/{G}": "Прочитан файл корабля {0}",
+    "Finished reading data/{G}": "Прочитан файл данных {0}"
   }
-,"uiText": {
-"_notes": "Текст, который игра вписывает в интерфейс прямо в коде: заголовки и описания целей, туториальные подсказки. Ключ -- английская строка ровно как в декомпиляции. Динамические строки с подстановкой -- в UiStrings._patterns.",
-"Payments Due": "Платежи к оплате",
-"Open the Cash UI to resolve any outstanding payments due.": "Откройте раздел наличных, чтобы погасить задолженность.",
-"Open Zones Menu": "Откройте меню зон",
-"Zone menu opened": "Меню зон открыто",
-"Visit OKLG Commercial Port Authority": "Посетите портовую администрацию OKLG",
-"Convince the clerk there to let you undock, or just pay your docking fees.": "Уговорите клерка отпустить вас или просто оплатите стыковочный сбор.",
-"Low fuel! Refuel your ship": "Мало топлива! Заправьте корабль",
-"Dock with a station and refuel your ship at a refueling kiosk": "Стыкуйтесь со станцией и заправьтесь у топливного киоска",
-"Ship refueled": "Корабль заправлен",
-"Open Player Finances": "Откройте финансы игрока",
-"Click your money total button to see and pay your bills.": "Нажмите кнопку общей суммы, чтобы увидеть и оплатить счета.",
-"Cycle to New Crew": "Переключитесь на нового члена экипажа",
-"Crew Member Selected": "Член экипажа выбран",
-"Replace Broken Transponder": "Замените сломанный транспондер",
-"Create a Zone": "Создайте зону",
-  "Objective complete": "Цель выполнена",
-  "Select tiles on the ground and press the ADD NEW ZONE button": "Выделите клетки на полу и нажмите кнопку ДОБАВИТЬ ЗОНУ",
-  "Zone created": "Зона создана",
-  "Visit the ship broker on OKLG Commercial to replace your broken transponder.": "Посетите торговца кораблями в коммерческом секторе OKLG, чтобы заменить сломанный транспондер.",
-  "Replacement Transponder Purchased": "Новый транспондер куплен",
-  "Choose Another Qualification": "Выбрать другую специальность",
-  "At Large": "На свободе",
-  "Too Clean": "Слишком чистый",
-  "Too Dirty": "Слишком грязный",
-  "No Rich Friends": "Нет богатых друзей",
-  "No Ship": "Нет корабля",
-  "Coming Soon": "Скоро",
-  "Selected Skills": "Выбранные навыки",
-  "Undo Last": "Отменить последнее",
-  "Total cost cannot be negative": "Стоимость не может быть отрицательной",
-  "Career Details": "Подробности карьеры",
-  "Special Events": "Особые события",
-  "Return to Career": "Вернуться к карьере",
-  "Continue Career": "Продолжить карьеру",
-  "Take Ship": "Взять корабль",
-  "Quit Game?": "Выйти из игры?",
-  "No Save": "Нет сохранения",
-  "Dead or Alive": "Живым или мёртвым",
-  "No cargo to transfer": "Нет груза для передачи",
-  "Fetching cargopod data": "Получение данных грузового пода",
-  "No valid cargopods found": "Подходящих грузовых подов не найдено",
-  "NO LICENSE": "НЕТ ЛИЦЕНЗИИ",
-  "No Permit": "Нет разрешения",
-  "Not Wanted": "Не в розыске",
-  "Allowed items: all": "Разрешённые предметы: все",
-  "multiple ships selected": "выбрано несколько кораблей",
-  "Zone reduced": "Зона уменьшена",
-  "Zone expanded": "Зона увеличена",
-  "Zone not expanded. Tiles on different ship.": "Зона не увеличена: клетки на другом корабле.",
-  "Some time ago": "Некоторое время назад",
-  "No room specializations": "Нет специализаций помещений",
-  "VISIT STEAM": "ОТКРЫТЬ STEAM",
-  "OPEN FOLDER": "ОТКРЫТЬ ПАПКУ",
-  "Upload in progress, please wait": "Идёт загрузка, подождите",
-  "SKIPPED DUPLICATE": "ПРОПУЩЕН ДУБЛИКАТ",
-  "Please wait...": "Подождите...",
-  "Load Complete": "Загрузка завершена",
-  "View all": "Показать все",
-  "Can't save without a file name!": "Нельзя сохранить без имени файла!",
-  "Must input at least ONE character, were you born in a barn?": "Нужно ввести хотя бы ОДИН символ. Вы что, в сарае родились?",
-  "Output Desc": "Описание на выходе",
-  "New Text": "Новый текст",
-  "POINTS LEFT ": "ОСТАЛОСЬ ОЧКОВ: ",
-  "Welcome, ": "Добро пожаловать, ",
-  "ZOOM RANGE: ": "МАСШТАБ: ",
-  "NAV MODE: ": "РЕЖИМ НАВИГАЦИИ: ",
-  "Displaying ": "Показано ",
-  "Required Reputation: ": "Требуемая репутация: ",
-  "Construction Stage: ": "Этап постройки: ",
-  "Parts Count: ": "Деталей: ",
-  "Copied to Clipboard: ": "Скопировано в буфер: ",
-  "Error: ": "Ошибка: ",
-  "Loading ": "Загрузка ",
-  "Anim State: ": "Состояние анимации: ",
-  "Condition Owners: ": "Владельцы состояний: ",
-  "No legally owned ships could be found for Captain ": "Не найдено кораблей во владении капитана ",
-  "Estimated value: $": "Оценочная стоимость: $",
-  "<b>Blocked By Opposite:</b> ": "<b>Может быть заблокировано противоположным:</b> ",
-  "Blocked By Opposite: ": "Может быть заблокировано противоположным: ",
-  "<b>Cost:</b> ": "<b>Стоимость:</b> ",
-  "Cost: ": "Стоимость: ",
-  "Wear:": "Износ:",
-  "<b>Age:</b> ": "<b>Возраст:</b> "
-}
 }

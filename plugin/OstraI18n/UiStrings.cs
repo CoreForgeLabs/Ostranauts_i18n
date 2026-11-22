@@ -31,6 +31,11 @@ namespace OstraI18n
             { @"^Estimated value: \$(.+)$", "Оценочная стоимость: ${0}" },
             { @"^Room size: (.+)$", "Размер помещения: {0}" },
             { @"^Displaying (\d+) of (\d+)$", "Показано {0} из {1}" },
+            // Подсказки на экране загрузки: игра пишет заголовок и тело одним
+            // текстом с переводами строк, поэтому тело ловим через [\s\S].
+            { @"^Gameplay Tip:\n\n([\s\S]*)$", "Совет:\n\n{0}" },
+            { @"^Lore Snippet:\n\n([\s\S]*)$", "Фрагмент лора:\n\n{0}" },
+            { @"^Community Tip:\n\n([\s\S]*)$", "Совет сообщества:\n\n{0}" },
         };
 
         private static readonly Dictionary<string, string> _cache = new Dictionary<string, string>(StringComparer.Ordinal);
@@ -39,6 +44,9 @@ namespace OstraI18n
         // начало или конец склейки: игра пишет .text = "Room size: " + n.
         // Поэтому такие ключи применяются к началу и к концу строки.
         private static KeyValuePair<string, string>[] _frags;
+
+        // Скомпилированные шаблоны uiTemplates: ключ с {G} -> регулярка с группой.
+        private static List<KeyValuePair<Regex, string>> _tpls;
 
         public static void Init(Harmony harmony)
         {
@@ -134,6 +142,17 @@ namespace OstraI18n
             string ru;
             if (LangPack.UiText.TryGetValue(s, out ru)) return ru;
 
+            var tpls = Templates();
+            for (int i = 0; i < tpls.Count; i++)
+            {
+                var m = tpls[i].Key.Match(s);
+                if (!m.Success) continue;
+                string res = tpls[i].Value;
+                for (int g = 1; g < m.Groups.Count; g++)
+                    res = res.Replace("{" + (g - 1) + "}", m.Groups[g].Value);
+                return res;
+            }
+
             if (_patterns.GetLength(0) > 0)
             {
                 for (int i = 0; i < _patterns.GetLength(0); i++)
@@ -147,6 +166,9 @@ namespace OstraI18n
                 }
             }
 
+            string cond = CondName(s);
+            if (cond != null) return cond;
+
             var frags = Frags();
             for (int i = 0; i < frags.Length; i++)
             {
@@ -158,6 +180,39 @@ namespace OstraI18n
 
             if (LooksEnglish(s)) I18n.RecordMixed("UI_TEXT", s);
             return s;
+        }
+
+        // Имя состояния, пришедшее готовым текстом. Подпись черты в подсказке
+        // создания персонажа -- это "<b>Gregarious</b>": игра берёт имя не у
+        // объекта, а из зашитой строки, поэтому оверлей контента до неё не достаёт.
+        // Переводим по карте cond_names.json (EN -> RU), разметку сохраняем.
+        private static string CondName(string s)
+        {
+            if (LangPack.CondNames.Count == 0) return null;
+            string ru;
+            string trimmed = s.Trim();
+            if (LangPack.CondNames.TryGetValue(trimmed, out ru)) return s.Replace(trimmed, ru);
+            string plain = Regex.Replace(s, "<[^>]*>", "").Trim();
+            if (plain.Length < 3 || plain.Length == s.Trim().Length) return null;
+            if (!LangPack.CondNames.TryGetValue(plain, out ru)) return null;
+            return s.Replace(plain, ru);
+        }
+
+        private static List<KeyValuePair<Regex, string>> Templates()
+        {
+            if (_tpls != null) return _tpls;
+            _tpls = new List<KeyValuePair<Regex, string>>();
+            string wildcard = Regex.Escape("{G}");
+            foreach (var kv in LangPack.UiTemplates)
+            {
+                try
+                {
+                    string pat = Regex.Escape(kv.Key).Replace(wildcard, "(.+?)");
+                    _tpls.Add(new KeyValuePair<Regex, string>(new Regex("^" + pat + "$"), kv.Value));
+                }
+                catch { }
+            }
+            return _tpls;
         }
 
         private static KeyValuePair<string, string>[] Frags()
