@@ -1118,15 +1118,15 @@
   },
   "IsAttractedMen": {
     "strNameFriendly": "Влечение к мужчинам",
-    "strDesc": "У [us-gen] [is] влечение к мужчинам."
+    "strDesc": "[us] [feels] влечение к мужчинам."
   },
   "IsAttractedNB": {
     "strNameFriendly": "Влечение к небинарным людям",
-    "strDesc": "У [us-gen] [is] влечение к небинарным людям."
+    "strDesc": "[us] [feels] влечение к небинарным людям."
   },
   "IsAttractedWomen": {
     "strNameFriendly": "Влечение к женщинам",
-    "strDesc": "У [us-gen] [is] влечение к женщинам."
+    "strDesc": "[us] [feels] влечение к женщинам."
   },
   "IsAttractedNone": {
     "strNameFriendly": "Нет влечения",
@@ -3122,7 +3122,7 @@
   },
   "IsHuman": {
     "strNameFriendly": "Человек",
-    "strDesc": "[us] — человеком."
+    "strDesc": "[us] [is] человек."
   },
   "IsHydrator": {
     "strNameFriendly": "Гидратор",
@@ -3170,7 +3170,7 @@
   },
   "IsImprisoned": {
     "strNameFriendly": "В заключении",
-    "strDesc": "[us] [is] заключенным, отбывающим тюремный срок."
+    "strDesc": "[us] [is] заключённый, отбывающий тюремный срок."
   },
   "IsInContainer": {
     "strNameFriendly": "В контейнере",
@@ -3190,7 +3190,7 @@
   },
   "IsInstalled": {
     "strNameFriendly": "Установлен",
-    "strDesc": "[us] [is] установленной частью корабля."
+    "strDesc": "[us] [is] часть корабля."
   },
   "IsIntelligentBeing": {
     "strNameFriendly": "Разумное существо",
@@ -3198,7 +3198,7 @@
   },
   "IsInUse": {
     "strNameFriendly": "Используется",
-    "strDesc": "[us] в данный момент [is] используемым объектом."
+    "strDesc": "[us] [is] используем[us-endsadj] прямо сейчас."
   },
   "IsItemTile": {
     "strNameFriendly": "Тайл предмета",
@@ -3314,7 +3314,7 @@
   },
   "IsLiquid": {
     "strNameFriendly": "Жидкость",
-    "strDesc": "[us] [is] жидкостью."
+    "strDesc": "[us] [is] жидкость."
   },
   "IsLiquor": {
     "strNameFriendly": "Крепкий алкоголь",
@@ -3358,7 +3358,7 @@
   },
   "IsMale": {
     "strNameFriendly": "Мужчина",
-    "strDesc": "[us] [is] мужчиной."
+    "strDesc": "[us] [is] мужчина."
   },
   "IsMarketActor": {
     "strNameFriendly": "Субъект рынка",
@@ -3366,11 +3366,11 @@
   },
   "IsMeat": {
     "strNameFriendly": "Мясо",
-    "strDesc": "[us] [is] мясом."
+    "strDesc": "[us] [is] мясо."
   },
   "IsMechanical": {
     "strNameFriendly": "Механический",
-    "strDesc": "[us] [is] механическим по своей природе."
+    "strDesc": "[us] [is] механичн[us-endsadj] по своей природе."
   },
   "IsMediaPlayer": {
     "strNameFriendly": "Медиаплеер",
@@ -3430,7 +3430,7 @@
   },
   "IsMilSpec": {
     "strNameFriendly": "Военный стандарт",
-    "strDesc": "[us] соответствует военным спецификациям и поэтому часто [is] незаконным для гражданского использования."
+    "strDesc": "[us] соответствует военным спецификациям и поэтому часто [is] незаконн[us-endsadj] для гражданского использования."
   },
   "IsMSHG": {
     "strNameFriendly": "Миньшэн",
@@ -3466,7 +3466,7 @@
   },
   "IsNB": {
     "strNameFriendly": "Небинарный",
-    "strDesc": "[us] [is] небинарной личностью."
+    "strDesc": "[us] [is] небинарная личность."
   },
   "IsNewPlayer": {
     "strNameFriendly": "Новый игрок",
@@ -3530,7 +3530,7 @@
   },
   "IsOrange": {
     "strNameFriendly": "Оранжевый",
-    "strDesc": "[us] [is] оранжевым."
+    "strDesc": "[us] [is] оранжев[us-endsadj]."
   },
   "IsOrganization": {
     "strNameFriendly": "Организация",
@@ -3550,7 +3550,7 @@
   },
   "IsParts": {
     "strNameFriendly": "Детали",
-    "strDesc": "[us] [is] многоразовыми деталями и компонентами."
+    "strDesc": "[us] [is] многоразовая деталь или компонент."
   },
   "IsPartsSmall": {
     "strNameFriendly": "Мелкие детали",
@@ -3886,7 +3886,7 @@
   },
   "IsFemale": {
     "strNameFriendly": "Женщина",
-    "strDesc": "[us] — женщина."
+    "strDesc": "[us] [is] женщина."
   },
   "IsFerryCancelled": {
     "strNameFriendly": "Отменил использование парома",
@@ -8841,7 +8841,7 @@
     "strNameFriendly": "Уродливый"
   },
   "IsUnfit": {
-    "strDesc": "[us] — усталость от напряжения накапливается быстрее, чем у большинства.",
+    "strDesc": "[us] [tires] от напряжения быстрее, чем большинство.",
     "strNameFriendly": "Нетренированный"
   },
   "IsUndockGracePeriodMajor": {
@@ -9345,7 +9345,7 @@
     "strNameFriendly": "Белый настенный светильник"
   },
   "IsMaintenanceTechNPC": {
-    "strDesc": "[us] [is] лицом, ответственным за техническое обслуживание станции.",
+    "strDesc": "[us] [is] техник, отвечающий за обслуживание станции.",
     "strNameFriendly": "Техник по обслуживанию"
   },
   "IsMissileFuelAmount": {

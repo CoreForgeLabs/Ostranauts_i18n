@@ -516,21 +516,39 @@ namespace OstraI18n
             return at < 0 ? string.Empty : cat.Substring(at + 1);
         }
 
+        /// Последнее слово, уже выведенное в буфер результата (null, если буфер
+        /// пуст или заканчивается не словом). Нужно и проверке дубля предлога, и
+        /// управлению падежом от предлога, написанного словами.
+        private static string LastOutputWord()
+        {
+            var sb = GrammarUtils.interactionOutput;
+            var i = sb.Length - 1;
+            while (i >= 0 && sb[i] == ' ') i--;
+            var wordEnd = i + 1;
+            while (i >= 0 && (char.IsLetter(sb[i]) || sb[i] == '-')) i--;
+            var wordStart = i + 1;
+            if (wordStart >= wordEnd) return null;
+            return sb.ToString(wordStart, wordEnd - wordStart);
+        }
+
         /// Последнее слово в буфере уже равно этому предлогу? Значит переводчик
         /// написал предлог словами ("у [us@у]") и добавлять его второй раз нельзя.
         private static bool EndsWithWord(string word)
         {
             if (string.IsNullOrEmpty(word)) return false;
-            var sb = GrammarUtils.interactionOutput;
-            var end = sb.Length;
-            var i = end - 1;
-            while (i >= 0 && sb[i] == ' ') i--;
-            var wordEnd = i + 1;
-            while (i >= 0 && (char.IsLetter(sb[i]) || sb[i] == '-')) i--;
-            var wordStart = i + 1;
-            if (wordStart >= wordEnd) return false;
-            var last = sb.ToString(wordStart, wordEnd - wordStart);
-            return string.Equals(last, word, StringComparison.OrdinalIgnoreCase);
+            var last = LastOutputWord();
+            return last != null && string.Equals(last, word, StringComparison.OrdinalIgnoreCase);
+        }
+
+        /// Падеж, который требует предлог, уже стоящий в тексте перед токеном
+        /// ("о [them]" -> "о нём", "к [us]" -> "к вам", "в [them]" -> "в него или
+        /// в нём"). Сама логика -- в Core.WrittenPreposition (тестируется без
+        /// BepInEx); здесь только буфер результата и контекст движения строки.
+        private static bool TryCaseFromWrittenPreposition(out string caseCode)
+        {
+            return OstraI18n.Core.WrittenPreposition.TryResolve(
+                GrammarUtils.interactionOutput.ToString(), MotionContext(),
+                LangPack.Prepositions, out caseCode);
         }
 
         // Единственное место, где такое пишет одна и та же ошибка: неизвестный
@@ -687,14 +705,29 @@ namespace OstraI18n
                 var fromPreposition = OstraI18n.Core.PrepositionCase.IsMarked(tokenData.category);
                 var category = PrepositionCaseCode(tokenData);
 
+                // Падеж от предлога, написанного СЛОВАМИ перед токеном. Срабатывает
+                // только когда падеж не задан явно: [them-gen] и [them@о] главнее
+                // живого текста. Для 3-го лица это ещё и выбор таблицы с «н-»
+                // ("о нём"), поэтому признак ставится здесь же.
+                if (string.IsNullOrEmpty(category))
+                {
+                    string governedCase;
+                    if (TryCaseFromWrittenPreposition(out governedCase))
+                    {
+                        category = governedCase;
+                        fromPreposition = true;
+                    }
+                }
+
                 // [x-num] перехвачен в начале метода (алиаса у токена нет).
 
                 // Сам предлог: @-токен отвечает за всю фразу -- «[us@у]» ->
                 // «у вас», а не просто «вас». Регистр ставит SetCase (в начале
                 // предложения -- «У»). Если переводчик уже написал предлог
                 // словами перед токеном («у [us@у]»), второй раз не добавляем.
-                if (fromPreposition && category != null && !EndsWithWord(PrepositionText(tokenData)))
-                    GrammarUtils.interactionOutput.Append(GrammarUtils.SetCase(PrepositionText(tokenData) + " "));
+                var ownPreposition = PrepositionText(tokenData);
+                if (ownPreposition.Length > 0 && category != null && !EndsWithWord(ownPreposition))
+                    GrammarUtils.interactionOutput.Append(GrammarUtils.SetCase(ownPreposition + " "));
 
                 if (!ent.named && ent.CondOwner != null && ent.InflectionIndex != GrammarUtils.PronounInflection.Second)
                 {
@@ -805,7 +838,11 @@ namespace OstraI18n
             }
         }
 
-        // GrammarUtils.AttemptProperName -> no English article, Russian "you"
+        // GrammarUtils.AttemptProperName -> no English article, Russian "you".
+        // Это второй путь обработки токена: сюда ванильный разбор отправляет
+        // ИМЕНОВАННЫЕ сущности (и «вы» без сущности), а не местоимения. Падеж
+        // обязан работать и здесь, иначе имя после предлога остаётся в
+        // именительном ("о Вен Фан" вместо "о Вен Фане").
         public static bool AttemptProperNamePrefix(TokenData tokenData)
         {
             if (!LangPack.Active) return true;
@@ -813,14 +850,60 @@ namespace OstraI18n
             {
                 if (tokenData.alias.IsNullOrEmpty() || !GrammarUtils.entityMap.TryGetValue(tokenData.alias, out var ent)) return false;
 
+                // Падеж: явный в токене ("[us-obj]"), из @-предлога ("[us@у]")
+                // либо от предлога, написанного СЛОВОМ перед токеном
+                // ("о [us]") -- Core.WrittenPreposition.
+                var fromPreposition = OstraI18n.Core.PrepositionCase.IsMarked(tokenData.category);
+                var category = PrepositionCaseCode(tokenData);
+                if (string.IsNullOrEmpty(category))
+                {
+                    string governedCase;
+                    if (TryCaseFromWrittenPreposition(out governedCase))
+                    {
+                        category = governedCase;
+                        fromPreposition = true;
+                    }
+                }
+                var declineAs = category == "obj" ? "acc" : category;
+                var declinable = declineAs != null && DeclinableCases.Contains(declineAs);
+
                 if (ent.InflectionIndex == GrammarUtils.PronounInflection.Second || (ent.CondOwner == null && tokenData.alias == "us"))
                 {
-                    GrammarUtils.interactionOutput.Append(GrammarUtils.SetCase(LangPack.YouWord));
+                    // «вы» тоже склоняется: "о вас", "к вам", "с вами".
+                    string youForm = null;
+                    bool prepTableMissing = false;
+                    if (category != null && OstraI18n.Core.PronounForms.TryResolve(
+                            LangPack.Pronouns, category, (int)ent.InflectionIndex, fromPreposition,
+                            out youForm, out prepTableMissing) && !string.IsNullOrEmpty(youForm))
+                    {
+                        if (prepTableMissing) WarnMissingPrepositionalPronouns(category);
+                        GrammarUtils.interactionOutput.Append(GrammarUtils.SetCase(youForm));
+                    }
+                    else
+                    {
+                        GrammarUtils.interactionOutput.Append(GrammarUtils.SetCase(LangPack.YouWord));
+                    }
                     if (tokenData.category == "subj") ent.lastSubjectiveWasPronoun = true;
                     return false;
                 }
                 if (ent.CondOwner == null) return false;
-                AppendEntityText(ent, ent.CondOwner.ShortName);
+
+                var text = ent.CondOwner.ShortName;
+                if (declinable && LangPack.Resolver != null)
+                {
+                    bool animate = false;
+                    string entityGender = null;
+                    try
+                    {
+                        animate = IsAnimate(ent.CondOwner);
+                        if (ent.CondOwner.HasCond("IsFemale")) entityGender = "f";
+                        else if (ent.CondOwner.HasCond("IsMale")) entityGender = "m";
+                    }
+                    catch { }
+                    text = LangPack.Resolver.Resolve(ent.CondOwner.strName, ent.CondOwner.ShortName,
+                        declineAs, animate, entityGender);
+                }
+                AppendEntityText(ent, text);
                 ent.lastSubjectiveWasPronoun = false;
                 ent.named = true;
                 return false;

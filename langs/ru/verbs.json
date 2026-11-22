@@ -1,4 +1,4 @@
-﻿{
+{
  "_comment": "RU verb paradigms v1. Key=EN template token. present=[I,you,he,she,they,it]",
  "is": {
   "kind": "copula",
@@ -5456,5 +5456,21 @@
   ],
   "aspect": "stops",
   "aspectKind": "pf"
+ },
+ "tires": {
+  "present": [
+   "устаю",
+   "устаёте",
+   "устаёт",
+   "устаёт",
+   "устают",
+   "устаёт"
+  ],
+  "imp": [
+   "устань",
+   "устаньте"
+  ],
+  "aspect": "tiresPf",
+  "aspectKind": "impf"
  }
 }

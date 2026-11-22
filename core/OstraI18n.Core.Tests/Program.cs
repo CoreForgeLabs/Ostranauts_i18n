@@ -740,6 +740,39 @@ static class Program
                 "резолвер: промах не засчитан, форма подставлена");
         }
 
+        // --- Падеж от предлога, написанного словами (WrittenPreposition) ----
+        // Самая массовая ошибка корпуса: живой текст пишет предлог словом, а
+        // токен оставался в именительном ("о он", "для они"). Проверяем, что
+        // падеж снимается с последнего слова и что не-предлог его не даёт.
+        {
+            Console.WriteLine("WrittenPreposition: падеж от предлога в тексте");
+            var defs = new List<KeyValuePair<string, string>>
+            {
+                new KeyValuePair<string, string>("у", "gen"),
+                new KeyValuePair<string, string>("для", "gen"),
+                new KeyValuePair<string, string>("из-за", "gen"),
+                new KeyValuePair<string, string>("к", "dat"),
+                new KeyValuePair<string, string>("с", "ins"),
+                new KeyValuePair<string, string>("о", "prep"),
+                new KeyValuePair<string, string>("об", "prep"),
+            };
+            var prepTable = PrepositionCase.FromDefinitions(defs);
+            string pc;
+            Eq(WrittenPreposition.TryResolve("о ", null, prepTable, out pc) ? pc : "<нет>", "prep", "«о » -> prep");
+            Eq(WrittenPreposition.TryResolve("К ", null, prepTable, out pc) ? pc : "<нет>", "dat", "«К » с заглавной -> dat");
+            Eq(WrittenPreposition.TryResolve("рассказал для ", null, prepTable, out pc) ? pc : "<нет>", "gen", "«для » в конце -> gen");
+            True(!WrittenPreposition.TryResolve("с ним и ", null, prepTable, out pc),
+                "берётся ТОЛЬКО последнее слово: «с ним и » -> падежа нет, «и» не предлог");
+            True(!WrittenPreposition.TryResolve("у него ", null, prepTable, out pc), "«у него » -- последнее слово не предлог");
+            True(!WrittenPreposition.TryResolve("конец,", null, prepTable, out pc), "знак препинания в конце -- падежа нет");
+            True(!WrittenPreposition.TryResolve("", null, prepTable, out pc), "пустой текст -- падежа нет");
+            True(!WrittenPreposition.TryResolve(null, null, prepTable, out pc), "null -- падежа нет");
+            True(!WrittenPreposition.TryResolve("о ", null, null, out pc), "null-таблица -- падежа нет");
+            Eq(WrittenPreposition.LastWord("о ") ?? "<null>", "о", "LastWord «о »");
+            Eq(WrittenPreposition.LastWord("уже из-за ") ?? "<null>", "из-за", "LastWord дефисного предлога");
+            Eq(WrittenPreposition.LastWord("конец,") ?? "<null>", "<null>", "LastWord после запятой -- null");
+        }
+
         Console.WriteLine(failed == 0 ? "ALL PASS" : failed + " FAILED");
         return failed == 0 ? 0 : 1;
     }

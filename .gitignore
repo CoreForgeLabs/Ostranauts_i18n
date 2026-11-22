@@ -50,6 +50,7 @@ tools/*
 !tools/grammar_verify.py
 !tools/token_vocab_check.py
 !tools/token_spec.py
+!tools/grammar_audit.py
 tools_cs/
 docs/*
 !docs/notes/
