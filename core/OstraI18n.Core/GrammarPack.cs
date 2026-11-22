@@ -67,6 +67,13 @@ namespace OstraI18n.Core
         public readonly List<string> OverlayTranslatableFields = new List<string>();
         public bool OverlayValid;
 
+        // pack.json -> "logTemplates": шаблоны склеенных строк лога. Ключ --
+        // английский фрагмент, который игра пишет кодом (" is low on power."),
+        // значение -- русский шаблон с {0} (текст перед фрагментом) и {1}
+        // (текст после него). Внутри шаблона работают токены падежей
+        // (<gen>{0}</gen>), поэтому имя получает нужную форму.
+        public readonly Dictionary<string, string> LogTemplates = new Dictionary<string, string>(StringComparer.Ordinal);
+
         // Краткие прилагательные с беглой гласной/вставочным "ь" (pack.json ->
         // "adjStems"): маскулинная форма -> основа, к которой приклеивается родовое
         // окончание. "радиоактивен" + [us-endsadj] -> "радиоактивна" (без основы
@@ -158,6 +165,18 @@ namespace OstraI18n.Core
                         if (kv.Value.ValueKind != JsonValueKind.String) continue;
                         var stem = kv.Value.GetString();
                         if (!string.IsNullOrEmpty(stem)) result.AdjStems[kv.Name] = stem;
+                    }
+                }
+
+                // "logTemplates": см. GrammarPackResult.LogTemplates.
+                if (root.TryGetProperty("logTemplates", out var logTpl) && logTpl.ValueKind == JsonValueKind.Object)
+                {
+                    foreach (var kv in logTpl.EnumerateObject())
+                    {
+                        if (kv.Name.Length == 0 || kv.Name[0] == '_') continue;
+                        if (kv.Value.ValueKind != JsonValueKind.String) continue;
+                        var tpl = kv.Value.GetString();
+                        if (!string.IsNullOrEmpty(tpl)) result.LogTemplates[kv.Name] = tpl;
                     }
                 }
 

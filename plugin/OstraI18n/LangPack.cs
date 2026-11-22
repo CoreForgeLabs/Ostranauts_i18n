@@ -47,6 +47,17 @@ namespace OstraI18n
         // GUI strings by KEY (e.g. GUI_OPTIONS_SAVE) -> translation, used by the GetString postfix
         internal static readonly Dictionary<string, string> Strings = new Dictionary<string, string>(StringComparer.Ordinal);
 
+    // Фрагменты предложений: ключи с пробелом по краю (" gains ", " gives ",
+    // "Can't reach "). Игра склеивает такие строки кодом, поэтому переводить их
+    // можно только подстановкой внутри строки. Список отсортирован по убыванию
+    // длины: длинная фраза должна срабатывать раньше короткой.
+    internal static KeyValuePair<string, string>[] Fragments = new KeyValuePair<string, string>[0];
+
+    // Шаблоны склеенных строк лога (pack.json -> "logTemplates"): английский
+    // фрагмент -> русский шаблон с {0} (до фрагмента) и {1} (после). Список
+    // отсортирован по убыванию длины ключа, чтобы длинная фраза выигрывала.
+    internal static KeyValuePair<string, string>[] LogTemplates = new KeyValuePair<string, string>[0];
+
         // key = English template form as written in verbs.json / templates (e.g. "adds", "is")
         internal static readonly Dictionary<string, VerbForms> Verbs = new Dictionary<string, VerbForms>();
 
@@ -268,6 +279,31 @@ namespace OstraI18n
                 Strings[kv.Key] = result.UsedLegacyLayout || Variants.Count == 0
                     ? kv.Value
                     : TextNormalizer.Normalize(kv.Value, Variants);
+
+            // Шаблоны лога: длинные ключи первыми.
+            {
+                var tpl = new List<KeyValuePair<string, string>>();
+                foreach (var kv in result.LogTemplates) tpl.Add(kv);
+                tpl.Sort((a, b) => b.Key.Length.CompareTo(a.Key.Length));
+                LogTemplates = tpl.ToArray();
+                Plugin.Log.LogInfo("[i18n] шаблонов лога: " + LogTemplates.Length);
+            }
+
+            // Собираем таблицу фрагментов один раз на загрузке пака.
+            {
+                var frags = new List<KeyValuePair<string, string>>();
+                foreach (var kv in Strings)
+                {
+                    string k = kv.Key;
+                    if (k == null || k.Length < 4) continue;
+                    if (!char.IsWhiteSpace(k[0]) && !char.IsWhiteSpace(k[k.Length - 1])) continue;
+                    if (k.Trim().Length < 3) continue;
+                    frags.Add(kv);
+                }
+                frags.Sort((a, b) => b.Key.Length.CompareTo(a.Key.Length));
+                Fragments = frags.ToArray();
+                Plugin.Log.LogInfo("[i18n] фрагментов строк: " + Fragments.Length);
+            }
 
             OverlayValid = result.OverlayValid;
             foreach (var kv in result.OverlayCategoryToField) OverlayCategoryToField[kv.Key] = kv.Value;

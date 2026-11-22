@@ -499,5 +499,24 @@
       "aPhaseTitles",
       "strLookup"
     ]
+  },
+  "logTemplates": {
+    "_notes": "Строки, которые игра склеивает в коде: имя + английский фрагмент. {0} -- текст перед фрагментом, {1} -- после. Падеж задаётся токенами (<gen>{0}</gen>), иначе имя стояло бы в именительном.",
+    " Local Authority ship scan activity detected.": " — сканирование судна местными властями.",
+    "Remote ship scan activity detected.": "Обнаружено сканирование судна на расстоянии.",
+    " notices something is wrong with ": "<nom>{0}</nom> замечает неполадку с <ins>{1}</ins>.",
+    " is low on power.": "У <gen>{0}</gen> садится заряд.",
+    " powers off.": "<nom>{0}</nom> обесточивается.",
+    " no longer has power!": "У <gen>{0}</gen> больше нет питания!",
+    " is suddenly more aware of their own meat and bone.": "<nom>{0}</nom> вдруг острее ощущает свою плоть и кости.",
+    " has a meaty lump in their throat.": "У <gen>{0}</gen> в горле мясной ком.",
+    " feels like a meaty smell lingers.": "<dat>{0}</dat> кажется, что мясной запах не выветривается.",
+    " is craving something meaty.": "<nom>{0}</nom> хочет чего-нибудь мясного.",
+    "Could not find a zone with matching category for ": "Не найдена зона подходящей категории для <gen>{1}</gen>.",
+    "Screenshot taken: ": "Снимок экрана: ",
+    "Loaded from Savefile: ": "Загружено из сохранения: ",
+    "Saving! Name: ": "Сохранение: ",
+    "Unloading Crewsim": "Выгрузка симуляции экипажа.",
+    "Crewsim Unloaded": "Симуляция экипажа выгружена."
   }
 }

@@ -2515,6 +2515,91 @@ namespace OstraI18n
             return msg;
         }
 
+        /// Собирает склеенную строку лога по шаблону из pack.json -> logTemplates.
+        /// Игра строит такие строки кодом ("Имя is low on power."), поэтому
+        /// переводить их можно только целой фразой: {0} -- текст перед фрагментом,
+        /// {1} -- после. Падежи внутри шаблона задаются токенами (<gen>{0}</gen>),
+        /// так что имя встаёт в нужную форму, а не приклеивается как есть.
+        // Склеенные строки с ВНУТРЕННЕЙ структурой ("A changed their view of",
+        // "B by 0.15", "A becomes a B to C"). Простой подстановкой фрагмента их
+        // не перевести: имя требует падежа, а числовой хвост должен уехать в
+        // свою позицию. Паттерн -> шаблон, группы подставляются по имени.
+        private static readonly string[,] _logSentencePatterns =
+        {
+            { @"^(?<a>.+?) changed their view of (?<b>.+?) by (?<n>-?[0-9]+(?:[.,][0-9]+)?)$",
+              "<nom>{a}</nom> меняет мнение о <prep>{b}</prep> на {n}." },
+            { @"^(?<a>.+?) becomes a (?<b>.+?) to (?<c>.+?)\.$",
+              "<nom>{a}</nom> становится <ins>{b}</ins> для <gen>{c}</gen>." },
+            { @"^(?<a>.+?) replying to (?<b>.+?) \((?<c>.*)\):$",
+              "<nom>{a}</nom> отвечает <dat>{b}</dat> ({c}):" },
+        };
+
+        private static string ApplyLogSentencePatterns(string msg, CondOwner co)
+        {
+            int n = _logSentencePatterns.GetLength(0);
+            for (int i = 0; i < n; i++)
+            {
+                var m = System.Text.RegularExpressions.Regex.Match(msg, _logSentencePatterns[i, 0]);
+                if (!m.Success) continue;
+                string tpl = _logSentencePatterns[i, 1];
+                for (int g = 0; g < m.Groups.Count; g++)
+                {
+                    var grp = m.Groups[g];
+                    if (grp == null || !grp.Success || string.IsNullOrEmpty(grp.Name)) continue;
+                    tpl = tpl.Replace("{" + grp.Name + "}", grp.Value);
+                }
+                return ProcessI18nTags(tpl, co);
+            }
+            return msg;
+        }
+
+        private static string ApplyLogTemplates(string msg, CondOwner co)
+        {
+            if (string.IsNullOrEmpty(msg)) return msg;
+
+            string patterned = ApplyLogSentencePatterns(msg, co);
+            if (!string.Equals(patterned, msg, StringComparison.Ordinal)) return patterned;
+
+            // Единственная склеенная строка с ещё одним английским предлогом
+            // внутри хвоста: "Reputation increased by +5 for Фракция".
+            var rep = System.Text.RegularExpressions.Regex.Match(
+                msg, @"^Reputation increased by \+([^ ]+) for (.+)$");
+            if (rep.Success)
+                return ProcessI18nTags("Репутация с фракцией <ins>" + rep.Groups[2].Value
+                    + "</ins> выросла на +" + rep.Groups[1].Value + ".", co);
+
+            var tpl = LangPack.LogTemplates;
+            if (tpl == null || tpl.Length == 0) return msg;
+            for (int i = 0; i < tpl.Length; i++)
+            {
+                string key = tpl[i].Key;
+                int at = msg.IndexOf(key, StringComparison.Ordinal);
+                if (at < 0) continue;
+                string pre = msg.Substring(0, at);
+                string post = msg.Substring(at + key.Length);
+                string value = tpl[i].Value.Replace("{0}", pre).Replace("{1}", post);
+                return ProcessI18nTags(value, co);
+            }
+            return msg;
+        }
+
+        /// Применяет таблицу фрагментов пакета (" gains " -> " получает ").
+        /// Игра склеивает такие строки кодом, поэтому ключи с пробелом по краю
+        /// нельзя найти целой строкой -- их место внутри строки. Длинные фразы
+        /// идут первыми, иначе " no longer has power!" испортится коротким куском.
+        private static string ApplyStringFragments(string msg)
+        {
+            var frags = LangPack.Fragments;
+            if (string.IsNullOrEmpty(msg) || frags == null || frags.Length == 0) return msg;
+            for (int i = 0; i < frags.Length; i++)
+            {
+                var f = frags[i];
+                if (msg.IndexOf(f.Key, StringComparison.Ordinal) >= 0)
+                    msg = msg.Replace(f.Key, f.Value);
+            }
+            return msg;
+        }
+
         private static string ProcessI18nTags(string text, CondOwner subject)
         {
             text = System.Text.RegularExpressions.Regex.Replace(text, @"<verb:(.*?)>", m =>
@@ -2560,7 +2645,15 @@ namespace OstraI18n
 
             try
             {
-                if (InteractionLogContext.CurrentIA != null && strMsg.EndsWith("."))
+                // Строку про предметы игра склеивает кодом ("Имя gains Предмет."),
+                // причём не всегда внутри Interaction.ApplyEffects -- контекст
+                // CurrentIA бывает пуст (отложенные и сюжетные интеракции). Раньше
+                // такой лог уходил в английском виде и в дамп не попадал, потому что
+                // строка смешанная. Распознаём по тексту, контекст -- уточнение.
+                bool looksLikeItemLog = strMsg.EndsWith(".")
+                    && (strMsg.Contains(" gains ") || strMsg.Contains(" gives ")
+                        || strMsg.Contains(" takes ") || strMsg.Contains(" loses "));
+                if (looksLikeItemLog)
                 {
                     var ia = InteractionLogContext.CurrentIA;
                     string templateKey = null;
@@ -2574,8 +2667,9 @@ namespace OstraI18n
                         templateKey = "InteractionLog_Gains";
                         defaultTemplate = "{0} <verb:gain> <acc>{1}</acc>.";
                         subject = __instance;
-                        
-                        if (InteractionLogContext.AddedItemsMap.TryGetValue(subject, out var added))
+
+                        if (InteractionLogContext.AddedItemsMap != null
+                            && InteractionLogContext.AddedItemsMap.TryGetValue(subject, out var added))
                         {
                             items = new List<CondOwner>(added);
                             added.Clear();
@@ -2585,24 +2679,25 @@ namespace OstraI18n
                     {
                         templateKey = "InteractionLog_Gives";
                         defaultTemplate = "{0} <verb:give> <acc>{1}</acc> to <dat>{2}</dat>.";
-                        subject = ia.objUs;
-                        target = ia.objThem;
-                        items = ia.aLootItemGiveContract;
+                        subject = (ia != null ? ia.objUs : null) ?? __instance;
+                        target = ia != null ? ia.objThem : null;
+                        if (ia != null) items = ia.aLootItemGiveContract;
                     }
                     else if (strMsg.Contains(" takes "))
                     {
                         templateKey = "InteractionLog_Takes";
                         defaultTemplate = "{0} <verb:take> <acc>{1}</acc> from <gen>{2}</gen>.";
-                        subject = ia.objUs;
-                        target = ia.objThem;
-                        items = ia.aLootItemTakeContract;
+                        subject = (ia != null ? ia.objUs : null) ?? __instance;
+                        target = ia != null ? ia.objThem : null;
+                        if (ia != null) items = ia.aLootItemTakeContract;
                     }
                     else if (strMsg.Contains(" loses "))
                     {
                         templateKey = "InteractionLog_Loses";
                         defaultTemplate = "{0} <verb:lose> <acc>{1}</acc>.";
                         subject = __instance;
-                        if (InteractionLogContext.DroppedItemsMap.TryGetValue(subject, out var dropped))
+                        if (InteractionLogContext.DroppedItemsMap != null
+                            && InteractionLogContext.DroppedItemsMap.TryGetValue(subject, out var dropped))
                         {
                             items = new List<CondOwner>(dropped);
                             dropped.Clear();
@@ -2673,19 +2768,23 @@ namespace OstraI18n
                 {
                     strMsg = strMsg.Replace(" no longer ", LangPack.Strings.TryGetValue("no_longer", out var noLong) ? noLong : " больше не ");
                 }
-                else
+
+                // Склеенные строки: сначала шаблоны (целая фраза с падежами),
+                // потом фрагменты (короткие вставки вроде " gains "). Без этого
+                // английские глаголы в логе остаются на месте.
+                strMsg = ApplyLogTemplates(strMsg, __instance);
+                strMsg = ApplyStringFragments(strMsg);
+
+                // Не нашли -- запишем в дамп, чтобы строка попала в следующий проход.
+                // Кроме служебных идентификаторов вроде "IsStartingLeftSneaker":
+                // это внутренние маркеры состояний, а не текст для игрока, и
+                // переводить их не нужно -- они бы только засоряли дамп.
+                if (strMsg.IndexOf(' ') >= 0)
                 {
-                    // Не нашли -- запишем в дамп, чтобы строка попала в следующий проход.
-                    // Кроме служебных идентификаторов вроде "IsStartingLeftSneaker":
-                    // это внутренние маркеры состояний, а не текст для игрока, и
-                    // переводить их не нужно -- они бы только засоряли дамп.
-                    if (strMsg.IndexOf(' ') >= 0)
-                    {
-                        try { I18n.RecordUntranslated("LOG", strMsg); } catch { }
-                        // Заодно ловим смешанные строки: одна кириллица в них уже есть,
-                        // поэтому RecordUntranslated их молча выбрасывал.
-                        try { I18n.RecordMixed("LOG_MIXED", strMsg); } catch { }
-                    }
+                    try { I18n.RecordUntranslated("LOG", strMsg); } catch { }
+                    // Заодно ловим смешанные строки: одна кириллица в них уже есть,
+                    // поэтому RecordUntranslated их молча выбрасывал.
+                    try { I18n.RecordMixed("LOG_MIXED", strMsg); } catch { }
                 }
             }
             catch (Exception ex)
