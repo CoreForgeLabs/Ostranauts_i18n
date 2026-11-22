@@ -41,6 +41,10 @@ namespace OstraI18n
                 // Патч покрытия: тексты, чей игровой шрифт не содержит части кириллицы,
                 // переводим на шрифт пака ЦЕЛИКОМ, чтобы слово не собиралось из двух гарнитур.
                 FontCoverage.Init(new HarmonyLib.Harmony(Plugin.GUID + ".fontcoverage"));
+
+                // Текст, который игра вписывает в интерфейс кодом (цели, подсказки),
+                // переводится на входе в TMP по таблице pack.json -> "uiText".
+                UiStrings.Init(new HarmonyLib.Harmony(Plugin.GUID + ".uitext"));
             }
             catch (Exception ex)
             {

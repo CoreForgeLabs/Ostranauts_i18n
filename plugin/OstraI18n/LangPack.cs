@@ -58,6 +58,11 @@ namespace OstraI18n
     // отсортирован по убыванию длины ключа, чтобы длинная фраза выигрывала.
     internal static KeyValuePair<string, string>[] LogTemplates = new KeyValuePair<string, string>[0];
 
+    // Точный текст интерфейса из pack.json -> "uiText": то, что игра вписывает
+    // в надписи кодом (цели, туториальные подсказки), а не через DataHandler.GetString.
+    // Применяется на входе в TMP (UiStrings).
+    internal static readonly Dictionary<string, string> UiText = new Dictionary<string, string>(StringComparer.Ordinal);
+
         // key = English template form as written in verbs.json / templates (e.g. "adds", "is")
         internal static readonly Dictionary<string, VerbForms> Verbs = new Dictionary<string, VerbForms>();
 
@@ -288,6 +293,9 @@ namespace OstraI18n
                 LogTemplates = tpl.ToArray();
                 Plugin.Log.LogInfo("[i18n] шаблонов лога: " + LogTemplates.Length);
             }
+
+            foreach (var kv in result.UiText) UiText[kv.Key] = kv.Value;
+            Plugin.Log.LogInfo("[i18n] строк интерфейса (uiText): " + UiText.Count);
 
             // Собираем таблицу фрагментов один раз на загрузке пака.
             {

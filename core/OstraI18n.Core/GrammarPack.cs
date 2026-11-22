@@ -74,6 +74,13 @@ namespace OstraI18n.Core
         // (<gen>{0}</gen>), поэтому имя получает нужную форму.
         public readonly Dictionary<string, string> LogTemplates = new Dictionary<string, string>(StringComparer.Ordinal);
 
+        // pack.json -> "uiText": точный английский текст, который игра вписывает
+        // в интерфейс ПРЯМО В КОДЕ (заголовки целей, подсказки туториала,
+        // строки будильников). Ключа в таблице строк у него нет, поэтому
+        // GetString такой текст не находит -- подменять его можно только
+        // по точному совпадению на входе в надпись.
+        public readonly Dictionary<string, string> UiText = new Dictionary<string, string>(StringComparer.Ordinal);
+
         // Краткие прилагательные с беглой гласной/вставочным "ь" (pack.json ->
         // "adjStems"): маскулинная форма -> основа, к которой приклеивается родовое
         // окончание. "радиоактивен" + [us-endsadj] -> "радиоактивна" (без основы
@@ -177,6 +184,18 @@ namespace OstraI18n.Core
                         if (kv.Value.ValueKind != JsonValueKind.String) continue;
                         var tpl = kv.Value.GetString();
                         if (!string.IsNullOrEmpty(tpl)) result.LogTemplates[kv.Name] = tpl;
+                    }
+                }
+
+                // "uiText": см. GrammarPackResult.UiText.
+                if (root.TryGetProperty("uiText", out var uiText) && uiText.ValueKind == JsonValueKind.Object)
+                {
+                    foreach (var kv in uiText.EnumerateObject())
+                    {
+                        if (kv.Name.Length == 0 || kv.Name[0] == '_') continue;
+                        if (kv.Value.ValueKind != JsonValueKind.String) continue;
+                        var ru = kv.Value.GetString();
+                        if (!string.IsNullOrEmpty(ru)) result.UiText[kv.Name] = ru;
                     }
                 }
 
