@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Text.Json;
 using HarmonyLib;
+using TMPro;
 
 namespace OstraI18n
 {
@@ -22,6 +23,17 @@ namespace OstraI18n
             new Dictionary<string, string>(StringComparer.Ordinal);
 
         private static int _hits;
+
+        // Заголовки, которые игра пишет в TMP литералами прямо в коде
+        // (GUITransitOKLG.SetData) — в данных игры их нет, поэтому переводим здесь.
+        private static readonly Dictionary<string, string> _titles =
+            new Dictionary<string, string>(StringComparer.Ordinal)
+            {
+                ["Azikiwe Commercial\nStation"] = "Торговый\nцентр Азикиве",
+                ["Azikiwe Estates\nStation"] = "Кварталы\nАзикиве",
+                ["Port Azikiwe\nStation"] = "Порт\nАзикиве",
+                ["Old Emporium\nStation"] = "Старый\nунивермаг",
+            };
 
         internal static int Count => _map.Count;
 
@@ -74,6 +86,7 @@ namespace OstraI18n
                 h.Patch(target, postfix: new HarmonyMethod(
                     AccessTools.Method(typeof(TransitLabels), nameof(Postfix))));
                 Plugin.Log.LogInfo("[i18n] метро: " + _map.Count + " подписей подключено (геттер strLabelNameOptional)");
+                PatchTitles(h);
             }
             catch (Exception e)
             {
@@ -110,6 +123,63 @@ namespace OstraI18n
                 return ru + s.Substring(sep);
 
             return s;
+        }
+        private static void PatchTitles(Harmony h)
+        {
+            int n = 0;
+            try
+            {
+                var ok = AccessTools.Method(typeof(Ostranauts.ShipGUIs.Transit.GUITransitOKLG), "SetData");
+                if (ok != null)
+                {
+                    h.Patch(ok, postfix: new HarmonyMethod(
+                        AccessTools.Method(typeof(TransitLabels), nameof(TitlePostfix))));
+                    n++;
+                }
+            }
+            catch (Exception e) { Plugin.Log.LogWarning("[i18n] метро: заголовки станций OKLG не пропатчились: " + e.Message); }
+
+            try
+            {
+                // У GUITransit есть одноимённые SetData в базовом GUIData, поэтому
+                // ищем строго по сигнатуре интерфейса ITransitUI.
+                var tr = AccessTools.Method(typeof(GUITransit), "SetData",
+                    new[] { typeof(List<JsonTransitConnection>), typeof(CondOwner) });
+                if (tr != null)
+                {
+                    h.Patch(tr, postfix: new HarmonyMethod(
+                        AccessTools.Method(typeof(TransitLabels), nameof(TransitSuffixPostfix))));
+                    n++;
+                }
+            }
+            catch (Exception e) { Plugin.Log.LogWarning("[i18n] метро: заголовок окна транзита не пропатчился: " + e.Message); }
+
+            if (n > 0) Plugin.Log.LogInfo("[i18n] метро: заголовков подключено " + n);
+        }
+
+        private static void TitlePostfix(object __instance)
+        {
+            try
+            {
+                var lbl = Traverse.Create(__instance).Field("lblTitle").GetValue<TMP_Text>();
+                if (lbl == null || string.IsNullOrEmpty(lbl.text)) return;
+                string ru;
+                if (_titles.TryGetValue(lbl.text, out ru)) lbl.text = ru;
+            }
+            catch { }
+        }
+
+        private static void TransitSuffixPostfix(object __instance)
+        {
+            try
+            {
+                var lbl = Traverse.Create(__instance).Field("lblTitle").GetValue<TMP_Text>();
+                if (lbl == null || string.IsNullOrEmpty(lbl.text)) return;
+                const string tail = " Transit";
+                if (lbl.text.EndsWith(tail, StringComparison.Ordinal))
+                    lbl.text = "Транзит: " + lbl.text.Substring(0, lbl.text.Length - tail.Length);
+            }
+            catch { }
         }
     }
 }

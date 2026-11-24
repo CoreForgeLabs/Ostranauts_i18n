@@ -16533,7 +16533,7 @@
     "strDesc": "[us] [accesses] зону запуска."
   },
   "STKTemplate_Intro_Allow_TraitUs_Blank": {
-    "strDesc": "[us] [says], что обладает чертой blank, и готов обсудить одолжения.",
+    "strDesc": "[us] [says], что обладает чертой blank, и может обсудить одолжения.",
     "strTitle": "Согласиться обсудить: черта «Пустая»"
   },
   "STKTemplate_Intro_Allow_Blank_IgnoreCooldown": {
