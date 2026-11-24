@@ -13,6 +13,7 @@ namespace OstraI18n
         private static string _localizedImagesFolder;
         private static string _langRoot;
         private static string _activeLangCode;
+        private static readonly HashSet<string> _overridesLogged = new HashSet<string>();
 
         public static void Init(string pluginDir, string langCode, Harmony harmony)
         {
@@ -169,6 +170,8 @@ namespace OstraI18n
                     }
                     value.name = strFileName;
                     __result = value;
+                    if (_overridesLogged.Add(strFileName))
+                        Plugin.Log.LogInfo("[i18n] image override taken from pack: " + strFileName);
                     return false;
                 }
             }
