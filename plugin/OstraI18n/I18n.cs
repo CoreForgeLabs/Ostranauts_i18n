@@ -22,7 +22,7 @@ namespace OstraI18n
             new System.Collections.Concurrent.ConcurrentDictionary<string, bool>();
         private static string _dumpFilePath;
 
-        private static string Wrap(string value) => QaMode ? "⟦" + value + "⟧" : value;
+        private static string Wrap(string value) => QaMode ? "[[" + value + "]]" : value;
 
         internal static void Init(string pluginDir, string languageCode)
         {

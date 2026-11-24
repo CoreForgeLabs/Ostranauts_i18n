@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
@@ -46,7 +46,7 @@ namespace OstraI18n
             Language = Config.Bind("General", "Language", "ru", "Target language code (ru, en).");
             DataDir = Config.Bind("General", "DataDir", Path.Combine(Paths.PluginPath, "OstraI18n"), "Folder with language packs.");
             FormalYou = Config.Bind("General", "FormalYou", false, "true = vy-form for player address.");
-            QaMode = Config.Bind("General", "QaMode", false, "true = псевдоязык ⟦...⟧ поверх переводов, для поиска непокрытых строк.");
+            QaMode = Config.Bind("General", "QaMode", false, "true = псевдоязык [[...]] поверх переводов, для поиска непокрытых строк.");
             Diagnostics = Config.Bind("General", "Diagnostics", false,
                 "true = писать отладочные отчёты (selftest_*, modprobe, fontprobe, untranslated_dump, ui_fit_report) в папку плагина.");
 

@@ -14648,7 +14648,7 @@
     "strDesc": "Количество людей в помещении [us]."
   },
   "StatPower": {
-    "strDesc": "Запасенная энергия [us-gen] в кВт⋅ч."
+    "strDesc": "Запасенная энергия [us-gen] в кВт·ч."
   },
   "StatPrivacy": {
     "strNameFriendly": "Приватность",

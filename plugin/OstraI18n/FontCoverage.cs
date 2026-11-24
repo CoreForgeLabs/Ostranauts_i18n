@@ -94,6 +94,12 @@ namespace OstraI18n
             var text = t.text;
             if (string.IsNullOrEmpty(text)) return;
 
+            // Гарантия "никаких уродливых fallback больше": сообщаем в лог каждый
+            // символ, которого нет в шрифте пака. Такой символ TMP доберёт из
+            // чужой гарнитуры по одному глифу - это и есть та самая "одна буква
+            // не тем шрифтом". Раньше это было невидимо.
+            ReportMissing(ours, text);
+
             // Было: подменяем шрифт, только если в строке есть САМ пропущенный
             // символ. Этого мало: в статический атлас часть кириллицы попала ещё
             // на этапе сборки -- из чужой гарнитуры цепочки fallback (у MuseoModerno,
@@ -115,6 +121,29 @@ namespace OstraI18n
             _busy = true;
             try { t.font = target; Swapped++; }
             finally { _busy = false; }
+        }
+
+        private static readonly HashSet<char> _reportedMissing = new HashSet<char>();
+
+        // Диагностика: каких символов строки нет в шрифте пака (их отрисует fallback).
+        internal static void ReportMissing(TMP_FontAsset ours, string text)
+        {
+            if (ours == null || string.IsNullOrEmpty(text)) return;
+            for (int i = 0; i < text.Length; i++)
+            {
+                char ch = text[i];
+                if (ch < 0x20 || ch == '\u00A0' || ch == '\u200B' || ch == '\uFEFF' || ch == '\u241E') continue;
+                bool ok;
+                // Шрифт пака - ДИНАМИЧЕСКИЙ: HasCharacter без tryAddCharacter смотрит только
+                // уже закешированные глифы и врёт "нет" для Ч, Щ, цифр и т.д. Поэтому
+                // просим TMP добавить глиф из исходного TTF и смотрим результат.
+                try { ok = ours.HasCharacter(ch, false, true); } catch { continue; }
+                if (ok) continue;
+                if (!_reportedMissing.Add(ch)) continue;
+                string sample = text.Length > 60 ? text.Substring(0, 60) + "..." : text;
+                Plugin.Log.LogWarning("[i18n] глифа нет в шрифте пака: '" + ch + "' (U+" + ((int)ch).ToString("X4")
+                    + "), текст: " + sample);
+            }
         }
 
         private static TMP_FontAsset FontFor(TMP_FontAsset original, FontStyles style)
