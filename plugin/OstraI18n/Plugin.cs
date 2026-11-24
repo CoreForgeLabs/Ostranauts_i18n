@@ -88,6 +88,8 @@ namespace OstraI18n
             catch (Exception ex) { Log.LogError("[i18n] manual assets init failed: " + ex); }
             try { ImagePatcher.Init(DataDir.Value, LangPack.Code, new Harmony(GUID + ".images")); }
             catch (Exception ex) { Log.LogError("[i18n] image patcher init failed: " + ex); }
+            try { TransitLabels.Init(DataDir.Value, LangPack.Code, new Harmony(GUID + ".transit")); }
+            catch (Exception ex) { Log.LogWarning("[i18n] метро: " + ex.Message); }
             try { MenuLanguageAstronaut.Init(DataDir.Value); }
             catch (Exception ex) { Log.LogError("[i18n] menu language astronaut init failed: " + ex); }
             if (QaMode.Value)

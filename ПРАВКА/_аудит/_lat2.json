@@ -1,0 +1,3400 @@
+{
+ "full": [
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaEngaged03/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaEngaged04/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaKnown01/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaKnown01/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaKnown02/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaKnown02/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaKnown03/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaKnown03/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaKnown04/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaKnown04/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaKnown05/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaKnown05/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaKnown06/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_MergaKnown06/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Racer_Extort/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Flee/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z1/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z1/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z1a/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z1a/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z1b/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z1b/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z1c/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z1c/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z1d/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z1d/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z2/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z2/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z2a/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z2a/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z2b/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z2b/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z2c/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z2c/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z2d/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z2d/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z3/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z3/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z3a/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z3a/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z3b/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z3b/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z3c/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z3c/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z3d/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z3d/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z3e/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z3e/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z4/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Z4/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M1/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M1/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M1a/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M1a/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M1b/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M1b/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M1c/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M1c/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M1d/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M1d/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M2/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M2/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M2a/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M2a/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M2b/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M2b/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M2c/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M2c/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M2d/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M2d/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M3/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M3/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M3a/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M3a/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M3b/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M3b/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M3c/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M3c/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M3d/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M3d/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M4/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_M4/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C1/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C1/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C1a/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C1a/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C1b/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C1b/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C1c/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C1c/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C1d/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C1d/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C2/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C2/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C2a/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C2a/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C2b/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C2b/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C2c/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C2c/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C2d/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C2d/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C3/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C3/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C3a/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C3a/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C3b/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C3b/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C3c/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C3c/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C3d/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C3d/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C4/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_C4/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Final/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_Final/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_MFinal/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_MFinal/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_ZFinal/strTitle",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCPlot_Merga_Boss_ZFinal/strDesc",
+   "text": "XXX"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/MSDoor01ClosedPowerupAllow/strDesc",
+   "text": "[us] [powers] up."
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/MSDoor01OpenLockedPowerupAllow/strDesc",
+   "text": "[us] [powers] up."
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/MSDoor01OpenPowerupAllow/strDesc",
+   "text": "[us] [powers] up."
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/TEMPDataGeneric/strTitle",
+   "text": "TEMPDataGeneric"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTHelioHoraInfo/strTitle",
+   "text": "PRISONER_INFO_HELIOHORA.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBINPersonalAddressesOKLG/strTitle",
+   "text": "CONTACTS.BIN"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBIN79/strTitle",
+   "text": "79.BIN"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataVIDVlog10/strTitle",
+   "text": "VLOGYRINTH.VID"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataVIDFilm01/strTitle",
+   "text": "THOSE_WITH_LOADED_GUNS.VID"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataVIDFilm02/strTitle",
+   "text": "THE_DISCONNECT(CLEAN).VID"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataVIDFilm03/strTitle",
+   "text": "TIMELOCK1798_71215.VID"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataVIDFilm04/strTitle",
+   "text": "DIAMONDS_CENSORED.VID"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataVIDFilm05/strTitle",
+   "text": "SOUTHERN_HIGHLAND.VID"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataVIDFilm06/strTitle",
+   "text": "FAST&FULMINATING.VID"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTFanfic02/strTitle",
+   "text": "LOCUSPOCUS.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataSNDSilversmythRIP/strTitle",
+   "text": "SILVERSMYTH_RIP.SND"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataSNDSakuraNoir/strTitle",
+   "text": "SAKURANOIR.SND"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataSNDManifesto/strTitle",
+   "text": "MANIFESTO.SND"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBINRoster_PMC/strTitle",
+   "text": "ROSTER_PMC.BIN"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBINPersonalAddressesVoltaire/strTitle",
+   "text": "CONTACTS.BIN"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBINPersonalAddressesRingStation/strTitle",
+   "text": "CONTACTS.BIN"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBINPersonalAddressesNewcal/strTitle",
+   "text": "CONTACTS.BIN"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBINPersonalAddressesProkofiev/strTitle",
+   "text": "CONTACTS.BIN"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBINPersonalAddressesFortSimpson/strTitle",
+   "text": "CONTACTS.BIN"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBINPersonalAddressesAtlantis/strTitle",
+   "text": "CONTACTS.BIN"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBINAtlantisResearch/strTitle",
+   "text": "SIGHTINGS.BIN"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBINPersonalAddressesJadeRabbit/strTitle",
+   "text": "CONTACTS.BIN"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataIMGSuperHarrison/strTitle",
+   "text": "HARRYMUSCLES.IMG"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataIMGThreeWolfMoons/strTitle",
+   "text": "3WOLFMOONS.IMG"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataIMGXinhua/strTitle",
+   "text": "黄金周.IMG"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataIMGXinhua02/strTitle",
+   "text": "来得好!不然离开通过气闸!.IMG"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataIMGCryptid01/strTitle",
+   "text": "UFO_SIGHTING?!.IMG"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataIMGMeat01/strTitle",
+   "text": "PPP.IMG"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataIMGMeat02/strTitle",
+   "text": "INFESTATION.IMG"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataSNDMeat01/strTitle",
+   "text": "SPACER_SHANTY.SND"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTFusionManual01/strTitle",
+   "text": "FUSION_AO_MANUAL_1_PARTS.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTFusionManual02/strTitle",
+   "text": "FUSION_AO_MANUAL_2_OPS.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTFusionManual03/strTitle",
+   "text": "FUSION_AO_MANUAL_3_WARNINGS.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTMeat01/strTitle",
+   "text": "PPP_History_01.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTMeat02/strTitle",
+   "text": "PPP_History_02.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTMeat03/strTitle",
+   "text": "PPP_History_03.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTMeat04/strTitle",
+   "text": "PPP_History_04.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTMeat05/strTitle",
+   "text": "PPP_History_05.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTMeat06/strTitle",
+   "text": "PPP_History_06.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTMeat07/strTitle",
+   "text": "PPP_History_07.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTMeat08/strTitle",
+   "text": "PPP_History_08.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTMeat09/strTitle",
+   "text": "PPP_History_09.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataVIDMundane02/strTitle",
+   "text": "VISIT_TITAN.VID"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBINMergaSuspiciousGaps/strTitle",
+   "text": "              .BIN"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataBINMergaParanoidGaps/strTitle",
+   "text": "DEADMAN_SWITCH.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataIMGMergaLongFingerDeathMark/strTitle",
+   "text": "HAND_OF_DEATH.IMG"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataTXTMergaLongFingerSerialKiller/strTitle",
+   "text": "BEWARE_THE_HAND.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataIMGMergaSingerObituary/strTitle",
+   "text": "DEATH_OF_A_LEGEND.TXT"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DraftAllow/strTitle",
+   "text": "DraftAllow"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DraftDeny/strTitle",
+   "text": "DraftDeny"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply/strTitle",
+   "text": "Establish_Contact_CCRE_Reply_Success"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/Plot_Snitch_Mojave/strTitle",
+   "text": "Plot_Snitch_Mojave_Start_Trigger"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataWIKITrenchers/strTitle",
+   "text": "Trenchers"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsPolaris/strNameFriendly",
+   "text": "Polaris"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsPopZero/strNameFriendly",
+   "text": "PopZero"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsRakow/strNameFriendly",
+   "text": "Rakow"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsReactorIC03/strNameFriendly",
+   "text": "ReactorIC03"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsRTA/strNameFriendly",
+   "text": "RTA"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsRYO/strNameFriendly",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsSmartlink/strNameFriendly",
+   "text": "Smartlink"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsCAYL/strNameFriendly",
+   "text": "Caylon"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsDataPDACracker/strNameFriendly",
+   "text": "R3N-B00"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsDataRobotCracker/strNameFriendly",
+   "text": "B43-B-G0N3"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsDeltec/strNameFriendly",
+   "text": "Deltec"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsPAX2020Long/strNameFriendly",
+   "text": "PAX2020Long"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsPAX2020Short/strNameFriendly",
+   "text": "PAX2020Short"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsRenbao/strNameFriendly",
+   "text": "Renbao"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsFutureFoods/strNameFriendly",
+   "text": "FutureFoods"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsGott/strNameFriendly",
+   "text": "Gott"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsHalvorson/strNameFriendly",
+   "text": "Halvorson"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/DcGrav03/strNameFriendly",
+   "text": "G-LOC"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsUbiq/strNameFriendly",
+   "text": "Ubiq"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsBartop02/strNameFriendly",
+   "text": "Bartop02"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsBartop02/strDesc",
+   "text": "[us] — bartop02."
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsBartop03/strNameFriendly",
+   "text": "Bartop03"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsBartop03/strDesc",
+   "text": "[us] — bartop02."
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsBingham/strNameFriendly",
+   "text": "Bingham"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/StatTimerMax/strNameFriendly",
+   "text": "StatTimerMax"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/StatUSD/strNameFriendly",
+   "text": "USD"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsViceroy/strNameFriendly",
+   "text": "Viceroy"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsNASA/strNameFriendly",
+   "text": "NASA"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsReadyEvolve/strNameFriendly",
+   "text": "ReadyEvolve"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsReadyEvolveMax/strNameFriendly",
+   "text": "ReadyEvolveMax"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsReadyHarvest/strNameFriendly",
+   "text": "ReadyHarvest"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsReadyHarvestMax/strNameFriendly",
+   "text": "ReadyHarvestMax"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/EnvironmentMapID/strNameFriendly",
+   "text": "EnvironmentMapID"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsEnvironmentEntity/strNameFriendly",
+   "text": "EnvironmentEntity"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/TriggerCeresP4XinhuaIntro/strNameFriendly",
+   "text": "TriggerCeresP4Intro"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/TriggerCeresP4TitanIntro/strNameFriendly",
+   "text": "TriggerCeresP4Intro"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_Merga_EndTriggered/strNameFriendly",
+   "text": "Plot_Merga_EndTriggered"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_NewOKLGFixer_SolicitReady/strNameFriendly",
+   "text": "Plot_NewOKLGFixer_SolicitReady"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_NewOKLGFixer_Started/strNameFriendly",
+   "text": "Plot_NewOKLGFixer_Started"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_NewOKLGFixer_Contact/strNameFriendly",
+   "text": "Plot_NewOKLGFixer_Contact"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_NewOKLGFixer_SolicitDone/strNameFriendly",
+   "text": "Plot_NewOKLGFixer_SolicitDone"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_NewOKLGFixer_SolicitCooldown/strNameFriendly",
+   "text": "Plot_NewOKLGFixer_SolicitCooldown"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_NewOKLGFixer_FixerNew/strNameFriendly",
+   "text": "Plot_NewOKLGFixer_FixerNew"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_NewOKLGFixer_TalkedToFixerNew/strNameFriendly",
+   "text": "Plot_NewOKLGFixer_TalkedToFixerNew"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_NewOKLGFixer_SolicitPlayerDo01Agree/strNameFriendly",
+   "text": "Plot_NewOKLGFixer_SolicitPlayerDo01Agree"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_NewOKLGFixer_SolicitPlayerDo01Ask/strNameFriendly",
+   "text": "Plot_NewOKLGFixer_SolicitPlayerDo01Ask"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_NewOKLGFixer_TalkToFixerDone/strNameFriendly",
+   "text": "Plot_NewOKLGFixer_TalkToFixerDone"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_NewOKLGFixer_FixerTookOver/strNameFriendly",
+   "text": "Plot_NewOKLGFixer_FixerTookOver"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ScavFetch_Started/strNameFriendly",
+   "text": "Plot_ScavFetch_Started"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ScavFetch_Offer/strNameFriendly",
+   "text": "Plot_ScavFetch_Offer"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ScavFetch_Deliver/strNameFriendly",
+   "text": "Plot_ScavFetch_Deliver"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ScavFetch_Deliver01/strNameFriendly",
+   "text": "Plot_ScavFetch_Deliver01"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ScavFetch_Deliver02/strNameFriendly",
+   "text": "Plot_ScavFetch_Deliver02"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ScavFetch_Deliver03/strNameFriendly",
+   "text": "Plot_ScavFetch_Deliver03"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_VLAFetch_Started/strNameFriendly",
+   "text": "Plot_VLAFetch_Started"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_VLAFetchSolicitReady/strNameFriendly",
+   "text": "Plot_VLAFetchSolicitReady"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_VLAFetch_Offer/strNameFriendly",
+   "text": "Plot_VLAFetch_Offer"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_VLAFetch_Deliver/strNameFriendly",
+   "text": "Plot_VLAFetch_Deliver"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_VLAFetch_Deliver01/strNameFriendly",
+   "text": "Plot_VLAFetch_Deliver01"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_VLAFetch_Deliver02/strNameFriendly",
+   "text": "Plot_VLAFetch_Deliver02"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_VLAFetch_Deliver03/strNameFriendly",
+   "text": "Plot_VLAFetch_Deliver03"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_Started/strNameFriendly",
+   "text": "Plot_MedHeist_Started"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_Approach/strNameFriendly",
+   "text": "Plot_MedHeist_Approach"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_ApproachTrigger/strNameFriendly",
+   "text": "Plot_MedHeist_ApproachTrigger"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_ApproachReady/strNameFriendly",
+   "text": "Plot_MedHeist_ApproachReady"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_PersuadeTrigger/strNameFriendly",
+   "text": "Plot_MedHeist_PersuadeTrigger"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_DissuadeTrigger/strNameFriendly",
+   "text": "Plot_MedHeist_DissuadeTrigger"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_PlanInMotionSupportTrigger/strNameFriendly",
+   "text": "Plot_MedHeist_PlanInMotionSupportTrigger"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_PlanInMotionResistTrigger/strNameFriendly",
+   "text": "Plot_MedHeist_PlanInMotionResistTrigger"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_PlanInMotionSupport/strNameFriendly",
+   "text": "Plot_MedHeist_PlanInMotionSupport"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_PlanInMotionResist/strNameFriendly",
+   "text": "Plot_MedHeist_PlanInMotionResist"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_PlanInMotionTimer/strNameFriendly",
+   "text": "Plot_MedHeist_PlanInMotionTimer"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_SupportReturnFailTrigger/strNameFriendly",
+   "text": "Plot_MedHeist_SupportReturnFailTrigger"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_SupportReturnSucceedTrigger/strNameFriendly",
+   "text": "Plot_MedHeist_SupportReturnSucceedTrigger"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_ResistReturnFailTrigger/strNameFriendly",
+   "text": "Plot_MedHeist_ResistReturnFailTrigger"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_ResistReturnSucceedTrigger/strNameFriendly",
+   "text": "Plot_MedHeist_ResistReturnSucceedTrigger"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_SupportReturnFail/strNameFriendly",
+   "text": "Plot_MedHeist_SupportReturnFail"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_SupportReturnSucceed/strNameFriendly",
+   "text": "Plot_MedHeist_SupportReturnSucceed"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_ResistReturnFail/strNameFriendly",
+   "text": "Plot_MedHeist_ResistReturnFail"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_MedHeist_ResistReturnSucceed/strNameFriendly",
+   "text": "Plot_MedHeist_ResistReturnSucceed"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorFetchGold_Started/strNameFriendly",
+   "text": "Plot_ProspectorFetchGold_Started"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorFetchGoldSolicitReady/strNameFriendly",
+   "text": "Plot_ProspectorFetchGoldSolicitReady"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorFetchGold_Offer/strNameFriendly",
+   "text": "Plot_ProspectorFetchGold_Offer"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorFetchGold_OfferAccepted/strNameFriendly",
+   "text": "Plot_ProspectorFetchGold_OfferAccepted"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorFetchGold_Deliver/strNameFriendly",
+   "text": "Plot_ProspectorFetchGold_Deliver"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorFetchGold_DeliverDrillMining02/strNameFriendly",
+   "text": "Plot_ProspectorFetchGold_DeliverDrillMining02"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorFetchGold_DeliverPDC/strNameFriendly",
+   "text": "Plot_ProspectorFetchGold_DeliverPDC"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorFetchGold_DeliverRadar/strNameFriendly",
+   "text": "Plot_ProspectorFetchGold_DeliverRadar"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorBCERFetchGold_Started/strNameFriendly",
+   "text": "Plot_ProspectorBCERFetchGold_Started"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorBCERFetchGoldSolicitReady/strNameFriendly",
+   "text": "Plot_ProspectorBCERFetchGoldSolicitReady"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorBCERFetchGold_Offer/strNameFriendly",
+   "text": "Plot_ProspectorBCERFetchGold_Offer"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorBCERFetchGold_Deliver/strNameFriendly",
+   "text": "Plot_ProspectorBCERFetchGold_Deliver"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorBCRSFetchGold_Started/strNameFriendly",
+   "text": "Plot_ProspectorBCRSFetchGold_Started"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorBCRSFetchGoldSolicitReady/strNameFriendly",
+   "text": "Plot_ProspectorBCRSFetchGoldSolicitReady"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorBCRSFetchGold_Offer/strNameFriendly",
+   "text": "Plot_ProspectorBCRSFetchGold_Offer"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/Plot_ProspectorBCRSFetchGold_Deliver/strNameFriendly",
+   "text": "Plot_ProspectorBCRSFetchGold_Deliver"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/PlotTEMP3ActBEGStarted/strNameFriendly",
+   "text": "PlotTEMP3ActBEGStarted"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/PlotTEMP3ActBEGTaken/strNameFriendly",
+   "text": "PlotTEMP3ActBEGTaken"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/G-LOC2/strNameFriendly",
+   "text": "G-LOC"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/StatCCREScrip/strNameFriendly",
+   "text": "CCRE-SCR"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/StatGalileanConfederacyScrip/strNameFriendly",
+   "text": "GC-SCR"
+  },
+  {
+   "file": "data/cooverlays.json",
+   "key": "/DataIMGXinhua/strNameFriendly",
+   "text": "黄金周.IMG"
+  },
+  {
+   "file": "data/cooverlays.json",
+   "key": "/DataIMGXinhua02/strNameFriendly",
+   "text": "来得好!不然离开通过气闸!.IMG"
+  },
+  {
+   "file": "data/cooverlays.json",
+   "key": "/DataBIN79/strNameFriendly",
+   "text": "79.BIN"
+  },
+  {
+   "file": "data/cooverlays.json",
+   "key": "/DataBINMergaSuspiciousGaps/strNameFriendly",
+   "text": "              .BIN"
+  },
+  {
+   "file": "data/cooverlays.json",
+   "key": "/DataBINPDACracker/strNameFriendly",
+   "text": "R3N-B00.BIN"
+  },
+  {
+   "file": "data/cooverlays.json",
+   "key": "/DataBINRobotCracker/strNameFriendly",
+   "text": "B43-B-G0N3.BIN"
+  },
+  {
+   "file": "data/condowners.json",
+   "key": "/ItmToothbrush01/strNameFriendly",
+   "text": "Testudo «AstroBristle Classic»"
+  },
+  {
+   "file": "data/condowners.json",
+   "key": "/ItmNormalsTest/strNameShort",
+   "text": "ItmNormalsTest"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ResMLAB01/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ResOKLG01/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ResRyokka01/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ResRyokka01/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterC02/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterC03/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterC04/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterC05/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterI01/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterM01/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterM02/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterM03/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterM04/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterM05/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterS01/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterS02/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterS03/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterS04/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RockClusterS05/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Rouncy/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Rouncy/model",
+   "text": "Rouncy"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Rouncy/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Royal Flush/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SCI Retrofit/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SCI Retrofit/model",
+   "text": "Retrofit"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SCI Retrofit/make",
+   "text": "Custom"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SCI/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SCI/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvageCustom/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvageCustom/model",
+   "text": "Sled"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvageCustom/make",
+   "text": "Custom"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvageCustom2/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvageCustom2/make",
+   "text": "Custom"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePod/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePod/model",
+   "text": "TU-77a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePod/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodEndurance/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodEndurance/model",
+   "text": "TU-76a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodEndurance/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodEnduranceTut/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodEnduranceTut/model",
+   "text": "TU-76a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodEnduranceTut/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodSmall/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodSmall/model",
+   "text": "TU-70a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodSmall/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodSmallTut/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodSmallTut/model",
+   "text": "TU-70a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodSmallTut/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodTest/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodTest/model",
+   "text": "Lilliput"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodTest/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodTestTut/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodTestTut/model",
+   "text": "Lilliput"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodTestTut/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodTut/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodTut/model",
+   "text": "TU-77a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SalvagePodTut/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SecurityOutpost/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SecurityOutpost/make",
+   "text": "SPM"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ShuttleSmall/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ShuttleSmall/model",
+   "text": "Dream"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ShuttleSmall/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ShuttleSmallCargo/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ShuttleSmallCargo/model",
+   "text": "Dream"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ShuttleSmallCargo/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ShuttleSmallSleeper/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ShuttleSmallSleeper/model",
+   "text": "Dream"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ShuttleSmallSleeper/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ShuttleSmallTut/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ShuttleSmallTut/model",
+   "text": "Dream"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ShuttleSmallTut/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/SignalBeacon/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Squall/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Squall/model",
+   "text": "Squall"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Squall/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station Tug/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station Tug/make",
+   "text": "Custom"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_COHO/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_COHO/model",
+   "text": "COHO"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_COHO/make",
+   "text": "COHO"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_EJDR/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_Ground/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_JATL/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_JATL_LZ/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_JFTS/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_JFTS/model",
+   "text": "Custom"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_JFTS/make",
+   "text": "Custom"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MHNG/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MHNG_BBL/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MLAB/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MSUZ/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MSUZ_RB/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MTAM_LZ/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MTRS/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MTRS_Nuked/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MTRS_SUB/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MVOL/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MVOL_Lab/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MVOL_Med/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_MVOL_Quarters/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_NPC/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_VCBR/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_VCBR/model",
+   "text": "Custom"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_VCBR/make",
+   "text": "Custom"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_VCBR_SCI/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_VENC/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_VNCA_Mall/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_VORB_Habitation/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Station_VORB_Port/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Sundancer XR/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Sundancer XR/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Sundancer/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Sundancer/model",
+   "text": "Sundancer"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Sundancer/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod D2O/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod D2O/model",
+   "text": "T TU-66a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod D2O/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod He-3/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod He-3/model",
+   "text": "T TU-65a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod He-3/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod N2/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod N2/model",
+   "text": "T TU-7a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod N2/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod O2/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod O2/model",
+   "text": "T TU-8a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod O2/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod Unmarked/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod Unmarked/model",
+   "text": "T TU-1a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/TankerPod Unmarked/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Tombolo 2/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Tombolo 2/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Tombolo/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Tombolo/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Tricorn/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Tricorn/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Tutorial Light Ferry/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Tutorial Light Ferry/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/UtilityPod/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/UtilityPod/model",
+   "text": "Melody"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/UtilityPod/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/UtilityPodTut/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/UtilityPodTut/model",
+   "text": "Melody"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/UtilityPodTut/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Vector2/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Vector3 Pirate Refit/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Vector3 Pirate Refit/model",
+   "text": "Stinger"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Vector3 Titan Refit/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Vector3 Titan Refit/model",
+   "text": "Rattlesnake"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Vector3 Xinhua Refit/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Vector3/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/0-14_HullBatch/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/0-15 Hull Batch/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/00_Chargen/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/02/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/02/model",
+   "text": "CR-43"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/02Indy/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/AI Training/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/AirRacer/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/AllTiles/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/AllTilesUnused/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Argute Rapid Courier/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Babak Refit/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Babak/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Baleen/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Boomerang/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Bulk Lifter/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/CR-53b/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/CR-53b/model",
+   "text": "CR-53b"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/CargoField/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Coffin/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/CombatPod_Can/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/CombatPod_Mis/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/CombatPod_MisCan/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/CombatPod_PDCCan/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Edelweiss/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Firebat/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Freight Dock/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Freight Dock/designation",
+   "text": "FDO"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Freight Dock/make",
+   "text": "SPM"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Green Room/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Halberd DANGER/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Halberd Off/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Halberd/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Hand Of God/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Heavy Tug 01/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Heavy Tug 01/model",
+   "text": "TU-44a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/HeavyTug02/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Ibex/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/IbexCargo/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/IbexMother/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/IceCluster01/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Inspection Pod/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Katydid/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Kiosk Room/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/LA_BILGE_1/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/LA_BRIDGE_1/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/LA_MAINTENANCE_1/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/LA_PORT_1/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/LA_RESIDENTIAL_1/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/LB-77a/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/LB-77a/model",
+   "text": "LB-77a"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Li Bai Gen II Refit/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Light Tug/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Light Tug/model",
+   "text": "TX-82d"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Local Ferry/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Medium Ferry/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Mesa/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/MesaCargo/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Missile/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/MonoCarrier/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Myna/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Normals/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Ocelot/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Ostrich A4R/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Ostrich A8R/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Pequod Pirate Refit/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Pequod Titan Refit/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Pequod Xinhua Refit/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Pequod2/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Port Mojave Resupply/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Port Mojave Roof Xin/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Port Mojave Roof/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Port Mojave Sarc/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Port Mojave Xin/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Port Mojave/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Primigenial PY/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Projectile/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Pugongying/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RF-72m/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/RF-72m/model",
+   "text": "RF-72m"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ReactorComponents/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Repairshop/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ResAero01/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ResAero02/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ResBCER01/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ResEJDR01/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Venus Bridge/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Volatile Aero/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Volatile Prize Ship/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Waypoint/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Whistler Hot-Rod/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_9x9 Air Test/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_Atmo Breathing Test/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_Chromastronauts/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_MiningCombatTest/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_MiningCombatTest/make",
+   "text": "Testudo"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_RobotTestFacility/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_StorageAll/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_StorageAll/model",
+   "text": "CR-43"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_StorageAll/make",
+   "text": "Ryokka"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_Wall Test/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_box/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_fighttest/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_fighttest/make",
+   "text": "BNW"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_meatTest/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_regotest/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_test/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_test_zone/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/_weightTest/origin",
+   "text": "$TEMPLATE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/FuelDepot/make",
+   "text": "ASC"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ATC 01/make",
+   "text": "ASC"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ATC 02/make",
+   "text": "ASC"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/MaintenanceDock/model",
+   "text": "MD523"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/MaintenanceDock/make",
+   "text": "ASC"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Mooring Buoy/make",
+   "text": "ASC"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Nav Buoy/make",
+   "text": "ASC"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ResBCRS01/make",
+   "text": "CCRE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/ResBCRS02/make",
+   "text": "CCRE"
+  },
+  {
+   "file": "data/ships.json",
+   "key": "/Security Station/make",
+   "text": "ASC"
+  },
+  {
+   "file": "strings.json",
+   "key": "/BUG_FORM_LINK_SCRAMBLE",
+   "text": "jwcvGkEqX7iCR2V29"
+  },
+  {
+   "file": "strings.json",
+   "key": "/DEFAULT_STARSYSTEM_LOOT",
+   "text": "TXTDefaultStarSystem"
+  },
+  {
+   "file": "strings.json",
+   "key": "/ID:",
+   "text": "ID:"
+  },
+  {
+   "file": "strings.json",
+   "key": "/VREL",
+   "text": "VREL"
+  },
+  {
+   "file": "strings.json",
+   "key": "/RESCUE",
+   "text": "SOS"
+  },
+  {
+   "file": "ui/common.json",
+   "key": "[0]/strName",
+   "text": "Game Strings"
+  },
+  {
+   "file": "ui/common.json",
+   "key": "[0]/strLanguage",
+   "text": "Russian"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/strName",
+   "text": "Game Strings"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_BUGCONSOLE_TEXTMESHPRO_TEXT_FPS_00_00_UP_00_0",
+   "text": "FPS 00.00 UP 00.0"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_TXTPRESSURELIST_COLOR_BLUE_N2_COLOR_COLOR_GREE",
+   "text": "<color=blue>N2</color>\n<color=green>O2</color>\n<color=red>CO2</color>"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_RSTNEEDSPROPERFONT_RST",
+   "text": "RST"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_TXT_LOREM_IPSUM_DOLOR_SIT_AMET_CON_2_2",
+   "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In metus    "
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVASSCREEN_TXT_D_JOB_BBG_CODE_SPACE_PROTOTYPE",
+   "text": "D:/JOB/BBG/CODE/space-prototype/Assets/StreamingAssets"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVASSCREEN_TXT_C_USERS_JOSHU_APPDATA_LOCALLOW",
+   "text": "C:/Users/joshu/AppData/LocalLow/Blue Bottle Games/Ostranauts"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVASSCREEN_TXT_C_PROGRAM_FILES_X86_STEAM_STEA",
+   "text": "C:/Program Files (x86)/Steam/steamapps/common/Ostranauts/Ostranauts_Data/Mods/loading_order.json"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVASSCREEN_TXT_C_USERS_JOSHU_APPDATA_LOCALLOW_2",
+   "text": "C:/Users/joshu/AppData/LocalLow/Blue Bottle Games/Ostranauts"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVASSCREEN_TXT_D_JOB_BBG_CODE_SPACE_PROTOTYPE_2",
+   "text": "D:/JOB/BBG/CODE/space-prototype/Assets/StreamingAssets/images/manuals"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVASSCREEN_TXT_C_USERS_JOSHU_APPDATA_LOCALLOW_2_2",
+   "text": "C:/Users/joshu/AppData/LocalLow/Blue Bottle Games/Ostranauts/Screenshots"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_TXT_LOREM_IPSUM_DOLOR_SIT_AMET_CON",
+   "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In metus dolor, feugiat eu vehicula ut, tempor in quam. Aliquam sit amet dolor elit. Pellentesque eget dolor metus. Nam nec egestas justo, vita"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_LABEL_FOV",
+   "text": "FOV"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_TXT_DISCORD",
+   "text": "DISCORD"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_OFFSCREENDRAW_TXT_LOREM_IPSUM_DOLOR_SIT_AMET_CON",
+   "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In metus dolor, feugiat eu vehicula ut, tempor in quam. Aliquam sit amet dolor elit. Pellentesque eget dolor metus. Nam nec egestas justo, vita"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_TXT_LOREM_IPSUM_DOLOR_SIT_AMET_CON_2",
+   "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In metus dolor, feugiat eu vehicula ut, tempor in quam. Aliquam sit amet dolor elit. Pellentesque eget dolor metus. Nam nec egestas justo, vita"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_OFFSCREENDRAW_TXTTIMELABELS_UTC",
+   "text": "UTC"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_TXTUTC_UTC_2079_08_26_13_54_07",
+   "text": "UTC 2079-08-26 13:54:07"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_TXT_D_JOB_BBG_CODE_SPACE_PROTOTYPE",
+   "text": "D:/JOB/BBG/CODE/space-prototype/Assets/StreamingAssets/images/manuals"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_TXT_C_USERS_JOSHU_APPDATA_LOCALLOW",
+   "text": "C:/Users/joshu/AppData/LocalLow/Blue Bottle Games/Ostranauts"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_TXT_C_PROGRAM_FILES_X86_STEAM_STEA",
+   "text": "C:/Program Files (x86)/Steam/steamapps/common/Ostranauts/Ostranauts_Data/Mods/loading_order.json"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_TXT_C_USERS_JOSHU_APPDATA_LOCALLOW_2",
+   "text": "C:/Users/joshu/AppData/LocalLow/Blue Bottle Games/Ostranauts"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_TXT_D_JOB_BBG_CODE_SPACE_PROTOTYPE_2",
+   "text": "D:/JOB/BBG/CODE/space-prototype/Assets/StreamingAssets"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_CANVAS_STACK_TXT_C_USERS_JOSHU_APPDATA_LOCALLOW_3",
+   "text": "C:/Users/joshu/AppData/LocalLow/Blue Bottle Games/Ostranauts/Screenshots"
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_NODEWIDGET_TEXTMESHPRO_TEXT_STRNAME",
+   "text": "strNAME"
+  }
+ ],
+ "mixed": [
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_WhispersFound04/strDesc",
+   "words": [
+    "mio"
+   ],
+   "text": "Не могу перестать думать о пропаже Мисс М из ее дома на аэростате Энкантадо, что на Венере. Готов поспорить, [3rd] тут замешан. Мне плевать, сколько гонок Grande Prêmio [3rd-contractHas] выиграл. Этот тип темный."
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_WhispersFound05Reply/strDesc",
+   "words": [
+    "mio"
+   ],
+   "text": "Феноменальный гонщик РСУ [3rd] выиграл рекордную четвертую гонку Grande Prêmio do Encantado на этой неделе. Подозрения и интриги окружают это в остальном радостное событие, поскольку супруга гонщика, лаунж-певица Камелия"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi/strDesc",
+   "words": [
+    "mio"
+   ],
+   "text": "[us] [says], что [us-subj] [was] в хлам пьян с своими приятелями, празднуя свою недавнюю третью подряд победу на Grande Prêmio do Encantado."
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_SignsDiscussed02_Superfan_Alibi_Charm_Fail/strDesc",
+   "words": [
+    "mio"
+   ],
+   "text": "[us] [says], что [us-contractHas] никогда не видел вас в комментариях, а затем достает свой КПК. Видео представляет собой монтаж дрожащих кадров под веселую поп-музыку. Один кадр выделяется: [3rd] покидает Энкантадо в но"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Merga_SignsDiscussed02_Superfan_Alibi_Threat_Fail/strDesc",
+   "words": [
+    "mio"
+   ],
+   "text": "[us] [says], что [us-subj] [doesn't] пугается так просто, но всегда рад новому фанату. [us-subj] [shows] монтаж дрожащих кадров под веселую поп-музыку. Один кадр выделяется: [3rd] покидает Энкантадо в ночь [3rd-pos] посл"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataWIKIVoltaireStats/strDesc",
+   "words": [
+    "ngj"
+   ],
+   "text": "<b>Правительство:</b> Корпоративная республика\n<b>Глава государства:</b> Академик Паркер Сюй\n<b>Суверенитет:</b> Независимая (принадлежит Brave New World, Gāngjìng xīn shìjiè, 刚劲新世界)\n<b>Местоположение:</b> Кратер Вольтер"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/CGEncRichSchmuckHackPhone/strDesc",
+   "words": [
+    "password'",
+    "rosebud'"
+   ],
+   "text": "Пароль — 'rosebud'. Вы давитесь напитком, который пьете. Ну, по крайней мере, не 'password'.\n\nВы удаленно клонируете содержимое и загружаете его на продажу в даркнет станции, даже не вставая со своего табурета. Примерно "
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/CGEncDailyGrindHacking/strDesc",
+   "words": [
+    "man-"
+   ],
+   "text": "Хорошо в жизни в космосе то, что все системы объединены в сеть. Хорошо в сетевых системах то, что они созданы, чтобы их ломали. В буквальном смысле, судя по некоторым крамольным комментариям, которые вы нашли скрытыми в "
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/STKTemplate_Intro_Allow_TraitUs_Blank/strDesc",
+   "words": [
+    "blank"
+   ],
+   "text": "[us] [says], что у меня есть черта blank, поэтому я обсужу одолжения."
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Titan_Start/strDesc",
+   "words": [
+    "atmoScans",
+    "log",
+    "silverTwelve"
+   ],
+   "text": "ДИРЕКТИВА «ЧЕРНАЯ ШЛЯПА» ОДОБРЕНА\n\nИСПОЛЬЗУЙТЕ ЛОКАЛЬНЫЙ ТЕРМИНАЛ И ПАРОЛЬ «silverTwelve8344» ДЛЯ ДОСТУПА К ФАЙЛУ СЕРВЕРА «atmoScans.log» В ПОИСКАХ ВХОДОВ ЦЕЛИ. ВЕРНИТЕ ПОДТВЕРЖДЕНИЕ СЮДА"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ChoongFinaleDecideAppealToGod/strDesc",
+   "words": [
+    "deus",
+    "machina"
+   ],
+   "text": "«Что-то или кто-то через саркофаг наверняка может нам помочь», — говорите вы. «Если вы пройдете через него, вы сможете найти пришельца, который остановит войну. Или спасет Землю»\n\n«Это не космический автомат», — говорит "
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Ring_Station/strDesc",
+   "words": [
+    "atmoScans",
+    "log'"
+   ],
+   "text": "[us] [uses] [them] и [us-hacks] в файл 'atmoScans.log', чтобы обнаружить множественные входы цели."
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ChoongEnvironment_1/strDesc",
+   "words": [
+    "berw",
+    "ltigend"
+   ],
+   "text": "«Ладно», — говорите вы, отбрасывая непроизвольную ассоциацию. «Но почему?»\n\n«Это один из нескольких пресетов, поставляемых с онейротическим программным обеспечением. Мои похитители не скупились», пренебрежительно говорит"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/VideotapeOnlineResearchScrollForums/strDesc",
+   "words": [
+    "emoji",
+    "fish",
+    "videotape"
+   ],
+   "text": "В К-ЛЕГ три основные доски объявлений: форумы сотрудников Айотимива, официальный сабреддит К-ЛЕГ и Cho-Cho-Cho, причем последний, безусловно, самый популярный, даже если большинство функций не работает. Так задумано спец"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/CeresP3TitanFinale9/strDesc",
+   "words": [
+    "adre"
+   ],
+   "text": "«Это самоубийство», — говорите вы. Все головы поворачиваются к вам: возможно, это было немного слишком честно и немного слишком быстро. «Это миссия самоубийц. Даже если у вас были месяцы на подготовку, неограниченные при"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ValkyrieBorderIntro/strTooltip",
+   "words": [
+    "strPlot"
+   ],
+   "text": "ЗАГЛУШКА: Игрок видит это, наступая на триггер зоны на BCRS_ROOF. У триггеров зоны не установлен strPlot, поэтому мы устанавливаем его вручную."
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ValkyrieBorderIntroTorture/strTooltip",
+   "words": [
+    "strPlot"
+   ],
+   "text": "ЗАГЛУШКА: Игрок видит это, наступая на триггер зоны на BCRS_ROOF. У триггеров зон нет strPlot, поэтому мы задаём его вручную."
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCEmbassyServicesVENC/strDesc",
+   "words": [
+    "jus",
+    "sanguinis",
+    "soli"
+   ],
+   "text": "Большинство суверенитетов Системы придерживается многоуровневой системы иммиграционного статуса — так называемых «страт». Как правило, они варьируются от нелегального (недокументированного) иммигранта до полного гражданс"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCEmbassyServicesOKLGOnOKLG/strDesc",
+   "words": [
+    "jus",
+    "sanguinis",
+    "soli"
+   ],
+   "text": "Большинство суверенитетов в Системе придерживаются многоуровневой системы иммиграционного статуса, или «страт». Обычно варьируясь от нелегального (неучтенного) иммигранта до полноправного гражданства, страта человека опр"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCEmbassyServicesOKLG/strDesc",
+   "words": [
+    "jus",
+    "sanguinis",
+    "soli"
+   ],
+   "text": "Большинство суверенитетов в Системе придерживаются многоуровневой системы иммиграционного статуса, или «страт». Обычно варьируясь от нелегального (неучтенного) иммигранта до полноправного гражданства, страта человека опр"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ChoongMilitary/strDesc",
+   "words": [
+    "demonstrandum",
+    "erat"
+   ],
+   "text": "«Раньше вы говорили, что новые колхидяне обнаружили нечто, чего хотели военные, — говорите вы. — Что это было?»\n\nЧон моргает. У него характерное моргание, оба глаза сильно зажмуриваются одновременно. «Я бы подумал, что э"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ChoongTortureHimReadme_1/strDesc",
+   "words": [
+    "readme"
+   ],
+   "text": "Разрыв раздела, и readme продолжает описывать свои более экспериментальные возможности. \n\nШирокие эмоции и квалиа могут стимулироваться с достаточной точностью. Голод, жажда, усталость, тошнота — все это легко. Выделенна"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ChoongTortureHimReadme_1_1/strDesc",
+   "words": [
+    "readme"
+   ],
+   "text": "В заключение readme ссылается на другой документ, не загруженный на это устройство, в котором сообщается об успехе получения точного признания в идеальных условиях, основанном на контролируемых испытаниях, где подопытным"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ValkyrieTitanIntro1/strTooltip",
+   "words": [
+    "strPlot"
+   ],
+   "text": "ЗАГЛУШКА: Игрок видит это, наступив на триггер зоны на BCRS_ROOF. У триггеров зон не задан strPlot, поэтому мы задаём его вручную."
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/CeresP3FinaleMothman7/strDesc",
+   "words": [
+    "txt"
+   ],
+   "text": "Он ведет вас по пути, заметно отличающемуся от того лабиринта, через который вы пробирались сюда. Вы проходите мимо других военных, которые уступают дорогу Ортеге, пропуская вас. Он напряжен, и это пресекает любые вопрос"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ValkyrieSarcophagus116/strDesc",
+   "words": [
+    "priori"
+   ],
+   "text": "Вы целитесь из пистолета ему в мозг. Там, полагаете вы, в этом космически сконструированном устройстве, все эти события произошли <i>a priori</i> более или менее точно так, как они и произошли. То, что у вас сейчас писто"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataWIKIOgisosRegister/strDesc",
+   "words": [
+    "inter",
+    "pares"
+   ],
+   "text": "Реестр Огисо — это страховой рынок, крупнейшая страховая служба для предприятий, связанных с космическими полетами, в Системе. Члены Огисо предоставляют капитал для андеррайтинга страховых полисов и объединяются в синдик"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ChoongTortureReconsider/strDesc",
+   "words": [
+    "facto",
+    "ipso"
+   ],
+   "text": "Существует ли вообще такая вещь, как мораль? Правда ли она существует? \n\nОдно для вас очевидно: злые, «аморальные» вещи происходят каждый день, повсюду, и вы всегда слышите одно и то же: каждый считает себя хорошим челов"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ChoongTortureHimReadme/strTitle",
+   "words": [
+    "readme"
+   ],
+   "text": "Прочитать readme"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/AVClub_FirstWatch/strDesc",
+   "words": [
+    "memtest"
+   ],
+   "text": "Видео воспроизводится.\n\nНеподвижная фигура оживает. В верхней точке вытянутой руки из запястья вырывается струя газа. Вспышка в темноте намекает на снаряд, выпущенный в астероид с длинным тросом. Трос натягивается, и ска"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/Braincase1.5/strDesc",
+   "words": [
+    "cat",
+    "handshake",
+    "let",
+    "ports",
+    "proxok",
+    "rbc"
+   ],
+   "text": "Решение оказывается менее болезненным, чем могло бы быть. На это уходит пятнадцать минут, которые делятся между расшифровкой заклинаний для командной строки и риском заработать головную боль каждый раз, когда нужно быстр"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataWIKIUbiqMobileRole/strDesc",
+   "words": [
+    "mesh-"
+   ],
+   "text": "Ubiq Mobile и крупные WISP-провайдеры в целом располагаются рядом и выше базового уровня двухточечных соединений и самоорганизующихся mesh-сетей, но ниже региональных или межпланетных сервисов вроде Olympus Networks. По "
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataWIKIUbiqMobileTechnology/strDesc",
+   "words": [
+    "mesh-"
+   ],
+   "text": "Узлы сети представляют собой процессоры с радиотрансивером, фотоэлементом и аккумулятором. Узлы компактны, прочны и имеют малую массу. Когда Ubiq обнаруживает перегрузку сети, сбой или видит потенциал увеличения трафика,"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataWIKIRenbao/strDesc",
+   "words": [
+    "series"
+   ],
+   "text": "Renbao Smart Technologies Inc. (RST) — это внеграничная технологическая компания со штаб-квартирами в Шэньчжэне и на орбите Сучжоу, ведущая деятельность более чем в двухстах странах, внеземных колониях и корпоративных те"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataWIKISunguraViceroys/strDesc",
+   "words": [
+    "orders"
+   ],
+   "text": "Sungura Viceroys — это бренд сигарет, производимых компанией Sungura Limited из Старой Кении. Viceroys известны своей грубой нарезкой и вкусом, уникальным талисманом Sungura и жестом «Viceroy's orders», связанным с их уп"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/DataWIKISunguraViceroysMarketing/strDesc",
+   "words": [
+    "orders"
+   ],
+   "text": "На упаковке и в рекламе Viceroys часто изображен талисман Sungura, одноименный красный заяц, и набор шаблонных персонажей компании. Хотя он изображается как трикстер, он добродушен и рассудителен и наказывает за высокоме"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCEmbassyServicesMSUZ/strDesc",
+   "words": [
+    "jus",
+    "sanguinis",
+    "soli"
+   ],
+   "text": "Большинство суверенитетов в Системе придерживается многоуровневой системы иммиграционных статусов, или «страт». Обычно они варьируются от статуса иммигранта без документов (нелегала) до полного гражданства, и страта чело"
+  },
+  {
+   "file": "data/interactions.json",
+   "key": "/ENCEmbassyServicesSVIR/strDesc",
+   "words": [
+    "jus",
+    "sanguinis",
+    "soli"
+   ],
+   "text": "Большинство суверенитетов в Системе использует многоуровневую систему иммиграционных статусов, или «страты». Обычно они варьируются от иммигранта без документов (нелегала) до полного гражданства, и страта человека опреде"
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsGigNexus/strDesc",
+   "words": [
+    "gig",
+    "neXus"
+   ],
+   "text": "[us] — киоск gig neXus."
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsReadyTransponderReset/strDesc",
+   "words": [
+    "regID"
+   ],
+   "text": "[us] готов к сбросу regID нашего транспондера."
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsReleaseCooldown/strDesc",
+   "words": [
+    "release"
+   ],
+   "text": "[us] только что [had] событие «PM release» и сейчас перезаряжается."
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsSharpHearingFAF/strDesc",
+   "words": [
+    "aPer"
+   ],
+   "text": "Добавляет aPer лут без записи этого состояния в список, чтобы оно не было автоматически удалено позже."
+  },
+  {
+   "file": "data/conditions.json",
+   "key": "/IsTensionCooldown/strDesc",
+   "words": [
+    "tension"
+   ],
+   "text": "[us] только что [had] событие «PM tension» и сейчас перезаряжается."
+  },
+  {
+   "file": "data/condowners.json",
+   "key": "/ItmAmmo12GaugeHG/strDesc",
+   "words": [
+    "hollowgel"
+   ],
+   "text": "«Менее смертоносный» вариант обычного дробового патрона, предназначенный для контроля толпы в герметичных каютах. В нем используется технология полого геля (hollowgel), которая при ударе рассыпает шарики силикагеля, чтоб"
+  },
+  {
+   "file": "data/info.json",
+   "key": "/Index/strArticleBody",
+   "words": [
+    "ostrakismos"
+   ],
+   "text": "Добро пожаловать в Остраку. Это справочник знаний об Ostranauts, который поможет вам освоить игру.\n\nГлавная его задача — провести для новичков подробное обучение, а ветеранам объяснить некоторые малоизвестные механики.\n\n"
+  },
+  {
+   "file": "data/info.json",
+   "key": "/TutorialUnpause2/strArticleBody",
+   "words": [
+    "timescale"
+   ],
+   "text": "Управление временем позволяет ускорить симуляцию вплоть до 16 скоростей Земли-нормы в 1 с/с. Оно же позволяет замедлить её до 0.25x.\n\nНажмите ␞Increase timescale␞, чтобы ускорить. Нажмите ␞Decrease timescale␞, чтобы заме"
+  },
+  {
+   "file": "data/info.json",
+   "key": "/TutorialSpaceTravel4/strArticleBody",
+   "words": [
+    "keeping",
+    "station"
+   ],
+   "text": "Горячие клавиши корабля\nОсновной двигатель: ␞Thrust Up␞\nЛевый двигатель: ␞Thrust Left␞ \nПравый двигатель: ␞Thrust Right␞ \nНосовой двигатель: ␞Thrust Down␞ \nУправление рысканием против часовой стрелки: ␞Turn CCW␞ \nУправле"
+  },
+  {
+   "file": "data/info.json",
+   "key": "/TutorialDock3/strArticleBody",
+   "words": [
+    "culpa"
+   ],
+   "text": "Если кажется, что корабль дёргается и виляет сам по себе через мгновение после того, как вы отпустили управление, это не команда разработки вставила в стыковку «сложный мини-игровой режим», чтобы растянуть время игры. За"
+  },
+  {
+   "file": "strings.json",
+   "key": "/GUI_PDA_BUTTON_ZONES",
+   "words": [
+    "zone"
+   ],
+   "text": "Интерфейс для назначения зон на ваших кораблях: бартер, перенос, запретные зоны \n(горячая клавиша ␞Toggle zone UI␞)"
+  },
+  {
+   "file": "strings.json",
+   "key": "/TOOLTIP_SOCIAL_GIG",
+   "words": [
+    "neXus"
+   ],
+   "text": "Ходы <b>ПОДРАБОТКИ</b> — действия, связанные с заданиями Gig neXus и доступные только при их выполнении."
+  },
+  {
+   "file": "strings.json",
+   "key": "/Note to new personnel:\n\n<b>Local Maneuvering:</b>\n - Verify NAV MODE switch is set to RCS.\n - Scroll wheel or +/- to zoom\n - WASD controls translational thrust.\n - Q/E controls rotational thrust.\n - Holding Q+E together will auto stop at 0 rotation\n - Left click to select target\n - When <5km range, right arrow to switch to docking controls\n\n<b>Interplanetary Travel:</b>\n - Coming Soon\n\n<b>Emergencies (Cheating):</b>\n - Click screws in corners (look for Rescue)\n - Select destination in DEBUG FAST TRAVEL\n - Click Insta-Dock\n\nReadMe.txt has more info in game folder.\nClick to dismiss this cheat sheet.",
+   "words": [
+    "txt"
+   ],
+   "text": "Памятка новому персоналу:\n\n<b>Маневрирование вблизи:</b>\n - Убедитесь, что переключатель NAV MODE стоит в положении РСУ.\n - Колесо мыши или +/- для масштаба\n - WASD — поступательная тяга.\n - Q/E — вращение.\n - Зажатые вм"
+  },
+  {
+   "file": "strings.json",
+   "key": "/GUI_INV_OPEN_ALL",
+   "words": [
+    "camera",
+    "faster"
+   ],
+   "text": "Нажатие откроет все контейнеры. \n(Удерживайте ␞Pan camera faster␞, чтобы открыть и все вложенные)."
+  },
+  {
+   "file": "ui/prefabs.json",
+   "key": "[0]/dict/GUI_OFFSCREENDRAW_TXTSIDE_CURRENT_P_O_R_SUN_VREL_16_69_K",
+   "words": [
+    "bDebugGrav",
+    "nDebugIter"
+   ],
+   "text": "ТЕКУЩАЯ P.O.R.\nСолнце\n\nVREL 16.69 км/с\nДИСТ 3.81а.е.\n\nТЕКУЩАЯ ЦЕЛЬ\nТОЧКА X\n\nДИСТ 3.81а.е.\n\nbDebugGrav = True\nnDebugIter = 1"
+  }
+ ]
+}
