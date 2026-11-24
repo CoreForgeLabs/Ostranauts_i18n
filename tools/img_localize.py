@@ -44,6 +44,24 @@ def erase(img_arr, box, grow=2):
     return cv2.inpaint(img_arr, m, 3, cv2.INPAINT_TELEA)
 
 def draw_fit(draw, box, text, color, align="center", bold=True, tracking=0.0, max_scale=1.15, shadow=None):
+    if "\n" in text:  # multiline: подбираем кегль по самой длинной строке и сумме высот
+        lines = text.split("\n")
+        x,y,w,h = box
+        for size in range(int(h*max_scale/len(lines)*1.15), 5, -1):
+            f = ImageFont.truetype(FONT_R if bold else FONT_C, size)
+            widths = [draw.textlength(l, font=f) for l in lines]
+            heights = [draw.textbbox((0,0), l, font=f)[3] for l in lines]
+            if max(widths) <= w*1.02 and sum(heights) <= h*1.12:
+                break
+        total = sum(heights)
+        cy = y + (h-total)/2
+        for l, wd in zip(lines, widths):
+            cx = x + (w-wd)/2 if align=="center" else x
+            if shadow:
+                draw.text((cx+shadow[0], cy+shadow[0]), l, font=f, fill=tuple(shadow[1]))
+            draw.text((cx, cy), l, font=f, fill=color)
+            cy += f.size*1.02
+        return
     x,y,w,h = box
     font_path = FONT_R if bold else FONT_C
     best = None
