@@ -6345,7 +6345,7 @@
     "strDesc": "[us] отбывал[us-ends] срок в тюрьме."
   },
   "CareerShipbreaker": {
-    "strNameFriendly": "Разделыватель кораблей",
+    "strNameFriendly": "Разборщик кораблей",
     "strDesc": "[us] — разборщик кораблей."
   },
   "CareerShipbreakerPast": {
@@ -8577,7 +8577,7 @@
     "strNameFriendly": "Выключается"
   },
   "IsSignalOff": {
-    "strDesc": "[us] сигнал[us-ends] управления, установленный на 'выкл'.",
+    "strDesc": "[us] [is] с сигналом управления в положении «выкл».",
     "strNameFriendly": "Сигнал выкл"
   },
   "IsOverrideOn": {
@@ -9034,7 +9034,7 @@
     "strDesc": "Сколько раз [us] [has] пил кровь."
   },
   "StatBloodRate": {
-    "strDesc": "Скорость установки и ремонта:  кровь."
+    "strDesc": "Скорость, с которой организм теряет кровь."
   },
   "StatCannabisUsedMax": {
     "strDesc": "Максимальное количество каннабиса, которое [us] [can] употребить до срабатывания Destructable.",
@@ -9913,7 +9913,7 @@
     "strNameFriendly": "Прогресс Мяса приостановлен"
   },
   "StatMeatRate": {
-    "strDesc": "Определяет, как часто [us] [can] сталкиваться с Мясом.",
+    "strDesc": "Определяет, как часто можно встретить мясо.",
     "strNameFriendly": "Частота Мяса"
   },
   "StatMeatBlobMax": {
@@ -11266,7 +11266,7 @@
     "strNameFriendly": "СюжетОКЛГ-существо01Завершен"
   },
   "PlotOKLGCritter01bDone": {
-    "strDesc": "Сюжет ОКЛГ-существо: [us] дошёл[us-ends] до конца.",
+    "strDesc": "Сюжет ОКЛГ-существо: [us] добрал[us-ends]ся до конца.",
     "strNameFriendly": "СюжетОКЛГ-существо01bЗавершен"
   },
   "PlotOKLGCritter01Them": {
@@ -12021,7 +12021,7 @@
     "strDesc": "[us] выкурил[us-ends] немного сомнительного гашиша по пути на Цереру."
   },
   "CeresDidNotSmoke": {
-    "strDesc": "[us] отверг[us-ends] сомнительный гашиш по пути на Цереру."
+    "strDesc": "[us] отказал[us-ends]ся от сомнительного гашиша по пути на Цереру."
   },
   "Plot_VideotapeDecideResearch_Completed": {
     "strDesc": "Завершён VideotapeDecideResearch"
@@ -12801,7 +12801,7 @@
     "strNameFriendly": "Анти-ГипоВ, дозы: 5"
   },
   "DcAntiHypoVDose06": {
-    "strDesc": "[us] прошел[us-ends] полный курс препарата Анти-ГипоВ.",
+    "strDesc": "[us] завершил[us-ends] полный курс препарата Анти-ГипоВ.",
     "strNameFriendly": "Анти-ГипоВ, дозы: 6"
   },
   "DcCOPoisoning01": {
@@ -14465,7 +14465,7 @@
     "strNameFriendly": "Владелец дома в Вирджинии"
   },
   "IsSTKMedHeist_Fail_Cooldown": {
-    "strDesc": "[us] пыта[us-ends]ся выполнить STKMedHeist и пока не может повторить попытку.",
+    "strDesc": "[us] пытал[us-ends]ся выполнить STKMedHeist и пока не может повторить попытку.",
     "strNameFriendly": "Задержка после провала"
   },
   "IsSTKMedHeist_Fail_Avoid": {
@@ -14534,14 +14534,14 @@
     "strDesc": "Скорость накопления усталости у [us-gen] по сравнению с нормой."
   },
   "StatFatigueHealRate": {
-    "strDesc": "Скорость установки и ремонта:  от усталости."
+    "strDesc": "Скорость восстановления от усталости."
   },
   "StatFightFear": {
     "strNameFriendly": "Отладка: Страх в бою",
     "strDesc": "Отладочное значение, показывающее уровень страха [us] в этом бою."
   },
   "StatFoodRate": {
-    "strDesc": "Скорость, с которой [us] [needs] в пище."
+    "strDesc": "Скорость, с которой возникает потребность в еде."
   },
   "StatGasMolCH4": {
     "strDesc": "Количество окружающего [us-gen] газа CH4 (в молях).",
@@ -14596,10 +14596,10 @@
     "strDesc": "Сколько земных g [us] сейчас [experiences]."
   },
   "StatHydrationRate": {
-    "strDesc": "Скорость установки и ремонта:  влагу."
+    "strDesc": "Скорость, с которой организм теряет воду."
   },
   "StatHygieneRate": {
-    "strDesc": "Скорость установки и ремонта:  чистоту."
+    "strDesc": "Скорость потери чистоты."
   },
   "StatIntimacy": {
     "strDesc": "Уровень потребности в близости, которую [us] [experiences].",
@@ -14673,7 +14673,7 @@
     "strNameFriendly": "Безопасность"
   },
   "StatSecurityHealRate": {
-    "strDesc": "Скорость установки и ремонта:  от страха или стресса из-за чувства небезопасности."
+    "strDesc": "Скорость восстановления от страха и стресса из-за чувства небезопасности."
   },
   "StatSelfRespect": {
     "strNameFriendly": "Самоценность",

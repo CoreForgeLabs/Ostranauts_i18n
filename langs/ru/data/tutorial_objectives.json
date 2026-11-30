@@ -321,7 +321,7 @@
   "\"World unpaused.\"": "«Мир снят с паузы.»",
   "\"You have reached the end of the tutorial. From here, the stars your destination.\"": "«Вы достигли конца обучения. Отсюда ваш путь лежит к звёздам.»",
   "\"Zoom out. Find the Nav contact marked TUTORIAL DERELICT in the boneyard. Select it.\"": "«Отдалите камеру. Найдите навигационный контакт с меткой TUTORIAL DERELICT на кладбище кораблей. Выберите его.»",
-  "\"Zoom the NAV Station's view in or out with with the mouse scrollwheel. Hold the shift key to zoom faster.\\n\\nZoom in until the range is under 6km.\"": "«Меняйте масштаб колёсиком мыши (Shift — быстрее).\\n\\nПриблизьте, чтобы дальность была < 6 км.»",
+  "\"Zoom the NAV Station's view in or out with with the mouse scrollwheel. Hold the shift key to zoom faster.\\n\\nZoom in until the range is under 6km.\"": "«Меняйте масштаб колёсиком мыши (Shift — быстрее).\n\nПриблизьте, чтобы дальность была < 6 км.»",
   "InputManager.GetGlyphString(\"Click\") + \" the \\\"Comms Controls\\\" button on the right side of the Nav console to see the Comms Controls.\"": "InputManager.GetGlyphString(«Click») + « по кнопке «Управление связью» в правой части навигационной консоли, чтобы открыть панель управления связью.»",
   "InputManager.GetGlyphString(\"Quick Move Item\") + \" the rack's contents to move each item from the rack to your inventory.\"": "InputManager.GetGlyphString(«Quick Move Item») + « по содержимому стойки, чтобы переместить каждый предмет из стойки в инвентарь.»",
   "InputManager.GetGlyphString(\"RightClick\") + \" any object to open the Mega Tooltip (MTT).\"": "InputManager.GetGlyphString(«RightClick») + « по любому объекту, чтобы открыть Мега-подсказку (MTT).»",

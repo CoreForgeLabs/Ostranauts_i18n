@@ -7,6 +7,7 @@
 | Дата | Причина | Что убрано |
 |---|---|---|
 | 19.11.2026 | обновление игры 18.11.2026 унесло контент в `data/archived_content/`, живых словарей этих строк больше нет | `interactions`: `ACTRefillHelmet*` (8), `CGEncShipPAX2020*` (2); `condowners`: `ItmCanisterO2SmallRefill`, `ItmCanisterO2SmallInject`; `ships`: `Halberd Empty`, `_lootSpawn` |
+| 30.11.2026 | `installables.json` не применяется в принципе: у `JsonInstallable` нет члена `strTooltip` (он объявлен только в `Interaction`/`JsonInteraction`), а подсказку установки игра берёт из шаблона взаимодействия (`ACTInstallTEMP.strTooltip` уже переведён). Категория убрана из `pack.json::overlay.categoryToField` | `installables` целиком (2172 значения, 279 КБ) |
 
 ## Как вернуть
 

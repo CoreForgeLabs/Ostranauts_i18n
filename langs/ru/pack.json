@@ -639,7 +639,6 @@
       "careers": "dictCareers",
       "conditions": "dictConds",
       "pda_apps": "dictPDAAppIcons",
-      "installables": "dictInstallables",
       "cooverlays": "dictCOOverlays",
       "condowners": "dictCOs",
       "ledgerdefs": "dictLedgerDefs",
