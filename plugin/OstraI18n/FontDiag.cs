@@ -72,6 +72,8 @@ namespace OstraI18n
             sb.Append("]");
             Plugin.Log.LogInfo(sb.ToString());
 
+            if (pass == 1) { try { DumpZReport(); } catch (Exception ex) { Plugin.Log.LogWarning("[i18n] fontdiag: отчёт по «З» не записан: " + ex.Message); } }
+
             var all = Resources.FindObjectsOfTypeAll<TMP_Text>();
             var byFont = new Dictionary<string, int>(StringComparer.Ordinal);
             var sample = new Dictionary<string, string>(StringComparer.Ordinal);
@@ -125,6 +127,41 @@ namespace OstraI18n
                 Plugin.Log.LogInfo("[i18n] fontdiag #" + pass + "   " + kv.Value + "x '" + kv.Key + "'" + info
                     + "  пример=\"" + (sample.TryGetValue(kv.Key, out var s2) ? s2 : "") + "\"");
             }
+        }
+
+        // Отчёт по глифу «З» (U+0417): если шрифт не содержит его сам и не может добавить в
+        // атлас, TMP молча берёт букву из fallback-цепочки -- в слове появляется буква из
+        // другой гарнитуры. Здесь по каждому загруженному TMP-шрифту видно, свой это глиф
+        // или чужой.
+        private static void DumpZReport()
+        {
+            const string RU = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя";
+            var sb = new StringBuilder();
+            sb.AppendLine("# глиф «З» (U+0417) по всем загруженным TMP-шрифтам");
+            sb.AppendLine("# шрифт | режим атласа | З свой | З с fallback | кириллицы своих/66 | нет");
+            int total = 0, broken = 0;
+            foreach (var fa in Resources.FindObjectsOfTypeAll<TMP_FontAsset>())
+            {
+                if (fa == null) continue;
+                total++;
+                bool zOwn = SafeHas(fa, 'З', false);
+                bool zAny = SafeHas(fa, 'З', true);
+                int have = 0;
+                var missing = new StringBuilder();
+                foreach (var ch in RU) { if (SafeHas(fa, ch, false)) have++; else missing.Append(ch); }
+                if (!zOwn) broken++;
+                sb.AppendLine(fa.name + " | " + fa.atlasPopulationMode + " | " + zOwn + " | " + zAny
+                    + " | " + have + "/66 | " + (missing.Length == 0 ? "-" : missing.ToString()));
+            }
+            sb.AppendLine("# всего шрифтов " + total + ", без своего «З» " + broken);
+            string dir = Path.GetDirectoryName(typeof(FontDiag).Assembly.Location);
+            File.WriteAllText(Path.Combine(dir, "font_z_report.txt"), sb.ToString(), new UTF8Encoding(false));
+            Plugin.Log.LogInfo("[i18n] fontdiag: отчёт по «З» записан, шрифтов " + total + ", без своего «З» " + broken);
+        }
+
+        private static bool SafeHas(TMP_FontAsset fa, char ch, bool fallbacks)
+        {
+            try { return fa.HasCharacter(ch, fallbacks, false); } catch { return false; }
         }
 
         private static TMP_FontAsset FindFontAsset(string name)

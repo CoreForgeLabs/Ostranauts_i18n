@@ -1,6 +1,7 @@
 #if OSTRA_DEV_HARNESS
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
 
@@ -25,6 +26,55 @@ namespace OstraI18n
 
         private static string _flag;
         private static float _seconds = DefaultSeconds;
+
+        // Журнал действий: в CondOwner.aMessages (List<JsonLogMessage>) движок копит строки
+        // взаимодействий с nLogging:1 -- ровно те тексты, что игрок видит в журнале
+        // ("[us] [is] going to install [them]." и т.п.). Пишем каждую новую строку в
+        // action_log.txt рядом с плагином: по нему и проверяется локализация в бою.
+        private static StreamWriter _actions;
+        private static bool _actionsWarned;
+        private static int _actionLines;
+        private static readonly HashSet<string> _seenActions = new HashSet<string>(StringComparer.Ordinal);
+
+        private static void CollectJournal()
+        {
+            try
+            {
+                if (_actions == null)
+                {
+                    string dir = Path.GetDirectoryName(typeof(AutoTestMode).Assembly.Location);
+                    _actions = new StreamWriter(Path.Combine(dir, "action_log.txt"), false, new System.Text.UTF8Encoding(false));
+                    _actions.AutoFlush = true;
+                    _actions.WriteLine("# журнал действий персонажа (CondOwner.aMessages), автотест x16 + АВТО");
+                }
+                CondOwner cur = CrewSim.GetSelectedCrew();
+                List<JsonLogMessage> msgs = cur != null ? cur.aMessages : null;
+                if (msgs == null) return;
+                for (int i = 0; i < msgs.Count; i++)
+                {
+                    JsonLogMessage m = msgs[i];
+                    if (m == null) continue;
+                    string id = !string.IsNullOrEmpty(m.strName) ? m.strName : (i + "@" + m.fTime.ToString("0.0"));
+                    if (!_seenActions.Add(id)) continue;
+                    string text = !string.IsNullOrEmpty(m.strMessage) ? m.strMessage : (m.strMessageShort ?? "");
+                    _actions.WriteLine("[" + m.fTime.ToString("0.0") + "] " + text.Replace("\r", " ").Replace("\n", " "));
+                    _actionLines++;
+                }
+            }
+            catch (Exception ex)
+            {
+                if (!_actionsWarned)
+                {
+                    _actionsWarned = true;
+                    Plugin.Log.LogWarning("[i18n] autotest: журнал действий недоступен: " + ex.Message);
+                }
+            }
+        }
+
+        private static void CloseJournal()
+        {
+            try { if (_actions != null) { _actions.Flush(); _actions.Dispose(); _actions = null; } } catch { }
+        }
 
         public static void Start(MonoBehaviour host)
         {
@@ -105,6 +155,8 @@ namespace OstraI18n
                     speedFixes++;
                 }
 
+                CollectJournal();
+
                 if (elapsed % 15f < 1f)
                 {
                     CrewSim.AIManual(false);
@@ -118,13 +170,16 @@ namespace OstraI18n
                         + " с, timeScale " + Time.timeScale
                         + ", персонаж " + (cur != null ? cur.name : "<нет>")
                         + ", сбросов скорости " + speedFixes + ", возвратов в АВТО " + autoFixes
-                        + ", дамп " + CountDumpLines() + " строк");
+                        + ", журнал " + _actionLines + " строк, дамп " + CountDumpLines() + " строк");
                 }
             }
 
+            CollectJournal();
+            CloseJournal();
             CrewSim.ResetTimeScale();
             string report = "автотест: " + _seconds.ToString("0") + " с реального времени на x16,"
                 + " сбросов скорости " + speedFixes + ", возвратов в АВТО " + autoFixes
+                + ", журнал действий " + _actionLines + " строк"
                 + ", untranslated_dump " + CountDumpLines() + " строк";
             Plugin.Log.LogInfo("[i18n] " + report);
             try

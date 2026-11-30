@@ -170,6 +170,7 @@ namespace OstraI18n
                     if (fontAsset != null)
                     {
                         fontAsset.name = $"OstraI18n_{langCode}_{Path.GetFileNameWithoutExtension(fontFilePath)}";
+                        PreloadGlyphs(fontAsset);
                         return fontAsset;
                     }
                 }
@@ -180,6 +181,35 @@ namespace OstraI18n
             }
 
             return null;
+        }
+
+        // Прогрев атласа. Динамический атлас TMP добирает глиф по требованию, и если символа
+        // нет в самом TTF (или глиф не влезает в атлас), подстановка молча уходит в
+        // fallback-цепочку: буква выпадает из гарнитуры и выглядит чужой (так было с «З»).
+        // Поэтому сразу загружаем весь рабочий набор и пишем в лог, чего не хватило.
+        private const string PreloadChars = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя«»—–…№°ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .,:;!?()[]{}/\\|-_+=*&%$#@^~'\"<>";
+
+        private static void PreloadGlyphs(TMP_FontAsset fa)
+        {
+            if (fa == null) return;
+            try
+            {
+                string missing;
+                bool ok = fa.TryAddCharacters(PreloadChars, out missing);
+                if (ok) Plugin.Log.LogInfo("[i18n] атлас " + fa.name + ": набор символов загружен целиком");
+                else Plugin.Log.LogWarning("[i18n] атлас " + fa.name + ": шрифт не содержит \"" + (missing ?? "") + "\"");
+                Plugin.Log.LogInfo("[i18n] атлас " + fa.name + ": 'З'=" + Has(fa, 'З') + ", 'з'=" + Has(fa, 'з')
+                    + ", 'Ё'=" + Has(fa, 'Ё') + ", 'ё'=" + Has(fa, 'ё') + ", символов в таблице " + (fa.characterLookupTable != null ? fa.characterLookupTable.Count : 0));
+            }
+            catch (Exception ex)
+            {
+                Plugin.Log.LogWarning("[i18n] прогрев атласа " + fa.name + " не удался: " + ex.Message);
+            }
+        }
+
+        private static bool Has(TMP_FontAsset fa, char ch)
+        {
+            try { return fa.HasCharacter(ch, false, false); } catch { return false; }
         }
 
         private static void ApplyFallbackToTMP(TMP_FontAsset cyr)
