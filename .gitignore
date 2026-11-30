@@ -57,12 +57,14 @@ tools/*
 !tools/grammar_audit.py
 !tools/live_desc_scan.py
 !tools/gen_cond_names.py
+!tools/deploy_release.ps1
 tools_cs/
 docs/*
 !docs/notes/
 # в истории нужен только справочник по грамматике, остальные заметки локальные
 docs/notes/*
 !docs/notes/GRAMMAR_RULES.md
+!docs/notes/ENGINE_MAP.md
 patches/
 memory*.txt
 analyze_*.py
@@ -96,3 +98,9 @@ langs/ru/data/retry_queue*.json
 langs/ru/data/test_interactions*.json
 сообщество/
 .dsh/
+
+# Аудит: рабочие дампы, точечные бэкапы значений и скриншоты не версионируем —
+# в истории нужен только сам отчёт и отчёты субагентов.
+ПРАВКА/_аудит/архив/
+ПРАВКА/_аудит/бэкап_правок/
+ПРАВКА/_аудит/*.png
