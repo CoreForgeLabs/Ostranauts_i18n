@@ -44,6 +44,7 @@ scratch/
 # отрицающее правило не сработает.
 tools/*
 !tools/qa_*.py
+!tools/qa_*_allowlist.json
 !tools/img_*.py
 !tools/mk_sheet*.py
 # проверки и общий код, на которые ссылается build_release.py:

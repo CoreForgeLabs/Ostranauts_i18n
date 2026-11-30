@@ -18,6 +18,11 @@
     "MSLightSwitchOnVibrantGreenAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
     "MSStationNavSwitchOnAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
     "MSSwitchSwitchOnAllow": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
-    "MSSwitchSwitchOnAllowTut": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть"
+    "MSSwitchSwitchOnAllowTut": "[switches] -> [turns_on]: по-русски включают, а не переключают; парадигма turns_on в verbs.json есть",
+    "DcContact04": "[isn't] -> [says]: EN «isn't saying much to anyone». По-русски отрицание идёт частицей «не» перед смысловым глаголом («ни с кем особо не говорите»); [isn't] дал бы «не ни с кем», а порядок токенов в движке не переставишь. Форма [says] для «вы» — «говорите», проверено по verbs.json.",
+    "DcEsteem04": "[doesn't] -> [feels]: смысловой глагол EN «feel» передан токеном [feels], отрицание — литеральной частицей «не» перед ним. Если оставить [doesn't], при снятии условия движок вставит «больше не» перед ним и выйдет «Вы больше не не чувствуете»; с литеральным «не» Patches.CollapseDoubleNegation даёт «больше не чувствуете».",
+    "IsChaste": "[disapproves] -> [is]: «Вы против интимных отношений» — литеральный предикат при связке, смысл EN сохранён. Русская форма [disapproves] («не одобряете») сама начинается с «не», поэтому при снятии условия вышло бы «Вы больше не не одобряете»; со связкой [is] вставка даёт «Вы больше не против интимных отношений».",
+    "IsChasteTemp": "[disapproves] -> [is]: то же, что IsChaste: условие снимаемое, а форма [disapproves] начинается с «не» и ломает вставку «больше не». Связка + «против» даёт верную грамматику в обоих состояниях.",
+    "PLOT_MedHeist_SupportReturn_FailTrigger": "[finds] -> [learns]: EN «finds out» = узнать; «вы находите, как прошёл план» по-русски не читается. Форма [learns] для «вы» — «узнаёте», парадигма в verbs.json есть."
   }
 }

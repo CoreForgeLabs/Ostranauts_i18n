@@ -54,6 +54,24 @@ LATIN_KEEP = {
     "readme", "strplot", "blank", "memtest", "videotape", "cho", "sub", "supra",
 }
 
+# Бренды латиницей: их RU-значение совпадает с EN намеренно (Van Hummel,
+# Van Buren). Список с причинами -- tools/qa_untranslated_allowlist.json;
+# без него проверка "untranslated" считала имя собственное дефектом.
+BRANDS = {}
+try:
+    _bp = os.path.join(HERE, "qa_untranslated_allowlist.json")
+    if os.path.exists(_bp):
+        _braw = json.loads(io.open(_bp, encoding="utf-8-sig").read()).get("allow") or {}
+        if isinstance(_braw, dict):
+            BRANDS = dict((k.strip().lower(), v) for k, v in _braw.items()
+                          if not k.startswith("_"))
+        else:
+            BRANDS = dict((x.strip().lower(), "") for x in _braw if isinstance(x, str))
+except Exception:
+    BRANDS = {}
+# Снятые как «бренд латиницей»: печатаются отдельным счётчиком, а не прячутся.
+brands_skipped = []
+
 ROMAN_RE = re.compile(r"(?<![A-Za-z])([IVXLC]{2,6})(s?)(?![A-Za-z])")
 ROMAN_VAL = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
 # Научные формулы: число в них -- часть названия вещества, а не количество.
@@ -366,7 +384,12 @@ for cat, key, field, ru, en in records:
         # идентификатор движка или имя файла (Plot_NewOKLGFixer_Started,
         # PPP_History_01.TXT) -- не текст, переводить нечего
         if not en_ident and (common or (len(words) >= 2 and not proper)):
-            add("untranslated", cat, key, field, ru, en)
+            # Имя собственное/бренд: совпадение с EN -- политика, а не неперевод.
+            if es.strip().lower() in BRANDS:
+                brands_skipped.append({"cat": cat, "key": key, "field": field,
+                                       "value": ru, "reason": BRANDS[es.strip().lower()]})
+            else:
+                add("untranslated", cat, key, field, ru, en)
     # 2. latin leftovers (вне кавычек: цитаты, пароли и латинские выражения -- законны)
     en_words = {w.lower() for w in WORD.findall(en)}
     # позиции считаем по СЫРОМУ тексту: иначе диапазоны кавычек/курсива не
@@ -550,6 +573,12 @@ ACK = {
         "в EN-данных строка этапа 07 по ошибке содержит «06»; RU называет свой этап",
     ("conditions", "Plot_Merga_SignsDiscussed08", "strDesc"):
         "в EN-данных строка этапа 08 по ошибке содержит «06»; RU называет свой этап",
+    # Абзацная цитата: по-русски у многоабзацной цитаты кавычки открываются в
+    # начале каждого абзаца, а закрываются только в конце последнего (Мильчин,
+    # «Справочник издателя и автора», §123). Поэтому « на 7, » на 6 -- норма.
+    ("interactions", "Raam1", "strDesc"):
+        "речь Раама разбита на абзацы: по правилу многоабзацной цитаты каждый абзац "
+        "открывается «, а » стоит только в конце последнего абзаца",
 }
 
 acknowledged = []
@@ -568,9 +597,14 @@ if acknowledged:
     print("\nпринято по данным игры: %d" % len(acknowledged))
     for it in acknowledged:
         print("  %s %s.%s -- %s" % (it["check"], it["key"], it["field"], it["reason"]))
+if brands_skipped:
+    print("\nбрендов латиницей (не дефект перевода): %d" % len(brands_skipped))
+    for b in brands_skipped:
+        print("  %s %s.%s = %s" % (b["cat"], b["key"], b["field"], b["value"]))
 print("\nлатиница, топ-60:")
 print(", ".join("%s:%d" % (w, c) for w, c in latin_freq.most_common(60)))
 
 io.open(os.path.join(ROOT, "docs/qa/audit/deep_audit.json"), "w", encoding="utf-8").write(
-    json.dumps({"findings": findings, "acknowledged": acknowledged}, ensure_ascii=False, indent=1))
+    json.dumps({"findings": findings, "acknowledged": acknowledged,
+                "brands_skipped": brands_skipped}, ensure_ascii=False, indent=1))
 print("\nполный отчёт: docs/qa/audit/deep_audit.json")

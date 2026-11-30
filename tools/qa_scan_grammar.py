@@ -59,6 +59,34 @@ def _pos_allowlist():
             continue
     return set()
 
+# UNTRANSLATED-исключения: имена собственные, которые по политике проекта
+# остаются латиницей (Van Hummel, Van Buren). Совпадение RU с EN у них -- не
+# «забыли перевести», а намеренное сохранение бренда: так же в ships.make
+# латиницей стоят Ryokka/Testudo/ASC. Список с причинами --
+# tools/qa_untranslated_allowlist.json.
+ALLOW_BRAND = (os.path.join(ROOT, "tools", "qa_untranslated_allowlist.json"),
+               os.path.join(ROOT, "docs", "qa_untranslated_allowlist.json"))
+
+def _brand_dict():
+    """{значение латиницей (в нижнем регистре): причина} из allowlist."""
+    for path in ALLOW_BRAND:
+        try:
+            with io.open(path, encoding="utf-8-sig") as f:
+                allow = json.load(f).get("allow") or {}
+        except Exception:
+            continue
+        # формат: {"allow": {"Van Hummel": "причина", ...}}
+        if isinstance(allow, dict):
+            return dict((k.strip().lower(), v) for k, v in allow.items()
+                        if not k.startswith("_"))
+        # формат: {"allow": ["Van Hummel", ...]}
+        return dict((x.strip().lower(), "") for x in allow if isinstance(x, str))
+    return {}
+
+# Снятые по списку брендов значения: печатаются отдельным счётчиком.
+BRAND_SKIPPED = []
+BRANDS = {}          # заполняется в main() из _brand_dict()
+
 TOKEN_RE = re.compile(r"\[([^\[\]]+)\]")
 CYR_RE = re.compile(r"[А-Яа-яЁё]")
 # Спрягаемое русское слово, вписанное намертво вместо токена.
@@ -246,7 +274,13 @@ def scan_file(name):
         # "[us] [can] ..."). Английской связке в настоящем времени соответствует
         # пустая строка, поэтому без смыслового глагола русское предложение
         # осталось бы без сказуемого.
-        if swapped_out and swapped_out <= {"is", "is.cop", "has", "was", "will", "does"}:
+        # Третья законная замена -- любой служебный глагол, а не только связка.
+        # "[us] hasn't completed the tutorial" по-русски пишется литеральным
+        # прошедшим с родовым окончанием: "Вы ещё не завершили обучение"
+        # (GRAMMAR_RULES §7: смысловой глагол вписывается текстом, родовое
+        # окончание ставит токен). Ограничивать набор одной связкой нельзя:
+        # тогда 59 строк с [hasn't] попадали в находки как подмена глагола.
+        if swapped_out and swapped_out <= AUX:
             swapped_in = swapped_out = set()
         if swapped_in and swapped_out:
             add("VERB_SWAPPED", "в оригинале %s, в переводе %s"
@@ -258,12 +292,20 @@ def scan_file(name):
         if ru_val.strip() == en_val.strip():
             payload = strip_tokens(en_val)
             if re.search(r"[A-Za-z]{3,}", payload) and " " in payload.strip():
-                add("UNTRANSLATED", "совпадает с оригиналом, есть непереведённый текст")
+                # Бренд/марка латиницей: оба поля совпали, потому что имя
+                # собственное и не переводится.
+                if en_val.strip().lower() in BRANDS:
+                    BRAND_SKIPPED.append({"file": name, "id": rec_id,
+                                          "field": field, "value": en_val.strip(),
+                                          "reason": BRANDS[en_val.strip().lower()]})
+                else:
+                    add("UNTRANSLATED", "совпадает с оригиналом, есть непереведённый текст")
     return out
 
 def main():
-    global EN_TOKENS
+    global EN_TOKENS, BRANDS
     EN_TOKENS = _harvest_en_tokens()
+    BRANDS.update(_brand_dict())
     print("валидных токенов в EN-корпусе:", len(EN_TOKENS))
     names = sys.argv[1:] or sorted(os.listdir(RU_DIR))
     all_f = []
@@ -289,6 +331,11 @@ def main():
         print("  POS_TOKEN снято по allowlist (обладатель = подлежащее / идиома):", len(exempt))
     if exempt_verb:
         print("  VERB_SWAPPED снято по allowlist (осознанная замена глагола):", len(exempt_verb))
+    if BRAND_SKIPPED:
+        print("  UNTRANSLATED снято по allowlist брендов (имя собственное, не переводится):",
+              len(BRAND_SKIPPED))
+        for b in BRAND_SKIPPED:
+            print("    %s %s.%s = %s" % (b["file"], b["id"], b["field"], b["value"]))
     order = ["VERB_SWAPPED", "FROZEN_AUX", "FROZEN_VERB", "BAD_TOKEN", "BAD_PREP",
              "POSSESSIVE_LOST", "POS_TOKEN", "UNTRANSLATED"]
     for k in order:

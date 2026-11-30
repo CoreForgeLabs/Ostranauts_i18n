@@ -1,0 +1,28 @@
+{
+  "_comment": "POS_TOKEN-находки, где личное притяжательное верно по-русски: обладатель в позиции подлежащего своей клаузы либо идиома. Проверено вручную 19.11.2026 (релиз 2.3).",
+  "allow": {
+    "NanoFirstAidAdv": "[us-pos] раны -- притяжательное само подлежащее ('его раны начали заживать')",
+    "SOCSmokeWrongBrand": "идиома 'это не его сорт', возвратное звучит неестественно",
+    "SOCNameDropCrim": "[us-pos] друг -- подлежащее придаточного",
+    "SOCAskFamilyAcceptParents2": "[us-pos] мать -- подлежащее придаточного (правка только во втором вхождении)",
+    "SOCAskFamilyAcceptParents3": "[us-pos] отец -- подлежащее придаточного (правка только во втором вхождении)",
+    "SOCAskFamilyAcceptParents4": "[us-pos] родители -- подлежащее придаточного",
+    "SOCAskFamilyAcceptParents6": "[us-pos] папаша -- подлежащее придаточного",
+    "SOCAskFamilyAcceptParents7": "идиома 'пошёл в мать'",
+    "SOCAskFamilyAcceptParents8": "[us-pos] отец -- подлежащее придаточного",
+    "SOCAskFamilyAcceptSiblings5": "[us-pos] старший брат -- подлежащее придаточного",
+    "SOCAskFamilyAcceptChildren4": "[us-pos] ребёнок -- подлежащее придаточного",
+    "SOCDisembarkCommandFail": "'это его корабль!' -- предикат, возвратное невозможно",
+    "PLGAI_NewOKLGFixer_SolicitPlayerDo": "[us-pos] общий друг -- подлежащее придаточного",
+    "FFWDEventSoloCruelEnemy": "[us-pos] враг -- подлежащее придаточного",
+    "SOCTradeFixerConvoIntimidate": "[us-pos] правый хук -- подлежащее",
+    "SOCTradeFixerConvoNameDropCrim": "[us-pos] друг -- подлежащее придаточного",
+    "Plot_WhodunnitBasicsDeathHandprint": "обладатель -- [them], притяжательное подлежащее",
+    "PLOT_Merga_WhispersFound09Reply4": "[us-pos] дед -- подлежащее придаточного",
+    "SOCHire2DenyAutonomy": "'быть [us-pos] собственным начальником' -- возвратное дало бы тавтологию",
+    "SOCQuitRespectFail": "подлежащее клаузы -- 'экипаж', а не обладатель",
+    "SOCQuitAutonomyFail": "подлежащее клаузы -- 'экипаж', а не обладатель",
+    "SOCQuitSelfWorthFail": "подлежащее клаузы -- 'экипаж', а не обладатель",
+    "PLOT_MessengerTechnical_Agree": "обладатель [us], но подлежащее клаузы -- [them] ('[them] [awaits] ... возвращения'): возвратное невозможно"
+  }
+}
