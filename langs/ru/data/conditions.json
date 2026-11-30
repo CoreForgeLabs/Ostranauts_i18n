@@ -2217,28 +2217,28 @@
     "strDesc": "[us] — торговец Collective Electric Сан-Диего"
   },
   "IsSanDiegoTraderRakow": {
-    "strNameFriendly": "Торговец Rakow Сан-Диего",
-    "strDesc": "[us] — торговец Rakow Сан-Диего"
+    "strNameFriendly": "Торговец Раков Сан-Диего",
+    "strDesc": "[us] — торговец Раков Сан-Диего"
   },
   "IsSanDiegoTraderKang": {
-    "strNameFriendly": "Торговец Kang Сан-Диего",
-    "strDesc": "[us] — торговец Kang Сан-Диего"
+    "strNameFriendly": "Торговец Канг Сан-Диего",
+    "strDesc": "[us] — торговец Канг Сан-Диего"
   },
   "IsSanDiegoTraderSulaiman": {
-    "strNameFriendly": "Торговец Sulaiman Сан-Диего",
-    "strDesc": "[us] — торговец Sulaiman Сан-Диего"
+    "strNameFriendly": "Торговец Сулейман Сан-Диего",
+    "strDesc": "[us] — торговец Сулейман Сан-Диего"
   },
   "IsSanDiegoTraderWeber": {
-    "strNameFriendly": "Торговец Weber Сан-Диего",
-    "strDesc": "[us] — торговец Weber Сан-Диего"
+    "strNameFriendly": "Торговец Вебер Сан-Диего",
+    "strDesc": "[us] — торговец Вебер Сан-Диего"
   },
   "IsSanDiegoTraderHorang": {
     "strNameFriendly": "Торговец Horang Сан-Диего",
     "strDesc": "[us] — торговец Horang Сан-Диего"
   },
   "IsSanDiegoTraderHalvorson": {
-    "strNameFriendly": "Торговец Halvorson Сан-Диего",
-    "strDesc": "[us] — торговец Halvorson Сан-Диего"
+    "strNameFriendly": "Торговец Халворсон Сан-Диего",
+    "strDesc": "[us] — торговец Халворсон Сан-Диего"
   },
   "IsSanDiegoTraderBlackWing": {
     "strNameFriendly": "Торговец BlackWing Сан-Диего",
@@ -2249,8 +2249,8 @@
     "strDesc": "[us] — торговец Future Foods Сан-Диего"
   },
   "IsSanDiegoTraderGott": {
-    "strNameFriendly": "Торговец Gott Сан-Диего",
-    "strDesc": "[us] — торговец Gott Сан-Диего"
+    "strNameFriendly": "Торговец Готт Сан-Диего",
+    "strDesc": "[us] — торговец Готт Сан-Диего"
   },
   "IsScrap": {
     "strNameFriendly": "Лом",
@@ -2694,7 +2694,7 @@
   },
   "IsCharger04": {
     "strNameFriendly": "Зарядное устройство для лазера",
-    "strDesc": "[us] — зарядное устройство для аккумуляторов лазерной горелки Weber."
+    "strDesc": "[us] — зарядное устройство для аккумуляторов лазерной горелки Вебер."
   },
   "IsChargerWelder01": {
     "strNameFriendly": "Зарядное устройство Halvorson",
@@ -3178,7 +3178,7 @@
   },
   "IsIndestructable": {
     "strNameFriendly": "Неразрушаемый",
-    "strDesc": "Поведение Destructable не должно автоматически добавляться к [us-dat] при спавне."
+    "strDesc": "Поведение «разрушаемый» не должно автоматически добавляться к [us-dat] при спавне."
   },
   "IsInfinite": {
     "strNameFriendly": "Бесконечный",
@@ -3494,7 +3494,7 @@
   },
   "IsOgisoPoster": {
     "strNameFriendly": "Постер Огисо",
-    "strDesc": "[us] — плакат «Регистр Огисо»."
+    "strDesc": "[us] — плакат «Реестр Огисо»."
   },
   "IsOpen": {
     "strNameFriendly": "Открыто",
@@ -6161,8 +6161,8 @@
     "strDesc": "[us-pos] текущее состояние асфиксии."
   },
   "IsLEOArrestingCancelScan": {
-    "strDesc": "[us] — LEO, в данный момент сканирующий пространство в поисках потерянной цели.",
-    "strNameFriendly": "Сканирующий LEO"
+    "strDesc": "[us] — правоохранитель, в данный момент сканирующий пространство в поисках потерянной цели.",
+    "strNameFriendly": "Сканирующий правоохранитель"
   },
   "TutorialNoPlotsCooldown": {
     "strDesc": "Время восстановления до того, как игрок увидит первый сюжет.",
@@ -6634,7 +6634,7 @@
   },
   "StatTimerMax": {
     "strNameFriendly": "StatTimerMax",
-    "strDesc": "Максимальное время таймера, которое [us] [can] выдержать до срабатывания Destructable."
+    "strDesc": "Максимальное время таймера, которое [us] [can] выдержать до срабатывания свойства «разрушаемый»."
   },
   "StatUninstallProgress": {
     "strDesc": "Процент выполнения полной деинсталляции.",
@@ -7233,7 +7233,7 @@
     "strDesc": "[us] — зажжённая сигарета."
   },
   "StatNicotineUsedMax": {
-    "strDesc": "Максимальное количество никотина, которое [us] [can] потребить до срабатывания Destructable.",
+    "strDesc": "Максимальное количество никотина, которое [us] [can] потребить до срабатывания свойства «разрушаемый».",
     "strNameFriendly": "Макс. употр. никотина"
   },
   "Stunned": {
@@ -8265,7 +8265,7 @@
     "strNameFriendly": "Множитель урона атаки"
   },
   "StatDamageMax": {
-    "strDesc": "Максимальное количество урона, которое [us] [can] выдержать до срабатывания Destructable.",
+    "strDesc": "Максимальное количество урона, которое [us] [can] выдержать до срабатывания свойства «разрушаемый».",
     "strNameFriendly": "Максимальный урон"
   },
   "StatDebugProgress": {
@@ -8485,12 +8485,12 @@
     "strNameFriendly": "Лидер"
   },
   "IsLEOArresting": {
-    "strDesc": "[us] — сотрудник LEO, в данный момент пытающийся арестовать цель.",
-    "strNameFriendly": "Арестовывающий LEO"
+    "strDesc": "[us] — правоохранитель, в данный момент пытающийся арестовать цель.",
+    "strNameFriendly": "Арестовывающий правоохранитель"
   },
   "IsLEOAttacking": {
-    "strDesc": "[us] — сотрудник LEO, в данный момент пытающийся атаковать цель.",
-    "strNameFriendly": "Атакующий LEO"
+    "strDesc": "[us] — правоохранитель, в данный момент пытающийся атаковать цель.",
+    "strNameFriendly": "Атакующий правоохранитель"
   },
   "IsLiar": {
     "strDesc": "[us] [has] никаких угрызений совести по поводу лжи.",
@@ -8558,7 +8558,7 @@
   },
   "IsOgisoPosted": {
     "strNameFriendly": "Огисо размещен",
-    "strDesc": "[us] — это плакат с правилами Регистра Огисо, размещённый в этой комнате?"
+    "strDesc": "[us] — это плакат с правилами Реестра Огисо, размещённый в этой комнате?"
   },
   "IsOptimist": {
     "strDesc": "[us] [sees] хорошее в любом событии.",
@@ -9037,7 +9037,7 @@
     "strDesc": "Скорость, с которой [us] [loses] кровь."
   },
   "StatCannabisUsedMax": {
-    "strDesc": "Максимальное количество каннабиса, которое [us] [can] употребить до срабатывания Destructable.",
+    "strDesc": "Максимальное количество каннабиса, которое [us] [can] употребить до срабатывания свойства «разрушаемый».",
     "strNameFriendly": "Макс. употр. каннабиса"
   },
   "IsStub": {
@@ -9933,7 +9933,7 @@
     "strNameFriendly": "ReadyEvolve"
   },
   "IsReadyEvolveMax": {
-    "strDesc": "Максимальный прогресс, который [us] [can] достичь до того, как Destructable запустит эволюцию.",
+    "strDesc": "Максимальный прогресс, который [us] [can] достичь до того, как свойство «разрушаемый» запустит эволюцию.",
     "strNameFriendly": "ReadyEvolveMax"
   },
   "IsMeatMutated": {
@@ -9949,7 +9949,7 @@
     "strNameFriendly": "ReadyHarvest"
   },
   "IsReadyHarvestMax": {
-    "strDesc": "Максимальный прогресс, который [us] [can] достичь до того, как Destructable запустит сбор урожая.",
+    "strDesc": "Максимальный прогресс, который [us] [can] достичь до того, как свойство «разрушаемый» запустит сбор урожая.",
     "strNameFriendly": "ReadyHarvestMax"
   },
   "StatAntiMeat": {
@@ -11359,7 +11359,7 @@
   },
   "PlotFixerTrustIssuesKilledLEO": {
     "strDesc": "ПроблемыДоверияФиксера: убит офицер.",
-    "strNameFriendly": "СюжетПроблемыДоверияФиксераУбитLEO"
+    "strNameFriendly": "Проблемы доверия фиксера: убит правоохранитель"
   },
   "PlotFixerTrustIssuesNoTrade": {
     "strDesc": "ПроблемыДоверияФиксера: фаза без торговли.",
@@ -11546,8 +11546,8 @@
     "strNameFriendly": "Алиби суперфаната разрушено"
   },
   "StatPlotLEONetworkSoftware": {
-    "strDesc": "У [us-gen] [has] терминальный доступ к базе данных узла доступа к сети LEO.",
-    "strNameFriendly": "Доступ к ПО сети LEO"
+    "strDesc": "У [us-gen] [has] терминальный доступ к базе данных узла доступа к сети правоохранителей.",
+    "strNameFriendly": "Доступ к ПО сети правоохранителей"
   },
   "StatPlotUrsulaAlly": {
     "strDesc": "У [us-gen] [has] странный и могущественный союзник по имени Урсула К.",
