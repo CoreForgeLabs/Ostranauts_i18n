@@ -734,7 +734,7 @@ namespace OstraI18n
             string creditsBody = "";
             try
             {
-                var path = System.IO.Path.Combine(Plugin.DataDir.Value, "langs", "ru", "data", "credits.json");
+                var path = System.IO.Path.Combine(Plugin.DataDir.Value, "langs", string.IsNullOrEmpty(LangPack.Code) ? "ru" : LangPack.Code, "data", "credits.json");
                 if (System.IO.File.Exists(path))
                 {
                     var json = System.IO.File.ReadAllText(path);
