@@ -138,7 +138,7 @@ namespace OstraI18n
             const string RU = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя";
             var sb = new StringBuilder();
             sb.AppendLine("# глиф «З» (U+0417) по всем загруженным TMP-шрифтам");
-            sb.AppendLine("# шрифт | режим атласа | З свой | З с fallback | кириллицы своих/66 | нет");
+            sb.AppendLine("# шрифт | режим атласа | З свой | З с fallback | З из своего TTF | кириллицы своих/66 | нет");
             int total = 0, broken = 0;
             foreach (var fa in Resources.FindObjectsOfTypeAll<TMP_FontAsset>())
             {
@@ -150,10 +150,31 @@ namespace OstraI18n
                 var missing = new StringBuilder();
                 foreach (var ch in RU) { if (SafeHas(fa, ch, false)) have++; else missing.Append(ch); }
                 if (!zOwn) broken++;
-                sb.AppendLine(fa.name + " | " + fa.atlasPopulationMode + " | " + zOwn + " | " + zAny
+                bool zFont;
+                try { zFont = fa.HasCharacter('З', false, true); } catch { zFont = false; }
+                sb.AppendLine(fa.name + " | " + fa.atlasPopulationMode + " | " + zOwn + " | " + zAny + " | " + zFont
                     + " | " + have + "/66 | " + (missing.Length == 0 ? "-" : missing.ToString()));
             }
             sb.AppendLine("# всего шрифтов " + total + ", без своего «З» " + broken);
+            sb.AppendLine();
+            sb.AppendLine("# активные тексты с «З» и их шрифт (видно, чей глиф реально рисуется)");
+            sb.AppendLine("# текст | шрифт | З своей таблицей | З с fallback");
+            int zTexts = 0;
+            foreach (var t in Resources.FindObjectsOfTypeAll<TMP_Text>())
+            {
+                if (t == null || !t.isActiveAndEnabled) continue;
+                string txt;
+                try { txt = t.text; } catch { continue; }
+                if (string.IsNullOrEmpty(txt) || txt.IndexOf('З') < 0) continue;
+                zTexts++;
+                var fa = t.font;
+                string flat = txt.Replace("\r", " ").Replace("\n", " ");
+                if (flat.Length > 60) flat = flat.Substring(0, 60);
+                sb.AppendLine(flat + " | " + (fa != null ? fa.name : "<null>") + " | "
+                    + (fa != null ? SafeHas(fa, 'З', false).ToString() : "?") + " | "
+                    + (fa != null ? SafeHas(fa, 'З', true).ToString() : "?"));
+            }
+            sb.AppendLine("# текстов с «З» " + zTexts);
             string dir = Path.GetDirectoryName(typeof(FontDiag).Assembly.Location);
             File.WriteAllText(Path.Combine(dir, "font_z_report.txt"), sb.ToString(), new UTF8Encoding(false));
             Plugin.Log.LogInfo("[i18n] fontdiag: отчёт по «З» записан, шрифтов " + total + ", без своего «З» " + broken);

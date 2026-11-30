@@ -49,20 +49,34 @@ namespace OstraI18n
         }
 
         // Множество кириллических символов, которых нет в атласе шрифта.
-        // null означает "шрифт динамический, глифы добирает сам" - такие не трогаем.
+        // null означает "свой шрифт или проверить нечего" - такие не трогаем.
         internal static HashSet<char> GapsFor(TMP_FontAsset fa)
         {
             if (fa == null) return null;
             if (_gaps.TryGetValue(fa.name, out var cached)) return cached;
 
+            // Шрифты пака не проверяем: они наши, полные и динамические.
+            bool ours = fa == FontManager.ActiveFontAsset || fa == FontManager.BoldFontAsset;
+            bool isStatic = fa.atlasPopulationMode == AtlasPopulationMode.Static;
+
             HashSet<char> gaps = null;
-            if (fa.atlasPopulationMode == AtlasPopulationMode.Static)
+            if (!ours)
             {
                 gaps = new HashSet<char>();
                 foreach (var ch in Ru)
                 {
                     bool ok;
-                    try { ok = fa.HasCharacter(ch); } catch { ok = true; }
+                    try
+                    {
+                        // Динамическому ЧУЖОМУ шрифту просим добавить глиф из его же TTF:
+                        // только так видно, отрисует ли он букву САМ. Без этого HasCharacter
+                        // отвечает по уже закешированным глифам, буква уходит в fallback по
+                        // одному символу, и слово собирается из двух гарнитур -- ровно это
+                        // и было с «З» в заголовках (Jura/Montserrat динамические, но
+                        // кириллицы в их TTF нет или она неполная).
+                        ok = isStatic ? fa.HasCharacter(ch) : fa.HasCharacter(ch, false, true);
+                    }
+                    catch { ok = true; }
                     if (!ok) gaps.Add(ch);
                 }
             }
