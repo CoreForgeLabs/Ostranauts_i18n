@@ -105,3 +105,4 @@ langs/ru/data/test_interactions*.json
 ПРАВКА/_аудит/бэкап_правок/
 ПРАВКА/_аудит/*.png
 .tmp/
+.tmp*/

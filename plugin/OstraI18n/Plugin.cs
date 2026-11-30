@@ -84,6 +84,8 @@ namespace OstraI18n
             catch (Exception ex) { Log.LogError("[i18n] prefab binder failed: " + ex); }
             try { ContentOverlay.Init(DataDir.Value, LangPack.Code, new Harmony(GUID + ".content")); }
             catch (Exception ex) { Log.LogError("[i18n] content overlay init failed: " + ex); }
+            try { CloneOverlay.Init(DataDir.Value, LangPack.Code, new Harmony(GUID + ".clones")); }
+            catch (Exception ex) { Plugin.Log.LogWarning("[i18n] клоны-оверлей не инициализирован: " + ex.Message); }
             try { ManualAssets.Init(DataDir.Value, LangPack.Code, new Harmony(GUID + ".manuals")); }
             catch (Exception ex) { Log.LogError("[i18n] manual assets init failed: " + ex); }
             try { ImagePatcher.Init(DataDir.Value, LangPack.Code, new Harmony(GUID + ".images")); }
