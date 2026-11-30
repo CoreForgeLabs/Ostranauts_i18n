@@ -1095,6 +1095,76 @@ static class Program
             True(!missing, "неизвестная категория: фолбэк-признак не выставлен (это не «старый пак»)");
         }
 
+        Console.WriteLine("Падеж от глагола: «успокаивает [them]» -> «вас»");
+        {
+            // Таблица управления строится из verbs.json: ключ -- готовая форма
+            // глагола, значение -- падеж дополнения. Умолчание -- винительный.
+            var gov = new Dictionary<string, string>(StringComparer.Ordinal);
+            gov["успокаивает"] = WrittenVerb.DefaultCase;
+            gov["жалуется"] = "dat";
+            gov["управляет"] = "ins";
+            string caseCode;
+
+            True(WrittenVerb.TryResolve("Вы успокаивает ", gov, out caseCode), "после глагола падеж найден");
+            Eq(caseCode ?? "<null>", "acc", "«успокаивает» требует винительного");
+            True(WrittenVerb.TryResolve("Вы успокаивает", gov, out caseCode), "без хвостового пробела тоже");
+            Eq(caseCode ?? "<null>", "acc", "хвостовой пробел не мешает");
+            True(WrittenVerb.TryResolve("Успокаивает", gov, out caseCode), "заглавная буква находит глагол");
+            Eq(caseCode ?? "<null>", "acc", "регистр не важен");
+            True(WrittenVerb.TryResolve("Вы жалуется", gov, out caseCode), "«жалуется» найдено");
+            Eq(caseCode ?? "<null>", "dat", "«жалуется» требует дательного");
+            True(WrittenVerb.TryResolve("Он управляет", gov, out caseCode), "«управляет» найдено");
+            Eq(caseCode ?? "<null>", "ins", "«управляет» требует творительного");
+
+            // Ничего не назначаем, если глагола нет: имя собственное и пустой
+            // текст не должны получать падеж «по инерции».
+            True(!WrittenVerb.TryResolve("Ванесса Васкуез", gov, out caseCode), "после имени падеж не назначается");
+            Eq(caseCode ?? "<null>", "<null>", "после имени падеж остался пустым");
+            True(!WrittenVerb.TryResolve("", gov, out caseCode), "пустой текст: падежа нет");
+            True(!WrittenVerb.TryResolve(null, gov, out caseCode), "null-текст: падежа нет");
+            True(!WrittenVerb.TryResolve("Вы успокаивает", null, out caseCode), "null-таблица: падежа нет");
+            True(!WrittenVerb.TryResolve("Вы успокаивает", new Dictionary<string, string>(), out caseCode), "пустая таблица: падежа нет");
+
+            // Последнее слово: пунктуация, дефис, кавычки.
+            Eq(WrittenVerb.LastWord("Вы успокаивает.") ?? "<null>", "успокаивает", "точка отброшена");
+            Eq(WrittenVerb.LastWord("успокаивает…") ?? "<null>", "успокаивает", "многоточие отброшено");
+            Eq(WrittenVerb.LastWord("успокаивает,") ?? "<null>", "успокаивает", "запятая отброшена");
+            Eq(WrittenVerb.LastWord("кто-то") ?? "<null>", "кто-то", "дефис внутри слова сохранён");
+            Eq(WrittenVerb.LastWord("«успокаивает»") ?? "<null>", "успокаивает", "кавычки отброшены");
+            Eq(WrittenVerb.LastWord("...") ?? "<null>", "<null>", "текст без букв: слова нет");
+
+            // --- инфинитивы шаблонов (pack.json "verbInfinitiveCases") ---
+            // В verbs.json только спрягаемые формы, поэтому «собираетесь
+            // установить [them]» иначе получало именительный.
+            var inf = new Dictionary<string, string>(StringComparer.Ordinal);
+            inf["установить"] = "acc";
+            inf["разобрать"] = "acc";
+            inf["помочь"] = "dat";
+            inf["пользоваться"] = "ins";
+
+            True(WrittenVerb.TryResolve("Вы собираетесь установить ", gov, inf, out caseCode), "после инфинитива падеж найден");
+            Eq(caseCode ?? "<null>", "acc", "«установить» -> винительный");
+            True(WrittenVerb.TryResolve("Вы собираетесь разобрать", gov, inf, out caseCode), "«разобрать» найден");
+            Eq(caseCode ?? "<null>", "acc", "«разобрать» -> винительный");
+            True(WrittenVerb.TryResolve("Вы хотите помочь", gov, inf, out caseCode), "«помочь» найден");
+            Eq(caseCode ?? "<null>", "dat", "«помочь» -> дательный");
+            True(WrittenVerb.TryResolve("Вы прекращаете пользоваться", gov, inf, out caseCode), "«пользоваться» найден");
+            Eq(caseCode ?? "<null>", "ins", "«пользоваться» -> творительный");
+            True(!WrittenVerb.TryResolve("Похоже, смерть", gov, inf, out caseCode), "существительное «смерть» падежа не назначает");
+            Eq(caseCode ?? "<null>", "<null>", "«смерть» -> падежа нет (нет ложного срабатывания)");
+            True(!WrittenVerb.TryResolve("что-то непонятное", gov, inf, out caseCode), "неизвестное слово: падежа нет");
+            // Спрягаемая форма сильнее таблицы инфинитивов: одна и та же запись
+            // в двух таблицах -- берётся таблица управления из verbs.json.
+            var gov2 = new Dictionary<string, string>(StringComparer.Ordinal);
+            gov2["устанавливает"] = "acc";
+            var inf2 = new Dictionary<string, string>(StringComparer.Ordinal);
+            inf2["устанавливает"] = "ins";
+            True(WrittenVerb.TryResolve("Он устанавливает", gov2, inf2, out caseCode), "спрягаемая форма найдена");
+            Eq(caseCode ?? "<null>", "acc", "таблица управления сильнее таблицы инфинитивов");
+            True(!WrittenVerb.TryResolve("Он устанавливает", new Dictionary<string, string>(), null, out caseCode),
+                 "без таблиц падежа нет, исключения нет");
+        }
+
         Console.WriteLine("Грамматика без ограничений: варианты предлогов, двоякие предлоги, числительные");
         {
             var ruPack = GrammarPackLoader.Load(System.IO.Path.Combine(langsDir, "ru"));
