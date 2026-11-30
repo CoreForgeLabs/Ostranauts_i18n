@@ -1,0 +1,5 @@
+{
+  "_comment": "Тестовая фикстура: pack.json с ключом nameParticles, которого пока нет в production-паке. Доказывает, что GrammarPackLoader читает список частиц/титулов, а TokenResolver применяет его вместо встроенного дефолта.",
+  "you": "вы",
+  "nameParticles": ["фрау", "фон"]
+}

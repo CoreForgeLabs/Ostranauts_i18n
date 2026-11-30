@@ -134,6 +134,13 @@ namespace OstraI18n.Core
         // потому что животные и роботы-личности тоже одушевлены.
         public readonly List<string> AnimateConds = new List<string>();
 
+        // pack.json -> "nameParticles": частицы, титулы и сокращения, которые в
+        // имени не склоняются никогда («Миссис Лове», «Спенсер фон Лове»,
+        // «Смит Мл.»). Ключа может не быть -- тогда TokenResolver берёт
+        // встроенный дефолт (TokenResolver.DefaultNameParticles), поэтому
+        // старый пак продолжает работать как есть.
+        public readonly List<string> NameParticles = new List<string>();
+
         // pack.json -> "numeralNouns": форма слова -> три формы
         // [одно, два-четыре, много]. Ключ -- любая известная форма, чаще
         // всего та, что стоит в шаблоне: "скрипов" -> ["скрип","скрипа",
@@ -313,6 +320,13 @@ namespace OstraI18n.Core
                     foreach (var e in animate.EnumerateArray())
                         if (e.ValueKind == JsonValueKind.String && !string.IsNullOrEmpty(e.GetString()))
                             result.AnimateConds.Add(e.GetString());
+                // "nameParticles": список строк, ключи на "_" не применимы
+                // (это массив).
+                if (root.TryGetProperty("nameParticles", out var nameParticles)
+                    && nameParticles.ValueKind == JsonValueKind.Array)
+                    foreach (var e in nameParticles.EnumerateArray())
+                        if (e.ValueKind == JsonValueKind.String && !string.IsNullOrEmpty(e.GetString()))
+                            result.NameParticles.Add(e.GetString());
 
                 if (root.TryGetProperty("overlay", out var overlay) && overlay.ValueKind == JsonValueKind.Object)
                 {

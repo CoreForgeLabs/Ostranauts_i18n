@@ -343,6 +343,165 @@ static class Program
                "нарицательное на -е склоняется как прежде: правило не задело общий род");
         }
 
+        // --- Склонение имён: адъективные названия, частицы, properName-путь ---
+        // Дефекты A-E независимой проверки. Данные, на которых они
+        // воспроизводились, лежат в паках (names_robots.json, names_ship.json),
+        // а не в коде, поэтому тест читает их оттуда же, откуда их берёт игра.
+        {
+            Console.WriteLine("Склонение имён: адъективные названия, частицы, properName-путь");
+            var resolver = TokenResolver.Load(langsDir, "ru");
+
+            // (A) Роботы. 23 из 24 имён -- «прилагательное + существительное», а
+            // правил словоизменения прилагательных в morph_rules.json нет:
+            // пословное склонение давало «Космическия стража», «Луннаи логики»,
+            // «Астральныя ИИ». Теперь адъективное название остаётся целиком в
+            // именительном (TokenResolver.Resolve -> IsAdjectivePhrase).
+            var robotsPath = System.IO.Path.Combine(langsDir, "ru", "data", "names_robots", "names_robots.json");
+            var robots = new List<string>();
+            using (var doc = System.Text.Json.JsonDocument.Parse(System.IO.File.ReadAllText(robotsPath)))
+            {
+                foreach (var rec in doc.RootElement.EnumerateArray())
+                {
+                    if (!rec.TryGetProperty("aValues", out var vals)) continue;
+                    if (vals.ValueKind != System.Text.Json.JsonValueKind.Array) continue;
+                    foreach (var v in vals.EnumerateArray())
+                        if (v.ValueKind == System.Text.Json.JsonValueKind.String && !string.IsNullOrWhiteSpace(v.GetString()))
+                            robots.Add(v.GetString());
+                }
+            }
+            Eq(robots.Count.ToString(), "24", "names_robots.json: в данных 24 имени");
+
+            // Пять имён зафиксированы строками из файла. Робот приходит в токен
+            // как animate -> properName=true; у адъективных ожидание --
+            // «не изменилось» во всех падежах.
+            var robotFixed = new[]
+            {
+                new[] { "Космический страж", "Космический страж", "Космический страж" },
+                new[] { "Лунная логика", "Лунная логика", "Лунная логика" },
+                new[] { "Астральный ИИ", "Астральный ИИ", "Астральный ИИ" },
+                new[] { "Звёздные глаза", "Звёздные глаза", "Звёздные глаза" },
+                new[] { "Небесная схема", "Небесная схема", "Небесная схема" },
+            };
+            foreach (var fixedName in robotFixed)
+            {
+                Eq(resolver.Resolve(null, fixedName[0], "gen", true, null, true), fixedName[1],
+                   "робот «" + fixedName[0] + "» gen (было мусорное окончание)");
+                Eq(resolver.Resolve(null, fixedName[0], "dat", true, null, true), fixedName[2],
+                   "робот «" + fixedName[0] + "» dat (было мусорное окончание)");
+            }
+
+            // Все адъективные имена (не только пятёрка) не меняются ни в одном
+            // падеже; у остальных в падежных формах нет мусорных окончаний
+            // (-ия/-ыя/-аи/-яи/-иа/-ея), если их не было в исходнике.
+            var garbageEndings = new[] { "ия", "ыя", "аи", "яи", "иа", "ея" };
+            foreach (var robotName in robots)
+            {
+                if (TokenResolver.IsAdjectivePhrase(robotName))
+                {
+                    Eq(resolver.Resolve(null, robotName, "gen", true, null, true), robotName,
+                       "робот «" + robotName + "» gen: адъективное название не склоняется");
+                    continue;
+                }
+                var bad = new List<string>();
+                foreach (var robotCase in new[] { "gen", "dat", "acc", "ins", "prep" })
+                {
+                    var form = resolver.Resolve(null, robotName, robotCase, true, null, true);
+                    foreach (var g in garbageEndings)
+                        if (form.Contains(g) && !robotName.Contains(g)) bad.Add(robotCase + ":" + form);
+                }
+                True(bad.Count == 0, "робот «" + robotName + "»: в падежах нет мусорных окончаний"
+                    + (bad.Count > 0 ? " -- " + string.Join(", ", bad) : ""));
+            }
+
+            // (B) properName в ResolvePhrase: путь тегов <gen>/<dat>. Раньше он
+            // звал 5-арг Resolve (properName=false) и давал «Спенсера Ловя».
+            Eq(resolver.ResolvePhrase("Спенсер Лове", "Спенсер Лове", "gen"), "Спенсера Лове",
+               "<gen>Спенсер Лове</gen>: имя склонено, фамилия на -е осталась");
+            Eq(resolver.ResolvePhrase("Спенсер Лове", "Спенсер Лове", "dat"), "Спенсеру Лове",
+               "<dat>Спенсер Лове</dat>: дательный");
+            Eq(resolver.Resolve(null, "Спенсер Лове", "gen", true, null, true), "Спенсера Лове",
+               "основной путь (properName=true) даёт ту же форму: две дороги согласованы");
+            Eq(resolver.Resolve(null, "Вен Фан", "gen", true, "m", true), "Вена Фана",
+               "имя из существительных склоняется как раньше: защита его не задела");
+
+            // (C) Частицы, титулы и сокращения. Живой случай -- NAME_EMBELLISH_SUFFIX2
+            // («Мл.» приклеивается к фамилии, DataHandler.cs:2119-2121).
+            Eq(resolver.ResolvePhrase("Смит Мл.", "Смит Мл.", "gen"), "Смита Мл.",
+               "«Смит Мл.» gen: сокращение не склоняется (было «Смита Мла.»)");
+            Eq(resolver.ResolvePhrase("Смит Мл.", "Смит Мл.", "dat"), "Смиту Мл.",
+               "«Смит Мл.» dat");
+            Eq(resolver.ResolvePhrase("Спенсер фон Лове", "Спенсер фон Лове", "gen"), "Спенсера фон Лове",
+               "частица «фон» не склоняется (было «Спенсера фона Лове»)");
+            Eq(resolver.Resolve(null, "Миссис Лове", "gen", true, null, true), "Миссис Лове",
+               "титул «Миссис» не склоняется (было «Миссиса Лове»)");
+            Eq(resolver.Resolve(null, "Миссис", "gen", true, null, true), "Миссис",
+               "одиночный титул не склоняется");
+
+            // (D) Заморозка имени собственного -- только для слова с заглавной
+            // первой буквы: иначе properName=true (роботы/люди) морозил
+            // нарицательные («море» -> «море», «окно» -> «окно»).
+            Eq(resolver.Resolve(null, "море", "dat", false, null, true), "морю",
+               "нарицательное «море» dat при properName=true склоняется (было «море»)");
+            Eq(resolver.Resolve(null, "море", "gen", false, null, true), "моря",
+               "нарицательное «море» gen при properName=true склоняется");
+            Eq(resolver.Resolve(null, "окно", "dat", false, null, true), "окну",
+               "нарицательное «окно» dat при properName=true склоняется (было «окно»)");
+            Eq(resolver.Resolve(null, "Окно", "dat", false, null, true), "Окно",
+               "заглавное «Окно» трактуется как имя: правило indeclinable сработало (граница п.4)");
+
+            // (E) Корабли: properName=false, но адъективное название не должно
+            // склоняться по последнему слову («Стальная шкуры»).
+            Eq(resolver.Resolve(null, "Стальная шкура", "gen"), "Стальная шкура",
+               "«Стальная шкура» gen: адъективное название не меняется");
+            Eq(resolver.Resolve(null, "Стальная шкура", "dat"), "Стальная шкура",
+               "«Стальная шкура» dat: адъективное название не меняется");
+            True(resolver.Resolve(null, "Стальная шкура", "gen") != "Стальная шкуры",
+                 "«Стальная шкура» gen не равен мусорной форме «Стальная шкуры»");
+            Eq(resolver.Resolve(null, "Ржавый бегун", "gen"), "Ржавый бегун",
+               "«Ржавый бегун»: адъективное имя корабля не меняется");
+
+            // (5) MissCount: осознанный отказ -- не промах движка.
+            var missBeforeRefusals = resolver.MissCount;
+            resolver.Resolve(null, "Миссис", "gen", true, null, true);
+            resolver.Resolve(null, "Стальная шкура", "gen");
+            resolver.Resolve(null, "Космический страж", "gen", true, null, true);
+            resolver.Resolve(null, "Звёздные", "gen", true, null, true);
+            Eq(resolver.MissCount.ToString(), missBeforeRefusals.ToString(),
+               "отказ (частица/адъективное название) не увеличивает MissCount");
+            var missBeforeReal = resolver.MissCount;
+            resolver.Resolve(null, "Qwerty", "gen");
+            Eq(resolver.MissCount.ToString(), (missBeforeReal + 1).ToString(),
+               "настоящий промах по-прежнему считается (+1)");
+
+            // (3) Частицы: ключ pack.json -> "nameParticles", без ключа -- встроенный
+            // дефолт (деплой не ломается). В production-паке ключ теперь объявлен
+            // явно: список частиц -- часть языковых данных, а не кода, и владелец
+            // пака должен видеть, что именно не склоняется.
+            var ruPackNow = GrammarPackLoader.Load(System.IO.Path.Combine(langsDir, "ru"));
+            Eq(ruPackNow.NameParticles.Count.ToString(), TokenResolver.DefaultNameParticles.Length.ToString(),
+               "production pack.json объявляет nameParticles (" + ruPackNow.NameParticles.Count + " шт.)");
+            True(resolver.IsNameParticle("Миссис") && resolver.IsNameParticle("мл.") && resolver.IsNameParticle("фон"),
+                 "дефолт/пак: частицы «Миссис», «фон», «Мл.»");
+            True(!resolver.IsNameParticle("Спенсер"), "обычное имя частицей не считается");
+            True(resolver.NameParticleCount >= 9, "частиц всего: " + resolver.NameParticleCount);
+
+            var testDataDir = System.IO.Path.GetFullPath(
+                System.IO.Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "testdata"));
+            var particlePack = GrammarPackLoader.Load(System.IO.Path.Combine(testDataDir, "pack_particles"));
+            Eq(particlePack.NameParticles.Count.ToString(), "2",
+               "pack.json -> nameParticles читается загрузчиком (фикстура pack_particles)");
+            True(particlePack.NameParticles.Contains("фрау") && particlePack.NameParticles.Contains("фон"),
+                 "фикстура дала ожидаемые частицы: фрау, фон");
+
+            var customResolver = TokenResolver.Load(langsDir, "ru");
+            Eq(customResolver.NameParticleCount.ToString(), resolver.NameParticleCount.ToString(),
+               "до SetNameParticles действует дефолт");
+            customResolver.SetNameParticles(particlePack.NameParticles);
+            Eq(customResolver.NameParticleCount.ToString(), "2", "SetNameParticles заменил список целиком");
+            Eq(customResolver.Resolve(null, "фрау Шмидт", "gen", true, null, true), "фрау Шмидта",
+               "частица из пака не склоняется, фамилия склоняется");
+        }
+
         Console.WriteLine("PrepositionCase / @-сахар (Задача A)");
         {
             // Таблица читается из НАСТОЯЩЕГО langs/ru/pack.json через тот же

@@ -352,8 +352,11 @@ namespace OstraI18n
 
             // Load named_forms.json/morph_rules.json and build the live TokenResolver
             Resolver = TokenResolver.Load(langsDir, code);
+            // Частицы/титулы имени (pack.json -> "nameParticles"): ключа может
+            // не быть -- тогда действует встроенный дефолт ядра, деплой не ломается.
+            Resolver.SetNameParticles(result.NameParticles);
             Plugin.Log.LogInfo("[i18n] token resolver [" + code + "]: loaded (named_forms.json + morph_rules.json under "
-                + Path.Combine(langsDir, code) + ")");
+                + Path.Combine(langsDir, code) + "), частиц имени: " + Resolver.NameParticleCount);
         }
     }
 }

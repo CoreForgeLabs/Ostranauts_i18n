@@ -44,6 +44,51 @@ namespace OstraI18n.Core
         {
             _table = namedForms ?? new Dictionary<string, NamedFormEntry>(StringComparer.Ordinal);
             _rules = rules ?? MorphRules.Empty;
+            // Не в инициализаторе поля: DefaultNameParticles -- статическое поле,
+            // и порядок инициализации статики/экземпляра отдавать на откуп CLR
+            // нельзя (как раз здесь это дало бы null-дефолт).
+            _nameParticles = NormalizeParticles(null);
+        }
+
+        /// Частицы и титулы (pack.json -> "nameParticles"): «Миссис Лове»,
+        /// «Спенсер фон Лове», «Смит Мл.». Слово из списка не склоняется
+        /// никогда -- иначе движок даёт «Миссиса Лове» и «Спенсера фона Лове».
+        /// Хранится нормализованным: нижний регистр, без точки на конце, чтобы
+        /// «Мл.» и «мл» были одним словом.
+        private HashSet<string> _nameParticles;
+
+        /// Встроенный дефолт частиц/титулов. Ключ pack.json -> "nameParticles"
+        /// перекрывает его целиком; если ключа нет (так сейчас и есть), деплой
+        /// работает как прежде -- тот же принцип, что у прочих необязательных
+        /// ключей пака.
+        public static readonly string[] DefaultNameParticles =
+        {
+            "миссис", "мисс", "мистер", "фон", "ван", "дер", "сэр", "доктор", "мл",
+        };
+
+        /// <summary>Частицы из загруженного пака; null/пусто -- встроенный дефолт.</summary>
+        public void SetNameParticles(IEnumerable<string> particles)
+        {
+            _nameParticles = NormalizeParticles(particles);
+        }
+
+        /// Сколько частиц реально действует -- диагностика загрузки пака.
+        public int NameParticleCount { get { return _nameParticles.Count; } }
+
+        private static HashSet<string> NormalizeParticles(IEnumerable<string> particles)
+        {
+            var set = new HashSet<string>(StringComparer.Ordinal);
+            foreach (var p in particles ?? DefaultNameParticles)
+            {
+                if (string.IsNullOrEmpty(p)) continue;
+                var key = p.Trim().TrimEnd('.').ToLowerInvariant();
+                if (key.Length > 0) set.Add(key);
+            }
+            // Пустой массив в паке (опечатка в данных) тоже повод взять дефолт:
+            // иначе «Миссис Лове» снова станет «Миссиса Лове».
+            if (set.Count == 0)
+                foreach (var p in DefaultNameParticles) set.Add(p);
+            return set;
         }
 
         /// Удобный загрузчик по конвенции этого проекта (langs/<code>/...),
@@ -141,34 +186,84 @@ namespace OstraI18n.Core
                 if (entityGender == null) entityGender = entry.Gender;
             }
 
-            // Имя собственное из нескольких слов («Спенсер Лове»): игра отдаёт имя
-            // одной строкой, поэтому склоняем пословно -- иначе суффиксное правило
-            // сработало бы по последнему слову и вернуло «Спенсер Ловю».
-            if (properName && text.IndexOf(' ') >= 0)
-                return DeclinePhrase(text, caseCode, animate, entityGender);
+            // Многословное название. Согласовать прилагательное с
+            // существительным движок не умеет (в morph_rules.json правил
+            // словоизменения прилагательных нет), а пословное склонение
+            // адъективного названия даёт мусор: «Космическия стража»,
+            // «Луннаи логики», «Стальная шкуры». Поэтому такое название
+            // остаётся ЦЕЛИКОМ в именительном: это осознанный отказ, а не
+            // промах движка, и MissCount не растёт.
+            if (text.IndexOf(' ') >= 0)
+            {
+                if (IsAdjectivePhrase(text)) return text;
 
-            if (TryDeclineWord(text, caseCode, animate, entityGender, properName, out var declined))
-                return declined;
+                // Имя собственное из нескольких слов («Спенсер Лове»): игра
+                // отдаёт имя одной строкой, поэтому склоняем пословно -- иначе
+                // суффиксное правило сработало бы по последнему слову и
+                // вернуло «Спенсер Ловю».
+                if (properName) return DeclinePhrase(text, caseCode, animate, entityGender);
+
+                // Частица/титул («Спенсер фон Лове», «Смит Мл.») в названии без
+                // признака имени собственного: правило по последнему слову
+                // дало бы «Спенсера фона Ловя». Оставляем как есть.
+                if (HasNameParticle(text)) return text;
+            }
+
+            var outcome = TryDeclineWord(text, caseCode, animate, entityGender, properName, out var declined);
+            if (outcome == WordOutcome.Form) return declined;
+            // Отказ (частица, сокращение с точкой, прилагательное) -- слово
+            // остаётся как есть и промахом не считается.
+            if (outcome == WordOutcome.Refused) return text;
 
             // Слой C: именительный без изменений + учёт промаха.
             MissCount++;
             return text;
         }
 
+        /// Что слой B+B2 сделал со словом. Form -- форма получена; Refused --
+        /// осознанный отказ (частица/титул, сокращение с точкой, прилагательное
+        /// без правил согласования), слово остаётся в исходном виде; Miss --
+        /// ни таблица, ни правило, ни фолбэк формы не дали (это и есть промах
+        /// движка, который считает MissCount).
+        private enum WordOutcome { Form, Refused, Miss }
+
         /// Слой B+B2 для одного слова: суффиксное правило пака, затем продуктивное
-        /// окончание. Возвращает false, если ни один слой формы не дал.
-        private bool TryDeclineWord(string word, string caseCode, bool animate, string entityGender,
+        /// окончание. Возвращает Form, если хоть один слой формы дал.
+        private WordOutcome TryDeclineWord(string word, string caseCode, bool animate, string entityGender,
             bool properName, out string result)
         {
-            if (_rules.TryDecline(word, caseCode, animate, entityGender, properName, out result)) return true;
+            result = word;
+
+            // Частицы и титулы не склоняются никогда (дефект C): иначе
+            // «Миссис Лове» -> «Миссиса Лове», «Смит Мл.» -> «Смита Мла.».
+            // Сокращение с точкой на конце («Мл.», «Др.») -- тот же случай.
+            if (IsNameParticle(word) || IsAbbreviation(word)) return WordOutcome.Refused;
+
+            // Прилагательным в слое B делать нечего: правил для них там нет, и
+            // правило по последнему окончанию даёт «Космическия». Слой B2
+            // (NounFallback) продуктивные окончания прилагательных знает,
+            // поэтому одиночное слово отдаём ему; если и он отказался (-ые во
+            // множественном числе, -ие), имя остаётся как есть -- без промаха.
+            if (IsAdjectiveWord(word))
+            {
+                if (NounFallback.TryDecline(word, caseCode, animate, entityGender, out var adjectiveForm))
+                {
+                    FallbackCount++;
+                    result = adjectiveForm;
+                    return WordOutcome.Form;
+                }
+                return WordOutcome.Refused;
+            }
+
+            if (_rules.TryDecline(word, caseCode, animate, entityGender, properName, out result)) return WordOutcome.Form;
             if (NounFallback.TryDecline(word, caseCode, animate, entityGender, out var guessed))
             {
                 FallbackCount++;
                 result = guessed;
-                return true;
+                return WordOutcome.Form;
             }
             result = word;
-            return false;
+            return WordOutcome.Miss;
         }
 
         /// Пословное склонение имени собственного: латиница, цифры, односимвольные
@@ -190,10 +285,115 @@ namespace OstraI18n.Core
                     word = word.Substring(0, cut);
                 }
                 if (word.Length < 2 || !IsCyrillic(word)) continue;
-                if (TryDeclineWord(word, caseCode, animate, entityGender, true, out var form))
+                // Сокращение с точкой («Мл.», «Др.») -- часть имени (суффикс
+                // приклеивается к фамилии, DataHandler.cs:2119-2121), а не
+                // слово, которому можно сменить падеж. Проверяем ДО отсечения
+                // хвостовой пунктуации: там точка смысловая, а не конец фразы.
+                if (IsAbbreviation(words[w])) continue;
+                if (TryDeclineWord(word, caseCode, animate, entityGender, true, out var form) == WordOutcome.Form)
                     words[w] = form + tail;
             }
             return string.Join(" ", words);
+        }
+
+        /// Падеж для склеенной фразы: место, где игра сама подставила имя
+        /// внутри тега (<gen>Спенсер Лове</gen>). Критерий имени собственного
+        /// тот же, что вход в пословное склонение в Resolve, -- в строке есть
+        /// пробел. Раньше этот путь звал 5-арг Resolve (properName=false), и
+        /// фамилия на -е склонялась: «Спенсера Ловя» вместо «Спенсера Лове».
+        public string ResolvePhrase(string strName, string shortName, string caseCode)
+        {
+            if (string.IsNullOrEmpty(strName) || strName.IndexOf(' ') < 0)
+                return Resolve(strName, shortName, caseCode, false, null, false);
+
+            if (IsAdjectivePhrase(strName)) return strName;
+
+            return DeclinePhrase(strName, caseCode, false, null);
+        }
+
+        /// Частица/титул: слово не склоняется никогда (миссис, фон, Мл.).
+        /// Сравнение без учёта регистра и без точки на конце.
+        public bool IsNameParticle(string word)
+        {
+            if (string.IsNullOrEmpty(word)) return false;
+            var key = word.TrimEnd('.').Trim().ToLowerInvariant();
+            return key.Length > 0 && _nameParticles.Contains(key);
+        }
+
+        /// Сокращение: короткое слово с точкой на конце («Мл.», «Др.»).
+        /// Длинное слово с точкой («Огнетушитель.») -- обычное склоняемое
+        /// слово, точка там знак конца фразы, а не часть написания.
+        private static bool IsAbbreviation(string word)
+        {
+            if (string.IsNullOrEmpty(word) || word[word.Length - 1] != '.') return false;
+            return word.Length <= 4;
+        }
+
+        /// Есть ли в многословном названии частица/титул: тогда падеж не
+        /// выводится по последнему слову («Спенсер фон Лове» -> «Спенсера
+        /// фона Ловя»), и название остаётся в именительном.
+        private bool HasNameParticle(string text)
+        {
+            var words = text.Split(' ');
+            for (int i = 0; i < words.Length; i++)
+            {
+                var word = words[i].Trim('.', ',', '!', '?', ':', ';', '»', '"', '\'', ')', '(');
+                if (IsNameParticle(word) || IsAbbreviation(words[i])) return true;
+            }
+            return false;
+        }
+
+        // Окончания прилагательных и причастий. Список явный: эвристика
+        // «похоже на прилагательное» ошибается в обе стороны, а цена ошибки --
+        // либо мусор в тексте («Космическия стража»), либо замороженное в
+        // именительном имя. «-ие» сюда намеренно НЕ входит: это прежде всего
+        // существительные среднего рода (здание, решение, утешение), которые
+        // слой B склоняет верно, а прилагательные во множественном числе в
+        // названиях приходят с «-ые».
+        private static readonly string[] AdjectiveEndings =
+        {
+            // именительный/винительный: синий, космический, золотой, лунная,
+            // небесная, бесконечное, звёздные
+            "ый", "ий", "ой", "ая", "яя", "ое", "ее", "ые",
+            // косвенные падежи: глубокого космоса, новому курсу, безоружным,
+            // синих, красную, синюю, в новом, о синем, синей
+            "ого", "его", "ому", "ему", "ым", "им", "ых", "их", "ыми", "ими",
+            "ую", "юю", "ом", "ем", "ей",
+        };
+
+        /// Адъективное слово: прилагательное/причастие в любой падежной форме.
+        public static bool IsAdjectiveWord(string word)
+        {
+            if (string.IsNullOrEmpty(word)) return false;
+            for (int i = 0; i < AdjectiveEndings.Length; i++)
+            {
+                var ending = AdjectiveEndings[i];
+                // Основа короче трёх букв -- это не прилагательное, а короткое
+                // существительное с похожим хвостом (дом, гром, дым).
+                if (word.Length - ending.Length < 3) continue;
+                if (!word.EndsWith(ending, StringComparison.Ordinal)) continue;
+                // «-рий» -- существительные (санаторий, топиарий, сценарий), а
+                // не прилагательные: их слой B склоняет верно («санатория»).
+                if (ending == "ий" && word[word.Length - 3] == 'р') continue;
+                return true;
+            }
+            return false;
+        }
+
+        /// Есть ли в многословном названии адъективное слово. Тогда название
+        /// целиком не склоняется: согласовать прилагательное с существительным
+        /// движок не умеет, а пословное склонение даёт «Космическия стража»,
+        /// «Луннаи логики», «Стальная шкуры».
+        public static bool IsAdjectivePhrase(string text)
+        {
+            if (string.IsNullOrEmpty(text) || text.IndexOf(' ') < 0) return false;
+            var words = text.Split(' ');
+            for (int i = 0; i < words.Length; i++)
+            {
+                var word = words[i].Trim('.', ',', '!', '?', ':', ';', '»', '"', '\'', ')', '(');
+                if (IsAdjectiveWord(word)) return true;
+            }
+            return false;
         }
 
         private static bool IsCyrillic(string word)

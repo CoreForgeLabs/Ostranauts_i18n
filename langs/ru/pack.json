@@ -1182,5 +1182,16 @@
     "Press {G} to bring up your vizor controls. Select the Power visualization.": "Нажмите {0}, чтобы открыть управление визором. Выберите визуализацию питания.",
     "Finished reading ships/{G}": "Прочитан файл корабля {0}",
     "Finished reading data/{G}": "Прочитан файл данных {0}"
-  }
+  },
+  "nameParticles": [
+    "миссис",
+    "мисс",
+    "мистер",
+    "фон",
+    "ван",
+    "дер",
+    "сэр",
+    "доктор",
+    "Мл."
+  ]
 }

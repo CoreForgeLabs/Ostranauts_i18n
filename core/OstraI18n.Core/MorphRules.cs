@@ -125,10 +125,23 @@ namespace OstraI18n.Core
             result = word;
             if (string.IsNullOrEmpty(word) || string.IsNullOrEmpty(caseCode)) return false;
 
+            // Имя собственное отличается от нарицательного не только флагом
+            // вызывающего, но и написанием: правила "proper"/"indeclinable"
+            // в morph_rules.json описывают ФАМИЛИИ (Спенсер Лове, Гюго, Шоу) и
+            // действуют только на слово с заглавной буквы. Без этой проверки
+            // properName=true (приходит от animate -- люди и роботы) морозил и
+            // нарицательные: «море» в дательном оставалось «море» вместо
+            // «морю», «окно» -- «окно» вместо «окну» (дефект D).
+            bool capitalized = char.IsUpper(word[0]);
+
             foreach (var rule in _rules)
             {
                 if (rule.Strip > word.Length) continue;
                 if (!rule.Pattern.IsMatch(word)) continue;
+                // Несклоняемое/собственное правило -- только для слова с
+                // заглавной первой буквы: нарицательное склоняется обычным
+                // правилом ниже.
+                if ((rule.ProperOnly || rule.Indeclinable) && !capitalized) continue;
                 if (rule.ProperOnly && !properName) continue;
 
                 // Несклоняемое имя собственное: форма есть и равна исходному слову,

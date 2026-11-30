@@ -2625,44 +2625,16 @@ namespace OstraI18n
             return msg;
         }
 
-        // Падеж для склеенной фразы: игра подставляет имя предмета в именительном
-        // прямо в предлог ("для Огнетушитель Halvorson"). Склонять целую фразу
-        // резолвер не умеет -- он ищет лемму по всей строке. Поэтому склоняем
-        // пословно, а латиницу, цифры и хвостовую пунктуацию оставляем как есть.
+        // Падеж для склеенной фразы: игра подставляет имя предмета в
+        // именительном прямо в предлог ("для Огнетушитель Halvorson").
+        // Логика -- в ядре (TokenResolver.ResolvePhrase): пословное склонение с
+        // properName=true, чтобы фамилия на -е осталась в именительном.
+        // Раньше этот путь звал 5-арг Resolve (properName=false) и давал
+        // «Спенсера Ловя» вместо «Спенсера Лове»; вынос в ядро заодно делает
+        // этот путь проверяемым тестами ядра.
         private static string ResolvePhrase(string strName, string shortName, string caseCode)
         {
-            if (string.IsNullOrEmpty(strName) || strName.IndexOf(' ') < 0)
-                return LangPack.Resolver.Resolve(strName, shortName, caseCode);
-
-            var words = strName.Split(' ');
-            for (int w = 0; w < words.Length; w++)
-            {
-                string word = words[w];
-                if (word.Length < 2) continue;
-
-                string tail = "";
-                int cut = word.Length;
-                while (cut > 0 && ".!?,:;»\"')".IndexOf(word[cut - 1]) >= 0) cut--;
-                if (cut > 0 && cut < word.Length)
-                {
-                    tail = word.Substring(cut);
-                    word = word.Substring(0, cut);
-                }
-                if (word.Length < 2) continue;
-
-                bool cyrillic = true;
-                for (int c = 0; c < word.Length; c++)
-                {
-                    char ch = word[c];
-                    if ((ch >= 'А' && ch <= 'я') || ch == 'ё' || ch == 'Ё' || ch == '-') continue;
-                    cyrillic = false;
-                    break;
-                }
-                if (!cyrillic) continue;
-
-                words[w] = LangPack.Resolver.Resolve(word, word, caseCode) + tail;
-            }
-            return string.Join(" ", words);
+            return LangPack.Resolver.ResolvePhrase(strName, shortName, caseCode);
         }
 
         private static string ProcessI18nTags(string text, CondOwner subject)
