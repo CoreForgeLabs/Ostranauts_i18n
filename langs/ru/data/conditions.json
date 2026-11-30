@@ -2181,8 +2181,8 @@
     "strDesc": "[us] — торговец на Сан-Диего"
   },
   "IsSanDiegoTraderBingham": {
-    "strNameFriendly": "Торговец Бингэма Сан-Диего",
-    "strDesc": "[us] — торговец Бингэма Сан-Диего"
+    "strNameFriendly": "Торговец Bingham Сан-Диего",
+    "strDesc": "[us] — торговец Bingham Сан-Диего"
   },
   "IsSanDiegoTraderPolaris": {
     "strNameFriendly": "Торговец Polaris Сан-Диего",
@@ -3265,8 +3265,8 @@
     "strDesc": "[us] — соединением."
   },
   "IsKang": {
-    "strNameFriendly": "Канг",
-    "strDesc": "[us] — предмет бренда Канг."
+    "strNameFriendly": "Kang",
+    "strDesc": "[us] — предмет бренда Kang."
   },
   "IsKiosk": {
     "strNameFriendly": "Киоск",
@@ -3382,7 +3382,7 @@
   },
   "IsBCRS": {
     "strNameFriendly": "Относится к BCRS",
-    "strDesc": "[us] [is] в составе БКРС (Цюаньчжань / Кольцевая станция)."
+    "strDesc": "[us] [is] в составе BCRS (Цюаньчжань / Кольцевая станция)."
   },
   "IsEJDR": {
     "strNameFriendly": "Относится к EJDR",
@@ -3433,12 +3433,12 @@
     "strDesc": "[us] [is] изделие военного назначения и потому часто незаконно для гражданского использования."
   },
   "IsMSHG": {
-    "strNameFriendly": "Миньшэн",
-    "strDesc": "[us] — предмет бренда Миньшэн."
+    "strNameFriendly": "Minsheng",
+    "strDesc": "[us] — предмет бренда Minsheng."
   },
   "IsMiura": {
-    "strNameFriendly": "Миура",
-    "strDesc": "[us] — предмет бренда Миура."
+    "strNameFriendly": "Miura",
+    "strDesc": "[us] — предмет бренда Miura."
   },
   "IsMobo": {
     "strNameFriendly": "Материнская плата",
@@ -5159,8 +5159,8 @@
     "strDesc": "[us] — технологический предмет."
   },
   "IsTSDO": {
-    "strNameFriendly": "Тестудо",
-    "strDesc": "[us] — предмет бренда «Тестудо»."
+    "strNameFriendly": "Testudo",
+    "strDesc": "[us] — предмет бренда «Testudo»."
   },
   "IsTudykosaurusTex": {
     "strNameFriendly": "Тудикозавр Тех",
@@ -5299,8 +5299,8 @@
     "strDesc": "[us] — емкость N2."
   },
   "IsVB": {
-    "strNameFriendly": "Ван Бюрен",
-    "strDesc": "[us] — предмет бренда «Ван Бюрен»."
+    "strNameFriendly": "Van Buren",
+    "strDesc": "[us] — предмет бренда «Van Buren»."
   },
   "IsVH": {
     "strNameFriendly": "Ван Хаммел",
@@ -9617,8 +9617,8 @@
     "strNameFriendly": "Макс. изучающих"
   },
   "IsSungura": {
-    "strNameFriendly": "Сунгура",
-    "strDesc": "[us] — продукт бренда «Сунгура»."
+    "strNameFriendly": "Sungura",
+    "strDesc": "[us] — продукт бренда «Sungura»."
   },
   "IsTitanShipyards": {
     "strNameFriendly": "Верфи Титана",
