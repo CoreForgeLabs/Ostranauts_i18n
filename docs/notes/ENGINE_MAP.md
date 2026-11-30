@@ -167,8 +167,23 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 Слои: `TokenResolver`, `PronounForms`, `PrepositionCase`, `PrepositionRules`,
 `WrittenPreposition`, `VerbModifiers`, `TextNormalizer`, `PluralRule`, `MorphRules`,
 `NounFallback`, `GrammarPack`, `PackLoader` — всё в `core/OstraI18n.Core`, без Unity.
+
+### 5.0. Имена собственные: пословное склонение
+
+Игра отдаёт имя NPC одной строкой («Спенсер Лове»), а суффиксное правило работает по
+последнему слову -- без отдельной ветки выходило «к Спенсер Ловю». Поэтому:
+
+- в `morph_rules.json` правило может быть помечено `"proper": true` (действует
+  только в контексте имени) и `"indeclinable": true` (форма равна исходному слову).
+  Так фамилии на -е/-и/-о/-у/-э/-ю (Лове, Гюго, Шоу, Верди) перестали склоняться, а
+  нарицательные с теми же окончаниями склоняются как прежде (море → морю);
+- `TokenResolver.Resolve(..., properName: true)` при имени из нескольких слов склоняет
+  слова по отдельности (`DeclinePhrase`): «к Спенсеру Лове»;
+- вызовы из `Patches.cs` передают `properName = animate`, то есть пословное
+  склонение включается для людей и существ, но не для кораблей и станций.
+
 Данные: `strings.json` (3136 ключей), `verbs.json` (519), `named_forms.json` (1150),
-`morph_rules.json` (8 правил), `cond_names.json`, `pack.json` (`pronounCategories` 22,
+`morph_rules.json` (9 правил), `cond_names.json`, `pack.json` (`pronounCategories` 22,
 `cases` 6, `prepCases` 28, `you`, `adjStems`, `animateConds`, `numeralNouns`,
 `motionVerbs`, `prepVariants`, `dualPrepCases`).
 
@@ -182,7 +197,7 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 
 ## 6. Текст, который игра пишет кодом
 
-- `uiText` (442 записи) и `uiTemplates` (28) в `pack.json`; ловятся в
+- `uiText` (446 записей) и `uiTemplates` (28) в `pack.json`; ловятся в
   `TMP_Text.SetText`/`text` (`UiStrings.Prefix`): точное совпадение → край строки →
   регулярка-шаблон. Непереведённое уходит в `untranslated_dump.txt` с меткой `UI_TEXT:`.
 - `catalog/literals.json` — 2731 запись, **204 approved**: IL-замена `ldstr` на
@@ -191,6 +206,11 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 - `catalog/prefabs.json` — 831 запись, **507 approved**: путь к компоненту префаба →
   ключ строки; применяется на `MaskableGraphic.OnEnable` (`PrefabBinder`), т.е. к префабам,
   которые игра инстанцирует в рантайме.
+- Ярлыки мануалов («Основы», «Безопасность», «Ремонт корпуса», «Консоль навигации»,
+  «Жизнеобеспечение», «Термояд», «Продолжение») -- тоже `uiText`: игра пишет их прямо в
+  `TMP_Text.text` из `DataHandler.dictManPages["Manual Pages"]`. Подписи вкладок --
+  чётные элементы массива, нечётные -- имена папок с картинками, их переводить нельзя.
+
 - `MenuLanguageAstronaut` — пункт «Язык» в меню: подменяет надписи, спрайт астронавта
   (`images/astronaut_<код>.png` либо `astronaut.png`), перезагружает шрифты.
 
@@ -250,25 +270,32 @@ CJK-глифов в паке нет: их закрывают ванильные 
 
 ## 12. Что не покрыто и где ловушки
 
-1. **`interaction_overrides` и `plot_beat_overrides`** применяются игрой **после**
-   нашего префикса (`DataHandler.cs:1137-1144`) и затирают перевод английским (136 значений).
-   Лечится только патчем на конкретный метод применения — пока не сделано.
-2. **`manpages`** — текст страниц мануалов (`DataHandler.dictManPages`, тип
-   `Dictionary<string,string[]>`) вне оверлея: нужен отдельный применитель, текущий умеет
-   только объекты-словари с полями-свойствами.
+1. **`interaction_overrides`** и **`plot_beat_overrides`** применяются игрой **после**
+   нашего префикса (`Generate()` вызывается в начале `AllPostLoadAsync`, строки
+   `DataHandler.cs:1137-1143`). Проверено: 37 записей / 136 значений создают **свои**
+   взаимодействия-клоны (BoopTarget, PLOT…Target); пересечение с нашими 6258 id -- ноль,
+   то есть сейчас ничего не затирается. Если такие клоны когда-нибудь начнём переводить,
+   оверлей придётся применять повторно после `Generate()`, иначе английский победит.
+2. **`dictManPages`** -- не текст для перевода: нечётные элементы массива это имена
+   папок с картинками мануалов, а чётные (подписи вкладок) игра ставит литералом, поэтому
+   их переводит `uiText`. Перевести сам массив нельзя: `GUIMultiSheet` сравнивает подпись
+   с именем префаба и страницы перестанут находиться. Ключи `MANUAL_TAB_*` в `strings.json`
+   (20 штук) игрой не читаются -- исторический мусор ванильной таблицы.
 3. **`guipropmaps`** — `dictGUIPropMap` живёт полем внутри `JsonGUIPM`, а не словарём
    `DataHandler`; оверлею недоступен без спец-кода.
-4. **`blueprints/environments`** (20 описаний) — целая категория вне оверлея.
+4. **`blueprints/environments`** (20 описаний, `JsonEnvironmentMap.strDescription`) --
+   заметки для редактора чертежей, а не текст для игрока: переводить не нужно, поэтому
+   категории в оверлее нет.
 5. **`installables`** — `JsonInstallable` не имеет `strTooltip` (поле объявлено только у
    `Interaction`/`JsonInteraction`, и `Installables.cs` его не читает). Файл убран в
    `langs/ru/data_archived/`, категория исключена из `pack.json`. Мёртвая ветка.
 6. **`tutorial_objectives.json`** (25 записей) — ключи вида C#-выражений, дублируют
    `uiTemplates`; игра их не читает. Кандидат на удаление.
 7. **`attackmodes/shipAttacks`** — категория объявлена, файла нет.
-8. **Склонение имён NPC**: 148 из 1010 фамилий (7,3 %) оканчиваются на е/и/о/у/ю/э и получают
-   неверные падежи через правило `е$` в `morph_rules.json` («к Спенсер Ловю» вместо
-   «к Спенсеру Лове»). Нужен флаг «одушевлённое/имя собственное» в `MorphRules.Rule`
-   (`core/OstraI18n.Core/MorphRules.cs`): сплошное правило на `-е` ломает средний род.
+8. **Склонение имён NPC -- решено** (см. §5.0): фамилии на -е/-и/-о/-у/-э/-ю больше не
+   склоняются, имя перед ними склоняется пословно. Остаточный риск: имя из одного слова с
+   таким окончанием (обращение по фамилии) тоже останется в именительном -- это верно для
+   иностранных фамилий, но неверно для редких русских на -е.
 9. **Текст без перевода**: 39 записей / 76 строк ванильного текста (21 interactions,
    16 conditions, 2 ships); 322 CJK-символа в 12 файлах данных — ванильные, шрифт пака их
    не содержит, но глифы подхватывает цепочка Noto.
@@ -299,3 +326,9 @@ CJK-глифов в паке нет: их закрывают ванильные 
 **Перед коммитом.** `tools/grammar_verify.py`, `tools/token_vocab_check.py`,
 `tools/qa_check_coverage.py`, `tools/validate_content_overlay.py`, `tools/marker_parity.py`,
 `tools/font_coverage.py`; затем `build_release.py` и `tools/deploy_release.ps1`.
+1. **`interaction_overrides`/`plot_beat_overrides`** применяются игрой **после** нашего
+   префикса (`AllPostLoadAsync`, `DataHandler.cs:1137-1143`), потому что сами вызовы
+   `Generate()` стоят в начале этого метода. Проверено: 37 записей/136 значений создают
+   **свои** взаимодействия-клоны (BoopTarget, PLOT…Target), с нашими 6258 id пересечений ноль,
+   так что сейчас ничего не затирается. Если такие клоны когда-нибудь начнём переводить,
+   оверлей придётся применять ещё раз после `Generate()` -- иначе английский победит.
