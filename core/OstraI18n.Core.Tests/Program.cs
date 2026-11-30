@@ -1332,6 +1332,30 @@ static class Program
         }
 
 
+        // (F3) Глагол без парадигмы. Токен, который игра знает как глагол, обязан
+        // иметь русскую парадигму: иначе движок оставит в предложении английскую
+        // форму и напишет «no RU paradigm for verb» только в лог, а игрок увидит
+        // «[us] extols перед [them] достоинства …». Найдено в рантайм-логе на трёх
+        // глаголах из interaction_overrides: opines, extols, instructs.
+        {
+            Console.WriteLine("Глаголы: парадигма для глаголов из interaction_overrides");
+            var verbPack = GrammarPackLoader.Load(System.IO.Path.Combine(langsDir, "ru"));
+            var neededVerbs = new[]
+            {
+                new[] { "opines", "полагает" },
+                new[] { "extols", "превозносит" },
+                new[] { "instructs", "наставляет" },
+            };
+            foreach (var pair in neededVerbs)
+            {
+                True(verbPack.Verbs.ContainsKey(pair[0]), "глагол '" + pair[0] + "' есть в production verbs.json");
+                if (!verbPack.Verbs.ContainsKey(pair[0])) continue;
+                var vb = verbPack.Verbs[pair[0]].Present;
+                True(vb != null && vb.Length >= 6, "глагол '" + pair[0] + "': шесть форм настоящего времени");
+                Eq(vb != null && vb.Length > 2 ? vb[2] : "<null>", pair[1], "глагол '" + pair[0] + "': 3-е лицо ед. числа");
+            }
+        }
+
         Console.WriteLine(failed == 0 ? "ALL PASS" : failed + " FAILED");
         return failed == 0 ? 0 : 1;
     }

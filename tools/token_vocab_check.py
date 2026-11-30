@@ -87,6 +87,20 @@ for root, _, files in os.walk(os.path.join(BASE, "data")):
 if prep_used:
     print("@-сахар (предлог сам задаёт падеж из prepCases):", len(prep_used),
           "токенов; предлогов в таблице:", len(PREPS))
+# 4) Парадигма глагола. Токен, который игра знает как глагол, обязан иметь
+# парадигму в verbs.json: иначе движок оставит в предложении английскую форму
+# и напишет «no RU paradigm for verb» только в лог -- игрок увидит «[us] extols ...».
+GV = os.path.join(CUR_DATA, "tokens", "verbs.json")
+game_verbs = set()
+if os.path.isfile(GV):
+    _raw = io.open(GV, encoding="utf-8-sig", errors="ignore").read()
+    _body = "\n".join(l for l in _raw.splitlines() if not l.strip().startswith("//"))
+    game_verbs = set(re.findall(r'\["([^"]+)"', _body))
+verb_gap = sorted(t for t in used if t in game_verbs and t not in VERBS)
+for t in verb_gap:
+    bad["verb-no-paradigm:" + t].append("verbs.json")
+    bad_note["verb-no-paradigm:" + t] = "глагол игры без русской парадигмы"
+print("глаголов игры:", len(game_verbs), "| без парадигмы:", len(verb_gap))
 print("\nаномалий:", len(bad))
 for t, fs_ in sorted(bad.items(), key=lambda kv: -used[kv[0]])[:15]:
     note = bad_note.get(t)
