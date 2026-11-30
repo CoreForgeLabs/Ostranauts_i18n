@@ -1,0 +1,213 @@
+{
+  "ACTAddConnection": {
+    "strTitle": "Добавить соединение",
+    "strDesc": "[us] [adds] соединение с [them-ins]"
+  },
+  "ACTRemoveConnection": {
+    "strTitle": "Удалить соединение",
+    "strDesc": "[us] [removes] соединение с [them-ins]"
+  },
+  "ACTAddSignal": {
+    "strTitle": "Добавить сигнал",
+    "strDesc": "[us] [adds] сигнал на [them-acc]"
+  },
+  "ACTRemoveSignal": {
+    "strTitle": "Удалить сигнал",
+    "strDesc": "[us] [removes] сигнал с [them-gen]"
+  },
+  "ACTBash": {
+    "strTitle": "Ударить",
+    "strDesc": "[us] [is.aux] ударить [them].",
+    "strTooltip": "Ухудшает состояние цели, пока та не будет повреждена или уничтожена."
+  },
+  "ACTBashBig": {
+    "strTitle": "Ударить",
+    "strDesc": "[us] [is.aux] сильно ударить [them].",
+    "strTooltip": "Ухудшает состояние цели, пока та не будет повреждена или уничтожена."
+  },
+  "ACTBashAllow": {
+    "strTitle": "Ударить",
+    "strDesc": "[us] [bashes] [them]."
+  },
+  "ACTBashAllowStrong": {
+    "strTitle": "Ударить (сильно)",
+    "strDesc": "[us] [whales] [them]."
+  },
+  "BlowDust": {
+    "strTitle": "Сдуть пыль",
+    "strDesc": "[us] [blows] пыль из [them-gen]."
+  },
+  "ACTCancelTaskThem": {
+    "strTitle": "Отменить задачи",
+    "strDesc": "[us] [cancels] задачи для [them-gen]."
+  },
+  "ACTChairSit": {
+    "strTitle": "Сесть",
+    "strDesc": "[us] [intends] сесть на [them-acc].",
+    "strTooltip": "Садится."
+  },
+  "ACTChairSitAllow": {
+    "strTitle": "Сидит",
+    "strDesc": "[us] [sits] на [them-acc]."
+  },
+  "ACTChairSitCancel": {
+    "strTitle": "Встать",
+    "strDesc": "[us] [stops] сидеть."
+  },
+  "ACTChairSitEnd": {
+    "strTitle": "Встать",
+    "strDesc": "[us] [stops] сидеть."
+  },
+  "ACTChairSitSecure": {
+    "strTitle": "Сесть",
+    "strDesc": "[us] [intends] сесть на [them-acc] и надёжно пристегнуться.",
+    "strTooltip": "Садится и надёжно пристёгивается."
+  },
+  "ACTChairSitSecureAllow": {
+    "strTitle": "Сидит",
+    "strDesc": "[us] [is.aux] в надёжном положении, сидя на [them-acc]."
+  },
+  "ACTChairSitSecureCancel": {
+    "strTitle": "Встаёт",
+    "strDesc": "[us] [unfastens] и [stops] сидеть."
+  },
+  "ACTChairSitSecureEnd": {
+    "strTitle": "Встаёт",
+    "strDesc": "[us] [unfastens] и [stops] сидеть."
+  },
+  "ACTKioskUseNPC": {
+    "strTitle": "Воспользоваться услугой",
+    "strDesc": "[us] [uses] услуги [them-gen].",
+    "strTooltip": "Пользуется услугой киоска."
+  },
+  "ACTKioskUseNPCAllow": {
+    "strTitle": "Пользуется услугой",
+    "strDesc": "[us] [is] в процессе использования [them]."
+  },
+  "ACTKioskUseNPCCancel": {
+    "strTitle": "Завершение",
+    "strDesc": "[us] [stops] использовать [them]."
+  },
+  "ACTKioskUseNPCEnd": {
+    "strTitle": "Завершение",
+    "strDesc": "[us] [stops] использовать [them]."
+  },
+  "ACTCrate01Scrap": {
+    "strTitle": "Вскрыть",
+    "strDesc": "[us] [is] в подготовке к вскрытию [them].",
+    "strTooltip": "Уничтожает контейнер, чтобы добраться до содержимого."
+  },
+  "ACTCrate01ScrapAllow": {
+    "strTitle": "Вскрыть ящик",
+    "strDesc": "[us] [cuts] [them], чтобы вскрыть."
+  },
+  "ACTCrate01ScrapFinish": {
+    "strTitle": "Завершить вскрытие ящика",
+    "strDesc": "[us] [finishes] вскрытие [them]."
+  },
+  "ACTDebugTEMP": {
+    "strTitle": "Устранить ошибки",
+    "strDesc": "[us] [is] в подготовке к устранению [them-pos] ошибок.",
+    "strTooltip": "Запускает отладку и диагностику, вычищая ошибки из софта цели."
+  },
+  "ACTDebugTEMPAllow": {
+    "strTitle": "Устранение ошибок на TEMP",
+    "strDesc": "[us] [debugs] [them-pos] ошибки."
+  },
+  "ACTDebugFinish": {
+    "strTitle": "Завершить устранение ошибок",
+    "strDesc": "У [us-gen] больше не [has.qual] ошибок."
+  },
+  "ACTDecorAdmire": {
+    "strTitle": "Полюбоваться",
+    "strDesc": "[us] [spends] некоторое время, любуясь изящными деталями [them].",
+    "strTooltip": "Попытаться поднять настроение, любуясь красотой. Объект должен быть установлен."
+  },
+  "ACTDecorAdmireAllow": {
+    "strTitle": "Восхищение",
+    "strDesc": "[us] [admires] [them] и [us-appreciates] его эстетические качества."
+  },
+  "ACTDecorAdmireFinish": {
+    "strDesc": "[them] [finishes] любоваться [us]."
+  },
+  "ACTDecorAdmireDenyCooldown": {
+    "strDesc": "[them] [looks] на [us-acc], но [doesn't] наслаждаться эстетикой в данный момент. Может, позже."
+  },
+  "ACTDenyTired": {
+    "strTitle": "Отказ: усталость",
+    "strDesc": "[us] [is] в состоянии слишком сильной усталости, чтобы делать это."
+  },
+  "ACTDestroySelf": {
+    "strTitle": "Начать самоуничтожение",
+    "strDesc": "[us] [is] на грани уничтожения."
+  },
+  "ACTDestroySelfAllow": {
+    "strTitle": "Уничтожить себя",
+    "strDesc": "[us] [is.cop] в хлам."
+  },
+  "ACTDismantleTEMP": {
+    "strTitle": "Разобрать",
+    "strDesc": "[us] [is.aux] разбирать [them].",
+    "strTooltip": "Аккуратно разбирает предмет, чтобы выжать максимум лома. Внимание: разборка обычно необратима."
+  },
+  "ACTDismantleTEMPAllow": {
+    "strTitle": "Разборка",
+    "strDesc": "[us] [dismantles] [them]."
+  },
+  "ACTDismantleNoSparksTEMP": {
+    "strTitle": "Разобрать",
+    "strDesc": "[us] [is.aux] разбирать [them].",
+    "strTooltip": "Аккуратно разбирает предмет, чтобы выжать максимум пользы. Внимание: разборка обычно необратима."
+  },
+  "ACTDismantleNoSparksTEMPAllow": {
+    "strTitle": "Разборка",
+    "strDesc": "[us] [dismantles] [them]."
+  },
+  "ACTFeedItem": {
+    "strTitle": "Доставить",
+    "strDesc": "[us] [is.aux] доставить детали для [them-gen]: [object]"
+  },
+  "ACTDispenseLiquid": {
+    "strTitle": "Налить жидкость",
+    "strDesc": "[us] [is.aux] налить жидкость из [them-gen].",
+    "strTooltip": "Наливает жидкость в переносной водонепроницаемый контейнер."
+  },
+  "ACTDispenseLiquidAllow": {
+    "strTitle": "Налив",
+    "strDesc": "[us] [pours] жидкость в [them]."
+  },
+  "ACTExcerciseSimple": {
+    "strTitle": "Тренировка",
+    "strDesc": "[us] [intends] тренироваться с помощью [them-gen].",
+    "strTooltip": "Тренируется, пока не устанет, не перегреется или не решит остановиться.\nЧтобы противостоять атрофии без лекарств, нужны два часа тренировок в день."
+  },
+  "ACTExcerciseTreadmillDo": {
+    "strTitle": "Тренировка",
+    "strDesc": "[us] [exercises] на [them-acc]."
+  },
+  "ACTExcerciseTreadmillDoHot": {
+    "strTitle": "Интенсивная тренировка",
+    "strDesc": "[us] [exercises] на [them-acc], изнывая от жары."
+  },
+  "ACTDenyExerciseTreadmillTired": {
+    "strTitle": "Отказ: усталость или перегрев",
+    "strDesc": "[us] [is] в слишком паршивом состоянии, чтобы этим заниматься. [them] переходит в режим ожидания."
+  },
+  "ACTExcerciseStrengthTrainerDo": {
+    "strTitle": "Тренировка",
+    "strDesc": "[us] [exercises] на [them-acc]."
+  },
+  "ACTExcerciseStrengthTrainerDoHot": {
+    "strTitle": "Интенсивная тренировка",
+    "strDesc": "[us] [exercises] на [them-acc], ощущая жар."
+  },
+  "ACTDenyExerciseStrengthTrainerTired": {
+    "strTitle": "Отказ: нет сил",
+    "strDesc": "[us] [is] в слишком паршивом состоянии, чтобы этим заниматься. [them] переходит в режим ожидания."
+  },
+  "ACTFloorGrate01Patch": {
+    "strTitle": "Заплатка",
+    "strDesc": "[us] [starts] латать дыру в [them].",
+    "strTooltip": "Ставит заплатку, чтобы быстро устранить утечки газа."
+  }
+}
