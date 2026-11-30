@@ -1,0 +1,301 @@
+# Карта движка: Ostranauts ↔ OstraI18n
+
+Документ отвечает на вопрос «куда смотреть, если строка не перевелась». Он описывает
+**только устройство**: где мод цепляется за игру, что куда кладёт, что уже мертво.
+Правила языка — в [GRAMMAR_RULES.md](GRAMMAR_RULES.md), результаты аудита —
+в [ОТЧЁТ.md](../../ПРАВКА/_аудит/ОТЧЁТ.md). Правило поддержки: меняешь код или
+состав пака — правишь этот файл тем же коммитом.
+
+## 1. Что с чем стыкуется
+
+| слой | версия |
+| --- | --- |
+| игра | Unity **6000.3.27**, сборка логики — `Assembly-CSharp.dll` |
+| загрузчик | BepInEx **5.4.23.5** (`Release_v5`) и **6** (`Release_v6`) — два одинаковых DLL из одного исходника |
+| патчи | HarmonyX (`new Harmony(GUID)`, 47 патчей основной таблицы + 19 точечных хуков в своих классах) |
+| мод | `plugin/OstraI18n` (netstandard2.1) + `core/OstraI18n.Core` (чистая логика, тестируется без Unity) |
+
+Исходники: `plugin/OstraI18n/*.cs` (19 файлов), `core/OstraI18n.Core/*.cs` (16).
+Данные пака: `langs/<код>/`, каталоги подмены литералов: `catalog/` в корне репозитория.
+Сборка релиза: `build_release.py` в корне (не `tools/build_release.py` — тот устарел и в архиве).
+
+## 2. Порядок загрузки (`Plugin.Awake`)
+
+Порядок обязателен: каждый следующий шаг читает то, что подготовил предыдущий.
+
+1. `AutoLoadSave.Start` — сервисный автозагрузка по флагу `autoload.flag` (работает даже при выключенном моде).
+2. `LangPack.Load(DataDir, Language, FormalYou)` — чтение пака. Ошибка здесь выключает мод целиком.
+3. `PatchRunner.ApplyAll` — 47 патчей (см. §3). Отсутствующий метод игры = `MISSING … patch skipped, vanilla kept`, мод продолжает работать.
+4. `VersionGuard` — SHA1 от `Assembly-CSharp.dll` в `last_hash.txt`; смена хэша = предупреждение (игра обновилась).
+5. `I18n.Init` → `LiteralPatcher` (если в `catalog/literals.json` есть approved-записи) → `PrefabBinder`.
+6. `ContentOverlay.Init` — вешает префикс на `DataHandler.AllPostLoadAsync`; сама применяется позже, когда игра построит словари.
+7. `ManualAssets.Init`, `ImagePatcher.Init`, `TransitLabels.Init`, `MenuLanguageAstronaut.Init`.
+8. `FontManager.Init` приезжает из `MenuLanguageAstronaut`/`Patches` уже после готовности TMP: грузит шрифты пака, включает `FontCoverage`, `UiStrings`, `UiStrings.InitPrefabText`.
+9. При `Diagnostics = true` — фоновый поток `Orchestrator` с самотестами (см. §11).
+
+## 3. Точки перехвата в игре
+
+### 3.1. Основная таблица (`Plugin.cs`, `PatchRunner.ApplyAllCore`)
+
+| цель игры | хук | зачем |
+| --- | --- | --- |
+| `Localisation.Get` | postfix | главный словарь игры: подстановка `strings.json` по ключу |
+| `DataHandler.UnpackTokens` | postfix | до-разбор токенов в описаниях предметов/условий |
+| `DataHandler.PrepareToken` | prefix | сахар `[us@у]`: падеж подставляется до ванильного разбора (иначе `@` выкидывается как «token made without output») |
+| `GrammarUtils.Verb` | prefix | формы глаголов из `verbs.json` |
+| `GrammarUtils.AttemptSubstitution` | prefix | подстановка токенов до ванильной логики |
+| `GrammarUtils.GetInflectedString` | prefix + postfix | единственный метод, возвращающий готовую строку: сюда вешаются текстовые правила пака |
+| `GrammarUtils.AttemptProperName` | prefix | имена собственные: `named_forms.json`, `morph_rules.json` |
+| `DataHandler.GetString` | postfix | вторая дверь к строкам (часть UI идёт мимо `Localisation.Get`) |
+| `TMPro.TMP_Settings.get_instance` | postfix | подмена шрифта TMP на пак-шрифт |
+| `GUIDuties.SetCrew`, `GUIChargenBody.Awake` | postfix | подписи в окне распределения обязанностей и в создании персонажа |
+| `GUIData.Init` | postfix | инициализация словарей UI |
+| `Objective.MakeTutorialObjective` | postfix | заголовки/описания целей, которые игра пишет кодом |
+| `ObjectivePanel.CompleteObjective / SetData / RefreshText`, `ObjectivePlotPanel.SetData` | postfix | панель целей |
+| `ShipBroker.DerelictShipEntry.SetData` | postfix | карточка брошенного корабля у брокера |
+| `MFD.MFDPage.UpdateDisplay`, `MFD.GUIMFDDisplay.ShowMenu` | prefix/postfix | MFD-экраны (Title/Left/Right) |
+| `NavStation.NavModBase.Start`, `NavStation.GUIMessageDisplay.PreSetup/Update/AddMessage` | postfix/prefix | навигационная станция и лента сообщений |
+| `ShipMarket.GetMarketDescription` | postfix | описание рынка |
+| `Core.Tutorials.RestoreNavStation.OnQuickActionButton` | postfix | кнопка быстрого действия в туториале |
+| `ObjectiveTracker.LoadObjectives` | postfix | загрузка целей из сейва |
+| `Interaction.ApplyEffects` | prefix + postfix | тексты последствий взаимодействий |
+| `Interaction.FailReasons` | postfix | причины отказа |
+| `Ledger.RecordTransaction` | prefix | проводки в журнале |
+| `GUIPAXIntro.Show`, `GUIChargenCareer.PageEvent` | postfix | вступление и карьерные страницы |
+| `GUIRosterRow.SetOwner` | postfix | строка росписи экипажа |
+| `Ship.LogGetHeader`, `ShipStatus.PrintStatus` | postfix | судовой журнал и статус |
+| `GUITooltip2.SetToolTip` / `SetToolTip_1` | prefix | подсказки (обе перегрузки) |
+| `GUITooltip.TooltipTextFormat4` | postfix | форматирование подсказок |
+| `GUIPDA.ShowJobPaintUI` | postfix | покраска корпуса в ПДА |
+| `CondOwner.AddCO / DropCO / LogMessage` | prefix/postfix | сообщения о состояниях (в них живут `[us]/[them]`) |
+| `GUIReactor.Awake`, `GUISaveIndicator.EstablishSave/Reset` | postfix | индикатор сохранения |
+| `GUIGameCredits.Init` | postfix | титры — текст берётся из `data/credits.json` выбранного языка |
+
+### 3.2. Хуки вне таблицы (в своих классах)
+
+| цель | файл | назначение |
+| --- | --- | --- |
+| `DataHandler.AllPostLoadAsync` | `ContentOverlay.cs`, `ManualAssets.cs` | оверлей данных **до** построения словоформ |
+| `DataHandler.LoadPNG`, `DataHandler.Init`, `MainMenu.Init` | `ImagePatcher.cs` | подмена картинок до первого кадра |
+| `GUIManual.Init`, `GUIManual.SetPage(string)`, `SetPage(int)`, `Application.OpenURL` | `ManualAssets.cs` | страницы мануалов и ссылки внутри них |
+| `JsonTransitConnection.get_strLabelNameOptional`, `GUITransitOKLG.SetData`, `GUITransit.SetData` | `TransitLabels.cs` | подписи транзитных соединений |
+| `TMP_Text.SetText`, `set_text`, `TMP_Text.OnEnable`, `UI.Text.OnEnable` | `UiStrings.cs` | перевод текста, который игра пишет кодом (`uiText`/`uiTemplates`) |
+| то же (`SetText`/`set_text`) | `FontCoverage.cs` | шрифт целиком, если глифы отсутствуют |
+| `MaskableGraphic.OnEnable` | `PrefabBinder.cs` | привязка префабов из `catalog/prefabs.json` |
+| методы из `catalog/literals.json` | `LiteralPatcher.cs` | IL-транспайлер: `ldstr` → `I18n.Get(ключ)` |
+
+## 4. Контент-оверлей: данные игры без копирования файлов
+
+Принципиальное решение: **ничего не пишется в `StreamingAssets`**. Мод ждёт, пока игра
+загрузит свои JSON, и подменяет значения **полей уже загруженных объектов**.
+
+- Таблица `overlay.categoryToField` в `pack.json` (25 категорий) переводит папку игры в
+  имя публичного статического словаря `DataHandler`.
+- Таблица `overlay.translatableFields` (22 поля) — белый список: `strTitle`, `strDesc`,
+  `strTooltip`, `strNameFriendly`, `strNameShort`, `strFriendlyName`, `strArticleBody`,
+  `strArticleTitle`, `strNodeLabel`, `strBody`, `strDescription`,
+  `strRequirementDescription`, `strFriendlyDescription`, `description`,
+  `strTutorialKey`, `strColonyName`, `strMetonym`, `designation`, `model`, `make`,
+  `origin`, `aPhaseTitles`.
+- Файл пака: `langs/<код>/data/<категория с «/»→«_»>.json`; внутри — `id` → объект с переводимыми полями.
+- Применение (`ContentOverlay.ApplyCategory`): id должен существовать в словаре игры,
+  иначе это **сирота** (счётчик + имя в лог). Поле ставится только если оно есть,
+  публичное и доступно на запись; `string` и `string[]` — единственные поддерживаемые типы.
+  **Полей-полей (public field) применить нельзя, только свойства** — из-за этого
+  категории вроде `guipropmaps` в оверлей не входят.
+- После применения: `ApplyNameLists` (списки имён) и `RebuildInflections`
+  (повторно `UnpackTokens`, `PrepareConditionDescriptions`, `PrepareInteractionInflections`),
+  затем сверка `Applied` с `langs/<код>/baseline.json` (падение ниже 90 % — предупреждение).
+
+### 4.1. Категории
+
+| категория игры | словарь `DataHandler` | файл данных |
+| --- | --- | --- |
+| `interactions` | `dictInteractions` | `interactions.json` |
+| `careers` | `dictCareers` | `careers.json` |
+| `conditions` | `dictConds` | `conditions.json` |
+| `pda_apps` | `dictPDAAppIcons` | `pda_apps.json` |
+| `cooverlays` | `dictCOOverlays` | `cooverlays.json` |
+| `condowners` | `dictCOs` | `condowners.json` |
+| `ledgerdefs` | `dictLedgerDefs` | `ledgerdefs.json` |
+| `pledges` | `dictPledges` | `pledges.json` |
+| `slots` | `dictSlots` | `slots.json` |
+| `headlines` | `dictHeadlines` | `headlines.json` |
+| `plots` | `dictPlots` | `plots.json` |
+| `market/CoCollections` | `dictSupersTemp` | `market_CoCollections.json` |
+| `ads` | `dictAds` | `ads.json` |
+| `rooms` | `dictRoomSpecsTemp` | `rooms.json` |
+| `jobitems` | `dictJobitems` | `jobitems.json` |
+| `racing/tracks` | `dictRaceTracks` | `racing_tracks.json` |
+| `context` | `dictContext` | `context.json` |
+| `racing/leagues` | `dictRacingLeagues` | `racing_leagues.json` |
+| `info` | `dictInfoNodes` | `info.json` |
+| `market/Production` | `dictProductionMaps` | `market_Production.json` |
+| `tips` | `dictTips` | `tips.json` |
+| `attackmodes/coAttacks` | `dictAModes` | `attackmodes_coAttacks.json` |
+| `attackmodes/shipAttacks` | `dictShipAttacks` | **файла нет** — категория объявлена, но пуста |
+| `ships` | `dictShips` | `ships.json` |
+| `homeworlds` | `dictHomeworlds` | `homeworlds.json` |
+
+Встроенный дефолт кода (`DefaultCategoryToField`) содержит ещё `installables → dictInstallables`;
+в `pack.json` его нет, и это осознанно (см. §12). Файлы данных вне оверлея:
+`credits.json` (титры), `transit_labels.json` (транзит), `tutorial_objectives.json`
+(мёртв, см. §12), `glossary.json` (справочник терминов для людей и валидаторов,
+игра его не читает), `retry_queue.json` и `test_interactions.json` — рабочие файлы пайплайна.
+
+### 4.2. Списки имён
+
+`names_first.json`, `names_last.json`, `names_full.json`, `names_robots.json`,
+`names_ship*` — кладутся в соответствующие словари игры построчно (`LoadSimpleNameList`);
+формат «имя, род» или просто «имя». Именно эти словари кормят `AttemptProperName`
+при склонении имён NPC.
+
+## 5. Грамматика: путь строки
+
+```
+Localisation.Get / DataHandler.GetString
+        │  strings.json: ключ → русская строка с токенами [us] [is] [has] <verb:…> <nom|…>…
+        ▼
+GrammarUtils.GetInflectedString  ← prefix: текстовые правила пака (предлоги, пунктуация)
+        │                       ← postfix: чистка результата
+        ▼
+UnpackTokens → PrepareToken (prefix @-сахар) → AttemptSubstitution/Verb (prefix)
+        ▼
+AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFallback (core)
+```
+
+Слои: `TokenResolver`, `PronounForms`, `PrepositionCase`, `PrepositionRules`,
+`WrittenPreposition`, `VerbModifiers`, `TextNormalizer`, `PluralRule`, `MorphRules`,
+`NounFallback`, `GrammarPack`, `PackLoader` — всё в `core/OstraI18n.Core`, без Unity.
+Данные: `strings.json` (3136 ключей), `verbs.json` (519), `named_forms.json` (1150),
+`morph_rules.json` (8 правил), `cond_names.json`, `pack.json` (`pronounCategories` 22,
+`cases` 6, `prepCases` 28, `you`, `adjStems`, `animateConds`, `numeralNouns`,
+`motionVerbs`, `prepVariants`, `dualPrepCases`).
+
+### 5.1. Журнал и лог-сообщения
+
+Порядок обработки строки лога: точное совпадение по `strings.json` →
+`ApplyLogTemplates` (`_logSentencePatterns` в `Patches.cs`, затем `pack.json→logTemplates`,
+оба через `ProcessI18nTags`) → `ApplyStringFragments` (обычный `string.Replace`,
+**токены в значениях фрагментов не раскрываются**) → пост-проход « no longer ».
+Практический вывод: в шаблон можно ставить токены, во фрагмент — нельзя.
+
+## 6. Текст, который игра пишет кодом
+
+- `uiText` (442 записи) и `uiTemplates` (28) в `pack.json`; ловятся в
+  `TMP_Text.SetText`/`text` (`UiStrings.Prefix`): точное совпадение → край строки →
+  регулярка-шаблон. Непереведённое уходит в `untranslated_dump.txt` с меткой `UI_TEXT:`.
+- `catalog/literals.json` — 2731 запись, **204 approved**: IL-замена `ldstr` на
+  `I18n.Get(ключ)` в конкретном методе игры (`methodKey`), по порядковому номеру литерала.
+  Это последний резерв для строк, у которых нет ни ключа, ни `uiText`.
+- `catalog/prefabs.json` — 831 запись, **507 approved**: путь к компоненту префаба →
+  ключ строки; применяется на `MaskableGraphic.OnEnable` (`PrefabBinder`), т.е. к префабам,
+  которые игра инстанцирует в рантайме.
+- `MenuLanguageAstronaut` — пункт «Язык» в меню: подменяет надписи, спрайт астронавта
+  (`images/astronaut_<код>.png` либо `astronaut.png`), перезагружает шрифты.
+
+## 7. Картинки и мануалы
+
+- `ImagePatcher`: префикс на `DataHandler.LoadPNG` ищет файл в `langs/<код>/images/`
+  и отдаёт его вместо ванильного; постфикс `DataHandler.Init` наполняет кэш картинок UI.
+  `MainMenu.Init` → `ReloadButtonsLive` пересобирает `MainMenu.dictTextures` из
+  `GUIBtn*.png` — **без null-guard**, поэтому все 8 файлов кнопок обязаны лежать в паке.
+- `ManualAssets` патчит **ассеты/префабы мануалов** (`WaitForManualPrefabs`, `aPages`,
+  подмена `RawImage`), а не текст `manpages.json`. Текстовые страницы мануалов
+  (`DataHandler.dictManPages["Manual Pages"]`) мод пока **не переводит** — см. §12.
+
+## 8. Шрифты
+
+`FontManager` конвертирует TTF/OTF из `langs/<код>/fonts/` в динамические TMP-ассеты
+(обычный + полужирный). Вызывается из `FontFallback.AfterSettingsInit` — постфикса на
+`TMP_Settings.get_instance`, то есть шрифты грузятся уже при готовом TMP; оттуда же
+включаются `FontCoverage` и `UiStrings`.
+`FontCoverage` постфиксом на `SetText`/`text` переводит надпись целиком на шрифт пака,
+если в игровом шрифте нет нужных глифов (чтобы слово не собиралось из двух гарнитур).
+`FontFallback.EnsureCyrillicFont(text)` — точечная версия того же: ставит шрифт пака
+конкретной надписи (`Patches.cs`, `MenuLanguageAstronaut.cs`).
+CJK-глифов в паке нет: их закрывают ванильные `NotoSansSC/NotoSansGC/NotoSansJP-HK`.
+`FontDiag` включается файлом `i18n_fontdiag.flag` рядом с плагином и пишет `fontprobe.txt`.
+
+## 9. Транзит
+
+`TransitLabels` читает `langs/<код>/data/transit_labels.json` (генерируется
+`tools/gen_transit_labels.py` из ванильного `transit/transit.json`) и подставляет подписи
+в `JsonTransitConnection.strLabelNameOptional`, `GUITransitOKLG.SetData`, `GUITransit.SetData`.
+
+## 10. Язык как переключаемая сущность
+
+`LangPack` читает `langs/languages.json` (список языков), `langs/<код>/meta.json`
+(название, автор, спрайт), данные пака. `MenuLanguageAstronaut` меняет язык без перезапуска:
+перезагружает пак, шрифты, спрайты меню и титры (`data/credits.json` берётся по коду языка,
+не хардкодом `ru`). Английский — «пустой» пак: оверлей и строки не применяются.
+
+## 11. Диагностика (`Diagnostics = true` в `BepInEx/config/com.coreforge.ostra.i18n.cfg`)
+
+| файл | что внутри |
+| --- | --- |
+| `selftest_static.txt` | проверки токенов/словарей без игры |
+| `selftest_live.txt` | живой прогон через методы игры |
+| `selftest_conditions.txt`, `selftest_data.txt` | условия и данные оверлея |
+| `modprobe.txt` | реально ли мод переопределил строки игры |
+| `fontprobe.txt` | какие глифы отсутствуют, какой шрифт активен |
+| `untranslated_dump.txt` | непереведённое: `UI_TEXT:`, `LOG:`, ключи без перевода |
+| `ui_fit_report.txt` | переполнения RectTransform (`OVERFLOW`) и авто-уменьшение шрифта |
+| `start_marker.txt` | что `Start()` дошёл до конца |
+
+В релизе диагностика **выключена**: `tools/deploy_release.ps1` ставит `Diagnostics = false`,
+удаляет `autoload.flag` и `.txt`-отчёты, чистит файлы, которых нет в payload,
+и сверяет SHA-256 установленного DLL с собранным. Отладочный `tools/deploy.ps1` наоборот
+включает диагностику — им ставить релиз нельзя.
+
+## 12. Что не покрыто и где ловушки
+
+1. **`interaction_overrides` и `plot_beat_overrides`** применяются игрой **после**
+   нашего префикса (`DataHandler.cs:1137-1144`) и затирают перевод английским (136 значений).
+   Лечится только патчем на конкретный метод применения — пока не сделано.
+2. **`manpages`** — текст страниц мануалов (`DataHandler.dictManPages`, тип
+   `Dictionary<string,string[]>`) вне оверлея: нужен отдельный применитель, текущий умеет
+   только объекты-словари с полями-свойствами.
+3. **`guipropmaps`** — `dictGUIPropMap` живёт полем внутри `JsonGUIPM`, а не словарём
+   `DataHandler`; оверлею недоступен без спец-кода.
+4. **`blueprints/environments`** (20 описаний) — целая категория вне оверлея.
+5. **`installables`** — `JsonInstallable` не имеет `strTooltip` (поле объявлено только у
+   `Interaction`/`JsonInteraction`, и `Installables.cs` его не читает). Файл убран в
+   `langs/ru/data_archived/`, категория исключена из `pack.json`. Мёртвая ветка.
+6. **`tutorial_objectives.json`** (25 записей) — ключи вида C#-выражений, дублируют
+   `uiTemplates`; игра их не читает. Кандидат на удаление.
+7. **`attackmodes/shipAttacks`** — категория объявлена, файла нет.
+8. **Склонение имён NPC**: 148 из 1010 фамилий (7,3 %) оканчиваются на е/и/о/у/ю/э и получают
+   неверные падежи через правило `е$` в `morph_rules.json` («к Спенсер Ловю» вместо
+   «к Спенсеру Лове»). Нужен флаг «одушевлённое/имя собственное» в `MorphRules.Rule`
+   (`core/OstraI18n.Core/MorphRules.cs`): сплошное правило на `-е` ломает средний род.
+9. **Текст без перевода**: 39 записей / 76 строк ванильного текста (21 interactions,
+   16 conditions, 2 ships); 322 CJK-символа в 12 файлах данных — ванильные, шрифт пака их
+   не содержит, но глифы подхватывает цепочка Noto.
+10. **Картинки**: 39 файлов пака байт-в-байт равны ванильным (33 `manuals/DecorPosters/*` —
+    11 мотивов × 3 размера, обложка CO2, «Coming Soon»), часть с английским текстом;
+    2 мануала на неверном холсте (`Ayotimiwa Salvage License Notice/000.png` 1024×1536,
+    `DON'T CRASH/000.png` 1211×1600 при ванильных 1582×2048);
+    `GUIBtnCredits*.png` 94×45 против ванильных 84×42.
+
+## 13. Рецепты
+
+**Новая категория оверлея.** Проверить, что словарь игры — `Dictionary<string, T>` и
+переводимые поля — свойства `string`/`string[]`; добавить пару в
+`pack.json.overlay.categoryToField` (код читает именно его, дефолт в `ContentOverlay.cs`
+только запасной); положить `langs/<код>/data/<категория>.json`; прогнать
+`tools/validate_content_overlay.py` — он ловит сирот, дубли и `ru == en`.
+
+**Новый токен.** Логику — в `core/OstraI18n.Core` (`TokenResolver`/`GrammarPack`),
+хук — в таблицу `PatchRunner`, правило — в `docs/notes/GRAMMAR_RULES.md`, проверку —
+в `tools/grammar_verify.py` и `tools/token_vocab_check.py`.
+
+**Новая строка интерфейса.** Сначала `uiText` (точно), потом `uiTemplates` (шаблон),
+потом `catalog/literals.json` (IL), в крайнем случае — префикс на конкретный метод игры.
+
+**Строка лога.** Точное совпадение в `strings.json`; если в строке переменная часть —
+шаблон в `_logSentencePatterns` (`Patches.cs`) с токенами, потому что фрагменты токены не раскрывают.
+
+**Перед коммитом.** `tools/grammar_verify.py`, `tools/token_vocab_check.py`,
+`tools/qa_check_coverage.py`, `tools/validate_content_overlay.py`, `tools/marker_parity.py`,
+`tools/font_coverage.py`; затем `build_release.py` и `tools/deploy_release.ps1`.
