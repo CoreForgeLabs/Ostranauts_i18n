@@ -1,6 +1,6 @@
 {
   "DcMerga01": {
-    "strDesc": "[us] [is] равнодушен[us-endsadj] к экзистенциально особенному.",
+    "strDesc": "[us] не [feels] ничего экзистенциально особенного.",
     "strNameFriendly": "Мерга: Незамеченная"
   },
   "DcMerga02": {
@@ -41,7 +41,7 @@
   },
   "DcPain01": {
     "strDesc": "[us] [notices] легкую боль.",
-    "strNameFriendly": "Легкая боль"
+    "strNameFriendly": "Лёгкая боль"
   },
   "DcPain02": {
     "strDesc": "[us] [experiences] слабую боль.",
@@ -160,16 +160,16 @@
     "strNameFriendly": "Нет яда"
   },
   "DcPoison02": {
-    "strDesc": "[us] [has] легкое отравление.",
-    "strNameFriendly": "Легкое отравление"
+    "strDesc": "[us] [has] лёгкое отравление.",
+    "strNameFriendly": "Лёгкое отравление"
   },
   "DcPoison03": {
     "strDesc": "[us] [has] умеренное отравление.",
     "strNameFriendly": "Умеренное отравление"
   },
   "DcPoison04": {
-    "strDesc": "[us] [has] тяжелое отравление.",
-    "strNameFriendly": "Тяжелое отравление"
+    "strDesc": "[us] [has] тяжёлое отравление.",
+    "strNameFriendly": "Тяжёлое отравление"
   },
   "DcPoison05": {
     "strDesc": "[us] [was] отравлен насмерть.",
@@ -324,7 +324,7 @@
     "strNameFriendly": "Рекорд: Уровень 9"
   },
   "DcRecHighScore10": {
-    "strDesc": "!!! РЕКОРД: УРОВЕНЬ 10!!! Кто-то прошел игру, преодолев уровень 10! !!!***!!!",
+    "strDesc": "!!! РЕКОРД: УРОВЕНЬ 10!!! Кто-то прошёл игру, преодолев уровень 10! !!!***!!!",
     "strNameFriendly": "Рекорд: Уровень 10"
   },
   "DcSatiety01": {
@@ -336,7 +336,7 @@
     "strNameFriendly": "Сытость"
   },
   "DcSatiety03": {
-    "strDesc": "[us] [feels], что объелся, и больше не может есть.",
+    "strDesc": "[us] [feels], что объе[us-endsrefl], и больше не [can] есть.",
     "strNameFriendly": "Переедание"
   },
   "DcSatiety04": {
@@ -605,128 +605,128 @@
     "strNameFriendly": "Тренировка: Неподготовленность 75%"
   },
   "PDAToggleExteriors": {
-    "strDesc": "Включает переключение экстерьеров PDA.",
-    "strNameFriendly": "(PDA) Переключатель: Экстерьеры"
+    "strDesc": "Включает переключение экстерьеров КПК.",
+    "strNameFriendly": "(КПК) Переключатель: Экстерьеры"
   },
   "PDAToggleCeiling": {
-    "strDesc": "Включает переключение потолков PDA.",
-    "strNameFriendly": "(PDA) Переключатель: Потолки"
+    "strDesc": "Включает переключение потолков КПК.",
+    "strNameFriendly": "(КПК) Переключатель: Потолки"
   },
   "PDATogglePower": {
-    "strDesc": "Включает переключение питания PDA.",
-    "strNameFriendly": "(PDA) Переключатель: Питание"
+    "strDesc": "Включает переключение питания КПК.",
+    "strNameFriendly": "(КПК) Переключатель: Питание"
   },
   "PDATogglePlaceholders": {
-    "strDesc": "Включает переключение заглушек PDA.",
-    "strNameFriendly": "(PDA) Переключатель: Заглушки"
+    "strDesc": "Включает переключение заглушек КПК.",
+    "strNameFriendly": "(КПК) Переключатель: Заглушки"
   },
   "PDAToggleTasks": {
-    "strDesc": "Включает переключение задач PDA.",
-    "strNameFriendly": "(PDA) Переключатель: Задачи"
+    "strDesc": "Включает переключение задач КПК.",
+    "strNameFriendly": "(КПК) Переключатель: Задачи"
   },
   "PDAToggleLogScale": {
-    "strDesc": "Включает переключение логарифмической шкалы PDA.",
-    "strNameFriendly": "(PDA) Переключатель: Лог. шкала"
+    "strDesc": "Включает переключение логарифмической шкалы КПК.",
+    "strNameFriendly": "(КПК) Переключатель: Лог. шкала"
   },
   "PDAToggleContours": {
-    "strDesc": "Включает переключение контуров PDA.",
-    "strNameFriendly": "(PDA) Переключатель: Контуры"
+    "strDesc": "Включает переключение контуров КПК.",
+    "strNameFriendly": "(КПК) Переключатель: Контуры"
   },
   "PDAToggleRealTime": {
-    "strDesc": "Включает переключение режима реального времени PDA.",
-    "strNameFriendly": "(PDA) Переключатель: Реальное время"
+    "strDesc": "Включает переключение режима реального времени КПК.",
+    "strNameFriendly": "(КПК) Переключатель: Реальное время"
   },
   "PDAVariableAny": {
     "strDesc": "Позволяет пользователю вводить собственные переменные.",
-    "strNameFriendly": "(PDA) Датчик: Любой"
+    "strNameFriendly": "(КПК) Датчик: Любой"
   },
   "PDAVariable_Power": {
     "strDesc": "Содержит специальное оборудование, способное измерять и отображать уровень энергии на корабле.",
-    "strNameFriendly": "(PDA) Датчик: Энергия"
+    "strNameFriendly": "(КПК) Датчик: Энергия"
   },
   "PDAVariable_Damage": {
     "strDesc": "Содержит специальное оборудование, способное измерять и отображать уровень повреждений на корабле.",
-    "strNameFriendly": "(PDA) Датчик: Повреждения"
+    "strNameFriendly": "(КПК) Датчик: Повреждения"
   },
   "PDAVariable_Mass": {
     "strDesc": "Содержит специальное оборудование, способное измерять и отображать массу на корабле.",
-    "strNameFriendly": "(PDA) Датчик: Масса"
+    "strNameFriendly": "(КПК) Датчик: Масса"
   },
   "PDAVariable_Price": {
     "strDesc": "Содержит специальное оборудование, способное обнаруживать и отображать ценности на корабле.",
-    "strNameFriendly": "(PDA) Датчик: Стоимость"
+    "strNameFriendly": "(КПК) Датчик: Стоимость"
   },
   "PDAVariable_Heat": {
     "strDesc": "Содержит специальное оборудование, способное измерять и отображать температуру на корабле.",
-    "strNameFriendly": "(PDA) Датчик: Температура"
+    "strNameFriendly": "(КПК) Датчик: Температура"
   },
   "PDAVariable_Pressure": {
     "strDesc": "Содержит специальное оборудование, способное измерять и отображать давление на корабле.",
-    "strNameFriendly": "(PDA) Датчик: Давление"
+    "strNameFriendly": "(КПК) Датчик: Давление"
   },
   "PDAGradient01": {
     "strDesc": "Включает использование визуального фильтра _____.",
-    "strNameFriendly": "(PDA) Градиент: #1 «_____»"
+    "strNameFriendly": "(КПК) Градиент: #1 «_____»"
   },
   "PDAGradient02": {
     "strDesc": "Включает использование черно-белого визуального фильтра.",
-    "strNameFriendly": "(PDA) Градиент: #2 «Монохром»"
+    "strNameFriendly": "(КПК) Градиент: #2 «Монохром»"
   },
   "PDAGradient03": {
     "strDesc": "Включает использование сине-бело-красного визуального фильтра.",
-    "strNameFriendly": "(PDA) Градиент: #3 «Триколор»"
+    "strNameFriendly": "(КПК) Градиент: #3 «Триколор»"
   },
   "PDAGradient04": {
     "strDesc": "Включает использование радужного визуального фильтра.",
-    "strNameFriendly": "(PDA) Градиент: #4 «Радуга»"
+    "strNameFriendly": "(КПК) Градиент: #4 «Радуга»"
   },
   "PDAGradient05": {
     "strDesc": "Включает использование бело-красного визуального фильтра.",
-    "strNameFriendly": "(PDA) Градиент: #5 «Старкрас»"
+    "strNameFriendly": "(КПК) Градиент: #5 «Старкрас»"
   },
   "PDAGradient06": {
     "strDesc": "Включает использование визуального фильтра прозрачности.",
-    "strNameFriendly": "(PDA) Градиент: #6 «Прозрачность»"
+    "strNameFriendly": "(КПК) Градиент: #6 «Прозрачность»"
   },
   "PDAGradient07": {
     "strDesc": "Включает использование черно-желтого визуального фильтра.",
-    "strNameFriendly": "(PDA) Градиент: #7 «Золотой»"
+    "strNameFriendly": "(КПК) Градиент: #7 «Золотой»"
   },
   "PDAGradient08": {
     "strDesc": "Включает использование полноспектрального визуального фильтра.",
-    "strNameFriendly": "(PDA) Градиент: #8 «Инверсная радуга»"
+    "strNameFriendly": "(КПК) Градиент: #8 «Инверсная радуга»"
   },
   "PDAGradient09": {
     "strDesc": "Включает использование визуального фильтра тепловой карты.",
-    "strNameFriendly": "(PDA) Градиент: #9 «Тепловая карта»"
+    "strNameFriendly": "(КПК) Градиент: #9 «Тепловая карта»"
   },
   "PDAGradient10": {
     "strDesc": "Включает визуальный фильтр, имитирующий сбои.",
-    "strNameFriendly": "(PDA) Градиент: #10 «h4cK3d»"
+    "strNameFriendly": "(КПК) Градиент: #10 «h4cK3d»"
   },
   "PDAGradient11": {
     "strDesc": "Превращает ваш корабль в дискотеку!",
-    "strNameFriendly": "(PDA) Градиент: #11 «Диско»"
+    "strNameFriendly": "(КПК) Градиент: #11 «Диско»"
   },
   "PDAShowInputGradient": {
     "strDesc": "Включает ввод градиента.",
-    "strNameFriendly": "(PDA) Показать ввод: Градиент"
+    "strNameFriendly": "(КПК) Показать ввод: Градиент"
   },
   "PDAShowInputMinMax": {
     "strDesc": "Включает ввод мин./макс.",
-    "strNameFriendly": "(PDA) Показать ввод: МинМакс"
+    "strNameFriendly": "(КПК) Показать ввод: МинМакс"
   },
   "PDAShowInputOpacity": {
     "strDesc": "Включает ввод прозрачности.",
-    "strNameFriendly": "(PDA) Показать ввод: Прозрачность"
+    "strNameFriendly": "(КПК) Показать ввод: Прозрачность"
   },
   "PDAShowInputValue": {
     "strDesc": "Включает ввод значения.",
-    "strNameFriendly": "(PDA) Показать ввод: Значение"
+    "strNameFriendly": "(КПК) Показать ввод: Значение"
   },
   "IsPDACartridge": {
-    "strDesc": "[us] можно установить в PDA для активации дополнительных функций.",
-    "strNameFriendly": "Картридж PDA"
+    "strDesc": "[us] можно установить в КПК для активации дополнительных функций.",
+    "strNameFriendly": "Картридж КПК"
   },
   "IsDusty": {
     "strDesc": "[us] [is] покрыт[us-endsadj] пылью: производительность снижена.",
@@ -797,12 +797,12 @@
     "strNameFriendly": "Завершенный сюжет: Карьерный курьер"
   },
   "Plot_Messenger_CompletedContact": {
-    "strDesc": "Был контактом в завершенном карьерном сюжете курьера.",
-    "strNameFriendly": "Контакт завершенного сюжета: Карьерный курьер"
+    "strDesc": "Был контактом в завершённом карьерном сюжете курьера.",
+    "strNameFriendly": "Контакт завершённого сюжета: Карьерный курьер"
   },
   "Plot_Messenger_CompletedTarget": {
-    "strDesc": "Был целью в завершенном карьерном сюжете курьера.",
-    "strNameFriendly": "Цель завершенного сюжета: Карьерный курьер"
+    "strDesc": "Был целью в завершённом карьерном сюжете курьера.",
+    "strNameFriendly": "Цель завершённого сюжета: Карьерный курьер"
   },
   "Plot_Messenger_RefusedContact": {
     "strDesc": "Был контактом в карьерном сюжете курьера, от которого отказался [us].",
@@ -861,12 +861,12 @@
     "strNameFriendly": "Завершенный сюжет: Карьерный курьер 2"
   },
   "Plot_Messenger02_CompletedContact": {
-    "strDesc": "Был контактом в завершенном карьерном сюжете курьера.",
-    "strNameFriendly": "Контакт завершенного сюжета: Карьерный курьер 2"
+    "strDesc": "Был контактом в завершённом карьерном сюжете курьера.",
+    "strNameFriendly": "Контакт завершённого сюжета: Карьерный курьер 2"
   },
   "Plot_Messenger02_CompletedTarget": {
-    "strDesc": "Был целью в завершенном карьерном сюжете курьера.",
-    "strNameFriendly": "Цель завершенного сюжета: Карьерный курьер 2"
+    "strDesc": "Был целью в завершённом карьерном сюжете курьера.",
+    "strNameFriendly": "Цель завершённого сюжета: Карьерный курьер 2"
   },
   "Plot_Messenger02_RefusedContact": {
     "strDesc": "Был контактом в карьерном сюжете курьера, от которого отказался [us].",
@@ -925,12 +925,12 @@
     "strNameFriendly": "Завершенный сюжет: Корпоративный курьер"
   },
   "Plot_MessengerCorp_CompletedContact": {
-    "strDesc": "Был контактом в завершенном корпоративном сюжете курьера.",
-    "strNameFriendly": "Контакт завершенного сюжета: Корп. курьер"
+    "strDesc": "Был контактом в завершённом корпоративном сюжете курьера.",
+    "strNameFriendly": "Контакт завершённого сюжета: Корп. курьер"
   },
   "Plot_MessengerCorp_CompletedTarget": {
-    "strDesc": "Был целью в завершенном корпоративном сюжете курьера.",
-    "strNameFriendly": "Цель завершенного сюжета: Корп. курьер"
+    "strDesc": "Был целью в завершённом корпоративном сюжете курьера.",
+    "strNameFriendly": "Цель завершённого сюжета: Корп. курьер"
   },
   "Plot_MessengerCorp_RefusedContact": {
     "strDesc": "Был контактом в корпоративном сюжете курьера, от которого отказался [us].",
@@ -985,12 +985,12 @@
     "strNameFriendly": "Завершенный сюжет: Семейный курьер"
   },
   "Plot_MessengerFamily_CompletedContact": {
-    "strDesc": "Был контактом в завершенном семейном сюжете курьера.",
-    "strNameFriendly": "Контакт завершенного сюжета: Семейный курьер"
+    "strDesc": "Был контактом в завершённом семейном сюжете курьера.",
+    "strNameFriendly": "Контакт завершённого сюжета: Семейный курьер"
   },
   "Plot_MessengerFamily_CompletedTarget": {
-    "strDesc": "Был целью в завершенном семейном сюжете курьера.",
-    "strNameFriendly": "Цель завершенного сюжета: Семейный курьер"
+    "strDesc": "Был целью в завершённом семейном сюжете курьера.",
+    "strNameFriendly": "Цель завершённого сюжета: Семейный курьер"
   },
   "Plot_MessengerFamily_RefusedContact": {
     "strDesc": "Был контактом в семейном сюжете курьера, от которого отказался [us].",
@@ -1045,12 +1045,12 @@
     "strNameFriendly": "Завершенный сюжет: Юридический курьер"
   },
   "Plot_MessengerLegal_CompletedContact": {
-    "strDesc": "Был контактом в завершенном юридическом сюжете курьера.",
-    "strNameFriendly": "Контакт завершенного сюжета: Юридический курьер"
+    "strDesc": "Был контактом в завершённом юридическом сюжете курьера.",
+    "strNameFriendly": "Контакт завершённого сюжета: Юридический курьер"
   },
   "Plot_MessengerLegal_CompletedTarget": {
-    "strDesc": "Был целью в завершенном юридическом сюжете курьера.",
-    "strNameFriendly": "Цель завершенного сюжета: Юридический курьер"
+    "strDesc": "Был целью в завершённом юридическом сюжете курьера.",
+    "strNameFriendly": "Цель завершённого сюжета: Юридический курьер"
   },
   "Plot_MessengerLegal_RefusedContact": {
     "strDesc": "Был контактом в юридическом сюжете курьера, от которого отказался [us].",
@@ -1133,7 +1133,7 @@
     "strDesc": "У [us-gen] [is] отсутствие влечения к кому-либо."
   },
   "IsAttractedMono": {
-    "strDesc": "[us] [wants] только одного партнера.",
+    "strDesc": "[us] [wants] только одного партнёра.",
     "strNameFriendly": "Моногамность"
   },
   "IsAttractedPoly": {
@@ -1141,12 +1141,12 @@
     "strNameFriendly": "Полиамория"
   },
   "Plot_MessengerRomantic_CompletedContact": {
-    "strDesc": "Был контактом в завершенном романтическом сюжете свата.",
-    "strNameFriendly": "Контакт завершенного сюжета: Романтический сват"
+    "strDesc": "Был контактом в завершённом романтическом сюжете свата.",
+    "strNameFriendly": "Контакт завершённого сюжета: Романтический сват"
   },
   "Plot_MessengerRomantic_CompletedTarget": {
-    "strDesc": "Был целью в завершенном романтическом сюжете свата.",
-    "strNameFriendly": "Цель завершенного сюжета: Романтический сват"
+    "strDesc": "Был целью в завершённом романтическом сюжете свата.",
+    "strNameFriendly": "Цель завершённого сюжета: Романтический сват"
   },
   "Plot_MessengerRomantic_RefusedContact": {
     "strDesc": "Был контактом в романтическом сюжете свата, от которого отказался [us].",
@@ -1201,8 +1201,8 @@
     "strNameFriendly": "Завершенный сюжет: Технический курьер"
   },
   "Plot_MessengerTechnical_CompletedContact": {
-    "strDesc": "Был контактом в завершенном техническом сюжете курьера.",
-    "strNameFriendly": "Контакт завершенного сюжета: Технический курьер"
+    "strDesc": "Был контактом в завершённом техническом сюжете курьера.",
+    "strNameFriendly": "Контакт завершённого сюжета: Технический курьер"
   },
   "DcTrainingUnfit85": {
     "strDesc": "[us] преодолел[us-ends] неподготовленность более чем на 85%.",
@@ -1802,7 +1802,7 @@
   },
   "DcTrainingMeleeArmed": {
     "strDesc": "[us] [studies] вооружённый ближний бой.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 0%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 0%"
   },
   "IsPlanter": {
     "strDesc": "[us] [is] предназначен[us-endsadj] для хранения растений.",
@@ -1881,8 +1881,8 @@
     "strDesc": "[us] [gets] достаточно энергии для работы."
   },
   "IsPowerJack": {
-    "strNameFriendly": "Разъем питания",
-    "strDesc": "[us] — тайл, на котором [has] разъем питания."
+    "strNameFriendly": "Разъём питания",
+    "strDesc": "[us] — тайл, на котором [has] разъём питания."
   },
   "IsPowerGen": {
     "strNameFriendly": "Генератор энергии",
@@ -1925,7 +1925,7 @@
     "strDesc": "[us] [emits] сигнал тревоги при приближении."
   },
   "IsProxMuted": {
-    "strNameFriendly": "Сигнализация приближения отключена",
+    "strNameFriendly": "Сигнализация приближения отключёна",
     "strDesc": "[us] [has] сигнализацию приближения, установленную на беззвучный режим."
   },
   "IsPSHelmet": {
@@ -1934,7 +1934,7 @@
   },
   "IsPSHUD": {
     "strNameFriendly": "ИЛС скафандра",
-    "strDesc": "[us] [can] иметь включенный ИЛС скафандра."
+    "strDesc": "[us] [can] иметь включённый ИЛС скафандра."
   },
   "IsPSSuit": {
     "strNameFriendly": "Скафандр",
@@ -1985,7 +1985,7 @@
     "strDesc": "[us] [has] зарегистрирован в гоночной лиге"
   },
   "IsRaceLeagueFinished": {
-    "strNameFriendly": "Лига завершена",
+    "strNameFriendly": "Лига завершёна",
     "strDesc": "[us] завершил[us-ends] гоночную лигу"
   },
   "IsInPracticeSession": {
@@ -2054,7 +2054,7 @@
   },
   "IsRechargingContainer": {
     "strNameFriendly": "Заряжающий контейнер",
-    "strDesc": "[us] — контейнер, который может заряжать свое содержимое."
+    "strDesc": "[us] — контейнер, который может заряжать своё содержимое."
   },
   "IsReactorIC": {
     "strNameFriendly": "Термоядерный реактор ИУ",
@@ -2337,8 +2337,8 @@
     "strDesc": "[us] — социальный предмет."
   },
   "IsSocialDarkJoke": {
-    "strNameFriendly": "Черная шутка",
-    "strDesc": "[us] — черная шутка."
+    "strNameFriendly": "Чёрная шутка",
+    "strDesc": "[us] — чёрная шутка."
   },
   "IsSocialDefy": {
     "strNameFriendly": "Неповиновение",
@@ -2441,7 +2441,7 @@
     "strDesc": "[us] — оружие — лук."
   },
   "IsBrush": {
-    "strNameFriendly": "Щетка",
+    "strNameFriendly": "Щётка",
     "strDesc": "[us] [has] тонкие щетинки, подходящие для чистки."
   },
   "IsBrittle": {
@@ -2853,8 +2853,8 @@
     "strDesc": "[us] — оранжевый настенный светильник 1x0, цвет можно настроить."
   },
   "IsLitWall1x0VibrantGreenCustom": {
-    "strNameFriendly": "Установлен на зеленый",
-    "strDesc": "[us] — зеленый настенный светильник 1x0, цвет можно настроить."
+    "strNameFriendly": "Установлен на зелёный",
+    "strDesc": "[us] — зелёный настенный светильник 1x0, цвет можно настроить."
   },
   "IsLitWall1x0VibrantPurpleCustom": {
     "strNameFriendly": "Установлен на фиолетовый",
@@ -2866,10 +2866,10 @@
   },
   "IsDamageable": {
     "strNameFriendly": "Уязвимый",
-    "strDesc": "[us] [can] быть поврежден тем или иным способом."
+    "strDesc": "[us] [can] быть повреждён тем или иным способом."
   },
   "IsDamaged": {
-    "strNameFriendly": "Поврежден",
+    "strNameFriendly": "Повреждён",
     "strDesc": "[us] [is] поврежден[us-endsadj]."
   },
   "IsDataCard": {
@@ -2977,7 +2977,7 @@
     "strDesc": "[us] — декоративный плакат 12."
   },
   "IsDead": {
-    "strNameFriendly": "Мертв",
+    "strNameFriendly": "Мёртв",
     "strDesc": "[us] [is] мертв[us-endsadj]."
   },
   "IsDeltec": {
@@ -2998,15 +2998,15 @@
   },
   "IsDisembarkCommand": {
     "strNameFriendly": "Команда на высадку",
-    "strDesc": "[us] [is] отдана команда на высадку."
+    "strDesc": "[us-dat] отдана команда на высадку."
   },
   "IsDisinfectant": {
     "strNameFriendly": "Дезинфицирующее средство",
     "strDesc": "[us] — дезинфицирующее средство."
   },
   "IsDmgHUD": {
-    "strNameFriendly": "Поврежденный HUD",
-    "strDesc": "[us] [can] иметь включенный эффект поврежденного HUD."
+    "strNameFriendly": "Повреждённый HUD",
+    "strDesc": "[us] [can] иметь включённый эффект повреждённого HUD."
   },
   "IsDNDGroup": {
     "strNameFriendly": "Группа DND",
@@ -3093,7 +3093,7 @@
     "strNameFriendly": "Родной мир задан"
   },
   "IsHomeworldNone": {
-    "strDesc": "Игрок еще не выбрал родной мир.",
+    "strDesc": "Игрок ещё не выбрал родной мир.",
     "strNameFriendly": "Родной мир не задан"
   },
   "IsHomeownerOKLG": {
@@ -3118,7 +3118,7 @@
   },
   "IsHullPatch": {
     "strNameFriendly": "Заплатка для корпуса",
-    "strDesc": "[us] — заплаткой, способной заделать пробоину в корпусе."
+    "strDesc": "[us] — заплатка, способная заделать пробоину в корпусе."
   },
   "IsHuman": {
     "strNameFriendly": "Человек",
@@ -3126,7 +3126,7 @@
   },
   "IsHydrator": {
     "strNameFriendly": "Гидратор",
-    "strDesc": "[us] — гидратором."
+    "strDesc": "[us] — гидратор."
   },
   "IsIdentified": {
     "strNameFriendly": "Опознано",
@@ -3206,23 +3206,23 @@
   },
   "IsJOBMVPCourierTestAgent": {
     "strNameFriendly": "Агент-курьер",
-    "strDesc": "[us] — агент, выполняющим задание курьера."
+    "strDesc": "[us] — агент, выполняющий задание курьера."
   },
   "IsJOBMVPTestAgent": {
     "strNameFriendly": "Агент-разведчик",
-    "strDesc": "[us] — агент, выполняющим задание разведки."
+    "strDesc": "[us] — агент, выполняющий задание разведки."
   },
   "IsJOBMVPTestTarget": {
     "strNameFriendly": "Цель разведки",
     "strDesc": "[us] — цель задания разведки."
   },
   "IsJOBHeavy1Target": {
-    "strNameFriendly": "Тяжелая цель",
-    "strDesc": "[us] — цель тяжелого задания."
+    "strNameFriendly": "Тяжёлая цель",
+    "strDesc": "[us] — цель тяжёлого задания."
   },
   "IsJOBHeavy1Agent": {
-    "strNameFriendly": "Тяжелый агент",
-    "strDesc": "[us] — агент тяжелого задания."
+    "strNameFriendly": "Тяжёлый агент",
+    "strDesc": "[us] — агент тяжёлого задания."
   },
   "IsJOBDeadBody1Target": {
     "strNameFriendly": "Цель: труп",
@@ -3230,7 +3230,7 @@
   },
   "IsJOBDeadBody1Agent": {
     "strNameFriendly": "Агент по трупам",
-    "strDesc": "[us] — агент, выполняющим задание с трупом."
+    "strDesc": "[us] — агент, выполняющий задание с трупом."
   },
   "IsJOBMVPHoneypotTarget": {
     "strNameFriendly": "Цель: приманка",
@@ -3238,7 +3238,7 @@
   },
   "IsJOBMVPHoneypotAgent": {
     "strNameFriendly": "Агент-приманка",
-    "strDesc": "[us] — агент, выполняющим задание-приманку."
+    "strDesc": "[us] — агент, выполняющий задание-приманку."
   },
   "IsJOBMVPPowerItemTarget": {
     "strNameFriendly": "Цель: энергетический предмет",
@@ -3246,7 +3246,7 @@
   },
   "IsJOBMVPPowerItemAgent": {
     "strNameFriendly": "Агент по энергетическим предметам",
-    "strDesc": "[us] — агент, выполняющим задание с энергетическим предметом."
+    "strDesc": "[us] — агент, выполняющий задание с энергетическим предметом."
   },
   "IsJobsKiosk": {
     "strNameFriendly": "Киоск заданий",
@@ -3254,15 +3254,15 @@
   },
   "IsJumperJack": {
     "strNameFriendly": "Джампер-Джек",
-    "strDesc": "[us] — продуктом бренда Джампер-Джек."
+    "strDesc": "[us] — продукт бренда Джампер-Джек."
   },
   "IsJumpsuit": {
     "strNameFriendly": "Комбинезон",
-    "strDesc": "[us] — комбинезоном."
+    "strDesc": "[us] — комбинезон."
   },
   "IsJunction": {
     "strNameFriendly": "Соединение",
-    "strDesc": "[us] — соединением."
+    "strDesc": "[us] — соединение."
   },
   "IsKang": {
     "strNameFriendly": "Kang",
@@ -3285,32 +3285,32 @@
     "strNameFriendly": "Запуск задан"
   },
   "IsLDPH": {
-    "strNameFriendly": "Лэнгдон-Филлипс",
-    "strDesc": "[us] — предмет бренда Лэнгдон-Филлипс."
+    "strNameFriendly": "Langdon-Phillips",
+    "strDesc": "[us] — предмет бренда Langdon-Phillips."
   },
   "IsLightSource": {
     "strNameFriendly": "Источник света",
-    "strDesc": "[us] — источником света."
+    "strDesc": "[us] — источник света."
   },
   "IsLitWall1x0WhiteCool": {
     "strNameFriendly": "Синий настенный светильник",
-    "strDesc": "[us] — синим настенным светильником 1×0."
+    "strDesc": "[us] — синий настенный светильник 1×0."
   },
   "IsLitWall1x0WhiteWarm": {
     "strNameFriendly": "Оранжевый настенный светильник",
-    "strDesc": "[us] — оранжевым настенным светильником 1×0."
+    "strDesc": "[us] — оранжевый настенный светильник 1×0."
   },
   "IsLitWall1x0VibrantGreen": {
-    "strNameFriendly": "Зеленый настенный светильник",
-    "strDesc": "[us] — зеленым настенным светильником 1×0."
+    "strNameFriendly": "Зелёный настенный светильник",
+    "strDesc": "[us] — зелёный настенный светильник 1×0."
   },
   "IsLitWall1x0VibrantPurple": {
     "strNameFriendly": "Фиолетовый настенный светильник",
-    "strDesc": "[us] — фиолетовым настенным светильником 1×0."
+    "strDesc": "[us] — фиолетовый настенный светильник 1×0."
   },
   "IsLitWall1x0VibrantRed": {
     "strNameFriendly": "Красный настенный светильник",
-    "strDesc": "[us] — красным настенным светильником 1×0."
+    "strDesc": "[us] — красный настенный светильник 1×0."
   },
   "IsLiquid": {
     "strNameFriendly": "Жидкость",
@@ -3318,11 +3318,11 @@
   },
   "IsLiquor": {
     "strNameFriendly": "Крепкий алкоголь",
-    "strDesc": "[us] — крепким алкогольным напитком."
+    "strDesc": "[us] — крепкий алкогольный напиток."
   },
   "IsLockCombo": {
     "strNameFriendly": "Кодовый замок",
-    "strDesc": "[us] — замком с механическим кодовым механизмом."
+    "strDesc": "[us] — замок с механическим кодовым механизмом."
   },
   "IsLocked": {
     "strNameFriendly": "Заперто",
@@ -3330,19 +3330,19 @@
   },
   "IsLockKey": {
     "strNameFriendly": "Ключевой замок",
-    "strDesc": "[us] — механическим замком, требующим ключа."
+    "strDesc": "[us] — механический замок, требующий ключа."
   },
   "IsLockPIN": {
     "strNameFriendly": "ПИН-замок",
-    "strDesc": "[us] — замком с электронным ПИН-кодом."
+    "strDesc": "[us] — замок с электронным ПИН-кодом."
   },
   "IsLockQKD": {
     "strNameFriendly": "Q-замок",
-    "strDesc": "[us] — замком с валидатором квантового распределения ключей."
+    "strDesc": "[us] — замок с валидатором квантового распределения ключей."
   },
   "IsLockRFID": {
     "strNameFriendly": "RFID-замок",
-    "strDesc": "[us] — замком со считывателем РФИД-чипов."
+    "strDesc": "[us] — замок со считывателем РФИД-чипов."
   },
   "IsLong": {
     "strNameFriendly": "Длинный",
@@ -3350,7 +3350,7 @@
   },
   "IsLootSpawner": {
     "strNameFriendly": "Спавнер лута",
-    "strDesc": "[us] — спавнером лута."
+    "strDesc": "[us] — спавнер лута."
   },
   "IsOversized": {
     "strNameFriendly": "Негабаритный",
@@ -3362,7 +3362,7 @@
   },
   "IsMarketActor": {
     "strNameFriendly": "Субъект рынка",
-    "strDesc": "[us] — сущностью, входящей в состав рыночной системы."
+    "strDesc": "[us] — сущность, входящая в состав рыночной системы."
   },
   "IsMeat": {
     "strNameFriendly": "Мясо",
@@ -3370,11 +3370,11 @@
   },
   "IsMechanical": {
     "strNameFriendly": "Механический",
-    "strDesc": "[us] [is] механичн[us-endsadj] по своей природе."
+    "strDesc": "[us] [is] механичен[us-endsadj] по своей природе."
   },
   "IsMediaPlayer": {
     "strNameFriendly": "Медиаплеер",
-    "strDesc": "[us] — экранным устройством для воспроизведения электронных медиа."
+    "strDesc": "[us] — экранное устройство для воспроизведения электронных медиа."
   },
   "IsBCER": {
     "strNameFriendly": "Относится к BCER",
@@ -3470,7 +3470,7 @@
   },
   "IsNewPlayer": {
     "strNameFriendly": "Новый игрок",
-    "strDesc": "[us] — игроком, впервые запустившим игру."
+    "strDesc": "[us] — игрок, впервые запустивший игру."
   },
   "IsNotValidDrop": {
     "strDesc": "Брошенные в зоне предметы не должны попадать в [us-acc].",
@@ -3486,7 +3486,7 @@
   },
   "IsObstruction": {
     "strNameFriendly": "Препятствие",
-    "strDesc": "[us] — препятствием."
+    "strDesc": "[us] — препятствие."
   },
   "IsOff": {
     "strNameFriendly": "Выключено",
@@ -3534,11 +3534,11 @@
   },
   "IsOrganization": {
     "strNameFriendly": "Организация",
-    "strDesc": "[us] — организацией."
+    "strDesc": "[us] — организация."
   },
   "IsPainkiller": {
     "strNameFriendly": "Обезболивающее",
-    "strDesc": "[us] — обезболивающим средством."
+    "strDesc": "[us] — обезболивающее средство."
   },
   "IsPairable": {
     "strNameFriendly": "С поддержкой сопряжения",
@@ -3546,7 +3546,7 @@
   },
   "IsParasaurolofillion": {
     "strNameFriendly": "Паразауролофиллион",
-    "strDesc": "[us] — динозавром паразавролофиллионом."
+    "strDesc": "[us] — динозавр паразавролофиллион."
   },
   "IsParts": {
     "strNameFriendly": "Детали",
@@ -3554,7 +3554,7 @@
   },
   "IsPartsSmall": {
     "strNameFriendly": "Мелкие детали",
-    "strDesc": "[us] — набором мелких деталей, каждая из которых может пройти через отверстие 1-2 см."
+    "strDesc": "[us] — набор мелких деталей, каждая из которых может пройти через отверстие 1-2 см."
   },
   "IsPassiveRewarmer": {
     "strNameFriendly": "Пассивный подогреватель",
@@ -3594,7 +3594,7 @@
   },
   "IsPermitOKLGSalvage": {
     "strNameFriendly": "Лицензия на утилизацию ОКЛГ",
-    "strDesc": "[us] — лицензией на утилизацию заброшенных объектов на ОКЛГ."
+    "strDesc": "[us] — лицензия на утилизацию заброшенных объектов на ОКЛГ."
   },
   "IsPermitOKLGSalvageKiosk": {
     "strNameFriendly": "Киоск лицензий на утилизацию ОКЛГ",
@@ -3610,7 +3610,7 @@
   },
   "IsPlaceholder": {
     "strNameFriendly": "Заполнитель",
-    "strDesc": "[us] — объектом-заполнителем."
+    "strDesc": "[us] — объект-заполнитель."
   },
   "IsDockSys": {
     "strNameFriendly": "Стыковочная система",
@@ -3686,87 +3686,87 @@
   },
   "IsENCFirstDockOKLG": {
     "strNameFriendly": "Просмотрено вступление ОКЛГ",
-    "strDesc": "[us] [has] уже видел вступительное событие ОКЛГ."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие ОКЛГ."
   },
   "IsENCFirstDockFlotilla": {
     "strNameFriendly": "Просмотрено вступление Флотилии",
-    "strDesc": "[us] [has] уже видел вступительное событие Флотилии."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Флотилии."
   },
   "IsENCFirstDockBCER": {
     "strNameFriendly": "Просмотрено вступление Цереры",
-    "strDesc": "[us] [has] уже видел вступительное событие Цереры."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Цереры."
   },
   "IsENCFirstDockBCRS": {
     "strNameFriendly": "Просмотрено вступление Кольцевой станции",
-    "strDesc": "[us] [has] уже видел вступительное событие Кольцевой станции."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Кольцевой станции."
   },
   "IsENCFirstDockEJDR": {
     "strNameFriendly": "Просмотрено вступление Нефритового кролика",
-    "strDesc": "[us] [has] уже видел вступительное событие Нефритового кролика."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Нефритового кролика."
   },
   "IsENCFirstDockERTH": {
     "strNameFriendly": "Просмотрено вступление Земли",
-    "strDesc": "[us] [has] уже видел вступительное событие Земли."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Земли."
   },
   "IsENCFirstDockHQCH": {
     "strNameFriendly": "Просмотрено вступление Циньчэна",
-    "strDesc": "[us] [has] уже видел вступительное событие Циньчэна."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Циньчэна."
   },
   "IsENCFirstDockJATL": {
     "strNameFriendly": "Просмотрено вступление Атлантиды",
-    "strDesc": "[us] [has] уже видел вступительное событие Атлантиды."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Атлантиды."
   },
   "IsENCFirstDockJFTS": {
     "strNameFriendly": "Просмотрено вступление Форта Симпсон",
-    "strDesc": "[us] [has] уже видел вступительное событие Форта Симпсон."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Форта Симпсон."
   },
   "IsENCFirstDockJPTN": {
     "strNameFriendly": "Просмотрено вступление Порто-Нуэво",
-    "strDesc": "[us] [has] уже видел вступительное событие Порто-Нуэво."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Порто-Нуэво."
   },
   "IsENCFirstDockMHNG": {
     "strNameFriendly": "Просмотрено вступление Ханчжоу",
-    "strDesc": "[us] [has] уже видел вступительное событие Ханчжоу."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Ханчжоу."
   },
   "IsENCFirstDockMLAB": {
     "strNameFriendly": "Просмотрено вступление Лабиринта",
-    "strDesc": "[us] [has] уже видел вступительное событие Лабиринта."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Лабиринта."
   },
   "IsENCFirstDockMSUZ": {
     "strNameFriendly": "Просмотрено вступление Сучжоу",
-    "strDesc": "[us] [has] уже видел вступительное событие Сучжоу."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Сучжоу."
   },
   "IsENCFirstDockMTRS": {
     "strNameFriendly": "Просмотрено вступление Тарсисской посадки",
-    "strDesc": "[us] [has] уже видел вступительное событие Тарсисской посадки."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Тарсисской посадки."
   },
   "IsENCFirstDockMVOL": {
     "strNameFriendly": "Просмотрено вступление Вольтера",
-    "strDesc": "[us] [has] уже видел вступительное событие Вольтера."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Вольтера."
   },
   "IsENCFirstDockSVIR": {
     "strNameFriendly": "Просмотрено вступление Вирджинии",
-    "strDesc": "[us] [has] уже видел вступительное событие Вирджинии."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Вирджинии."
   },
   "IsENCFirstDockNewCal": {
     "strNameFriendly": "Просмотрено вступление НьюКэла",
-    "strDesc": "[us] [has] уже видел вступительное событие НьюКэла."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие НьюКэла."
   },
   "IsENCFirstDockVCBR": {
     "strNameFriendly": "Просмотрено вступление Клаудбрейка",
-    "strDesc": "[us] [has] уже видел вступительное событие Клаудбрейка."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Клаудбрейка."
   },
   "IsENCFirstDockVENC": {
     "strNameFriendly": "Просмотрено вступление Энкантадо",
-    "strDesc": "[us] [has] уже видел вступительное событие Энкантадо."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Энкантадо."
   },
   "IsENCFirstDockVORB": {
     "strNameFriendly": "Просмотрено вступление Венерианской орбиты",
-    "strDesc": "[us] [has] уже видел вступительное событие Венерианской орбиты."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Венерианской орбиты."
   },
   "IsENCFirstRacing": {
     "strNameFriendly": "Просмотрено вступление гонок",
-    "strDesc": "[us] [has] уже видел вступительное событие гоночного киоска."
+    "strDesc": "[us] уже видел[us-ends] вступительное событие гоночного киоска."
   },
   "IsEncPokerFailChance": {
     "strNameFriendly": "Шанс провалить событие покера",
@@ -3845,7 +3845,7 @@
     "strDesc": "[us] — промышленное буксировочное оборудование."
   },
   "IsTowingSecured": {
-    "strNameFriendly": "Буксируемое судно закреплено",
+    "strNameFriendly": "Буксируемое судно закреплёно",
     "strDesc": "[us] [is] закреплен[us-endsadj] на другом судне."
   },
   "IsEVAHelmet": {
@@ -3934,7 +3934,7 @@
   },
   "IsFinanceChecked": {
     "strNameFriendly": "Финансы проверены",
-    "strDesc": "[us] [has] недавно проверял свои финансы."
+    "strDesc": "[us] недавно проверял[us-ends] свои финансы."
   },
   "IsFireproof": {
     "strNameFriendly": "Огнестойкий",
@@ -4129,12 +4129,12 @@
     "strDesc": "[us] [has] серый цвет."
   },
   "IsGreen": {
-    "strNameFriendly": "Зеленый",
+    "strNameFriendly": "Зелёный",
     "strDesc": "[us] [has] зелёный цвет."
   },
   "IsHacked": {
     "strNameFriendly": "Взломан",
-    "strDesc": "[us] [has] был взломан или его программное обеспечение было изменено."
+    "strDesc": "[us] [was] взломан[us-endsadj] или ваше программное обеспечение изменено."
   },
   "IsHalvorson": {
     "strNameFriendly": "Halvorson",
@@ -4149,7 +4149,7 @@
     "strDesc": "[us] [includes] ремни безопасности для защиты человеческого тела."
   },
   "IsHarrassExsNewDone": {
-    "strNameFriendly": "Домогательство завершено",
+    "strNameFriendly": "Домогательство завершёно",
     "strDesc": "[us] [seeks] нового возлюбленного Exs."
   },
   "IsHatch": {
@@ -4174,7 +4174,7 @@
   },
   "IsHire2FFDiscount": {
     "strNameFriendly": "Есть скидка на найм Д&С",
-    "strDesc": "[us] [has] уже применил скидку на найм для друзей и семьи."
+    "strDesc": "[us] уже применил[us-ends] скидку на найм для друзей и семьи."
   },
   "IsNonHighlightable": {
     "strNameFriendly": "Без подсветки",
@@ -4249,7 +4249,7 @@
     "strNameFriendly": "Абляционная обшивка реактора: Опасность"
   },
   "DcABLWall05": {
-    "strDesc": "[us] [has] абляционную радиационную обшивку, которая полностью истощена.",
+    "strDesc": "[us] [has] абляционную радиационную обшивку, которая полностью истощёна.",
     "strNameFriendly": "Абляционная обшивка реактора: Истощена"
   },
   "DcAchievement01": {
@@ -4277,11 +4277,11 @@
     "strNameFriendly": "Юность"
   },
   "DcAging02": {
-    "strDesc": "[us] достигнул[us-ends] юношеского возраста.",
+    "strDesc": "[us] вступил[us-ends] в юношеский возраст.",
     "strNameFriendly": "Молодость"
   },
   "DcAging03": {
-    "strDesc": "[us] [is] старше половины ожидаемой продолжительности жизни для своей демографической группы.",
+    "strDesc": "[us] прожил[us-ends] половину ожидаемой продолжительности жизни для своей демографической группы и уже не [feels] себя в числе молодых.",
     "strNameFriendly": "Зрелость"
   },
   "DcAging04": {
@@ -4318,11 +4318,11 @@
   },
   "DcAtrophy02": {
     "strDesc": "У [us-gen] [has] незначительная атрофия.",
-    "strNameFriendly": "Легкая атрофия"
+    "strNameFriendly": "Лёгкая атрофия"
   },
   "DcAtrophy03": {
-    "strDesc": "У [us-gen] [has] тяжелая атрофия.",
-    "strNameFriendly": "Тяжелая атрофия"
+    "strDesc": "У [us-gen] [has] тяжёлая атрофия.",
+    "strNameFriendly": "Тяжёлая атрофия"
   },
   "DcAutonomy01": {
     "strDesc": "[us] [feels] свою силу.",
@@ -4341,7 +4341,7 @@
     "strNameFriendly": "Автономия: Микроменеджмент"
   },
   "DcAutonomy05": {
-    "strDesc": "[us] [feels] себя угнетенным.",
+    "strDesc": "[us] [feels] себя угнетённым.",
     "strNameFriendly": "Автономия: Угнетение"
   },
   "DcBlood01": {
@@ -4362,11 +4362,11 @@
   },
   "DcBloodDrink01": {
     "strDesc": "[us] [has] никогда не пил кровь.",
-    "strNameFriendly": "Не пьет кровь"
+    "strNameFriendly": "Не пьёт кровь"
   },
   "DcBloodDrink02": {
     "strDesc": "[us] [drinks] кровь время от времени.",
-    "strNameFriendly": "Пьет кровь"
+    "strNameFriendly": "Пьёт кровь"
   },
   "DcBloodDrink03": {
     "strDesc": "[us] [dabbles] в дегустации крови.",
@@ -4381,7 +4381,7 @@
     "strNameFriendly": "Замерз насмерть"
   },
   "DcBodyTemp02": {
-    "strDesc": "У [us-gen] [has] тяжелая гипотермия.",
+    "strDesc": "У [us-gen] [has] тяжёлая гипотермия.",
     "strNameFriendly": "Гипотермия"
   },
   "DcBodyTemp03": {
@@ -4417,24 +4417,24 @@
     "strNameFriendly": "Отказ органов"
   },
   "DcCO2Poisoning01": {
-    "strDesc": "[us] [feels] легкое недомогание и жар.",
+    "strDesc": "[us] [feels] лёгкое недомогание и жар.",
     "strNameFriendly": "Недомогание"
   },
   "DcCO2Poisoning02": {
     "strDesc": "[us] [experiences] легкую гиперкапнию.",
-    "strNameFriendly": "Легкая гиперкапния"
+    "strNameFriendly": "Лёгкая гиперкапния"
   },
   "DcCO2Poisoning02a": {
     "strDesc": "[us] [experiences] легкую гиперкапнию.",
-    "strNameFriendly": "Легкая гиперкапния"
+    "strNameFriendly": "Лёгкая гиперкапния"
   },
   "DcCO2Poisoning03": {
     "strDesc": "[us] [suffers] от умеренной гиперкапнии.",
     "strNameFriendly": "Умеренная гиперкапния"
   },
   "DcCO2Poisoning04": {
-    "strDesc": "[us] [suffers] от тяжелых последствий гиперкапнии.",
-    "strNameFriendly": "Тяжелая гиперкапния"
+    "strDesc": "[us] [suffers] от тяжёлых последствий гиперкапнии.",
+    "strNameFriendly": "Тяжёлая гиперкапния"
   },
   "DcCO2Poisoning05": {
     "strDesc": "[us] [experiences] головокружение от гиперкапнии.",
@@ -4453,7 +4453,7 @@
     "strNameFriendly": "Задохнулся от гиперкапнии"
   },
   "DcH2SO4Poisoning01": {
-    "strDesc": "[us] [feels], что кислотный воздух жжет глаза и горло.",
+    "strDesc": "[us] [feels], что кислотный воздух жжёт глаза и горло.",
     "strNameFriendly": "Жжение в горле и глазах"
   },
   "DcH2SO4Poisoning02": {
@@ -4465,7 +4465,7 @@
     "strNameFriendly": "Смертельное вдыхание паров серной кислоты"
   },
   "DcNH3Poisoning01": {
-    "strDesc": "[us] [feels], что едкий воздух жжет кожу, глаза и горло.",
+    "strDesc": "[us] [feels], что едкий воздух жжёт кожу, глаза и горло.",
     "strNameFriendly": "Жжение в горле и глазах"
   },
   "DcNH3Poisoning02": {
@@ -4489,7 +4489,7 @@
     "strNameFriendly": "Контакт: Нормально"
   },
   "DcContact04": {
-    "strDesc": "[us] [is] в ссоре со всеми.",
+    "strDesc": "[us] ни с кем особо не [says].",
     "strNameFriendly": "Контакт: Незамеченный"
   },
   "DcContact05": {
@@ -4518,14 +4518,14 @@
   },
   "DcEncumbrance01": {
     "strDesc": "[us] [is] не обременён ношей.",
-    "strNameFriendly": "Не обременен"
+    "strNameFriendly": "Не обременён"
   },
   "DcEncumbrance02": {
     "strDesc": "[us] [carries] умеренный груз, и скорость передвижения снижена. [us] также [fatigues] быстрее.",
-    "strNameFriendly": "Обременен"
+    "strNameFriendly": "Обременён"
   },
   "DcEncumbrance03": {
-    "strDesc": "[us] [carries] тяжелый груз, и скорость передвижения сильно снижена. [us] также [fatigues] намного быстрее.",
+    "strDesc": "[us] [carries] тяжёлый груз, и скорость передвижения сильно снижена. [us] также [fatigues] намного быстрее.",
     "strNameFriendly": "Изнемогает"
   },
   "DcEncumbrance04": {
@@ -4541,11 +4541,11 @@
     "strNameFriendly": "Уважение: Симпатия"
   },
   "DcEsteem03": {
-    "strDesc": "[us] [feels] себя еще одним лицом в толпе.",
+    "strDesc": "[us] [feels] себя ещё одним лицом в толпе.",
     "strNameFriendly": "Уважение: Незаметность"
   },
   "DcEsteem04": {
-    "strDesc": "[us] [is] неуважаем[us-endsadj] другими.",
+    "strDesc": "[us] не [feels] уважения со стороны окружающих.",
     "strNameFriendly": "Уважение: Неуважение"
   },
   "DcEsteem05": {
@@ -4589,7 +4589,7 @@
     "strDesc": "[us] [is] на грани своего физического предела."
   },
   "DcFatigue05": {
-    "strDesc": "[us] [is] слишком истощен, чтобы двигаться.",
+    "strDesc": "[us] [is] слишком истощён, чтобы двигаться.",
     "strNameFriendly": "Обессилен"
   },
   "DcFood01": {
@@ -4751,7 +4751,7 @@
     "strNameFriendly": "Неопрятен"
   },
   "DcHygiene03": {
-    "strDesc": "[us] [looks] неряшливо и неопрятн[us-endsadj].",
+    "strDesc": "[us] [looks] неряшливо и неопрятно, от [us-gen] дурно пахнет.",
     "strNameFriendly": "Грязный"
   },
   "DcHygiene04": {
@@ -4823,8 +4823,8 @@
     "strDesc": "[us] — предмет бренда «Сокол»."
   },
   "IsSolid": {
-    "strNameFriendly": "Твердое",
-    "strDesc": "[us] — твердое тело (не жидкость, газ или идея)."
+    "strNameFriendly": "Твёрдое",
+    "strDesc": "[us] — твёрдое тело (не жидкость, газ или идея)."
   },
   "IsSpaced": {
     "strNameFriendly": "На связи",
@@ -4948,11 +4948,11 @@
   },
   "IsStrataKLegIllegal": {
     "strNameFriendly": "Нелегал К-Лег",
-    "strDesc": "[us] [is] нелегальн[us-endsadj] мигрант на К-Лег."
+    "strDesc": "[us] [is] нелегальный мигрант на К-Лег."
   },
   "IsStrataKLegPermRes": {
     "strNameFriendly": "Постоянный житель К-Лег",
-    "strDesc": "[us] [is] легальн[us-endsadj] постоянный житель К-Лег."
+    "strDesc": "[us] [is] легальный постоянный житель К-Лег."
   },
   "IsStrataLunaSquatter": {
     "strNameFriendly": "Сквоттер Луны",
@@ -4988,15 +4988,15 @@
   },
   "IsStrataUSCitizen": {
     "strNameFriendly": "Гражданин США",
-    "strDesc": "[us] — гражданин Соединенных Штатов."
+    "strDesc": "[us] — гражданин Соединённых Штатов."
   },
   "IsStrataUSIllegal": {
     "strNameFriendly": "Нелегал США",
-    "strDesc": "[us] — нелегальный мигрант в Соединенных Штатах."
+    "strDesc": "[us] — нелегальный мигрант в Соединённых Штатах."
   },
   "IsStrataUSPermRes": {
     "strNameFriendly": "Житель США",
-    "strDesc": "[us] — легальный постоянный житель Соединенных Штатов."
+    "strDesc": "[us] — легальный постоянный житель Соединённых Штатов."
   },
   "IsStrataVoltaireCitizen": {
     "strNameFriendly": "Гражданин Вольтера",
@@ -5083,16 +5083,16 @@
     "strDesc": "[us] — инструмент для полировки, шлифовки или заточки."
   },
   "IsToolFlathead": {
-    "strNameFriendly": "Плоская отвертка",
-    "strDesc": "[us] — плоская отвертка."
+    "strNameFriendly": "Плоская отвёртка",
+    "strDesc": "[us] — плоская отвёртка."
   },
   "IsToolMortorq": {
-    "strNameFriendly": "Отвертка Mortorq",
-    "strDesc": "[us] — отвертка с наконечником Mortorq."
+    "strNameFriendly": "Отвёртка Mortorq",
+    "strDesc": "[us] — отвёртка с наконечником Mortorq."
   },
   "IsToolPhilips": {
-    "strNameFriendly": "Крестовая отвертка",
-    "strDesc": "[us] — крестовая отвертка."
+    "strNameFriendly": "Крестовая отвёртка",
+    "strDesc": "[us] — крестовая отвёртка."
   },
   "IsToolPliers": {
     "strNameFriendly": "Плоскогубцы",
@@ -5271,40 +5271,40 @@
     "strDesc": "[us] — торговый корабль."
   },
   "IsVessel01": {
-    "strNameFriendly": "Емкость 01",
-    "strDesc": "[us] — емкость 01."
+    "strNameFriendly": "Ёмкость 01",
+    "strDesc": "[us] — ёмкость 01."
   },
   "IsVesselH2": {
-    "strNameFriendly": "Емкость H2",
-    "strDesc": "[us] — емкость H2."
+    "strNameFriendly": "Ёмкость H2",
+    "strDesc": "[us] — ёмкость H2."
   },
   "IsVesselHe": {
-    "strNameFriendly": "Емкость He",
-    "strDesc": "[us] — емкость He."
+    "strNameFriendly": "Ёмкость He",
+    "strDesc": "[us] — ёмкость He."
   },
   "IsVesselHe3": {
-    "strNameFriendly": "Емкость He3",
-    "strDesc": "[us] — емкость He3."
+    "strNameFriendly": "Ёмкость He3",
+    "strDesc": "[us] — ёмкость He3."
   },
   "IsVesselCO2": {
-    "strNameFriendly": "Емкость CO2",
-    "strDesc": "[us] — емкость CO2."
+    "strNameFriendly": "Ёмкость CO2",
+    "strDesc": "[us] — ёмкость CO2."
   },
   "IsVesselO2": {
-    "strNameFriendly": "Емкость O2",
-    "strDesc": "[us] — емкость O2."
+    "strNameFriendly": "Ёмкость O2",
+    "strDesc": "[us] — ёмкость O2."
   },
   "IsVesselN2": {
-    "strNameFriendly": "Емкость N2",
-    "strDesc": "[us] — емкость N2."
+    "strNameFriendly": "Ёмкость N2",
+    "strDesc": "[us] — ёмкость N2."
   },
   "IsVB": {
     "strNameFriendly": "Van Buren",
     "strDesc": "[us] — предмет бренда «Van Buren»."
   },
   "IsVH": {
-    "strNameFriendly": "Ван Хаммел",
-    "strDesc": "[us] — предмет бренда «Ван Хаммел»."
+    "strNameFriendly": "Van Hummel",
+    "strDesc": "[us] — предмет бренда «Van Hummel»."
   },
   "IsWall": {
     "strNameFriendly": "Стена",
@@ -5416,51 +5416,51 @@
   },
   "DcTrainingMeleeArmed01": {
     "strDesc": "[us] [has] навык вооруженного ближнего боя, повышенный более чем на 1%.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 1%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 1%"
   },
   "DcTrainingMeleeArmed05": {
     "strDesc": "[us] [has] навык вооруженного ближнего боя, повышенный более чем на 5%.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 5%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 5%"
   },
   "DcTrainingMeleeArmed10": {
     "strDesc": "[us] [has] навык вооруженного ближнего боя, повышенный более чем на 10%.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 10%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 10%"
   },
   "DcTrainingMeleeArmed25": {
     "strDesc": "[us] [has] уровень навыка вооруженного ближнего боя выше 25%.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 25%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 25%"
   },
   "DcTrainingMeleeArmed50": {
     "strDesc": "[us] [has] уровень навыка вооруженного ближнего боя выше 50%.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 50%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 50%"
   },
   "DcTrainingMeleeArmed75": {
     "strDesc": "[us] [has] уровень навыка вооруженного ближнего боя выше 75%.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 75%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 75%"
   },
   "DcTrainingMeleeArmed85": {
     "strDesc": "[us] [has] уровень навыка вооруженного ближнего боя выше 85%.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 85%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 85%"
   },
   "DcTrainingMeleeArmed90": {
     "strDesc": "[us] [has] уровень навыка вооруженного ближнего боя выше 90%.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 90%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 90%"
   },
   "DcTrainingMeleeArmed95": {
     "strDesc": "[us] [has] уровень навыка вооруженного ближнего боя выше 95%.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 95%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 95%"
   },
   "DcTrainingMeleeArmed98": {
     "strDesc": "[us] [has] уровень навыка вооруженного ближнего боя выше 98%.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 98%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 98%"
   },
   "DcTrainingMeleeArmed99": {
     "strDesc": "[us] [has] уровень навыка вооруженного ближнего боя выше 99%.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 99%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 99%"
   },
   "DcTrainingMeleeArmed100": {
     "strDesc": "Отличная работа! [us] [has] уровень навыка вооруженного ближнего боя, равный 100%!",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой 100%"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой 100%"
   },
   "DcTrainingMeleeUnarmed": {
     "strDesc": "[us] [trains], чтобы овладеть безоружным ближним боем.",
@@ -5527,7 +5527,7 @@
     "strNameFriendly": "Странности: Паранойя"
   },
   "DcWeird04": {
-    "strDesc": "[us] вышел[us-ends] из общей программы.",
+    "strDesc": "[us] покинул[us-ends] общую программу.",
     "strNameFriendly": "Странности: Безумие"
   },
   "DcWoundBlood02": {
@@ -5612,7 +5612,7 @@
   },
   "DcWoundInfect04": {
     "strDesc": "[us] [starts] сильно болеть, ужасно пахнуть и опухать.",
-    "strNameFriendly": "Инфекция: Тяжелая"
+    "strNameFriendly": "Инфекция: Тяжёлая"
   },
   "DcWoundPain02": {
     "strDesc": "[us] [is] источник слабой боли.",
@@ -5647,8 +5647,8 @@
     "strNameFriendly": "Смерть от легочного кровотечения"
   },
   "TraumaBrainSevereSoon": {
-    "strDesc": "[us] вот-вот [dies] от тяжелой черепно-мозговой травмы.",
-    "strNameFriendly": "Смерть от тяжелой ЧМТ"
+    "strDesc": "[us] вот-вот [dies] от тяжёлой черепно-мозговой травмы.",
+    "strNameFriendly": "Смерть от тяжёлой ЧМТ"
   },
   "DcBlood04Soon": {
     "strDesc": "[us] вот-вот [dies] от кровопотери.",
@@ -5670,7 +5670,7 @@
     "strNameFriendly": "Недавно съедено странное мясо"
   },
   "HasHadTastyMeal": {
-    "strDesc": "[us] [has] недавно наслади[us-endsrefl] приятными кулинарными впечатлениями.",
+    "strDesc": "[us] недавно наслади[us-endsrefl] приятными кулинарными впечатлениями.",
     "strNameFriendly": "Недавно съедена вкусная еда"
   },
   "InSocialCombat": {
@@ -5679,7 +5679,7 @@
   },
   "IsAccusingAlreadyWarned": {
     "strDesc": "[us] [has] уже предупреждение для цели об обвинении.",
-    "strNameFriendly": "Обвинение: уже предупрежден"
+    "strNameFriendly": "Обвинение: уже предупреждён"
   },
   "IsAccusingIllegalSalvage": {
     "strDesc": "[us] [is.aux] обвинить цель в незаконном сборе утильсырья.",
@@ -5690,7 +5690,7 @@
     "strNameFriendly": "Обвинение в угоне корабля"
   },
   "IsAccusingTransponder": {
-    "strDesc": "[us] — правоохранитель, обвиняющий цель в полете без действующего транспондера",
+    "strDesc": "[us] — правоохранитель, обвиняющий цель в полёте без действующего транспондера",
     "strNameFriendly": "Обвинение в отсутствии транспондера"
   },
   "IsAgliophobic": {
@@ -5856,7 +5856,7 @@
     "strNameFriendly": "Трусость"
   },
   "IsCravenTemp": {
-    "strDesc": "[us] [feels] себя более пугливо, чем обычно.",
+    "strDesc": "[us] [is] более пуглив[us-endsadj], чем обычно.",
     "strNameFriendly": "Чувствует трусость"
   },
   "IsCrewToolSpark": {
@@ -6004,11 +6004,11 @@
     "strNameFriendly": "Сердцебиение"
   },
   "IsHonest": {
-    "strDesc": "[us] — не склон[us-endsadj] ко лжи.",
+    "strDesc": "[us] — не склонен[us-endsadj] ко лжи.",
     "strNameFriendly": "Честность"
   },
   "IsHonestTemp": {
-    "strDesc": "[us] [feels], что не склон[us-endsadj] ко лжи.",
+    "strDesc": "[us] [feels], что не склонен[us-endsadj] ко лжи.",
     "strNameFriendly": "Чувствует честность"
   },
   "IsHumble": {
@@ -6337,11 +6337,11 @@
     "strDesc": "[us] промышлял[us-ends] пиратством."
   },
   "CareerPrisoner": {
-    "strNameFriendly": "Заключенный",
+    "strNameFriendly": "Заключённый",
     "strDesc": "[us] — заключённый."
   },
   "CareerPrisonerPast": {
-    "strNameFriendly": "Заключенный",
+    "strNameFriendly": "Заключённый",
     "strDesc": "[us] отбывал[us-ends] срок в тюрьме."
   },
   "CareerShipbreaker": {
@@ -6353,11 +6353,11 @@
     "strDesc": "[us] работал[us-ends] разборщиком кораблей."
   },
   "CareerScientist": {
-    "strNameFriendly": "Ученый",
+    "strNameFriendly": "Учёный",
     "strDesc": "[us] — учёный."
   },
   "CareerScientistPast": {
-    "strNameFriendly": "Ученый",
+    "strNameFriendly": "Учёный",
     "strDesc": "[us] работал[us-ends] ученым."
   },
   "CareerTechnician": {
@@ -6577,8 +6577,8 @@
     "strDesc": "[us] — батарея для инструментов Gott."
   },
   "IsBatteryEVA": {
-    "strNameFriendly": "Батарея EVA",
-    "strDesc": "[us] — батарея для EVA."
+    "strNameFriendly": "Батарея ВКД",
+    "strDesc": "[us] — батарея для ВКД."
   },
   "IsBattery04": {
     "strNameFriendly": "Лазерная батарея",
@@ -6613,7 +6613,7 @@
     "strDesc": "[us] — бренда «Бисмертная»."
   },
   "IsBlack": {
-    "strNameFriendly": "Черный",
+    "strNameFriendly": "Чёрный",
     "strDesc": "[us] [has] чёрный цвет."
   },
   "IsBlackBull": {
@@ -6654,7 +6654,7 @@
   },
   "ToldMemoryEarth": {
     "strNameFriendly": "Рассказ о Земле",
-    "strDesc": "[us] рассказал[us-ends] о своем доме на Земле"
+    "strDesc": "[us] рассказал[us-ends] о своём доме на Земле"
   },
   "HeardMemoryEarth": {
     "strNameFriendly": "Услышанное воспоминание о Земле",
@@ -6674,7 +6674,7 @@
   },
   "ToldOpinionHome": {
     "strNameFriendly": "Мнение о доме",
-    "strDesc": "[us] высказал[us-ends] игроку свое мнение о доме"
+    "strDesc": "[us] высказал[us-ends] игроку своё мнение о доме"
   },
   "IsOKLGFixer": {
     "strNameFriendly": "Фиксер ОКЛГ",
@@ -6709,8 +6709,8 @@
     "strDesc": "[us] — беговая дорожка для кардиотренировок."
   },
   "IsStrengthTrainer": {
-    "strNameFriendly": "Силовой тренажер",
-    "strDesc": "[us] — силовой тренажер с сопротивлением для условий микрогравитации."
+    "strNameFriendly": "Силовой тренажёр",
+    "strDesc": "[us] — силовой тренажёр с сопротивлением для условий микрогравитации."
   },
   "TutorialCareerShow": {
     "strNameFriendly": "Показ обучения: Карьера",
@@ -6730,11 +6730,11 @@
   },
   "TutorialCrewCycleStart": {
     "strNameFriendly": "Начало обучения: Цикл экипажа",
-    "strDesc": "[us] еще [hasn't] видел обучение по циклу экипажа."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по циклу экипажа."
   },
   "TutorialCrewCycleComplete": {
     "strNameFriendly": "Завершение обучения: Цикл экипажа",
-    "strDesc": "[us] еще [hasn't] завершил обучение по циклу экипажа."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по циклу экипажа."
   },
   "TutorialDerelictPermitShow": {
     "strNameFriendly": "Показ обучения: Разрешение на брошенный корабль",
@@ -6865,60 +6865,60 @@
     "strDesc": "[us] [awaits] завершения обучения по NavWalk."
   },
   "TutorialNoCashButtonYet": {
-    "strNameFriendly": "Обучение: Кнопка наличных (еще не видена)",
-    "strDesc": "[us] еще [hasn't] видел обучение по кнопке наличных."
+    "strNameFriendly": "Обучение: Кнопка наличных (ещё не видена)",
+    "strDesc": "[us] ещё не видел[us-ends] обучение по кнопке наличных."
   },
   "TutorialNoCashButtonYetComplete": {
-    "strNameFriendly": "Обучение: Кнопка наличных (еще не завершено)",
-    "strDesc": "[us] еще [hasn't] завершил обучение по кнопке наличных."
+    "strNameFriendly": "Обучение: Кнопка наличных (ещё не завершёно)",
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по кнопке наличных."
   },
   "TutorialNoDockedDerelictYet": {
-    "strNameFriendly": "Обучение: Причаливание к брошенному кораблю (еще не было)",
-    "strDesc": "[us] еще [hasn't] причаливал к брошенному кораблю."
+    "strNameFriendly": "Обучение: Причаливание к брошенному кораблю (ещё не было)",
+    "strDesc": "[us] ещё не стыкова[us-endsrefl] с брошенным кораблём."
   },
   "TutorialNoDockedOKLGYet": {
-    "strNameFriendly": "Обучение: Причаливание к ОКЛГ (еще не было)",
-    "strDesc": "[us] еще [hasn't] причаливал к ОКЛГ."
+    "strNameFriendly": "Обучение: Причаливание к ОКЛГ (ещё не было)",
+    "strDesc": "[us] ещё не стыкова[us-endsrefl] с ОКЛГ."
   },
   "TutorialNoDockedYet": {
-    "strNameFriendly": "Обучение: Причаливание (еще не было)",
-    "strDesc": "[us] еще ни к чему [hasn't] причаливал."
+    "strNameFriendly": "Обучение: Причаливание (ещё не было)",
+    "strDesc": "[us] ещё ни с чем не стыкова[us-endsrefl]."
   },
   "TutorialNoInstallDerelictYet": {
-    "strNameFriendly": "Обучение: Установка на брошенный корабль (еще не было)",
-    "strDesc": "[us] еще [hasn't] устанавливал оборудование на брошенный корабль."
+    "strNameFriendly": "Обучение: Установка на брошенный корабль (ещё не было)",
+    "strDesc": "[us] ещё не устанавливал[us-ends] оборудование на брошенный корабль."
   },
   "TutorialNavBearingShow": {
     "strNameFriendly": "Показ обучения: Пеленг",
-    "strDesc": "[us] еще [hasn't] видел обучение по пеленгу."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по пеленгу."
   },
   "TutorialNavBearingWaiting": {
     "strNameFriendly": "Ожидание обучения: Пеленг",
-    "strDesc": "[us] еще [hasn't] завершил обучение по пеленгу."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по пеленгу."
   },
   "TutorialNavStationKeepingShow": {
     "strNameFriendly": "Показ обучения: Удержание позиции",
-    "strDesc": "[us] еще [hasn't] видел обучение по удержанию позиции."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по удержанию позиции."
   },
   "TutorialNavStationKeepingWaiting": {
     "strNameFriendly": "Показ обучения: Удержание позиции",
-    "strDesc": "[us] еще [hasn't] видел обучение по удержанию позиции."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по удержанию позиции."
   },
   "TutorialNavDockWithDerelictShow": {
     "strNameFriendly": "Показ обучения: Причаливание к брошенному кораблю",
-    "strDesc": "[us] еще [hasn't] видел обучение по причаливанию к брошенному кораблю."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по стыковке с брошенным кораблём."
   },
   "TutorialNavDockWithDerelictWaiting": {
     "strNameFriendly": "Ожидание обучения: Причаливание к брошенному кораблю",
-    "strDesc": "[us] еще [hasn't] завершил обучение по причаливанию к брошенному кораблю."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по стыковке с брошенным кораблём."
   },
   "TutorialNavNoteShow": {
     "strNameFriendly": "Показ обучения: Закрытие заметки",
-    "strDesc": "[us] еще [hasn't] видел обучение по закрытию заметки."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по закрытию заметки."
   },
   "TutorialNavNoteWaiting": {
     "strNameFriendly": "Ожидание обучения: Закрытие заметки",
-    "strDesc": "[us] еще [hasn't] завершил обучение по закрытию заметки."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по закрытию заметки."
   },
   "TutorialNavSeriesInProgress": {
     "strNameFriendly": "Серия обучения навигации в процессе",
@@ -6926,95 +6926,95 @@
   },
   "TutorialNavTargetDerelictShow": {
     "strNameFriendly": "Показ обучения: Выбор брошенного корабля целью",
-    "strDesc": "[us] еще [hasn't] видел обучение по выбору брошенного корабля целью."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по выбору брошенного корабля целью."
   },
   "TutorialNavTargetDerelictWaiting": {
     "strNameFriendly": "Ожидание обучения: Выбор брошенного корабля целью",
-    "strDesc": "[us] еще [hasn't] завершил обучение по выбору брошенного корабля целью."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по выбору брошенного корабля целью."
   },
   "TutorialNavTargetOKLGShow": {
     "strNameFriendly": "Показ обучения: Выбор ОКЛГ целью",
-    "strDesc": "[us] еще [hasn't] видел обучение по выбору ОКЛГ целью."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по выбору ОКЛГ целью."
   },
   "TutorialNavTargetOKLGWaiting": {
     "strNameFriendly": "Ожидание обучения: Выбор ОКЛГ целью",
-    "strDesc": "[us] еще [hasn't] завершил обучение по выбору ОКЛГ целью."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по выбору ОКЛГ целью."
   },
   "TutorialNavThrustCCWShow": {
     "strNameFriendly": "Показ обучения: Тяга против часовой стрелки",
-    "strDesc": "[us] еще [hasn't] видел обучение по тяге против часовой стрелки."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по тяге против часовой стрелки."
   },
   "TutorialNavThrustCCWWaiting": {
     "strNameFriendly": "Ожидание обучения: Тяга против часовой стрелки",
-    "strDesc": "[us] еще [hasn't] завершил обучение по тяге против часовой стрелки."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по тяге против часовой стрелки."
   },
   "TutorialNavThrustCWShow": {
     "strNameFriendly": "Показ обучения: Тяга по часовой стрелке",
-    "strDesc": "[us] еще [hasn't] видел обучение по тяге по часовой стрелке."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по тяге по часовой стрелке."
   },
   "TutorialNavThrustCWWaiting": {
     "strNameFriendly": "Ожидание обучения: Тяга по часовой стрелке",
-    "strDesc": "[us] еще [hasn't] завершил обучение по тяге по часовой стрелке."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по тяге по часовой стрелке."
   },
   "TutorialNavThrustFwdShow": {
-    "strNameFriendly": "Показ обучения: Тяга вперед",
-    "strDesc": "[us] еще [hasn't] видел обучение по тяге вперед."
+    "strNameFriendly": "Показ обучения: Тяга вперёд",
+    "strDesc": "[us] ещё не видел[us-ends] обучение по тяге вперёд."
   },
   "TutorialNavThrustFwdWaiting": {
-    "strNameFriendly": "Ожидание обучения: Тяга вперед",
-    "strDesc": "[us] еще [hasn't] завершил обучение по тяге вперед."
+    "strNameFriendly": "Ожидание обучения: Тяга вперёд",
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по тяге вперёд."
   },
   "TutorialNavThrustLeftShow": {
     "strNameFriendly": "Показ обучения: Тяга влево",
-    "strDesc": "[us] еще [hasn't] видел обучение по тяге влево."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по тяге влево."
   },
   "TutorialNavThrustLeftWaiting": {
     "strNameFriendly": "Ожидание обучения: Тяга влево",
-    "strDesc": "[us] еще [hasn't] завершил обучение по тяге влево."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по тяге влево."
   },
   "TutorialNavThrustRearShow": {
     "strNameFriendly": "Показ обучения: Тяга назад",
-    "strDesc": "[us] еще [hasn't] видел обучение по тяге назад."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по тяге назад."
   },
   "TutorialNavThrustRearWaiting": {
     "strNameFriendly": "Ожидание обучения: Тяга назад",
-    "strDesc": "[us] еще [hasn't] завершил обучение по тяге назад."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по тяге назад."
   },
   "TutorialNavThrustRightShow": {
     "strNameFriendly": "Показ обучения: Тяга вправо",
-    "strDesc": "[us] еще [hasn't] видел обучение по тяге вправо."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по тяге вправо."
   },
   "TutorialNavThrustRightWaiting": {
     "strNameFriendly": "Ожидание обучения: Тяга вправо",
-    "strDesc": "[us] еще [hasn't] завершил обучение по тяге вправо."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по тяге вправо."
   },
   "TutorialNavThrustSliderShow": {
     "strNameFriendly": "Показ обучения: Ползунок тяги",
-    "strDesc": "[us] еще [hasn't] видел обучение по ползунку тяги."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по ползунку тяги."
   },
   "TutorialNavThrustSliderWaiting": {
     "strNameFriendly": "Ожидание обучения: Ползунок тяги",
-    "strDesc": "[us] еще [hasn't] завершил обучение по ползунку тяги."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по ползунку тяги."
   },
   "TutorialNavThrustStopSpinShow": {
     "strNameFriendly": "Показ обучения: Остановка вращения",
-    "strDesc": "[us] еще [hasn't] видел обучение по остановке вращения."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по остановке вращения."
   },
   "TutorialNavThrustStopSpinWaiting": {
     "strNameFriendly": "Ожидание обучения: Остановка вращения",
-    "strDesc": "[us] еще [hasn't] завершил обучение по остановке вращения."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по остановке вращения."
   },
   "TutorialNoStationYet": {
-    "strNameFriendly": "Обучение: Станция (еще не было)",
-    "strDesc": "[us] еще [hasn't] причаливал к станции."
+    "strNameFriendly": "Обучение: Станция (ещё не было)",
+    "strDesc": "[us] ещё не стыкова[us-endsrefl] со станцией."
   },
   "TutorialNoUndockFeesYet": {
-    "strNameFriendly": "Обучение: Сборы за отстыковку (еще не было)",
-    "strDesc": "[us] еще [hasn't] получал предупреждение о сборах за отстыковку."
+    "strNameFriendly": "Обучение: Сборы за отстыковку (ещё не было)",
+    "strDesc": "[us] ещё не получал[us-ends] предупреждение о сборах за отстыковку."
   },
   "TutorialNoUntimeYet": {
-    "strNameFriendly": "Обучение: Антивремя (еще не было)",
-    "strDesc": "[us] еще [hasn't] видел обучение по антивремени."
+    "strNameFriendly": "Обучение: Антивремя (ещё не было)",
+    "strDesc": "[us] ещё не видел[us-ends] обучение по антивремени."
   },
   "TutorialHelmetAtmoShow": {
     "strNameFriendly": "Показ обучения: Шлем (Атмосфера)",
@@ -7078,11 +7078,11 @@
   },
   "TutorialXPDRReplaceShow": {
     "strNameFriendly": "Показ обучения: Замена транспондера",
-    "strDesc": "[us] еще [hasn't] видел обучение по замене транспондера."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по замене транспондера."
   },
   "TutorialXPDRReplaceWaiting": {
     "strNameFriendly": "Ожидание обучения: Замена транспондера",
-    "strDesc": "[us] еще [hasn't] завершил обучение по замене транспондера."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по замене транспондера."
   },
   "TutorialBridgeReached": {
     "strNameFriendly": "Обучение: Мостик достигнут",
@@ -7101,24 +7101,24 @@
     "strDesc": "[us] — в процессе обучения."
   },
   "TutorialStillInDorm": {
-    "strNameFriendly": "Обучение: Все еще в общежитии",
-    "strDesc": "[us] в настоящее время [is] все еще в стартовом общежитии."
+    "strNameFriendly": "Обучение: Все ещё в общежитии",
+    "strDesc": "[us] в настоящее время [is] все ещё в стартовом общежитии."
   },
   "TutorialZonesStart": {
     "strNameFriendly": "Начало обучения: Зоны",
-    "strDesc": "[us] еще [hasn't] видел обучение по зонам экипажа."
+    "strDesc": "[us] ещё не видел[us-ends] обучение по зонам экипажа."
   },
   "TutorialZonesOpened": {
     "strNameFriendly": "Обучение: Зоны открыты",
-    "strDesc": "[us] еще [hasn't] открывал меню зон."
+    "strDesc": "[us] ещё не открывал[us-ends] меню зон."
   },
   "TutorialZonesNoDorm": {
     "strNameFriendly": "Обучение: Зоны (нет общежития)",
-    "strDesc": "[us] в настоящее время [is] лишен возможности просматривать зоны и обучение по ним."
+    "strDesc": "[us] в настоящее время [is] лишён возможности просматривать зоны и обучение по ним."
   },
   "TutorialZonesComplete": {
     "strNameFriendly": "Завершение обучения: Зоны",
-    "strDesc": "[us] еще [hasn't] завершил обучение по зонам."
+    "strDesc": "[us] ещё не завершил[us-ends] обучение по зонам."
   },
   "VisitedBCER": {
     "strNameFriendly": "Посещено: BCER",
@@ -7197,7 +7197,7 @@
     "strDesc": "[us] посетил[us-ends] орбитальную станцию Венеры (VORB)."
   },
   "IsYellow": {
-    "strNameFriendly": "Желтый",
+    "strNameFriendly": "Жёлтый",
     "strDesc": "[us] [has] жёлтый цвет."
   },
   "IsNicotine": {
@@ -7230,7 +7230,7 @@
   },
   "IsLit": {
     "strNameFriendly": "Зажжена",
-    "strDesc": "[us] — зажженная сигарета."
+    "strDesc": "[us] — зажжённая сигарета."
   },
   "StatNicotineUsedMax": {
     "strDesc": "Максимальное количество никотина, которое [us] [can] потребить до срабатывания Destructable.",
@@ -7254,11 +7254,11 @@
   },
   "Tipsy": {
     "strDesc": "[us] слегка пьян.",
-    "strNameFriendly": "Легкое опьянение"
+    "strNameFriendly": "Лёгкое опьянение"
   },
   "TraumaBrainSevere": {
-    "strDesc": "[us] умер от тяжелой черепно-мозговой травмы.",
-    "strNameFriendly": "Тяжелая ЧМТ"
+    "strDesc": "[us] умер от тяжёлой черепно-мозговой травмы.",
+    "strNameFriendly": "Тяжёлая ЧМТ"
   },
   "Unconscious": {
     "strDesc": "[us] без сознания.",
@@ -7333,8 +7333,8 @@
     "strNameFriendly": "Приступ астмы"
   },
   "ChronicAsthma3": {
-    "strDesc": "У [us-gen] тяжелый приступ острых симптомов, связанных с хронической астмой.",
-    "strNameFriendly": "Тяжелый приступ астмы"
+    "strDesc": "У [us-gen] тяжёлый приступ острых симптомов, связанных с хронической астмой.",
+    "strNameFriendly": "Тяжёлый приступ астмы"
   },
   "TraitChronicEmphysema": {
     "strDesc": "[us] иногда [suffers] от одышки, стеснения в груди и влажного кашля с хрипами из-за эмфиземы.",
@@ -7353,8 +7353,8 @@
     "strNameFriendly": "Приступ эмфиземы"
   },
   "ChronicEmphysema3": {
-    "strDesc": "У [us-gen] тяжелый приступ острых симптомов, связанных с хронической эмфиземой.",
-    "strNameFriendly": "Тяжелый приступ эмфиземы"
+    "strDesc": "У [us-gen] тяжёлый приступ острых симптомов, связанных с хронической эмфиземой.",
+    "strNameFriendly": "Тяжёлый приступ эмфиземы"
   },
   "TraitChronicSilicosis": {
     "strDesc": "[us] иногда [suffers] от одышки и кашля с хрипами из-за длительного вдыхания каменной пыли.",
@@ -7369,15 +7369,15 @@
     "strNameFriendly": "Приступ осложнений силикоза"
   },
   "ChronicSilicosis3": {
-    "strDesc": "У [us-gen] тяжелый приступ острых проблем с дыханием, связанных с хроническим силикозом.",
-    "strNameFriendly": "Тяжелый приступ осложнений силикоза"
+    "strDesc": "У [us-gen] тяжёлый приступ острых проблем с дыханием, связанных с хроническим силикозом.",
+    "strNameFriendly": "Тяжёлый приступ осложнений силикоза"
   },
   "TraitChronicCPOD": {
-    "strDesc": "[us] иногда [suffers] от затрудненного дыхания из-за хронической обструктивной болезни легких (ХОБЛ).",
+    "strDesc": "[us] иногда [suffers] от затрудненного дыхания из-за хронической обструктивной болезни лёгких (ХОБЛ).",
     "strNameFriendly": "ХОБЛ"
   },
   "ChronicCPOD": {
-    "strDesc": "[us] иногда [suffers] от затрудненного дыхания из-за хронической обструктивной болезни легких (ХОБЛ).",
+    "strDesc": "[us] иногда [suffers] от затрудненного дыхания из-за хронической обструктивной болезни лёгких (ХОБЛ).",
     "strNameFriendly": "ХОБЛ"
   },
   "ChronicCPOD2": {
@@ -7385,24 +7385,24 @@
     "strNameFriendly": "Приступ ХОБЛ"
   },
   "ChronicCPOD3": {
-    "strDesc": "У [us-gen] тяжелый приступ острых симптомов, связанных с хронической ХОБЛ.",
-    "strNameFriendly": "Тяжелый приступ ХОБЛ"
+    "strDesc": "У [us-gen] тяжёлый приступ острых симптомов, связанных с хронической ХОБЛ.",
+    "strNameFriendly": "Тяжёлый приступ ХОБЛ"
   },
   "TraitChronicTuberculosis": {
-    "strDesc": "[us] иногда [suffers] от затрудненного дыхания из-за туберкулеза легких.",
+    "strDesc": "[us] иногда [suffers] от затрудненного дыхания из-за туберкулеза лёгких.",
     "strNameFriendly": "Туберкулез"
   },
   "ChronicTuberculosis": {
-    "strDesc": "[us] иногда [suffers] от затрудненного дыхания из-за туберкулеза легких.",
+    "strDesc": "[us] иногда [suffers] от затрудненного дыхания из-за туберкулеза лёгких.",
     "strNameFriendly": "Туберкулез"
   },
   "ChronicTuberculosis2": {
-    "strDesc": "У [us-gen] приступ острых симптомов, связанных с туберкулезом легких.",
+    "strDesc": "У [us-gen] приступ острых симптомов, связанных с туберкулезом лёгких.",
     "strNameFriendly": "Приступ туберкулеза"
   },
   "ChronicTuberculosis3": {
-    "strDesc": "У [us-gen] тяжелый приступ острых симптомов, связанных с туберкулезом.",
-    "strNameFriendly": "Тяжелый приступ туберкулеза"
+    "strDesc": "У [us-gen] тяжёлый приступ острых симптомов, связанных с туберкулезом.",
+    "strNameFriendly": "Тяжёлый приступ туберкулеза"
   },
   "TraitChronicAllergicSensitivity": {
     "strDesc": "[us] склонен острее реагировать на аллергены, чем большинство.",
@@ -7413,12 +7413,12 @@
     "strNameFriendly": "Аллергическая чувствительность"
   },
   "ChronicAllergicSensitivity2": {
-    "strDesc": "У [us-gen] тяжелый приступ острых симптомов, связанных с хронической аллергической чувствительностью.",
+    "strDesc": "У [us-gen] тяжёлый приступ острых симптомов, связанных с хронической аллергической чувствительностью.",
     "strNameFriendly": "Приступ аллергической чувствительности"
   },
   "ChronicAllergicSensitivity3": {
-    "strDesc": "У [us-gen] тяжелый приступ острых симптомов, связанных с хронической аллергической чувствительностью.",
-    "strNameFriendly": "Тяжелый приступ аллергии"
+    "strDesc": "У [us-gen] тяжёлый приступ острых симптомов, связанных с хронической аллергической чувствительностью.",
+    "strNameFriendly": "Тяжёлый приступ аллергии"
   },
   "TraitChronicHerniatedDisc": {
     "strDesc": "В прошлом [us] страдал[us-ends] от грыжи межпозвоночного диска, и теперь у него больная спина.",
@@ -7433,8 +7433,8 @@
     "strNameFriendly": "Приступ грыжи диска"
   },
   "ChronicHerniatedDisc3": {
-    "strDesc": "У [us-gen] тяжелый острый приступ симптомов, связанных с давней грыжей межпозвоночного диска.",
-    "strNameFriendly": "Тяжелый приступ грыжи диска"
+    "strDesc": "У [us-gen] тяжёлый острый приступ симптомов, связанных с давней грыжей межпозвоночного диска.",
+    "strNameFriendly": "Тяжёлый приступ грыжи диска"
   },
   "TraitChronicMangledHand": {
     "strDesc": "[us] [has] застарелую тяжёлую травму кисти, которая теперь снижает скорость работы.",
@@ -7533,15 +7533,15 @@
     "strNameFriendly": "Боль от артрита"
   },
   "ChronicArthritis3": {
-    "strDesc": "У [us-gen] тяжелый приступ острых симптомов, связанных с ревматизмом.",
+    "strDesc": "У [us-gen] тяжёлый приступ острых симптомов, связанных с ревматизмом.",
     "strNameFriendly": "Сильная боль от артрита"
   },
   "TraitChronicScarKnife": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезного ножевого ранения.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзного ножевого ранения.",
     "strNameFriendly": "Шрам: Ножевое ранение"
   },
   "ChronicScarKnife": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезного ножевого ранения.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзного ножевого ранения.",
     "strNameFriendly": "Шрам: Ножевое ранение"
   },
   "ChronicScarKnife2": {
@@ -7549,11 +7549,11 @@
     "strNameFriendly": "Боль в шраме: Ножевое ранение"
   },
   "TraitChronicScarGunshot": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезного огнестрельного ранения.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзного огнестрельного ранения.",
     "strNameFriendly": "Шрам: Огнестрельное ранение"
   },
   "ChronicScarGunshot": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезного огнестрельного ранения.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзного огнестрельного ранения.",
     "strNameFriendly": "Шрам: Огнестрельное ранение"
   },
   "ChronicScarGunshot2": {
@@ -7561,11 +7561,11 @@
     "strNameFriendly": "Боль в шраме: Огнестрельное ранение"
   },
   "TraitChronicScarCrossbow": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезного ранения арбалетным болтом.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзного ранения арбалетным болтом.",
     "strNameFriendly": "Шрам: Ранение из арбалета"
   },
   "ChronicScarCrossbow": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезного ранения арбалетным болтом.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзного ранения арбалетным болтом.",
     "strNameFriendly": "Шрам: Ранение из арбалета"
   },
   "ChronicScarCrossbow2": {
@@ -7597,11 +7597,11 @@
     "strNameFriendly": "Боль в шраме: Травма в драке"
   },
   "TraitChronicScarDart": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезного ранения дротиком.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзного ранения дротиком.",
     "strNameFriendly": "Шрам: Ранение дротиком"
   },
   "ChronicScarDart": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезного ранения дротиком.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзного ранения дротиком.",
     "strNameFriendly": "Шрам: Ранение дротиком"
   },
   "ChronicScarDart2": {
@@ -7705,15 +7705,15 @@
     "strNameFriendly": "Боль в шраме: Травма от охотничьего кота"
   },
   "TraitChronicScarHardTransfer": {
-    "strDesc": "У [us-gen] почти зажившие шрамы от необдуманного жесткого перехода через вакуум без подходящего скафандра.",
+    "strDesc": "У [us-gen] почти зажившие шрамы от необдуманного жёсткого перехода через вакуум без подходящего скафандра.",
     "strNameFriendly": "Шрам: Жесткий переход"
   },
   "ChronicScarHardTransfer": {
-    "strDesc": "У [us-gen] почти зажившие шрамы от необдуманного жесткого перехода через вакуум без подходящего скафандра.",
+    "strDesc": "У [us-gen] почти зажившие шрамы от необдуманного жёсткого перехода через вакуум без подходящего скафандра.",
     "strNameFriendly": "Шрам: Жесткий переход"
   },
   "ChronicScarHardTransfer2": {
-    "strDesc": "У [us-gen] боль, зуд и онемение от старой рубцовой ткани жесткого перехода.",
+    "strDesc": "У [us-gen] боль, зуд и онемение от старой рубцовой ткани жёсткого перехода.",
     "strNameFriendly": "Боль в шраме: Жесткий переход"
   },
   "TraitChronicScarSports": {
@@ -7857,7 +7857,7 @@
     "strDesc": "[us] — тайл, где можно хранить предметы."
   },
   "IsZoneForbid": {
-    "strDesc": "Проход по этому тайлу запрещен игроком.",
+    "strDesc": "Проход по этому тайлу запрещён игроком.",
     "strNameFriendly": "Зона: Запрет"
   },
   "IsZoneSpawn": {
@@ -7865,11 +7865,11 @@
     "strNameFriendly": "Зона спавна"
   },
   "IsZoneTrigger": {
-    "strDesc": "Эта зона может запускать события, если в нее войдет цель нужного ранга.",
+    "strDesc": "Эта зона может запускать события, если в неё войдет цель нужного ранга.",
     "strNameFriendly": "Зона-триггер"
   },
   "IsZoneTriggerOwner": {
-    "strDesc": "Эта зона может запускать события, если в нее войдет владелец.",
+    "strDesc": "Эта зона может запускать события, если в неё войдет владелец.",
     "strNameFriendly": "Зона-триггер владельца"
   },
   "TriggerPOI": {
@@ -7913,8 +7913,8 @@
     "strDesc": "[us] [has] ранее пересекался с кем-то, но не более того."
   },
   "RELBioChild": {
-    "strNameFriendly": "Биологический ребенок",
-    "strDesc": "[us] — чей-то биологический ребенок."
+    "strNameFriendly": "Биологический ребёнок",
+    "strDesc": "[us] — чей-то биологический ребёнок."
   },
   "RELBioFather": {
     "strNameFriendly": "Биологический отец",
@@ -7934,7 +7934,7 @@
   },
   "RELContact": {
     "strNameFriendly": "Контакт",
-    "strDesc": "[us] — чей-то надежный контакт."
+    "strDesc": "[us] — чей-то надёжный контакт."
   },
   "RELCrew": {
     "strNameFriendly": "Член экипажа",
@@ -8150,7 +8150,7 @@
   },
   "SkillPersuade": {
     "strNameFriendly": "Навык: Убеждение",
-    "strDesc": "[us] [can] убеждать других изменить свое мнение."
+    "strDesc": "[us] [can] убеждать других изменить своё мнение."
   },
   "SkillRangedArchery": {
     "strNameFriendly": "Навык: Стрельба из лука",
@@ -8165,7 +8165,7 @@
     "strDesc": "[us] [can] обращаться с пороховым оружием."
   },
   "SkillRangedHeavy": {
-    "strNameFriendly": "Навык: Тяжелое оружие",
+    "strNameFriendly": "Навык: Тяжёлое оружие",
     "strDesc": "[us] [can] обращаться с тяжелым дальнобойным оружием."
   },
   "SkillRangedThrown": {
@@ -8257,8 +8257,8 @@
     "strDesc": "Коэффициент изоляции тела [us]. (1.0 — идеальная изоляция, 0.05 — голый человек.)"
   },
   "StatAeroLift": {
-    "strDesc": "Подъемная сила, создаваемая [us].",
-    "strNameFriendly": "Аэродинамическая подъемная сила"
+    "strDesc": "Подъёмная сила, создаваемая [us].",
+    "strNameFriendly": "Аэродинамическая подъёмная сила"
   },
   "StatAttDmgMult": {
     "strDesc": "Коэффициент, применяемый к урону в режиме атаки, наносимому [us].",
@@ -8418,11 +8418,11 @@
   },
   "StatSafeTempMax": {
     "strNameFriendly": "Макс. безопасная температура",
-    "strDesc": "Максимальная температура окружающей среды, при которой температура тела [us-pos] остается в равновесии (К)."
+    "strDesc": "Максимальная температура окружающей среды, при которой температура тела [us-pos] остаётся в равновесии (К)."
   },
   "StatSafeTempMin": {
     "strNameFriendly": "Мин. безопасная температура",
-    "strDesc": "Минимальная температура окружающей среды, при которой температура тела [us-pos] остается в равновесии (К)."
+    "strDesc": "Минимальная температура окружающей среды, при которой температура тела [us-pos] остаётся в равновесии (К)."
   },
   "StatSafeTempWet": {
     "strNameFriendly": "Безопасная температура во влажном состоянии",
@@ -8533,7 +8533,7 @@
     "strNameFriendly": "Невнимательный"
   },
   "IsObliviousTemp": {
-    "strDesc": "[us] [feels] полную неосведомленность о своем окружении и деталях.",
+    "strDesc": "[us] [feels] полную неосведомленность о своём окружении и деталях.",
     "strNameFriendly": "Чувствует невнимательность"
   },
   "IsObservant": {
@@ -8558,7 +8558,7 @@
   },
   "IsOgisoPosted": {
     "strNameFriendly": "Огисо размещен",
-    "strDesc": "[us] — это плакат с правилами Регистра Огисо, размещенный в этой комнате?"
+    "strDesc": "[us] — это плакат с правилами Регистра Огисо, размещённый в этой комнате?"
   },
   "IsOptimist": {
     "strDesc": "[us] [sees] хорошее в любом событии.",
@@ -8613,11 +8613,11 @@
     "strNameFriendly": "Плохой слух"
   },
   "IsPushover": {
-    "strDesc": "[us] [is] уступчив[us-endsadj] и мягок[us-endsadj].",
+    "strDesc": "[us] [is] уступчив[us-endsadj] и податлив[us-endsadj].",
     "strNameFriendly": "Мягкотелый"
   },
   "IsQuitter": {
-    "strDesc": "[us] [is] склон[us-endsadj] сдаваться при трудностях чаще большинства.",
+    "strDesc": "[us] [is] склонен[us-endsadj] сдаваться при трудностях чаще большинства.",
     "strNameFriendly": "Капитулянт"
   },
   "IsReadyCheck": {
@@ -8649,8 +8649,8 @@
     "strNameFriendly": "Недавно созерцал красоту"
   },
   "IsPDALoggedIn": {
-    "strDesc": "[us] в данный момент вошел в систему.",
-    "strNameFriendly": "Вошел в систему"
+    "strDesc": "[us] в данный момент вошёл в систему.",
+    "strNameFriendly": "Вошёл в систему"
   },
   "IsPDAModeNAVLink": {
     "strDesc": "[us] в данный момент в режиме NAV Link.",
@@ -8673,11 +8673,11 @@
     "strNameFriendly": "Реверс вкл"
   },
   "IsSeekHelmetCooldown": {
-    "strDesc": "[us] [has] недавно пытался найти шлем.",
+    "strDesc": "[us] недавно пыта[us-endsrefl] найти шлем.",
     "strNameFriendly": "Перезарядка поиска шлема"
   },
   "IsSeekSuitCooldown": {
-    "strDesc": "[us] [has] недавно пытался найти скафандр.",
+    "strDesc": "[us] недавно пыта[us-endsrefl] найти скафандр.",
     "strNameFriendly": "Перезарядка поиска скафандра"
   },
   "IsSelfish": {
@@ -8689,7 +8689,7 @@
     "strNameFriendly": "Самоотверженный"
   },
   "IsShakedownCooldown": {
-    "strDesc": "[us] [has] недавно подвергался обыску.",
+    "strDesc": "[us] недавно подверга[us-endsrefl] обыску.",
     "strNameFriendly": "Перезарядка обыска"
   },
   "IsShakedownModeActive": {
@@ -8797,7 +8797,7 @@
     "strNameFriendly": "Временно призван"
   },
   "IsTemperate": {
-    "strDesc": "[us] [is] вряд ли склон[us-endsadj] предаваться удовольствиям ради самих удовольствий.",
+    "strDesc": "[us] [is] вряд ли склонен[us-endsadj] предаваться удовольствиям ради самих удовольствий.",
     "strNameFriendly": "Умеренный"
   },
   "IsTensionCooldown": {
@@ -8878,14 +8878,14 @@
   },
   "IsWristSlotted": {
     "strDesc": "[us] [is] закреплен[us-endsadj] на левом запястье.",
-    "strNameFriendly": "Закреплен на левом запястье"
+    "strNameFriendly": "Закреплён на левом запястье"
   },
   "IsSeekFoodCooldown": {
-    "strDesc": "[us] [has] недавно пытался найти еду.",
+    "strDesc": "[us] недавно пыта[us-endsrefl] найти еду.",
     "strNameFriendly": "Перезарядка поиска еды"
   },
   "IsSeekDrinkCooldown": {
-    "strDesc": "[us] [has] недавно пытался найти что-нибудь попить.",
+    "strDesc": "[us] недавно пыта[us-endsrefl] найти что-нибудь попить.",
     "strNameFriendly": "Перезарядка поиска питья"
   },
   "IsShakedownCooldownScowl": {
@@ -8901,7 +8901,7 @@
     "strNameFriendly": "Вырос в микрогравитации"
   },
   "IsLifeLackCircadian": {
-    "strDesc": "[us] [has] жил без внешней регуляции циркадных ритмов.",
+    "strDesc": "[us] жил[us-ends] без внешней регуляции циркадных ритмов.",
     "strNameFriendly": "Нециркадный"
   },
   "IsLifeLackSunlight": {
@@ -8925,12 +8925,12 @@
     "strNameFriendly": "В компенсационном костюме"
   },
   "IsTrainingEVASuit": {
-    "strDesc": "[us] [trains] в работе со скафандром EVA.",
-    "strNameFriendly": "Тренировка скафандра EVA"
+    "strDesc": "[us] [trains] в работе со скафандром ВКД.",
+    "strNameFriendly": "Тренировка ВКД в скафандре"
   },
   "IsWearingEVASuit": {
     "strDesc": "[us] — в скафандре ВКД.",
-    "strNameFriendly": "В скафандре EVA"
+    "strNameFriendly": "В скафандре ВКД"
   },
   "IsWearingEVASuitWorkRatePenalty": {
     "strDesc": "[us] — работа замедлена: нет навыка обращения с громоздкими скафандрами ВКД.",
@@ -9001,7 +9001,7 @@
   },
   "SkillOpsEnvSuit": {
     "strDesc": "[us] — специалист по эксплуатации и обслуживанию защитного костюма.",
-    "strNameFriendly": "Опыт в скафандрах EVA"
+    "strNameFriendly": "Опыт ВКД в скафандрах"
   },
   "StatAchievement": {
     "strDesc": "Чувство личных достижений [us-gen].",
@@ -9031,10 +9031,10 @@
     "strDesc": "Сколько эритроцитов [us] потерял[us-ends]."
   },
   "StatBloodDrink": {
-    "strDesc": "Сколько раз [us] [has] пил кровь."
+    "strDesc": "Сколько раз [us] пил[us-ends] кровь."
   },
   "StatBloodRate": {
-    "strDesc": "Скорость, с которой организм теряет кровь."
+    "strDesc": "Скорость, с которой [us] [loses] кровь."
   },
   "StatCannabisUsedMax": {
     "strDesc": "Максимальное количество каннабиса, которое [us] [can] употребить до срабатывания Destructable.",
@@ -9305,8 +9305,8 @@
     "strNameFriendly": "Оранжевый потолочный светильник"
   },
   "IsLitCeiling1x1VibrantGreen": {
-    "strDesc": "[us] — зеленый потолочный светильник 1x0.",
-    "strNameFriendly": "Зеленый потолочный светильник"
+    "strDesc": "[us] — зелёный потолочный светильник 1x0.",
+    "strNameFriendly": "Зелёный потолочный светильник"
   },
   "IsLitCeiling1x1VibrantPurple": {
     "strDesc": "[us] — фиолетовый потолочный светильник 1x0.",
@@ -9329,8 +9329,8 @@
     "strNameFriendly": "Установлен на оранжевый"
   },
   "IsLitCeiling1x1VibrantGreenCustom": {
-    "strDesc": "[us] — зеленый потолочный светильник 1x0 с настраиваемыми параметрами цвета.",
-    "strNameFriendly": "Установлен на зеленый"
+    "strDesc": "[us] — зелёный потолочный светильник 1x0 с настраиваемыми параметрами цвета.",
+    "strNameFriendly": "Установлен на зелёный"
   },
   "IsLitCeiling1x1VibrantPurpleCustom": {
     "strDesc": "[us] — фиолетовый потолочный светильник 1x0 с настраиваемыми параметрами цвета.",
@@ -9366,7 +9366,7 @@
   },
   "IsNASA": {
     "strNameFriendly": "NASA",
-    "strDesc": "[us] — предмет, произведенным Командованием дальнего космоса НАСА."
+    "strDesc": "[us] — предмет, произведённый Командованием дальнего космоса НАСА."
   },
   "IsNavMod": {
     "strNameFriendly": "Навигационный модуль",
@@ -9405,8 +9405,8 @@
     "strDesc": "[us] — радар."
   },
   "IsSensorRadarOn": {
-    "strNameFriendly": "Радар включен",
-    "strDesc": "[us] — включенный датчик радара."
+    "strNameFriendly": "Радар включён",
+    "strDesc": "[us] — включённый датчик радара."
   },
   "IsSensorRadarBaseRange": {
     "strDesc": "Базовая дальность датчика радара в км.",
@@ -9421,8 +9421,8 @@
     "strDesc": "[us] — ЭМ-датчик."
   },
   "IsSensorEMOn": {
-    "strNameFriendly": "ЭМ включен",
-    "strDesc": "[us] — включенный ЭМ-датчик."
+    "strNameFriendly": "ЭМ включён",
+    "strDesc": "[us] — включённый ЭМ-датчик."
   },
   "IsSensorEMBaseRange": {
     "strDesc": "Базовая дальность ЭМ-датчика в км.",
@@ -9433,8 +9433,8 @@
     "strDesc": "[us] — лидар-датчик."
   },
   "IsSensorLidarOn": {
-    "strNameFriendly": "Лидар включен",
-    "strDesc": "[us] — включенный лидар-датчик."
+    "strNameFriendly": "Лидар включён",
+    "strDesc": "[us] — включённый лидар-датчик."
   },
   "IsSensorLidarStrength": {
     "strDesc": "Мощность лидар-датчика.",
@@ -9449,8 +9449,8 @@
     "strDesc": "[us] — ИК-датчик."
   },
   "IsSensorIROn": {
-    "strNameFriendly": "ИК включен",
-    "strDesc": "[us] — включенный ИК-датчик."
+    "strNameFriendly": "ИК включён",
+    "strDesc": "[us] — включённый ИК-датчик."
   },
   "IsSensorIRBaseRange": {
     "strDesc": "Базовая дальность ИК-датчика в км.",
@@ -9461,16 +9461,16 @@
     "strDesc": "[us] — оптический датчик."
   },
   "IsSensorOpticalOn": {
-    "strNameFriendly": "Оптический включен",
-    "strDesc": "[us] — включенный оптический датчик."
+    "strNameFriendly": "Оптический включён",
+    "strDesc": "[us] — включённый оптический датчик."
   },
   "IsSensorOpticalBaseRange": {
     "strDesc": "Базовая дальность оптического датчика в км.",
     "strNameFriendly": "Дальность датчика"
   },
   "IsRadarJammerOn": {
-    "strNameFriendly": "Глушилка включена",
-    "strDesc": "[us] — включенная радарная глушилка."
+    "strNameFriendly": "Глушилка включёна",
+    "strDesc": "[us] — включённая радарная глушилка."
   },
   "IsRadarJammer": {
     "strNameFriendly": "Глушилка радара",
@@ -9561,7 +9561,7 @@
     "strNameFriendly": "Размер залпа"
   },
   "IsShipWeaponTargetingSpeed": {
-    "strDesc": "Скорость, с которой оружие выполняет баллистический расчет.",
+    "strDesc": "Скорость, с которой оружие выполняет баллистический расчёт.",
     "strNameFriendly": "Скорость наведения"
   },
   "IsPDCTargetModeShipsOnly": {
@@ -9597,7 +9597,7 @@
     "strNameFriendly": "Связан с CCRE"
   },
   "IsStrataPermRes": {
-    "strDesc": "[us] — постоянным резидентом или владельцем рабочей визы где-то.",
+    "strDesc": "[us] — постоянный резидент или владелец рабочей визы где-то.",
     "strNameFriendly": "ПМЖ"
   },
   "IsStrataEncantadoCitizen": {
@@ -9657,7 +9657,7 @@
     "strNameFriendly": "Сюжет: Мясо начат"
   },
   "Plot_Meat_WhispersFound": {
-    "strDesc": "Включен триггер этапа WhispersFound сюжета: Мясо.",
+    "strDesc": "Включён триггер этапа WhispersFound сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — WhispersFound"
   },
   "Plot_Meat_WhispersFoundTriggered": {
@@ -9669,7 +9669,7 @@
     "strNameFriendly": "Сюжет: Мясо — WhispersFound 01"
   },
   "Plot_Meat_WhispersFound01Cooldown": {
-    "strDesc": "Недавно завершен этап WhispersFound 01 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
+    "strDesc": "Недавно завершён этап WhispersFound 01 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
     "strNameFriendly": "Сюжет: Мясо — Кулдаун WhispersFound 01"
   },
   "Plot_Meat_WhispersFound02": {
@@ -9677,7 +9677,7 @@
     "strNameFriendly": "Сюжет: Мясо — WhispersFound 02"
   },
   "Plot_Meat_WhispersFound02Cooldown": {
-    "strDesc": "Недавно завершен этап WhispersFound 02 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
+    "strDesc": "Недавно завершён этап WhispersFound 02 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
     "strNameFriendly": "Сюжет: Мясо — Кулдаун WhispersFound 02"
   },
   "Plot_Meat_WhispersFound03": {
@@ -9697,7 +9697,7 @@
     "strNameFriendly": "Сюжет: Мясо — WhispersFound 05"
   },
   "Plot_Meat_WhispersFound05Cooldown": {
-    "strDesc": "Недавно завершен этап WhispersFound 05 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
+    "strDesc": "Недавно завершён этап WhispersFound 05 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
     "strNameFriendly": "Сюжет: Мясо — Кулдаун WhispersFound 05"
   },
   "Plot_Meat_WhispersFound06": {
@@ -9705,11 +9705,11 @@
     "strNameFriendly": "Сюжет: Мясо — WhispersFound 06"
   },
   "Plot_Meat_WhispersFound06Cooldown": {
-    "strDesc": "Недавно завершен этап WhispersFound 06 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
+    "strDesc": "Недавно завершён этап WhispersFound 06 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
     "strNameFriendly": "Сюжет: Мясо — Кулдаун WhispersFound 06"
   },
   "Plot_Meat_SignsDiscussed": {
-    "strDesc": "Включен триггер этапа SignsDiscussed сюжета: Мясо.",
+    "strDesc": "Включён триггер этапа SignsDiscussed сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — SignsDiscussed"
   },
   "Plot_Meat_SignsDiscussedTriggered": {
@@ -9741,11 +9741,11 @@
     "strNameFriendly": "Сюжет: Мясо — SignsDiscussed 06"
   },
   "Plot_Meat_SignsDiscussed06Cooldown": {
-    "strDesc": "Недавно завершен этап SignsDiscussed 06 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
+    "strDesc": "Недавно завершён этап SignsDiscussed 06 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
     "strNameFriendly": "Сюжет: Мясо — Кулдаун SignsDiscussed 06"
   },
   "Plot_Meat_MeatEngaged": {
-    "strDesc": "Включен триггер этапа MeatEngaged сюжета: Мясо.",
+    "strDesc": "Включён триггер этапа MeatEngaged сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged"
   },
   "Plot_Meat_MeatEngagedTriggered": {
@@ -9765,11 +9765,11 @@
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged 03"
   },
   "Plot_Meat_MeatEngaged03Cooldown": {
-    "strDesc": "Недавно завершен этап MeatEngaged 03 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
+    "strDesc": "Недавно завершён этап MeatEngaged 03 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
     "strNameFriendly": "Сюжет: Мясо — Кулдаун MeatEngaged 03"
   },
   "Plot_Meat_MeatEngaged03Cultist": {
-    "strDesc": "Завершён этап MeatEngaged 03 IA путем получения информации от культиста Мяса в сюжете: Мясо.",
+    "strDesc": "Завершён этап MeatEngaged 03 IA путём получения информации от культиста Мяса в сюжете: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged 03 Культист"
   },
   "Plot_Meat_MeatEngaged04": {
@@ -9781,7 +9781,7 @@
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged 05"
   },
   "Plot_Meat_MeatEngaged05Cooldown": {
-    "strDesc": "Недавно завершен этап MeatEngaged 05 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
+    "strDesc": "Недавно завершён этап MeatEngaged 05 IA в сюжете: Мясо, повтор невозможен в течение нескольких минут.",
     "strNameFriendly": "Сюжет: Мясо — Кулдаун MeatEngaged 05"
   },
   "Plot_Meat_MeatEngagedAttack": {
@@ -9793,7 +9793,7 @@
     "strNameFriendly": "Сюжет: Мясо — MeatEngaged Eat"
   },
   "Plot_Meat_MeatKnown": {
-    "strDesc": "Включен триггер этапа MeatKnown сюжета: Мясо.",
+    "strDesc": "Включён триггер этапа MeatKnown сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — MeatKnown"
   },
   "Plot_Meat_MeatKnownTriggered": {
@@ -9821,7 +9821,7 @@
     "strNameFriendly": "Осмотрен алтарь"
   },
   "Plot_Meat_RitualPrepared": {
-    "strDesc": "Включен триггер этапа RitualPrepared сюжета: Мясо.",
+    "strDesc": "Включён триггер этапа RitualPrepared сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — RitualPrepared"
   },
   "Plot_Meat_RitualPreparedTriggered": {
@@ -9849,7 +9849,7 @@
     "strNameFriendly": "Сюжет: Мясо — GoatBoss_CFinal"
   },
   "Plot_Meat_RitualCompleted": {
-    "strDesc": "Включен триггер этапа RitualCompleted сюжета: Мясо.",
+    "strDesc": "Включён триггер этапа RitualCompleted сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — RitualCompleted"
   },
   "Plot_Meat_RitualCompletedTriggered": {
@@ -9857,7 +9857,7 @@
     "strNameFriendly": "Сюжет: Мясо — Сработал RitualCompleted"
   },
   "Plot_Meat_End": {
-    "strDesc": "Включен триггер этапа End сюжета: Мясо.",
+    "strDesc": "Включён триггер этапа End сюжета: Мясо.",
     "strNameFriendly": "Сюжет: Мясо — End"
   },
   "Plot_Meat_EndTriggered": {
@@ -9865,19 +9865,19 @@
     "strNameFriendly": "Сюжет: Мясо — Сработал End"
   },
   "StatPlotMeat": {
-    "strDesc": "Степень вовлеченности в действия сюжета: Мясо.",
+    "strDesc": "Степень вовлечённости в действия сюжета: Мясо.",
     "strNameFriendly": "Вовлеченность в сюжет Мяса"
   },
   "StatPlotMeatCultist": {
-    "strDesc": "Степень вовлеченности в действия культистов в сюжете: Мясо.",
+    "strDesc": "Степень вовлечённости в действия культистов в сюжете: Мясо.",
     "strNameFriendly": "Вовлеченность культиста Мяса"
   },
   "StatPlotMeatZealot": {
-    "strDesc": "Степень вовлеченности в действия фанатиков в сюжете: Мясо.",
+    "strDesc": "Степень вовлечённости в действия фанатиков в сюжете: Мясо.",
     "strNameFriendly": "Вовлеченность фанатика Мяса"
   },
   "StatPlotMeatModerate": {
-    "strDesc": "Степень вовлеченности в действия прагматиков в сюжете: Мясо.",
+    "strDesc": "Степень вовлечённости в действия прагматиков в сюжете: Мясо.",
     "strNameFriendly": "Вовлеченность прагматика Мяса"
   },
   "IsPlot_Meat_Significant": {
@@ -9901,7 +9901,7 @@
     "strNameFriendly": "Ученик Филиппа Барри"
   },
   "IsCultistMariner": {
-    "strDesc": "[us] — убежденный верующий и искатель легендарного Морехода.",
+    "strDesc": "[us] — убеждённый верующий и искатель легендарного Морехода.",
     "strNameFriendly": "Фиолетовый искатель"
   },
   "IsDueMeatProgression": {
@@ -9977,7 +9977,7 @@
     "strNameFriendly": "Ведущий_детектив"
   },
   "IsSuperfan": {
-    "strDesc": "[us] — заядлый фанат Камелии Миддлмист и подозреваемый в деле о ее убийстве.",
+    "strDesc": "[us] — заядлый фанат Камелии Миддлмист и подозреваемый в деле о её убийстве.",
     "strNameFriendly": "Суперфанат"
   },
   "IsMogul": {
@@ -9985,11 +9985,11 @@
     "strNameFriendly": "Магнат"
   },
   "IsJournalist": {
-    "strDesc": "[us] — желтый журналист и подозреваемый по делу Камелии Миддлмист.",
+    "strDesc": "[us] — жёлтый журналист и подозреваемый по делу Камелии Миддлмист.",
     "strNameFriendly": "Таблоидный журналист"
   },
   "IsRacingIcon": {
-    "strDesc": "[us] — легенда гонок, супруг Камелии Миддлмист и подозреваемый в деле о ее убийстве.",
+    "strDesc": "[us] — легенда гонок, супруг Камелии Миддлмист и подозреваемый в деле о её убийстве.",
     "strNameFriendly": "Легенда гонок"
   },
   "GuiltLeadDetective": {
@@ -10009,7 +10009,7 @@
     "strNameFriendly": "Вина_Таблоидного_журналиста"
   },
   "GuiltMiddlemist": {
-    "strDesc": "Сама Камелия Миддлмист попадает под еще большее подозрение по своему же делу.",
+    "strDesc": "Сама Камелия Миддлмист попадает под ещё большее подозрение по своему же делу.",
     "strNameFriendly": "Вина_Миддлмист"
   },
   "GuiltRacingIcon": {
@@ -10017,7 +10017,7 @@
     "strNameFriendly": "Вина_Легенды_гонок"
   },
   "GuiltTanner": {
-    "strDesc": "Детектив Джозефус Таннер попадает под еще большее подозрение по делу Камелии Миддлмист.",
+    "strDesc": "Детектив Джозефус Таннер попадает под ещё большее подозрение по делу Камелии Миддлмист.",
     "strNameFriendly": "Вина_Таннера"
   },
   "Plot_Merga_Started": {
@@ -10041,7 +10041,7 @@
     "strNameFriendly": "Сюжет: Мерга5 начат"
   },
   "Plot_Merga_WhispersFound": {
-    "strDesc": "Включен триггер этапа WhispersFound сюжета: Мерга.",
+    "strDesc": "Включён триггер этапа WhispersFound сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — WhispersFound"
   },
   "Plot_Merga_WhispersFoundTriggered": {
@@ -10089,7 +10089,7 @@
     "strNameFriendly": "Сюжет: Мерга — WhispersFound 10"
   },
   "Plot_Merga_SignsDiscussed": {
-    "strDesc": "Включен триггер этапа SignsDiscussed сюжета: Мерга.",
+    "strDesc": "Включён триггер этапа SignsDiscussed сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — SignsDiscussed"
   },
   "Plot_Merga_SignsDiscussedTriggered": {
@@ -10129,7 +10129,7 @@
     "strNameFriendly": "Сюжет: Мерга — SignsDiscussed 08"
   },
   "Plot_Merga_MergaEngaged": {
-    "strDesc": "Включен триггер этапа MergaEngaged сюжета: Мерга.",
+    "strDesc": "Включён триггер этапа MergaEngaged сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — MergaEngaged"
   },
   "Plot_Merga_MergaEngagedTriggered": {
@@ -10165,7 +10165,7 @@
     "strNameFriendly": "Сюжет: Мерга — MergaEngaged 07"
   },
   "Plot_Merga_MergaKnown": {
-    "strDesc": "Включен триггер этапа MergaKnown сюжета: Мерга.",
+    "strDesc": "Включён триггер этапа MergaKnown сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — MergaKnown"
   },
   "Plot_Merga_MergaKnownTriggered": {
@@ -10197,7 +10197,7 @@
     "strNameFriendly": "Осмотрен алтарь"
   },
   "Plot_Merga_EndgamePrepared": {
-    "strDesc": "Включен триггер этапа EndgamePrepared сюжета: Мерга.",
+    "strDesc": "Включён триггер этапа EndgamePrepared сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — EndgamePrepared"
   },
   "Plot_Merga_EndgamePreparedTriggered": {
@@ -10225,7 +10225,7 @@
     "strNameFriendly": "Сюжет: Мерга — GoatBoss_CFinal"
   },
   "Plot_Merga_EndgameCompleted": {
-    "strDesc": "Включен триггер этапа EndgameCompleted сюжета: Мерга.",
+    "strDesc": "Включён триггер этапа EndgameCompleted сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — EndgameCompleted"
   },
   "Plot_Merga_EndgameCompletedTriggered": {
@@ -10233,7 +10233,7 @@
     "strNameFriendly": "Сюжет: Мерга — Сработал EndgameCompleted"
   },
   "Plot_Merga_End": {
-    "strDesc": "Включен триггер этапа End сюжета: Мерга.",
+    "strDesc": "Включён триггер этапа End сюжета: Мерга.",
     "strNameFriendly": "Сюжет: Мерга — End"
   },
   "79AU_Boheme5_Completed": {
@@ -10293,10 +10293,10 @@
     "strDesc": "Завершено: Plot_Scholar_Racks_Floor_Seam"
   },
   "PlayerLearnedOrtega": {
-    "strDesc": "Игрок нашел имя Ортеги в квартире Чунга"
+    "strDesc": "Игрок нашёл имя Ортеги в квартире Чунга"
   },
   "PlayerLearnedPanTao": {
-    "strDesc": "Игрок нашел имя Пана в квартире Чунга"
+    "strDesc": "Игрок нашёл имя Пана в квартире Чунга"
   },
   "Plot_Plot_Scholar_Flat_Enter_Completed": {
     "strDesc": "Завершено: Plot_Scholar_Flat_Enter",
@@ -10557,7 +10557,7 @@
   },
   "DeadUniverse": {
     "strDesc": "Вы бродите по кладбищу старого мира в поисках собственного места упокоения.",
-    "strNameFriendly": "Мертвая Вселенная"
+    "strNameFriendly": "Мёртвая Вселенная"
   },
   "Plot_ChoongKetevanLying_Completed": {
     "strDesc": "Завершено: ChoongKetevanLying"
@@ -10667,10 +10667,10 @@
     "strDesc": "Повысили репутацию фракций достаточно, чтобы продвинуться дальше тайных вмешательств."
   },
   "Plot_Ceres_Dead_Drop_Black_Hat_Is_Active_Xinhua": {
-    "strDesc": "Игрок готов выполнить миссию Черной Шляпы для Синьхуа"
+    "strDesc": "Игрок готов выполнить миссию Чёрной Шляпы для Синьхуа"
   },
   "Plot_Ceres_Dead_Drop_Black_Hat_Is_Active_Titan": {
-    "strDesc": "Игрок готов выполнить миссию Черной Шляпы для Титана"
+    "strDesc": "Игрок готов выполнить миссию Чёрной Шляпы для Титана"
   },
   "Plot_PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Ring_Station_Completed": {
     "strDesc": "Завершено: PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Ring_Station"
@@ -10710,7 +10710,7 @@
     "strNameFriendly": "Цель для охотников за головами"
   },
   "IsBountyClaim": {
-    "strDesc": "[us] — заявкой на получение награды.",
+    "strDesc": "[us] — заявка на получение награды.",
     "strNameFriendly": "Награда получена"
   },
   "IsBountyWantedAlive": {
@@ -10750,7 +10750,7 @@
     "strNameFriendly": "Ордер на арест в Сучжоу за отказ отстыковаться"
   },
   "StatCrimeMTRSArrestWarning": {
-    "strDesc": "[us] [has] был предупрежден об аресте столько раз.",
+    "strDesc": "[us] [was] предупрежден[us-endsadj] об аресте столько раз.",
     "strNameFriendly": "Количество предупреждений об аресте МТРС"
   },
   "CrimeMTRSArrest": {
@@ -10770,7 +10770,7 @@
     "strNameFriendly": "Стыковочная система используется"
   },
   "EnvironmentMapID": {
-    "strDesc": "[us] — идентификатором карты окружения.",
+    "strDesc": "[us] — идентификатор карты окружения.",
     "strNameFriendly": "EnvironmentMapID"
   },
   "IsEnvironmentEntity": {
@@ -10778,7 +10778,7 @@
     "strNameFriendly": "EnvironmentEntity"
   },
   "StatCrimeEJDRArrestWarning": {
-    "strDesc": "[us] [has] был предупрежден об аресте столько раз.",
+    "strDesc": "[us] [was] предупрежден[us-endsadj] об аресте столько раз.",
     "strNameFriendly": "Количество предупреждений об аресте EJDR"
   },
   "CrimeEJDRArrest": {
@@ -10802,7 +10802,7 @@
     "strNameFriendly": "Ордер на арест в EJDR за отказ отстыковаться"
   },
   "StatCrimeHQCHArrestWarning": {
-    "strDesc": "[us] [has] был предупрежден об аресте столько раз.",
+    "strDesc": "[us] [was] предупрежден[us-endsadj] об аресте столько раз.",
     "strNameFriendly": "Количество предупреждений об аресте HQCH"
   },
   "CrimeHQCHArrest": {
@@ -10819,7 +10819,7 @@
   },
   "IsSeekUnwearCooldown": {
     "strNameFriendly": "Перезарядка поиска снятия",
-    "strDesc": "[us] [has] недавно пытался снять шлем."
+    "strDesc": "[us] недавно пыта[us-endsrefl] снять шлем."
   },
   "CeresP3Finale_Completed_Xinhua": {
     "strNameFriendly": "Завершено: CeresP3Finale, выбор Синьхуа",
@@ -10906,8 +10906,8 @@
     "strNameFriendly": "Завершено: CeresP3Finale"
   },
   "Plot_MessengerTechnical_CompletedTarget": {
-    "strDesc": "Был целью третьей стороны в завершенном сюжете о техническом курьере.",
-    "strNameFriendly": "Цель завершенного сюжета: Технический курьер"
+    "strDesc": "Был целью третьей стороны в завершённом сюжете о техническом курьере.",
+    "strNameFriendly": "Цель завершённого сюжета: Технический курьер"
   },
   "Plot_MessengerTechnical_RefusedContact": {
     "strDesc": "Был контактным лицом в сюжете о техническом курьере, с которым отказался связываться [us].",
@@ -10923,7 +10923,7 @@
   },
   "PlotChoices01Done": {
     "strDesc": "Сюжет Выбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетВыбор01Завершен"
+    "strNameFriendly": "СюжетВыбор01Завершён"
   },
   "PlotChoices01Them": {
     "strDesc": "У цели есть условие для 2-го этапа.",
@@ -10931,7 +10931,7 @@
   },
   "PlotChoices02Done": {
     "strDesc": "Сюжет ОКЛГ-существо: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетВыбор02Завершен"
+    "strNameFriendly": "СюжетВыбор02Завершён"
   },
   "PlotChoices02Them": {
     "strDesc": "У цели есть условие для 3-го этапа.",
@@ -10946,32 +10946,32 @@
     "strNameFriendly": "Условие1"
   },
   "PlotChoicesDialogueCooldown": {
-    "strDesc": "Недавно был завершен определенный сюжет ДиалоговогоВыбора, и нельзя начать другой сюжет этого типа в течение 6 минут.",
+    "strDesc": "Недавно был завершён определенный сюжет ДиалоговогоВыбора, и нельзя начать другой сюжет этого типа в течение 6 минут.",
     "strNameFriendly": "ЗадержкаСюжетаДиалоговыйВыбор"
   },
   "PlotChoicesDialogue01Done": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор01Завершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор01Завершён"
   },
   "PlotChoicesDialogue01aDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор01aЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор01aЗавершён"
   },
   "PlotChoicesDialogue01bDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор01bЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор01bЗавершён"
   },
   "PlotChoicesDialogue01cDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор01cЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор01cЗавершён"
   },
   "PlotChoicesDialogue01dDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор01dЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор01dЗавершён"
   },
   "PlotChoicesDialogue01eDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор01eЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор01eЗавершён"
   },
   "PlotChoicesDialogue01Them": {
     "strDesc": "У цели есть условие для 2-го этапа.",
@@ -10979,27 +10979,27 @@
   },
   "PlotChoicesDialogue02Done": {
     "strDesc": "Сюжет ОКЛГ-существо: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор02Завершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор02Завершён"
   },
   "PlotChoicesDialogue02aDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор02aЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор02aЗавершён"
   },
   "PlotChoicesDialogue02bDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор02bЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор02bЗавершён"
   },
   "PlotChoicesDialogue02cDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор02cЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор02cЗавершён"
   },
   "PlotChoicesDialogue02dDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор02dЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор02dЗавершён"
   },
   "PlotChoicesDialogue02eDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор02eЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор02eЗавершён"
   },
   "PlotChoicesDialogue02Them": {
     "strDesc": "У цели есть условие для 3-го этапа.",
@@ -11007,51 +11007,51 @@
   },
   "PlotChoicesDialogue03Done": {
     "strDesc": "Сюжет ОКЛГ-существо: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор03Завершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор03Завершён"
   },
   "PlotChoicesDialogue03aDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор03aЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор03aЗавершён"
   },
   "PlotChoicesDialogue03bDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор03bЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор03bЗавершён"
   },
   "PlotChoicesDialogue03cDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор03cЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор03cЗавершён"
   },
   "PlotChoicesDialogue03dDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор03dЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор03dЗавершён"
   },
   "PlotChoicesDialogue03eDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор03eЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор03eЗавершён"
   },
   "PlotChoicesDialogue04Done": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор04Завершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор04Завершён"
   },
   "PlotChoicesDialogue04aDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор04aЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор04aЗавершён"
   },
   "PlotChoicesDialogue04bDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор04bЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор04bЗавершён"
   },
   "PlotChoicesDialogue04cDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор04cЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор04cЗавершён"
   },
   "PlotChoicesDialogue04dDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор04dЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор04dЗавершён"
   },
   "PlotChoicesDialogue04eDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор04eЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор04eЗавершён"
   },
   "PlotChoicesDialogue04Them": {
     "strDesc": "У цели есть условие для 2-го этапа.",
@@ -11059,27 +11059,27 @@
   },
   "PlotChoicesDialogue05Done": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор05Завершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор05Завершён"
   },
   "PlotChoicesDialogue05aDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор05aЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор05aЗавершён"
   },
   "PlotChoicesDialogue05bDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор05bЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор05bЗавершён"
   },
   "PlotChoicesDialogue05cDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор05cЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор05cЗавершён"
   },
   "PlotChoicesDialogue05dDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор05dЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор05dЗавершён"
   },
   "PlotChoicesDialogue05eDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор05eЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор05eЗавершён"
   },
   "PlotChoicesDialogue05Them": {
     "strDesc": "У цели есть условие для 2-го этапа.",
@@ -11087,27 +11087,27 @@
   },
   "PlotChoicesDialogue06Done": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор06Завершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор06Завершён"
   },
   "PlotChoicesDialogue06aDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор06aЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор06aЗавершён"
   },
   "PlotChoicesDialogue06bDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор06bЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор06bЗавершён"
   },
   "PlotChoicesDialogue06cDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор06cЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор06cЗавершён"
   },
   "PlotChoicesDialogue06dDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор06dЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор06dЗавершён"
   },
   "PlotChoicesDialogue06eDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор06eЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор06eЗавершён"
   },
   "PlotChoicesDialogue06Them": {
     "strDesc": "У цели есть условие для 2-го этапа.",
@@ -11115,27 +11115,27 @@
   },
   "PlotChoicesDialogue07Done": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор07Завершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор07Завершён"
   },
   "PlotChoicesDialogue07aDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор07aЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор07aЗавершён"
   },
   "PlotChoicesDialogue07bDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор07bЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор07bЗавершён"
   },
   "PlotChoicesDialogue07cDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор07cЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор07cЗавершён"
   },
   "PlotChoicesDialogue07dDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор07dЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор07dЗавершён"
   },
   "PlotChoicesDialogue07eDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор07eЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор07eЗавершён"
   },
   "PlotChoicesDialogue07Them": {
     "strDesc": "У цели есть условие для 2-го этапа.",
@@ -11143,27 +11143,27 @@
   },
   "PlotChoicesDialogue08Done": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор08Завершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор08Завершён"
   },
   "PlotChoicesDialogue08aDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор08aЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор08aЗавершён"
   },
   "PlotChoicesDialogue08bDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор08bЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор08bЗавершён"
   },
   "PlotChoicesDialogue08cDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор08cЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор08cЗавершён"
   },
   "PlotChoicesDialogue08dDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор08dЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор08dЗавершён"
   },
   "PlotChoicesDialogue08eDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор08eЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор08eЗавершён"
   },
   "PlotChoicesDialogue08Them": {
     "strDesc": "У цели есть условие для 2-го этапа.",
@@ -11171,27 +11171,27 @@
   },
   "PlotChoicesDialogue09Done": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор09Завершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор09Завершён"
   },
   "PlotChoicesDialogue09aDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор09aЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор09aЗавершён"
   },
   "PlotChoicesDialogue09bDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор09bЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор09bЗавершён"
   },
   "PlotChoicesDialogue09cDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор09cЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор09cЗавершён"
   },
   "PlotChoicesDialogue09dDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор09dЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор09dЗавершён"
   },
   "PlotChoicesDialogue09eDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор09eЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор09eЗавершён"
   },
   "PlotChoicesDialogue09Them": {
     "strDesc": "У цели есть условие для 2-го этапа.",
@@ -11199,42 +11199,42 @@
   },
   "PlotChoicesDialogue10Done": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор10Завершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор10Завершён"
   },
   "PlotChoicesDialogue10aDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор10aЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор10aЗавершён"
   },
   "PlotChoicesDialogue10bDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор10bЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор10bЗавершён"
   },
   "PlotChoicesDialogue10cDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор10cЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор10cЗавершён"
   },
   "PlotChoicesDialogue10dDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор10dЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор10dЗавершён"
   },
   "PlotChoicesDialogue10eDone": {
     "strDesc": "Сюжет ДиалоговыйВыбор: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетДиалоговыйВыбор10eЗавершен"
+    "strNameFriendly": "СюжетДиалоговыйВыбор10eЗавершён"
   },
   "PlotChoicesDialogue10Them": {
     "strDesc": "У цели есть условие для 2-го этапа.",
     "strNameFriendly": "Условие2"
   },
   "PlotChoiceXYZCooldown": {
-    "strDesc": "Недавно был завершен определенный сюжет ДиалоговогоВыбора, и нельзя начать другой сюжет этого типа в течение 1 часа.",
+    "strDesc": "Недавно был завершён определенный сюжет ДиалоговогоВыбора, и нельзя начать другой сюжет этого типа в течение 1 часа.",
     "strNameFriendly": "ЗадержкаСюжетаВыборXYZ"
   },
   "PlotChoiceFanSmokesCooldown": {
-    "strDesc": "Недавно был завершен определенный сюжет ДиалоговогоВыбора, и нельзя начать другой сюжет этого типа в течение 1 часа.",
+    "strDesc": "Недавно был завершён определенный сюжет ДиалоговогоВыбора, и нельзя начать другой сюжет этого типа в течение 1 часа.",
     "strNameFriendly": "ЗадержкаСюжетаФанатДыма"
   },
   "PlotChoicePanhandlingCooldown": {
-    "strDesc": "Недавно был завершен сюжет Попрошайничество, и нельзя начать другой сюжет этого типа в течение 1 часа.",
+    "strDesc": "Недавно был завершён сюжет Попрошайничество, и нельзя начать другой сюжет этого типа в течение 1 часа.",
     "strNameFriendly": "ЗадержкаСюжетаПопрошайничество"
   },
   "PlotChoicePanhandlingSolicitReady": {
@@ -11263,11 +11263,11 @@
   },
   "PlotOKLGCritter01Done": {
     "strDesc": "Сюжет ОКЛГ-существо: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетОКЛГ-существо01Завершен"
+    "strNameFriendly": "СюжетОКЛГ-существо01Завершён"
   },
   "PlotOKLGCritter01bDone": {
     "strDesc": "Сюжет ОКЛГ-существо: [us] добрал[us-ends]ся до конца.",
-    "strNameFriendly": "СюжетОКЛГ-существо01bЗавершен"
+    "strNameFriendly": "СюжетОКЛГ-существо01bЗавершён"
   },
   "PlotOKLGCritter01Them": {
     "strDesc": "Исходит резкий запах мочи и мокрой шерсти. Покрыто хаотичными царапинами.",
@@ -11275,11 +11275,11 @@
   },
   "PlotOKLGCritter02Done": {
     "strDesc": "Сюжет ОКЛГ-существо: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетОКЛГ-существо02Завершен"
+    "strNameFriendly": "СюжетОКЛГ-существо02Завершён"
   },
   "PlotOKLGCritter03Done": {
     "strDesc": "Сюжет ОКЛГ-существо: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетОКЛГ-существо03Завершен"
+    "strNameFriendly": "СюжетОКЛГ-существо03Завершён"
   },
   "PlotOKLGCritter03Cooldown": {
     "strDesc": "Сюжет ОКЛГ-существо: [us] [awaits], прежде чем сможет снова попытаться продвинуться.",
@@ -11287,7 +11287,7 @@
   },
   "PlotOKLGCritter04Done": {
     "strDesc": "Сюжет ОКЛГ-существо: [us] сделал[us-ends] шаг вперёд.",
-    "strNameFriendly": "СюжетОКЛГ-существо04Завершен"
+    "strNameFriendly": "СюжетОКЛГ-существо04Завершён"
   },
   "PlotOKLGCritter04Dog": {
     "strDesc": "[us] иногда приютил энергичного щенка.",
@@ -11298,7 +11298,7 @@
     "strNameFriendly": "Кот в вентиляции"
   },
   "PlotOKLGCritter04Rat": {
-    "strDesc": "[us] иногда приютил упитанную крысу.",
+    "strDesc": "[us] иногда [keeps] упитанную крысу.",
     "strNameFriendly": "Крыса в вентиляции"
   },
   "PlotOKLGCritter04Dragon": {
@@ -11310,7 +11310,7 @@
     "strNameFriendly": "Задержка существа"
   },
   "PlotOKLGCritter05Hungry": {
-    "strDesc": "[us] [needs] принести еще немного еды голодному существу, прежде чем оно сможет снова играть.",
+    "strDesc": "[us] [needs] принести ещё немного еды голодному существу, прежде чем оно сможет снова играть.",
     "strNameFriendly": "Голодное существо"
   },
   "Plot_OKLGEmbassy_Started": {
@@ -11326,12 +11326,12 @@
     "strNameFriendly": "ЗадержкаОбученияПосольства"
   },
   "TutorialNoEmbassyYet": {
-    "strDesc": "Еще не посещал терминал посольства.",
+    "strDesc": "Ещё не посещал терминал посольства.",
     "strNameFriendly": "ОбучениеПосольствоЕщеНет"
   },
   "Plot_OKLGEmbassy_01Done": {
     "strDesc": "Сюжет ОКЛГ-посольство: [us] посетил[us-ends] посольство.",
-    "strNameFriendly": "Сюжет_ОКЛГ-посольство_01Завершен"
+    "strNameFriendly": "Сюжет_ОКЛГ-посольство_01Завершён"
   },
   "Plot_OKLGEmbassy_01Them": {
     "strDesc": "Сюжет ОКЛГ-посольство: [us] был спонсором посольства для визы игрока.",
@@ -11343,15 +11343,15 @@
   },
   "Plot_OKLGEmbassy_02Done": {
     "strDesc": "Сюжет ОКЛГ-посольство: [us] получил[us-ends] легальный статус.",
-    "strNameFriendly": "Сюжет_ОКЛГ-посольство_02Завершен"
+    "strNameFriendly": "Сюжет_ОКЛГ-посольство_02Завершён"
   },
   "TutorialNoHousingYet": {
-    "strDesc": "Еще не посещал жилищное управление.",
+    "strDesc": "Ещё не посещал жилищное управление.",
     "strNameFriendly": "ОбучениеЖильеЕщеНет"
   },
   "Plot_OKLGHousing_01Done": {
-    "strDesc": "Сюжет Жилье: [us] приобрел[us-ends] жилье.",
-    "strNameFriendly": "Сюжет_ОКЛГ-жилье_01Завершен"
+    "strDesc": "Сюжет Жильё: [us] приобрел[us-ends] жильё.",
+    "strNameFriendly": "Сюжет_ОКЛГ-жилье_01Завершён"
   },
   "PlotFixerTrustIssues": {
     "strDesc": "Начат сюжет: ПроблемыДоверияФиксера.",
@@ -11538,7 +11538,7 @@
     "strNameFriendly": "Первые новости о сюжете Мерги"
   },
   "StatRacerAlibiBroken": {
-    "strDesc": "Алиби звезды гонок разрушено",
+    "strDesc": "Алиби звёзды гонок разрушено",
     "strNameFriendly": "Алиби гонщика разрушено"
   },
   "StatSuperfanAlibiBroken": {
@@ -11606,7 +11606,7 @@
     "strNameFriendly": "Plot_NewOKLGFixer_TalkToFixerDone"
   },
   "Plot_NewOKLGFixer_FixerTookOver": {
-    "strDesc": "NewOKLGFixer перенял дела у мертвого фиксера.",
+    "strDesc": "NewOKLGFixer перенял дела у мёртвого фиксера.",
     "strNameFriendly": "Plot_NewOKLGFixer_FixerTookOver"
   },
   "Plot_ScavFetch_Started": {
@@ -11762,7 +11762,7 @@
     "strNameFriendly": "Plot_MedHeist_PlanInMotionResist"
   },
   "Plot_MedHeist_PlanInMotionTimer": {
-    "strDesc": "Еще некоторое время контакт игрока будет осуществлять план по краже ценных медицинских запасов при поддержке игрока.",
+    "strDesc": "Ещё некоторое время контакт игрока будет осуществлять план по краже ценных медицинских запасов при поддержке игрока.",
     "strNameFriendly": "Plot_MedHeist_PlanInMotionTimer"
   },
   "Plot_MedHeist_SupportReturnFailTrigger": {
@@ -12041,11 +12041,11 @@
     "strNameFriendly": "Агент Синьхуа"
   },
   "Plot_IsSuspiciousLocal_Titan": {
-    "strDesc": "Ведет себя подозрительно в пространстве GalCon",
+    "strDesc": "Ведёт себя подозрительно в пространстве GalCon",
     "strNameFriendly": "Подозрительный агент в пространстве GalCon"
   },
   "Plot_IsSuspiciousLocal_Xinhua": {
-    "strDesc": "Ведет себя подозрительно в пространстве Синьхуа",
+    "strDesc": "Ведёт себя подозрительно в пространстве Синьхуа",
     "strNameFriendly": "Подозрительный агент в пространстве Синьхуа"
   },
   "Plot_Ceres_Dead_Drop_Wetwork_Is_Active_Xinhua": {
@@ -12073,7 +12073,7 @@
     "strNameFriendly": "Перезарядка провала STKTemplate"
   },
   "IsSTKTemplate_Fail_Avoid": {
-    "strDesc": "[us] использовал[us-ends] мягкий провал в STKTemplate, чтобы избежать жесткого провала, и пока не может использовать его снова.",
+    "strDesc": "[us] использовал[us-ends] мягкий провал в STKTemplate, чтобы избежать жёсткого провала, и пока не может использовать его снова.",
     "strNameFriendly": "Мягкий провал STKTemplate"
   },
   "IsSTKTemplate_Chitchat_Trait_Used": {
@@ -12085,7 +12085,7 @@
     "strNameFriendly": "Перезарядка провала STKFollow"
   },
   "IsSTKFollow_Fail_Avoid": {
-    "strDesc": "[us] использовал[us-ends] мягкий провал в STKFollow, чтобы избежать жесткого провала, и пока не может использовать его снова.",
+    "strDesc": "[us] использовал[us-ends] мягкий провал в STKFollow, чтобы избежать жёсткого провала, и пока не может использовать его снова.",
     "strNameFriendly": "Мягкий провал STKFollow"
   },
   "IsSTKFollow_Chitchat_Trait_Used": {
@@ -12177,12 +12177,12 @@
     "strNameFriendly": "Электрощит"
   },
   "IsConnected": {
-    "strDesc": "[us] электрически соединен.",
+    "strDesc": "[us] электрически соединён.",
     "strNameFriendly": "Подключен"
   },
   "IsSignalledOn": {
-    "strDesc": "[us] включен электрическим сигналом.",
-    "strNameFriendly": "Включен по сигналу"
+    "strDesc": "[us] включён электрическим сигналом.",
+    "strNameFriendly": "Включён по сигналу"
   },
   "IsInCombat": {
     "strDesc": "[us] [is] в бою прямо сейчас.",
@@ -12250,11 +12250,11 @@
   },
   "IsReportingCrimeArrestEnd": {
     "strDesc": "[us] [is] закончил[us-ends] сообщать о преступлении, караемом арестом.",
-    "strNameFriendly": "Сообщение о преступлении завершено"
+    "strNameFriendly": "Сообщение о преступлении завершёно"
   },
   "IsReportingCrimeThreatEnd": {
     "strDesc": "[us] [is] закончил[us-ends] сообщать об угрозе.",
-    "strNameFriendly": "Сообщение об угрозе завершено"
+    "strNameFriendly": "Сообщение об угрозе завершёно"
   },
   "IsReportingCrimeImmune": {
     "strDesc": "[us] [is] временно невосприимчив к новым сообщениям о преступлениях.",
@@ -12425,7 +12425,7 @@
     "strNameFriendly": "Упадок сил после кофеина"
   },
   "CardiacArrest1": {
-    "strDesc": "[us] [has] остановка сердца и, скорее всего, скоро умрет.",
+    "strDesc": "[us] [has] остановка сердца и, скорее всего, скоро умрёт.",
     "strNameFriendly": "Остановка сердца"
   },
   "CardiacArrest2": {
@@ -12453,8 +12453,8 @@
     "strNameFriendly": "Отказ компонентов"
   },
   "CompromisedArmor": {
-    "strDesc": "Слой брони [us] поврежден.",
-    "strNameFriendly": "Поврежденная броня"
+    "strDesc": "Слой брони [us] повреждён.",
+    "strNameFriendly": "Повреждённая броня"
   },
   "Concussion": {
     "strDesc": "[us] [has] сотрясение мозга и [is] несколько дезориентирован.",
@@ -12474,11 +12474,11 @@
   },
   "CrippledArm": {
     "strDesc": "[us] [has] навсегда выведенная из строя рука, что снижает скорость работы и грузоподъемность.",
-    "strNameFriendly": "Замедленная работа (Поврежденная рука)"
+    "strNameFriendly": "Замедленная работа (Повреждённая рука)"
   },
   "CrippledLeg": {
     "strDesc": "[us] [has] навсегда выведенная из строя нога, что снижает скорость передвижения и грузоподъемность.",
-    "strNameFriendly": "Замедление (Поврежденная нога)"
+    "strNameFriendly": "Замедление (Повреждённая нога)"
   },
   "CRS1": {
     "strDesc": "[us] [has] кожный лучевой синдром: начальная фаза.",
@@ -12577,8 +12577,8 @@
     "strNameFriendly": "Головная боль"
   },
   "HeadacheMild": {
-    "strDesc": "[us] [has] легкая головная боль.",
-    "strNameFriendly": "Легкая головная боль"
+    "strDesc": "[us] [has] лёгкая головная боль.",
+    "strNameFriendly": "Лёгкая головная боль"
   },
   "HRP": {
     "strDesc": "[us] [has] гемопоэтическое лучевое отравление.",
@@ -12621,7 +12621,7 @@
     "strNameFriendly": "Зуд"
   },
   "Jaundice1": {
-    "strDesc": "[us] [has] заболевание печени, которое приведет к желтухе.",
+    "strDesc": "[us] [has] заболевание печени, которое приведёт к желтухе.",
     "strNameFriendly": "Начало желтухи"
   },
   "Jaundice2": {
@@ -12657,7 +12657,7 @@
     "strNameFriendly": "Боли в животе"
   },
   "PainAbdominalSevere": {
-    "strDesc": "[us] [experiences] боль в животе, которая [has] стала невыносимой, заставляя его упасть в приступе дрожите.",
+    "strDesc": "[us] [experiences] боль в животе, которая стала невыносимой, заставляя [us-obj] упасть в приступе дрожи.",
     "strNameFriendly": "Сильные боли в животе"
   },
   "PainkillerMinor1": {
@@ -12685,27 +12685,27 @@
     "strNameFriendly": "Пневмония"
   },
   "Pneumonia3": {
-    "strDesc": "[us] [has] тяжелая пневмония.",
+    "strDesc": "[us] [has] тяжёлая пневмония.",
     "strNameFriendly": "Пневмония"
   },
   "Pneumonitis2": {
-    "strDesc": "[us] [suffers] от воспаления легких, что приводит к одышке, стеснению в груди и кашлю с хрипами. Должно пройти через 24 часа.",
+    "strDesc": "[us] [suffers] от воспаления лёгких, что приводит к одышке, стеснению в груди и кашлю с хрипами. Должно пройти через 24 часа.",
     "strNameFriendly": "Химический пневмонит"
   },
   "Pneumonitis3": {
-    "strDesc": "[us] [suffers] от тяжелого воспаления легких, что приводит к одышке, стеснению в груди, болезненному кашлю с хрипами и лихорадочным симптомам. Должно пройти через 24-48 часов.",
-    "strNameFriendly": "Химический пневмонит (Тяжелый)"
+    "strDesc": "[us] [suffers] от тяжёлого воспаления лёгких, что приводит к одышке, стеснению в груди, болезненному кашлю с хрипами и лихорадочным симптомам. Должно пройти через 24-48 часов.",
+    "strNameFriendly": "Химический пневмонит (Тяжёлый)"
   },
   "Pneumonitis2FAF": {
-    "strDesc": "[us] [suffers] от воспаления легких, что приводит к одышке, стеснению в груди и кашлю с хрипами.",
+    "strDesc": "[us] [suffers] от воспаления лёгких, что приводит к одышке, стеснению в груди и кашлю с хрипами.",
     "strNameFriendly": "Химический пневмонит"
   },
   "Prone": {
     "strDesc": "[us] — ничком.",
-    "strNameFriendly": "Лежа"
+    "strNameFriendly": "Лёжа"
   },
   "PulmonaryHemorrhage": {
-    "strDesc": "[us] умер от острого кровотечения в легких.",
+    "strDesc": "[us] умер от острого кровотечения в лёгких.",
     "strNameFriendly": "Легочное кровотечение"
   },
   "Recovering": {
@@ -12713,7 +12713,7 @@
     "strNameFriendly": "Восстановление"
   },
   "Roused": {
-    "strDesc": "[us] [has] недавно был разбужен.",
+    "strDesc": "[us] [was] недавно разбужен[us-endsadj].",
     "strNameFriendly": "Разбужен"
   },
   "Sedated": {
@@ -12749,35 +12749,35 @@
     "strNameFriendly": "Растяжение спины"
   },
   "RecentlySlept": {
-    "strDesc": "[us] [has] недавно поспал.",
+    "strDesc": "[us] недавно поспал[us-ends].",
     "strNameFriendly": "Недавно поспал"
   },
   "RecentlyAte": {
-    "strDesc": "[us] [has] недавно поел.",
+    "strDesc": "[us] недавно поел[us-ends].",
     "strNameFriendly": "Недавно поел"
   },
   "RecentlyAtePrepared": {
-    "strDesc": "[us] [has] недавно съел приготовленную еду.",
+    "strDesc": "[us] недавно съел[us-ends] приготовленную еду.",
     "strNameFriendly": "Недавно хорошо поел"
   },
   "RecentlyDrank": {
-    "strDesc": "[us] [has] недавно выпил.",
+    "strDesc": "[us] недавно выпил[us-ends].",
     "strNameFriendly": "Недавно выпил"
   },
   "RecentlyDrankCaffeine": {
-    "strDesc": "[us] [has] недавно выпил кофеина.",
+    "strDesc": "[us] недавно выпил[us-ends] кофеина.",
     "strNameFriendly": "Недавно выпил кофеина"
   },
   "RecentlyDrankLiquor": {
-    "strDesc": "[us] [has] недавно выпил алкоголь.",
+    "strDesc": "[us] недавно выпил[us-ends] алкоголь.",
     "strNameFriendly": "Недавно выпил алкоголь"
   },
   "RecentlyExercised": {
-    "strDesc": "[us] [has] недавно тренировался.",
+    "strDesc": "[us] недавно тренирова[us-endsrefl].",
     "strNameFriendly": "Недавно тренировался"
   },
   "RecentlyPlayedGame": {
-    "strDesc": "[us] [has] недавно сыграл в игру.",
+    "strDesc": "[us] недавно сыграл[us-ends] в игру.",
     "strNameFriendly": "Недавно играл"
   },
   "DcAntiHypoVDose01": {
@@ -12805,24 +12805,24 @@
     "strNameFriendly": "Анти-ГипоВ, дозы: 6"
   },
   "DcCOPoisoning01": {
-    "strDesc": "[us] [feels] легкое недомогание и жар.",
+    "strDesc": "[us] [feels] лёгкое недомогание и жар.",
     "strNameFriendly": "Недомогание"
   },
   "DcCOPoisoning02": {
     "strDesc": "[us] [experiences] легкую гиперкапнию.",
-    "strNameFriendly": "Легкая гиперкапния"
+    "strNameFriendly": "Лёгкая гиперкапния"
   },
   "DcCOPoisoning02a": {
     "strDesc": "[us] [experiences] легкую гиперкапнию.",
-    "strNameFriendly": "Легкая гиперкапния"
+    "strNameFriendly": "Лёгкая гиперкапния"
   },
   "DcCOPoisoning03": {
     "strDesc": "[us] [suffers] от умеренной гиперкапнии.",
     "strNameFriendly": "Умеренная гиперкапния"
   },
   "DcCOPoisoning04": {
-    "strDesc": "[us] [experiences] тяжелые последствия гиперкапнии.",
-    "strNameFriendly": "Тяжелая гиперкапния"
+    "strDesc": "[us] [experiences] тяжёлые последствия гиперкапнии.",
+    "strNameFriendly": "Тяжёлая гиперкапния"
   },
   "DcCOPoisoning05": {
     "strDesc": "[us] [experiences] головокружение из-за гиперкапнии.",
@@ -12997,12 +12997,12 @@
     "strNameFriendly": "Тренировка: Раскопки 100%"
   },
   "IsSocialGreeted": {
-    "strDesc": "[us] [has] успешно поприветствовал и [can] общаться.",
+    "strDesc": "[us] успешно поприветствовал[us-ends] и [can] общаться.",
     "strNameFriendly": "Социальное приветствие"
   },
   "IsCombatBoardingDone": {
     "strDesc": "[us] только что завершил абордаж вражеского корабля.",
-    "strNameFriendly": "Боевой абордаж завершен"
+    "strNameFriendly": "Боевой абордаж завершён"
   },
   "MemViolenceDeeperClobber": {
     "strDesc": "[us] [suppresses] воспоминание о насилии.",
@@ -13301,7 +13301,7 @@
     "strNameFriendly": "Корабль запросил помощь"
   },
   "StatCrimeGalConArrestWarning": {
-    "strDesc": "[us] [has] был предупрежден об аресте столько раз.",
+    "strDesc": "[us] [was] предупрежден[us-endsadj] об аресте столько раз.",
     "strNameFriendly": "Предупреждения об аресте ГК"
   },
   "CrimeGalConArrest": {
@@ -13393,8 +13393,8 @@
     "strNameFriendly": "Улики Таннера: найдено 6+"
   },
   "Plot_Whodunnit_Done": {
-    "strDesc": "[us] участвовал[us-ends] в ныне завершенном деле «Кто убийца».",
-    "strNameFriendly": "Дело «Кто убийца» завершено"
+    "strDesc": "[us] участвовал[us-ends] в ныне завершённом деле «Кто убийца».",
+    "strNameFriendly": "Дело «Кто убийца» завершёно"
   },
   "Stat_Plot_Whodunnit_Solved": {
     "strDesc": "количество раскрытых [us] дел об убийствах.",
@@ -13421,11 +13421,11 @@
     "strNameFriendly": "Подозрительная причина смерти"
   },
   "Plot_Whodunnit_BodyFoundUs": {
-    "strDesc": "[us] нашел[us-ends] тело в рамках дела «Кто убийца».",
+    "strDesc": "[us] обнаружил[us-ends] тело в рамках дела «Кто убийца».",
     "strNameFriendly": "Найдено тело"
   },
   "Plot_Whodunnit_VictimFoundUs": {
-    "strDesc": "[us] нашел[us-ends] жертву убийства в рамках дела «Кто убийца».",
+    "strDesc": "[us] обнаружил[us-ends] жертву убийства в рамках дела «Кто убийца».",
     "strNameFriendly": "Найдена жертва убийства"
   },
   "Plot_Whodunnit_Killer": {
@@ -13625,27 +13625,27 @@
     "strNameFriendly": "Улика об убийце жертвы"
   },
   "Plot_Whodunnit_CollectCluesSplitGender": {
-    "strDesc": "[us] нашел[us-ends] улику о поле убийцы жертвы в рамках дела «Кто убийца».",
+    "strDesc": "[us] обнаружил[us-ends] улику о поле убийцы жертвы в рамках дела «Кто убийца».",
     "strNameFriendly": "Найдена улика о поле убийцы"
   },
   "Plot_Whodunnit_CollectCluesSplitCareer": {
-    "strDesc": "[us] нашел[us-ends] улику о профессии убийцы жертвы в рамках дела «Кто убийца».",
+    "strDesc": "[us] обнаружил[us-ends] улику о профессии убийцы жертвы в рамках дела «Кто убийца».",
     "strNameFriendly": "Найдена улика о профессии убийцы"
   },
   "Plot_Whodunnit_CollectCluesSplitHomeworld": {
-    "strDesc": "[us] нашел[us-ends] улику о родной планете убийцы жертвы в рамках дела «Кто убийца».",
+    "strDesc": "[us] обнаружил[us-ends] улику о родной планете убийцы жертвы в рамках дела «Кто убийца».",
     "strNameFriendly": "Найдена улика о родной планете убийцы"
   },
   "Plot_Whodunnit_CollectCluesSplitHome": {
-    "strDesc": "[us] нашел[us-ends] улику о доме убийцы жертвы в рамках дела «Кто убийца».",
+    "strDesc": "[us] обнаружил[us-ends] улику о доме убийцы жертвы в рамках дела «Кто убийца».",
     "strNameFriendly": "Найдена улика о доме убийцы"
   },
   "Plot_Whodunnit_CollectCluesSplitSports": {
-    "strDesc": "[us] нашел[us-ends] улику о спортивных предпочтениях убийцы жертвы в рамках дела «Кто убийца».",
+    "strDesc": "[us] обнаружил[us-ends] улику о спортивных предпочтениях убийцы жертвы в рамках дела «Кто убийца».",
     "strNameFriendly": "Найдена улика о спортивных предпочтениях убийцы"
   },
   "Plot_Whodunnit_CollectCluesSplitNoMore": {
-    "strDesc": "[us] нашел[us-ends] все доступные здесь улики об убийце жертвы в рамках дела «Кто убийца».",
+    "strDesc": "[us] обнаружил[us-ends] все доступные здесь улики об убийце жертвы в рамках дела «Кто убийца».",
     "strNameFriendly": "Больше нет доступных улик об убийце"
   },
   "Plot_Whodunnit_CollectedBlood": {
@@ -13749,7 +13749,7 @@
     "strNameFriendly": "Улика об убийце: Рожден на Юпитере"
   },
   "Plot_Whodunnit_ClueKiller_HomeworldSaturn": {
-    "strDesc": "Улика указывает на то, что убийца вырос на Сатурне, рядом с ним или еще дальше.",
+    "strDesc": "Улика указывает на то, что убийца вырос на Сатурне, рядом с ним или ещё дальше.",
     "strNameFriendly": "Улика об убийце: Рожден на Сатурне"
   },
   "Plot_Whodunnit_ClueKillerHome_Trigger": {
@@ -13914,11 +13914,11 @@
   },
   "Plot_Merga_RacingIcon_Done": {
     "strDesc": "Гоночная Икона осуждена в сюжете Миддлмиста.",
-    "strNameFriendly": "Дело Миддлмиста: Гоночная Икона завершена"
+    "strNameFriendly": "Дело Миддлмиста: Гоночная Икона завершёна"
   },
   "Plot_Merga_Superfan_Done": {
     "strDesc": "Суперфан осужден в сюжете Миддлмиста.",
-    "strNameFriendly": "Дело Миддлмиста: Суперфан завершен"
+    "strNameFriendly": "Дело Миддлмиста: Суперфан завершён"
   },
   "Plot_Lonesome_Started": {
     "strDesc": "Начат сюжет: Одиночество.",
@@ -14006,62 +14006,62 @@
   },
   "TutorialDockingFeesComplete": {
     "strDesc": "[us] завершил[us-ends] обучение по оплате сборов за стыковку.",
-    "strNameFriendly": "Обучение завершено: Сборы"
+    "strNameFriendly": "Обучение завершёно: Сборы"
   },
   "TutorialNavDockingRangeShow": {
-    "strDesc": "[us] еще [hasn't] просмотрел[us-ends] обучение по радиусу стыковки.",
+    "strDesc": "[us] ещё не просмотрел[us-ends][us-ends] обучение по радиусу стыковки.",
     "strNameFriendly": "Показ обучения: Радиус стыковки"
   },
   "TutorialNavDockingRangeWaiting": {
-    "strDesc": "[us] еще [hasn't] завершил[us-ends] обучение по радиусу стыковки.",
+    "strDesc": "[us] ещё не завершил[us-ends][us-ends] обучение по радиусу стыковки.",
     "strNameFriendly": "Ожидание: Радиус стыковки"
   },
   "TutorialNavDockingClearanceShow": {
-    "strDesc": "[us] еще [hasn't] просмотрел[us-ends] обучение по разрешению на стыковку.",
+    "strDesc": "[us] ещё не просмотрел[us-ends][us-ends] обучение по разрешению на стыковку.",
     "strNameFriendly": "Показ обучения: Разрешение на стыковку"
   },
   "TutorialNavDockingClearanceWaiting": {
-    "strDesc": "[us] еще [hasn't] завершил[us-ends] обучение по разрешению на стыковку.",
+    "strDesc": "[us] ещё не завершил[us-ends][us-ends] обучение по разрешению на стыковку.",
     "strNameFriendly": "Ожидание: Разрешение на стыковку"
   },
   "TutorialNavDockingScreenShow": {
-    "strDesc": "[us] еще [hasn't] просмотрел[us-ends] обучение по экрану стыковки.",
+    "strDesc": "[us] ещё не просмотрел[us-ends][us-ends] обучение по экрану стыковки.",
     "strNameFriendly": "Показ обучения: Экран стыковки"
   },
   "TutorialNavDockingScreenWaiting": {
-    "strDesc": "[us] еще [hasn't] завершил[us-ends] обучение по экрану стыковки.",
+    "strDesc": "[us] ещё не завершил[us-ends][us-ends] обучение по экрану стыковки.",
     "strNameFriendly": "Ожидание: Экран стыковки"
   },
   "TutorialNavDockingScreenShow2": {
-    "strDesc": "[us] еще [hasn't] просмотрел[us-ends] обучение по экрану стыковки 2.",
+    "strDesc": "[us] ещё не просмотрел[us-ends][us-ends] обучение по экрану стыковки 2.",
     "strNameFriendly": "Показ обучения: Экран стыковки 2"
   },
   "TutorialNavDockingScreenWaiting2": {
-    "strDesc": "[us] еще [hasn't] завершил[us-ends] обучение по экрану стыковки 2.",
+    "strDesc": "[us] ещё не завершил[us-ends][us-ends] обучение по экрану стыковки 2.",
     "strNameFriendly": "Ожидание: Экран стыковки 2"
   },
   "TutorialNavDockingSwitchNavShow": {
-    "strDesc": "[us] еще [hasn't] просмотрел[us-ends] обучение по переключению навигации.",
+    "strDesc": "[us] ещё не просмотрел[us-ends][us-ends] обучение по переключению навигации.",
     "strNameFriendly": "Показ обучения: Переключение навигации"
   },
   "TutorialNavDockingSwitchNavWaiting": {
-    "strDesc": "[us] еще [hasn't] завершил[us-ends] обучение по переключению навигации.",
+    "strDesc": "[us] ещё не завершил[us-ends][us-ends] обучение по переключению навигации.",
     "strNameFriendly": "Ожидание: Переключение навигации"
   },
   "TutorialNavDockingUndockClearanceShow": {
-    "strDesc": "[us] еще [hasn't] просмотрел[us-ends] обучение по разрешению на отстыковку.",
+    "strDesc": "[us] ещё не просмотрел[us-ends][us-ends] обучение по разрешению на отстыковку.",
     "strNameFriendly": "Показ обучения: Разрешение на отстыковку"
   },
   "TutorialNavDockingOpenCommsShow": {
-    "strDesc": "[us] еще [hasn't] просмотрел[us-ends] обучение по открытию связи.",
+    "strDesc": "[us] ещё не просмотрел[us-ends][us-ends] обучение по открытию связи.",
     "strNameFriendly": "Показ обучения: Открытие связи"
   },
   "TutorialNavDockingOpenCommsWaiting": {
-    "strDesc": "[us] еще [hasn't] завершил[us-ends] обучение по открытию связи.",
+    "strDesc": "[us] ещё не завершил[us-ends][us-ends] обучение по открытию связи.",
     "strNameFriendly": "Ожидание: Открытие связи"
   },
   "TutorialNavDockingUndockClearanceWaiting": {
-    "strDesc": "[us] еще [hasn't] завершил[us-ends] обучение по разрешению на отстыковку.",
+    "strDesc": "[us] ещё не завершил[us-ends][us-ends] обучение по разрешению на отстыковку.",
     "strNameFriendly": "Ожидание: Разрешение на отстыковку"
   },
   "VisitedBWVN": {
@@ -14265,19 +14265,19 @@
     "strDesc": "[us] — это треснувшая ледяная стена 1x1."
   },
   "IsIce": {
-    "strNameFriendly": "Лед",
-    "strDesc": "[us] — это лед."
+    "strNameFriendly": "Лёд",
+    "strDesc": "[us] — это лёд."
   },
   "IsIce01": {
-    "strNameFriendly": "Водяной лед",
-    "strDesc": "[us] — это водяной лед."
+    "strNameFriendly": "Водяной лёд",
+    "strDesc": "[us] — это водяной лёд."
   },
   "IsIce02": {
-    "strNameFriendly": "Метановый лед",
-    "strDesc": "[us] — это метановый лед."
+    "strNameFriendly": "Метановый лёд",
+    "strDesc": "[us] — это метановый лёд."
   },
   "IsIce01Loose": {
-    "strNameFriendly": "Рыхлый водяной лед",
+    "strNameFriendly": "Рыхлый водяной лёд",
     "strDesc": "[us] — это рыхлый кусок льда."
   },
   "IsIceTrash": {
@@ -14333,8 +14333,8 @@
     "strNameFriendly": "Исправлено в 1.0.0.1"
   },
   "IsJOBHeavy1Client": {
-    "strNameFriendly": "Клиент на тяжелую работу",
-    "strDesc": "[us] — это клиент, предлагающий тяжелую подработку."
+    "strNameFriendly": "Клиент на тяжёлую работу",
+    "strDesc": "[us] — это клиент, предлагающий тяжёлую подработку."
   },
   "IsJOBDeadBody1Client": {
     "strDesc": "[us] — это клиент, предлагающий подработку с трупом.",
@@ -14373,19 +14373,19 @@
     "strNameFriendly": "Задержка после провала"
   },
   "IsSTKStrangerMeet_Fail_Avoid": {
-    "strDesc": "[us] использовал[us-ends] мягкий провал в STKStrangerMeet, чтобы избежать жесткого провала, и пока не может использовать его снова.",
+    "strDesc": "[us] использовал[us-ends] мягкий провал в STKStrangerMeet, чтобы избежать жёсткого провала, и пока не может использовать его снова.",
     "strNameFriendly": "Мягкий провал"
   },
   "IsSTKStrangerMeet_Chitchat_Trait_Used": {
-    "strDesc": "[us] использовал[us-ends] черту характера в светской беседе STKStrangerMeet и пока не может использовать ее снова.",
+    "strDesc": "[us] использовал[us-ends] черту характера в светской беседе STKStrangerMeet и пока не может использовать её снова.",
     "strNameFriendly": "Черта беседы использована"
   },
   "IsDeadUniverse": {
     "strDesc": "[us] [is] в концовке «мёртвая вселенная».",
-    "strNameFriendly": "Мертвая вселенная"
+    "strNameFriendly": "Мёртвая вселенная"
   },
   "IsMSUZ": {
-    "strDesc": "[us] связан[us-ends] с MSUZ (орбиталь Сучжоу, Марс L4).",
+    "strDesc": "[us] связан[us-endsadj] с MSUZ (орбиталь Сучжоу, Марс L4).",
     "strNameFriendly": "Связано с MSUZ"
   },
   "IsBlockadeShip": {
@@ -14402,10 +14402,10 @@
   },
   "TutorialFerryComplete": {
     "strDesc": "[us] завершил[us-ends] обучение по парому.",
-    "strNameFriendly": "Обучение завершено: Паром"
+    "strNameFriendly": "Обучение завершёно: Паром"
   },
   "StationHasGrav": {
-    "strDesc": "[us] — станцией, которая всегда должна использовать гравитацию близлежащих планет.",
+    "strDesc": "[us] — станция, которая всегда должна использовать гравитацию близлежащих планет.",
     "strNameFriendly": "Станция имеет гравитацию"
   },
   "StationSpawnsBlockade": {
@@ -14469,11 +14469,11 @@
     "strNameFriendly": "Задержка после провала"
   },
   "IsSTKMedHeist_Fail_Avoid": {
-    "strDesc": "[us] использовал[us-ends] мягкий провал в STKMedHeist, чтобы избежать жесткого провала, и пока не может использовать его снова.",
+    "strDesc": "[us] использовал[us-ends] мягкий провал в STKMedHeist, чтобы избежать жёсткого провала, и пока не может использовать его снова.",
     "strNameFriendly": "Мягкий провал"
   },
   "IsSTKMedHeist_Chitchat_Trait_Used": {
-    "strDesc": "[us] использовал[us-ends] черту характера в светской беседе STKMedHeist и пока не может использовать ее снова.",
+    "strDesc": "[us] использовал[us-ends] черту характера в светской беседе STKMedHeist и пока не может использовать её снова.",
     "strNameFriendly": "Черта беседы использована"
   },
   "IsDebugCondRuleFixed01": {
@@ -14524,7 +14524,7 @@
   },
   "StatEsteem": {
     "strNameFriendly": "Уважение",
-    "strDesc": "Уважение [us] среди своих сверстников."
+    "strDesc": "Уважение [us@к] среди своих сверстников."
   },
   "StatFamily": {
     "strDesc": "Насколько сильно [us] скучает по семье.",
@@ -14596,10 +14596,10 @@
     "strDesc": "Сколько земных g [us] сейчас [experiences]."
   },
   "StatHydrationRate": {
-    "strDesc": "Скорость, с которой организм теряет воду."
+    "strDesc": "Скорость, с которой [us] [loses] воду."
   },
   "StatHygieneRate": {
-    "strDesc": "Скорость потери чистоты."
+    "strDesc": "Скорость, с которой [us] [loses] чистоту."
   },
   "StatIntimacy": {
     "strDesc": "Уровень потребности в близости, которую [us] [experiences].",
@@ -14629,11 +14629,11 @@
     "strNameFriendly": "Скорость крионасоса"
   },
   "StatFusionLaserArrayRate": {
-    "strDesc": "Насколько быстро эта лазерная матрица передает энергию.",
+    "strDesc": "Насколько быстро эта лазерная матрица передаёт энергию.",
     "strNameFriendly": "Скорость лазерной матрицы"
   },
   "StatFusionPelletFeederRate": {
-    "strDesc": "Насколько быстро этот питатель гранул подает их.",
+    "strDesc": "Насколько быстро этот питатель гранул подаёт их.",
     "strNameFriendly": "Скорость подачи гранул"
   },
   "StatPiloting": {
@@ -14658,22 +14658,22 @@
     "strDesc": "Количество полученной [us] радиации."
   },
   "StatRecCurrentGameScore": {
-    "strDesc": "Текущий счет в развлекательной игре.",
-    "strNameFriendly": "Текущий счет"
+    "strDesc": "Текущий счёт в развлекательной игре.",
+    "strNameFriendly": "Текущий счёт"
   },
   "StatRecHighScore": {
-    "strDesc": "Рекордный счет в развлекательной игре.",
-    "strNameFriendly": "Текущий счет"
+    "strDesc": "Рекордный счёт в развлекательной игре.",
+    "strNameFriendly": "Текущий счёт"
   },
   "StatSatiety": {
     "strDesc": "Насколько голодным [us] [feels]."
   },
   "StatSecurity": {
-    "strDesc": "Насколько безопасно [us] [feels].",
+    "strDesc": "Насколько безопасно [us] [feels] себя.",
     "strNameFriendly": "Безопасность"
   },
   "StatSecurityHealRate": {
-    "strDesc": "Скорость восстановления от страха и стресса из-за чувства небезопасности."
+    "strDesc": "Скорость, с которой [us] [recovers] от страха или стресса из-за чувства небезопасности."
   },
   "StatSelfRespect": {
     "strNameFriendly": "Самоценность",
@@ -14693,7 +14693,7 @@
   },
   "StatSolidTemp": {
     "strDesc": "Средняя температура по всей массе [us-gen] (K).",
-    "strNameFriendly": "Температура (твердое тело)"
+    "strNameFriendly": "Температура (твёрдое тело)"
   },
   "StatThrustStrength": {
     "strDesc": "Насколько сильно тянет этот двигатель (км/с2).",
@@ -14780,17 +14780,17 @@
   },
   "StatTrainingMeleeArmed": {
     "strDesc": "Объем прогресса тренировок, который [us] [has] достиг в изучении безоружного ближнего боя.",
-    "strNameFriendly": "Тренировка: Вооруженный ближний бой"
+    "strNameFriendly": "Тренировка: Вооружённый ближний бой"
   },
   "StatWeird": {
     "strDesc": "Степень подверженности [us-gen] необъяснимому.",
     "strNameFriendly": "Странность"
   },
   "StatWoundBlunt": {
-    "strDesc": "Нормализованная тяжесть тупой травмы [us]. 0.0 = ничего, 1.0 = тяжелая."
+    "strDesc": "Нормализованная тяжесть тупой травмы [us]. 0.0 = ничего, 1.0 = тяжёлая."
   },
   "StatWoundCut": {
-    "strDesc": "Нормализованная тяжесть пореза [us]. 0.0 = ничего, 1.0 = тяжелая."
+    "strDesc": "Нормализованная тяжесть пореза [us]. 0.0 = ничего, 1.0 = тяжёлая."
   },
   "StatWoundFraction": {
     "strDesc": "Доля обычных ранений, которую [us] [can] выдержать до получения травмы. 1.0 = норма. 0.5 = вдвое менее вынослив."
@@ -14898,7 +14898,7 @@
   },
   "Nicotine4Heavy": {
     "strDesc": "В будущем у [us-gen] появится тяга к никотину.",
-    "strNameFriendly": "Тяжелая никотиновая передышка"
+    "strNameFriendly": "Тяжёлая никотиновая передышка"
   },
   "Nicotine4Stress": {
     "strDesc": "Скоро у [us-gen] появится тяга к никотину.",
@@ -14998,7 +14998,7 @@
   },
   "DcSmokePoisoning02": {
     "strDesc": "[us] [feels], что дымный воздух жжёт кожу, глаза и горло.",
-    "strNameFriendly": "Жжет горло и глаза"
+    "strNameFriendly": "Жжёт горло и глаза"
   },
   "IsEnemySpawnBlocked": {
     "strDesc": "У [us-gen] [is] перезарядка спавна врагов.",
@@ -15021,7 +15021,7 @@
     "strNameFriendly": "Попытка вступить в перестрелку"
   },
   "StatCrimeCCREArrestWarning": {
-    "strDesc": "[us] [has] был предупрежден об аресте столько раз.",
+    "strDesc": "[us] [was] предупрежден[us-endsadj] об аресте столько раз.",
     "strNameFriendly": "Количество предупреждений об аресте от CCRE"
   },
   "CrimeCCREArrest": {
@@ -15050,7 +15050,7 @@
   },
   "AntiHypoVStim2": {
     "strDesc": "Лечение инъекцией Анти-Гиповолемии принесло постоянное улучшение.",
-    "strNameFriendly": "Курс АнтиГипо-V завершен"
+    "strNameFriendly": "Курс АнтиГипо-V завершён"
   },
   "StatAntiHypoVDose": {
     "strDesc": "[us] принял[us-ends] дозы лечения Анти-Гиповолемией.",
@@ -15061,7 +15061,7 @@
     "strNameFriendly": "Приветствие от друга"
   },
   "GreetCooldown": {
-    "strDesc": "[us] [has] недавно поприветствовал друга.",
+    "strDesc": "[us] недавно поприветствовал[us-ends] друга.",
     "strNameFriendly": "Недавно приветствовал друга"
   },
   "GreetedByCrew": {
@@ -15069,11 +15069,11 @@
     "strNameFriendly": "Приветствие от члена экипажа"
   },
   "GreetCaptainCooldown": {
-    "strDesc": "[us] [has] недавно поприветствовал своего капитана.",
+    "strDesc": "[us] недавно поприветствовал[us-ends] своего капитана.",
     "strNameFriendly": "Недавно приветствовал капитана"
   },
   "GreetedByEnemy": {
-    "strDesc": "[us] [has] был недавно «приветствован» врагом.",
+    "strDesc": "[us] [was] недавно «приветствован[us-endsadj]» врагом.",
     "strNameFriendly": "Приветствие от врага"
   },
   "GreetEnemyCooldown": {
@@ -15081,7 +15081,7 @@
     "strNameFriendly": "Отшил врага"
   },
   "GreetLoverCooldown": {
-    "strDesc": "[us] [has] недавно поцеловал возлюбленного.",
+    "strDesc": "[us] недавно поцеловал[us-ends] возлюбленного.",
     "strNameFriendly": "Недавно целовал возлюбленного"
   },
   "Kissed": {
@@ -15089,55 +15089,55 @@
     "strNameFriendly": "Поцелован"
   },
   "RecentlyInstalled": {
-    "strDesc": "[us] [has] недавно что-то установил.",
+    "strDesc": "[us] недавно что-то установил[us-ends].",
     "strNameFriendly": "Недавно установлено"
   },
   "RecentlyUninstalled": {
-    "strDesc": "[us] [has] недавно что-то удалил.",
+    "strDesc": "[us] недавно что-то удалил[us-ends].",
     "strNameFriendly": "Недавно удалено"
   },
   "RecentlyRepaired": {
-    "strDesc": "[us] [has] недавно что-то починил.",
+    "strDesc": "[us] недавно что-то починил[us-ends].",
     "strNameFriendly": "Недавно починено"
   },
   "RecentlyRestored": {
-    "strDesc": "[us] [has] недавно что-то восстановил.",
+    "strDesc": "[us] недавно что-то восстановил[us-ends].",
     "strNameFriendly": "Недавно восстановлено"
   },
   "RecentlyDismantled": {
-    "strDesc": "[us] [has] недавно что-то разобрал.",
+    "strDesc": "[us] недавно что-то разобрал[us-ends].",
     "strNameFriendly": "Недавно разобрано"
   },
   "RecentlyPatched": {
-    "strDesc": "[us] [has] недавно залатал корпус.",
+    "strDesc": "[us] недавно залатал[us-ends] корпус.",
     "strNameFriendly": "Недавно залатано"
   },
   "RecentlyBashed": {
-    "strDesc": "[us] [has] недавно что-то разбил.",
+    "strDesc": "[us] недавно что-то разбил[us-ends].",
     "strNameFriendly": "Недавно разбито"
   },
   "RecentlyAttackedMelee": {
-    "strDesc": "[us] [has] недавно на кого-то напал в ближнем бою.",
+    "strDesc": "[us] недавно на кого-то напал[us-ends] в ближнем бою.",
     "strNameFriendly": "Недавно атакован"
   },
   "RecentlyAttackedRanged": {
-    "strDesc": "[us] [has] недавно в кого-то стрелял.",
+    "strDesc": "[us] недавно в кого-то стрелял[us-ends].",
     "strNameFriendly": "Недавно атакован"
   },
   "RecentlyAdmire": {
-    "strDesc": "[us] [has] недавно чем-то восхитился.",
+    "strDesc": "[us] недавно чем-то восхити[us-endsrefl].",
     "strNameFriendly": "Недавно восхитился"
   },
   "RecentlyStudySkill": {
-    "strDesc": "[us] [has] недавно изучал навык.",
+    "strDesc": "[us] недавно изучал[us-ends] навык.",
     "strNameFriendly": "Недавно изучено"
   },
   "RecentlyWatchNews": {
-    "strDesc": "[us] [has] недавно смотрел новости.",
+    "strDesc": "[us] недавно смотрел[us-ends] новости.",
     "strNameFriendly": "Недавно смотрел новости"
   },
   "RecentlyWatchDrama": {
-    "strDesc": "[us] [has] недавно смотрел драму.",
+    "strDesc": "[us] недавно смотрел[us-ends] драму.",
     "strNameFriendly": "Недавно смотрел драму"
   },
   "BlackingOutRepeater": {
@@ -15148,7 +15148,7 @@
   },
   "IsTickerBump": {
     "strNameFriendly": "Сдвиг тикера",
-    "strDesc": "Используется для пробуждения определенных объектов без тикеров и очередей, чтобы они отображались в AdvanceSim()."
+    "strDesc": "Используется для пробуждения определённых объектов без тикеров и очередей, чтобы они отображались в AdvanceSim()."
   },
   "IsWearingSpaceSuitUnskilled": {
     "strNameFriendly": "Замедление работы: Неумение обращаться со скафандром ВКД",

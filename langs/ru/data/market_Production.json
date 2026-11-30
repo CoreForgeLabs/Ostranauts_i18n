@@ -567,10 +567,10 @@
     "strFriendlyDescription": "Производит мусор из медицинских товаров"
   },
   "SVIRToolsToHe3Converter": {
-    "strFriendlyDescription": "Производит He3 из инструментов путем добычи газа на Уране"
+    "strFriendlyDescription": "Производит He3 из инструментов путём добычи газа на Уране"
   },
   "SVIRHVACToD2OConverter": {
-    "strFriendlyDescription": "Производит D2O из систем ОВК путем добычи газа на Уране и Нептуне"
+    "strFriendlyDescription": "Производит D2O из систем ОВК путём добычи газа на Уране и Нептуне"
   },
   "SVIRVolatilesProducer": {
     "strFriendlyDescription": "Производит огромное количество летучих веществ"

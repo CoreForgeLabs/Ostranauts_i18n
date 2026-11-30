@@ -93,7 +93,7 @@
     "strNameFriendly": "Удар древком копья"
   },
   "AModeWeaponSpear01Stab": {
-    "strNameFriendly": "Удар копьем"
+    "strNameFriendly": "Удар копьём"
   },
   "AModeWeaponSpear01Helpless": {
     "strNameFriendly": "Добивающий удар"
@@ -216,7 +216,7 @@
     "strNameFriendly": "Очередь из карабина HG"
   },
   "AModeScrewdriver01Stab": {
-    "strNameFriendly": "Удар отверткой"
+    "strNameFriendly": "Удар отвёрткой"
   },
   "AModeScrewdriver01Helpless": {
     "strNameFriendly": "Добивающий удар"

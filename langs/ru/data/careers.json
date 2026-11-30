@@ -6,7 +6,7 @@
     "strNameFriendly": "Разборщик кораблей"
   },
   "Prisoner": {
-    "strNameFriendly": "Заключенный"
+    "strNameFriendly": "Заключённый"
   },
   "Bartender": {
     "strNameFriendly": "Бармен"
@@ -30,7 +30,7 @@
     "strNameFriendly": "Инфлюенсер"
   },
   "Scientist": {
-    "strNameFriendly": "Ученый"
+    "strNameFriendly": "Учёный"
   },
   "Technician": {
     "strNameFriendly": "Техник"
