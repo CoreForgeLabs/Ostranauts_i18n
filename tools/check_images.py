@@ -102,7 +102,7 @@ def main():
                 files.append(os.path.join(root, n))
     doc_range = manual_aspect_range(vanilla)
     errors, warnings = [], []
-    ok_vanilla = ok_law = ok_doc = ok_ui = 0
+    ok_vanilla = ok_law = ok_dense = ok_doc = ok_ui = 0
     for path in sorted(files):
         rel = os.path.relpath(path, IMG).replace("\\", "/")
         size = png_size(path)
@@ -121,6 +121,20 @@ def main():
         expected = {(c * TILE, r * TILE) for c, r in footprints.get(name, set())}
         if size in expected:
             ok_law += 1
+            continue
+        # Плотная текстура: 32, 48, 64... пикселя на тайл вместо ванильных 16.
+        # Допустимо только при равном шаге по обеим осям (иначе картинку
+        # растянет) и только потому, что плагин берёт размер визуала из
+        # футпринта (ItemFootprintPatch), а не из пикселей текстуры.
+        dense = False
+        for c, r in footprints.get(name, set()):
+            if c > 0 and r > 0 and size[0] % c == 0 and size[1] % r == 0:
+                step = size[0] // c
+                if step == size[1] // r and step % TILE == 0 and step > TILE:
+                    dense = True
+                    break
+        if dense:
+            ok_dense += 1
             continue
         if os.path.basename(path) in UI_WHITELIST:
             ok_ui += 1
@@ -146,6 +160,7 @@ def main():
     print("картинок в паке: %d" % len(files))
     print("  как в ванили: %d" % ok_vanilla)
     print("  по закону 16 px/тайл: %d" % ok_law)
+    print("  плотные (32+ px/тайл, патч футпринта): %d" % ok_dense)
     print("  мануалы (пропорция в ванильном разбросе): %d" % ok_doc)
     print("  UI из белого списка: %d" % ok_ui)
     print("ошибок: %d, предупреждений: %d" % (len(errors), len(warnings)))

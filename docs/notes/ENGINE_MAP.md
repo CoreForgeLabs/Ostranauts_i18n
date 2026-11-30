@@ -286,6 +286,16 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
   подмена `RawImage`), а не текст `manpages.json`. Текстовые страницы мануалов
   (`DataHandler.dictManPages["Manual Pages"]`) мод пока **не переводит** — см. §12.
 
+- **Размер в мире задаёт текстура** (`Item.SetData`, `decompiled/Item.cs:474-475`):
+  `vScale = max(round(tex / 16), 1)`, то есть 16 пикселей на тайл, и трансформ
+  предмета получает `localScale = vScale` (`Item.cs:811`). Картинка 320x64 на
+  предмете 5x1 тайлов рисуется на 20x4 тайла, поэтому `ItmKiosk*` (5x1 и 2x2)
+  обязан быть 80x16 / 32x32 — иначе вывеска вырастает вчетверо.
+- `ItemFootprintPatch` — наш постфикс на `Item.SetData`: если текстура пришла из
+  пака (`ImagePatcher.IsPackTexture`) и она плотнее 16 px/тайл, масштаб берётся из
+  `nWidthInTiles × nHeightInTiles`, а `_Aspect` выставляется «ванильный»
+  (`cols, rows, cols*16, rows*16`), чтобы урон и нормали считались как у обычного
+  предмета. Так перевод может жить в 64 px/тайл: размер ванильный, текст резкий.
 ## 8. Шрифты
 
 `FontManager` конвертирует TTF/OTF из `langs/<код>/fonts/` в динамические TMP-ассеты

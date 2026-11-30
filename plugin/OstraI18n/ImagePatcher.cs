@@ -15,6 +15,16 @@ namespace OstraI18n
         private static string _activeLangCode;
         private static readonly HashSet<string> _overridesLogged = new HashSet<string>();
 
+        // Текстуры, которые мы сами собрали из файлов пака. Нужны патчу размера:
+        // мир должен мериться футпринтом предмета, а не пикселями нашей картинки.
+        private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<Texture2D, object> _ownTextures
+            = new System.Runtime.CompilerServices.ConditionalWeakTable<Texture2D, object>();
+
+        public static bool IsPackTexture(Texture2D tex)
+        {
+            return tex != null && _ownTextures.TryGetValue(tex, out _);
+        }
+
         public static void Init(string pluginDir, string langCode, Harmony harmony)
         {
             _activeLangCode = langCode;
@@ -51,7 +61,21 @@ namespace OstraI18n
                 Plugin.Log.LogInfo("[i18n] patched DataHandler.Init for early aModPaths registration");
             }
 
-            // 3. Патч MainMenu.Init -> перезагружает текстуры кнопок меню
+            // 3. Патч Item.SetData -> размер визуала берём из футпринта, а не из
+            // пикселей картинки (Item.cs:474-475): иначе переведённая вывеска
+            // 320x64 на предмете 5x1 тайлов рисуется на 20x4 тайла.
+            var targetItemSetData = AccessTools.Method(typeof(Item), "SetData", new[] { typeof(string), typeof(float), typeof(float) });
+            if (targetItemSetData != null)
+            {
+                harmony.Patch(targetItemSetData, postfix: new HarmonyMethod(AccessTools.Method(typeof(ItemFootprintPatch), nameof(ItemFootprintPatch.Postfix))));
+                Plugin.Log.LogInfo("[i18n] patched Item.SetData for footprint-based world size");
+            }
+            else
+            {
+                Plugin.Log.LogWarning("[i18n] Item.SetData not found for patching");
+            }
+
+            // 4. Патч MainMenu.Init -> перезагружает текстуры кнопок меню
             var mmInit = AccessTools.Method(typeof(MainMenu), "Init");
             if (mmInit != null)
             {
@@ -170,6 +194,10 @@ namespace OstraI18n
                     }
                     value.name = strFileName;
                     __result = value;
+                    if (!_ownTextures.TryGetValue(value, out _))
+                    {
+                        _ownTextures.Add(value, null);
+                    }
                     if (_overridesLogged.Add(strFileName))
                         Plugin.Log.LogInfo("[i18n] image override taken from pack: " + strFileName);
                     return false;
