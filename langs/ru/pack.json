@@ -1033,9 +1033,9 @@
     "Adjust the NAV Station Zoom": "Настройте масштаб навигационной станции",
     "Zoom the NAV Station's view in or out with with the mouse scrollwheel. Hold the shift key to zoom faster.\n\nZoom in until the range is under 6km.": "Приближайте и отдаляйте вид навигационной станции колесом мыши. Удерживайте shift, чтобы масштабировать быстрее.\n\nПриблизьте, пока дальность не станет меньше 6 км.",
     "Things are coming into focus.": "Картинка становится чётче.",
-    "Nav Console": "Навигационная консоль",
-    "Hull Patch": "Латка корпуса",
-    "Work Safety": "Охрана труда",
+    "Nav Console": "Консоль навигации",
+    "Hull Patch": "Ремонт корпуса",
+    "Work Safety": "Безопасность",
     "Gameplay Tip:": "Совет:",
     "Gameplay Tip": "Совет",
     "Current Anim:": "Текущая анимация:",
@@ -1147,7 +1147,11 @@
     "Free": "Свободное время",
     "Sleep": "Сон",
     "Work": "Работа",
-    "Null Shift": "Нулевая смена"
+    "Null Shift": "Нулевая смена",
+    "Basics": "Основы",
+    "Environmental": "Жизнеобеспечение",
+    "Fusion": "Термояд",
+    "Cont'd": "Продолжение"
   },
   "uiTemplates": {
     "_notes": "Строки интерфейса, куда игра подставляет обозначение клавиши или другую рантайм-часть: {G} в ключе -- одна группа, {0},{1} в переводе -- подстановка по порядку.",
