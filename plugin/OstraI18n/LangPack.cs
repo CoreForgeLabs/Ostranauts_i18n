@@ -75,6 +75,16 @@ namespace OstraI18n
 
         // key = English template form as written in verbs.json / templates (e.g. "adds", "is")
         internal static readonly Dictionary<string, VerbForms> Verbs = new Dictionary<string, VerbForms>();
+        // Форма глагола (нижний регистр) -> падеж его дополнения. Нужна, чтобы
+        // «успокаивает вы» стало «успокаивает вас»: в шаблоне падежа нет, а
+        // глагол перед дополнением его требует (Core.WrittenVerb).
+        internal static readonly Dictionary<string, string> VerbGovernments = new Dictionary<string, string>(StringComparer.Ordinal);
+        // Инфинитивы шаблонов и их падеж (pack.json "verbInfinitiveCases"):
+        // инфинитивов в verbs.json нет, а дополнение после них стоит постоянно.
+        internal static Dictionary<string, string> InfinitiveCases = new Dictionary<string, string>(StringComparer.Ordinal);
+        // Шаблоны, зашитые в код движка ("[us] is done."): оверлей их не
+        // переводит, поэтому карта "codeTemplates" из pack.json.
+        internal static Dictionary<string, string> CodeTemplates = new Dictionary<string, string>(StringComparer.Ordinal);
 
         // Task 5.4: декларативные карты контент-оверлея (ContentOverlay.CategoryToField /
         // TranslatableFields), считанные из pack.json -> "overlay". OverlayValid=false
@@ -282,6 +292,12 @@ namespace OstraI18n
                 Verbs[kv.Key] = kv.Value;
                 if (kv.Value.NoLongerBefore == VerbForms.DefaultNoLongerBefore) missingNoLonger++;
             }
+            foreach (var gk in result.VerbGovernments) VerbGovernments[gk.Key] = gk.Value;
+            InfinitiveCases = result.InfinitiveCases;
+            CodeTemplates = result.CodeTemplates;
+            Plugin.Log.LogInfo("[i18n] форм глаголов в таблице управления: " + VerbGovernments.Count
+                + ", инфинитивов с падежом: " + InfinitiveCases.Count
+                + ", шаблонов из кода: " + CodeTemplates.Count);
             if (missingNoLonger > 0 && Active && !string.Equals(code, "ru", StringComparison.OrdinalIgnoreCase))
                 Plugin.Log.LogWarning("[i18n] " + packDir + ": " + missingNoLonger + " of " + result.Verbs.Count
                     + " verbs have no \"noLonger\" override in verbs.json - using placeholder '"

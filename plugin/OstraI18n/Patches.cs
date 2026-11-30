@@ -654,6 +654,17 @@ namespace OstraI18n
                 LangPack.Prepositions, out caseCode);
         }
 
+        /// Падеж, которого требует глагол, уже стоящий в тексте перед токеном
+        /// ("[us] успокаивает [them]" -> «вас», «[us] жалуется [them]» -> «вам»).
+        /// Разбор последнего слова и таблица управления -- в Core.WrittenVerb и
+        /// LangPack.VerbGovernments (строится из verbs.json, поле "case").
+        private static bool TryCaseFromWrittenVerb(out string caseCode)
+        {
+            return OstraI18n.Core.WrittenVerb.TryResolve(
+                GrammarUtils.interactionOutput.ToString(), LangPack.VerbGovernments,
+                LangPack.InfinitiveCases, out caseCode);
+        }
+
         // Единственное место, где такое пишет одна и та же ошибка: неизвестный
         // предлог. Ключ -- сам предлог, поэтому WarnOnce срабатывает на КАЖДЫЙ
         // предлог один раз за запуск, а не на каждый токен.
@@ -822,6 +833,15 @@ namespace OstraI18n
                     }
                 }
 
+                // Падеж от глагола: «успокаивает [them]» -> «вас». В английском
+                // дополнение не отличить от субъекта, поэтому в шаблоне падежа нет;
+                // по-русски его задаёт глагол перед дополнением.
+                if (string.IsNullOrEmpty(category))
+                {
+                    string verbCase;
+                    if (TryCaseFromWrittenVerb(out verbCase)) category = verbCase;
+                }
+
                 // [x-num] перехвачен в начале метода (алиаса у токена нет).
 
                 // Сам предлог: @-токен отвечает за всю фразу -- «[us@у]» ->
@@ -972,6 +992,12 @@ namespace OstraI18n
                         category = governedCase;
                         fromPreposition = true;
                     }
+                }
+                // Падеж от глагола перед дополнением: «успокаивает [them]» -> «вас».
+                if (string.IsNullOrEmpty(category))
+                {
+                    string verbCase;
+                    if (TryCaseFromWrittenVerb(out verbCase)) category = verbCase;
                 }
                 var declineAs = category == "obj" ? "acc" : category;
                 var declinable = declineAs != null && DeclinableCases.Contains(declineAs);

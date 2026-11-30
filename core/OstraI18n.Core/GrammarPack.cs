@@ -44,6 +44,13 @@ namespace OstraI18n.Core
         public string AspectKind = "impf";
 
         public string NoLongerBefore = DefaultNoLongerBefore;
+
+        // Падеж дополнения, которого требует ЭТОТ глагол по-русски: null --
+        // обычный винительный (Core.WrittenVerb.DefaultCase), "dat" -- дательный
+        // («жалуется вам», «помогает ему»), "ins" -- творительный («управляет
+        // кораблём»). Задаётся в verbs.json полем "case" и попадает в
+        // VerbGovernments ниже, где ключ -- уже готовая форма слова.
+        public string GovCase;
     }
 
     /// Результат загрузки одного языкового пакета (грамматика+глаголы+строки),
@@ -53,6 +60,19 @@ namespace OstraI18n.Core
         public string YouWord;
         public readonly Dictionary<string, string[]> Pronouns = new Dictionary<string, string[]>(StringComparer.Ordinal);
         public readonly Dictionary<string, VerbForms> Verbs = new Dictionary<string, VerbForms>(StringComparer.Ordinal);
+        // Форма глагола (в нижнем регистре) -> падеж его дополнения. Строится на
+        // загрузке пака, чтобы разбор готовой строки не перебирал глаголы.
+        public readonly Dictionary<string, string> VerbGovernments = new Dictionary<string, string>(StringComparer.Ordinal);
+        // Инфинитивы шаблонов -> падеж дополнения (pack.json
+        // "verbInfinitiveCases"). В verbs.json только спрягаемые формы, а
+        // дополнение в шаблонах часто стоит после инфинитива («собираетесь
+        // установить [them]»). По умолчанию винительный, исключения
+        // («помочь» -- дательный, «пользоваться» -- творительный) данными пака.
+        // Шаблоны, которые движок пишет в код, а не в JSON ("[us] is done." в
+        // Installables.Create). Оверлей контента их не видит, поэтому падеж
+        // перевода задаётся картой "codeTemplates": ключ -- английский литерал.
+        public readonly Dictionary<string, string> CodeTemplates = new Dictionary<string, string>(StringComparer.Ordinal);
+        public readonly Dictionary<string, string> InfinitiveCases = new Dictionary<string, string>(StringComparer.Ordinal);
         public readonly Dictionary<string, string> Strings = new Dictionary<string, string>(StringComparer.Ordinal);
         // true, если каталог не содержал pack.json и пришлось читать старую раскладку
         // (grammar.json + verbs.json + strings.json).
@@ -328,6 +348,17 @@ namespace OstraI18n.Core
                         if (e.ValueKind == JsonValueKind.String && !string.IsNullOrEmpty(e.GetString()))
                             result.NameParticles.Add(e.GetString());
 
+                if (root.TryGetProperty("codeTemplates", out var codeTpl) && codeTpl.ValueKind == JsonValueKind.Object)
+                    foreach (var kv in codeTpl.EnumerateObject())
+                        if (kv.Value.ValueKind == JsonValueKind.String && !string.IsNullOrEmpty(kv.Value.GetString()))
+                            result.CodeTemplates[kv.Name] = kv.Value.GetString();
+
+                if (root.TryGetProperty("verbInfinitiveCases", out var infCases)
+                    && infCases.ValueKind == JsonValueKind.Object)
+                    foreach (var kv in infCases.EnumerateObject())
+                        if (kv.Value.ValueKind == JsonValueKind.String && !string.IsNullOrEmpty(kv.Value.GetString()))
+                            result.InfinitiveCases[kv.Name.ToLowerInvariant()] = kv.Value.GetString();
+
                 if (root.TryGetProperty("overlay", out var overlay) && overlay.ValueKind == JsonValueKind.Object)
                 {
                     Dictionary<string, string> c2f = null;
@@ -396,7 +427,9 @@ namespace OstraI18n.Core
                             if (jv.TryGetProperty("imp", out var imp)) vf.Imp = ToStrArray(imp);
                             if (jv.TryGetProperty("aspect", out var asp) && asp.ValueKind == JsonValueKind.String) vf.AspectKey = asp.GetString();
                             if (jv.TryGetProperty("aspectKind", out var ak) && ak.ValueKind == JsonValueKind.String) vf.AspectKind = ak.GetString();
+                            if (jv.TryGetProperty("case", out var gc) && gc.ValueKind == JsonValueKind.String) vf.GovCase = gc.GetString();
                             result.Verbs[vname] = vf;
+                            RegisterGovernments(result.VerbGovernments, vf);
                         }
                     }
                 }
@@ -412,6 +445,30 @@ namespace OstraI18n.Core
             }
 
             return result;
+        }
+
+        /// Регистрация форм глагола в таблице управления: дополнение к глаголу
+        /// по умолчанию винительное, поле "case" в verbs.json переопределяет
+        /// падеж. Явный падеж сильнее умолчания: если одна и та же форма
+        /// встретилась у двух глаголов, побеждает тот, где падеж указан.
+        private static void RegisterGovernments(Dictionary<string, string> map, VerbForms vf)
+        {
+            if (map == null || vf == null) return;
+            var arrays = new[] { vf.Present, vf.Past, vf.Imp };
+            for (int a = 0; a < arrays.Length; a++)
+            {
+                var arr = arrays[a];
+                if (arr == null) continue;
+                for (int i = 0; i < arr.Length; i++)
+                {
+                    var form = arr[i];
+                    if (string.IsNullOrEmpty(form)) continue;
+                    var key = form.Trim().ToLowerInvariant();
+                    if (key.Length == 0) continue;
+                    if (map.TryGetValue(key, out var prev) && prev != WrittenVerb.DefaultCase && vf.GovCase == null) continue;
+                    map[key] = vf.GovCase ?? WrittenVerb.DefaultCase;
+                }
+            }
         }
 
         private static string[] ToStrArray(JsonElement arr)

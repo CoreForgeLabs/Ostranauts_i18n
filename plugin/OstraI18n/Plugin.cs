@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
@@ -57,6 +57,10 @@ namespace OstraI18n
             // Отладочный обвязчик: x16 + АВТО для смоук-тестов. В релиз не входит.
             try { AutoTestMode.Start(this); }
             catch (Exception) { }
+            try { PlaceholderProbe.Start(this); }
+            catch (Exception) { }
+            try { GrammarProbe.Start(this); }
+            catch (Exception) { }
 #endif
 
             try { AutoLoadSave.Start(this); }
@@ -96,6 +100,10 @@ namespace OstraI18n
             catch (Exception ex) { Log.LogError("[i18n] manual assets init failed: " + ex); }
             try { ImagePatcher.Init(DataDir.Value, LangPack.Code, new Harmony(GUID + ".images")); }
             catch (Exception ex) { Log.LogError("[i18n] image patcher init failed: " + ex); }
+            try { PlaceholderNamePatch.Init(new Harmony(GUID + ".placeholder")); }
+            catch (Exception ex) { Log.LogWarning("[i18n] подпись заполнителя: " + ex.Message); }
+            try { CodeTemplatePatch.Init(new Harmony(GUID + ".codetpl")); }
+            catch (Exception ex) { Log.LogWarning("[i18n] шаблоны из кода: " + ex.Message); }
             try { TransitLabels.Init(DataDir.Value, LangPack.Code, new Harmony(GUID + ".transit")); }
             catch (Exception ex) { Log.LogWarning("[i18n] метро: " + ex.Message); }
             try { MenuLanguageAstronaut.Init(DataDir.Value); }
