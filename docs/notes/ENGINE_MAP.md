@@ -340,6 +340,31 @@ CJK-глифов в паке нет: их закрывают ванильные 
 и сверяет SHA-256 установленного DLL с собранным. Отладочный `tools/deploy.ps1` наоборот
 включает диагностику — им ставить релиз нельзя.
 
+### 11.1. Тестовый прогон «x16 + АВТО» (только отладочная сборка)
+
+`AutoTestMode.cs` — обвязчик, **вырезанный из релиза препроцессором**: дефайн
+`OSTRA_DEV_HARNESS` задаётся в csproj только для конфигураций `Debug_v5/Debug_v6`,
+поэтому в `Release_v5/Release_v6` (и в zip) класса нет вообще — проверяется поиском
+строки `AutoTestMode` в собранных DLL: в Release её нет, в Debug есть.
+
+Как гонять:
+
+1. `dotnet build plugin/OstraI18n/OstraI18n.csproj -c Debug_v5` и положить этот DLL
+   в `BepInEx/plugins/OstraI18n/` (в релизе там Release-сборка);
+2. `Diagnostics = true` в конфиге (то же делает `tools/deploy.ps1`);
+3. `BepInEx/plugins/OstraI18n/autoload.flag` (грузим сейв) и `autotest.flag` с числом
+   реальных секунд, например `300`;
+4. запустить игру и подождать: обвязчик сам ждёт загрузки сейва и персонажа, ставит
+   `Time.timeScale = 16` (`CrewSim.ResetTimeScale` + 4×`TimeScaleMult(2)`; предел
+   движка 16 — `CrewSim.cs:5974`) и включает АВТО (`CrewSim.AIManual(false)` снимает
+   `IsAIManual`). Каждую секунду перепроверяет скорость, каждые 15 с возвращает АВТО:
+   движок сбрасывает `timeScale` на событиях, а персонажа может переизбрать;
+5. забрать `untranslated_dump.txt`, `interaction_gaps.txt`, `ui_fit_report.txt`,
+   `selftest_*.txt` и `LogOutput.log`, затем `tools/deploy_release.ps1` вернёт
+   релизную сборку и выключит диагностику.
+
+Ждать надо реальными секундами (`WaitForSecondsRealtime`): обычный `WaitForSeconds`
+при x16 в 16 раз короче, и тест закончился бы раньше загрузки сейва.
 ## 12. Что не покрыто и где ловушки
 
 1. **`interaction_overrides`** и **`plot_beat_overrides`** применяются игрой **после**

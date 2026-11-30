@@ -53,6 +53,12 @@ namespace OstraI18n
             // RUNSAVE.bat: если рядом с плагином лежит autoload.flag, после появления
             // главного меню грузим самое свежее сохранение. Работает и при Enabled=false —
             // это сервисная функция для смоук-тестов, а не часть локализации.
+#if OSTRA_DEV_HARNESS
+            // Отладочный обвязчик: x16 + АВТО для смоук-тестов. В релиз не входит.
+            try { AutoTestMode.Start(this); }
+            catch (Exception) { }
+#endif
+
             try { AutoLoadSave.Start(this); }
             catch (Exception ex) { Log.LogWarning("[i18n] autoload start failed: " + ex.Message); }
 

@@ -22,6 +22,12 @@
   <PropertyGroup Condition="$(Configuration.EndsWith('_v5'))">
     <DefineConstants>BEPINEX_V5</DefineConstants>
   </PropertyGroup>
+
+  <!-- Тестовый обвязчик (AutoTestMode: x16 + АВТО) только для отладочных конфигураций:
+       в Release_v5/Release_v6 дефайна нет, код вырезан препроцессором. -->
+  <PropertyGroup Condition="$(Configuration.StartsWith('Debug'))">
+    <DefineConstants>$(DefineConstants);OSTRA_DEV_HARNESS</DefineConstants>
+  </PropertyGroup>
   
   <ItemGroup>
     <!-- Common dependencies -->
