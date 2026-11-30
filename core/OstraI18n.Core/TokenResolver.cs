@@ -114,7 +114,10 @@ namespace OstraI18n.Core
         /// на винительный падеж мужского рода: acc берется как gen (D-09).</param>
         /// <param name="entityGender">"m"/"f"/null -- пол сущности из её состояний.
         /// Женское имя на согласную не склоняется (D-09).</param>
-        public string Resolve(string strName, string shortName, string caseCode, bool animate, string entityGender)
+        /// <param name="properName">Текст -- имя собственное (человек, корабль,
+        /// станция). Включает правила morph_rules.json с "proper": true:
+        /// фамилии на -е/-и/-о/-у/-э/-ю не склоняются (Спенсер Лове).</param>
+        public string Resolve(string strName, string shortName, string caseCode, bool animate, string entityGender, bool properName = false)
         {
             NamedFormEntry entry = null;
             if (strName != null) _table.TryGetValue(strName, out entry);
@@ -138,20 +141,70 @@ namespace OstraI18n.Core
                 if (entityGender == null) entityGender = entry.Gender;
             }
 
-            // Слой B: суффиксное правило по реальному тексту.
-            if (_rules.TryDecline(text, caseCode, animate, entityGender, out var declined)) return declined;
+            // Имя собственное из нескольких слов («Спенсер Лове»): игра отдаёт имя
+            // одной строкой, поэтому склоняем пословно -- иначе суффиксное правило
+            // сработало бы по последнему слову и вернуло «Спенсер Ловю».
+            if (properName && text.IndexOf(' ') >= 0)
+                return DeclinePhrase(text, caseCode, animate, entityGender);
 
-            // Слой B2: продуктивное окончание (NounFallback). Последний шанс перед
-            // именительным: «взять Стеллажа» лучше, чем «взять Стеллаж».
-            if (NounFallback.TryDecline(text, caseCode, animate, entityGender, out var guessed))
-            {
-                FallbackCount++;
-                return guessed;
-            }
+            if (TryDeclineWord(text, caseCode, animate, entityGender, properName, out var declined))
+                return declined;
 
             // Слой C: именительный без изменений + учёт промаха.
             MissCount++;
             return text;
+        }
+
+        /// Слой B+B2 для одного слова: суффиксное правило пака, затем продуктивное
+        /// окончание. Возвращает false, если ни один слой формы не дал.
+        private bool TryDeclineWord(string word, string caseCode, bool animate, string entityGender,
+            bool properName, out string result)
+        {
+            if (_rules.TryDecline(word, caseCode, animate, entityGender, properName, out result)) return true;
+            if (NounFallback.TryDecline(word, caseCode, animate, entityGender, out var guessed))
+            {
+                FallbackCount++;
+                result = guessed;
+                return true;
+            }
+            result = word;
+            return false;
+        }
+
+        /// Пословное склонение имени собственного: латиница, цифры, односимвольные
+        /// слова и хвостовая пунктуация остаются как есть, кириллические слова
+        /// склоняются по отдельности. Несклоняемые фамилии (Лове, Гюго, Шоу) правило
+        /// пака возвращает без изменений, а имя перед ними склоняется: «к Спенсеру Лове».
+        private string DeclinePhrase(string text, string caseCode, bool animate, string entityGender)
+        {
+            var words = text.Split(' ');
+            for (int w = 0; w < words.Length; w++)
+            {
+                string word = words[w];
+                string tail = "";
+                int cut = word.Length;
+                while (cut > 0 && ".!?,:;»\"')".IndexOf(word[cut - 1]) >= 0) cut--;
+                if (cut > 0 && cut < word.Length)
+                {
+                    tail = word.Substring(cut);
+                    word = word.Substring(0, cut);
+                }
+                if (word.Length < 2 || !IsCyrillic(word)) continue;
+                if (TryDeclineWord(word, caseCode, animate, entityGender, true, out var form))
+                    words[w] = form + tail;
+            }
+            return string.Join(" ", words);
+        }
+
+        private static bool IsCyrillic(string word)
+        {
+            for (int i = 0; i < word.Length; i++)
+            {
+                char ch = word[i];
+                if ((ch >= 'А' && ch <= 'я') || ch == 'ё' || ch == 'Ё' || ch == '-') continue;
+                return false;
+            }
+            return true;
         }
     }
 }

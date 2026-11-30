@@ -23,6 +23,12 @@ namespace OstraI18n.Core
             // имя от не склоняющейся женской фамилии на согласную (D-09).
             public string Gender;
             public Dictionary<string, string> Suffix;
+            // Имя собственное: у фамилий на -е/-и/-о/-у/-э/-ю падежей нет
+            // (Спенсер Лове, Гюго, Шоу, Верди), а у нарицательных те же
+            // окончания склоняются (море -> морю). Поэтому правило может
+            // действовать только в контексте имени собственного.
+            public bool Indeclinable;
+            public bool ProperOnly;
         }
 
         public static readonly MorphRules Empty = new MorphRules(new List<Rule>());
@@ -71,6 +77,8 @@ namespace OstraI18n.Core
                 Pattern = new Regex(m.GetString()),
                 Strip = item.TryGetProperty("strip", out var s) && s.ValueKind == JsonValueKind.Number ? s.GetInt32() : 0,
                 Gender = item.TryGetProperty("gender", out var g) && g.ValueKind == JsonValueKind.String ? g.GetString() : null,
+                Indeclinable = item.TryGetProperty("indeclinable", out var ind) && ind.ValueKind == JsonValueKind.True,
+                ProperOnly = item.TryGetProperty("proper", out var pr) && pr.ValueKind == JsonValueKind.True,
                 Suffix = new Dictionary<string, string>(StringComparer.Ordinal),
             };
             if (item.TryGetProperty("suffix", out var suf) && suf.ValueKind == JsonValueKind.Object)
@@ -107,6 +115,13 @@ namespace OstraI18n.Core
         /// MissCount резолвера -- это не промах, а решение.
         public bool TryDecline(string word, string caseCode, bool animate, string entityGender, out string result)
         {
+            return TryDecline(word, caseCode, animate, entityGender, false, out result);
+        }
+
+        /// <param name="properName">Слово -- имя собственное (имя/фамилия NPC).
+        /// Включает правила, помеченные в morph_rules.json как "proper": true.</param>
+        public bool TryDecline(string word, string caseCode, bool animate, string entityGender, bool properName, out string result)
+        {
             result = word;
             if (string.IsNullOrEmpty(word) || string.IsNullOrEmpty(caseCode)) return false;
 
@@ -114,6 +129,12 @@ namespace OstraI18n.Core
             {
                 if (rule.Strip > word.Length) continue;
                 if (!rule.Pattern.IsMatch(word)) continue;
+                if (rule.ProperOnly && !properName) continue;
+
+                // Несклоняемое имя собственное: форма есть и равна исходному слову,
+                // поэтому это не промах резолвера -- MissCount не растёт.
+                if (rule.Indeclinable) return true;
+
                 if (!rule.Suffix.ContainsKey(caseCode)) continue;
 
                 // Женское имя/фамилия на согласную/й -- не склоняем вообще.

@@ -855,8 +855,11 @@ namespace OstraI18n
                             else if (ent.CondOwner.HasCond("IsMale")) entityGender = "m";
                         }
                         catch { }
+                        // properName = animate: пословное склонение правильное для людей
+                        // («к Спенсеру Лове» -- фамилия на -е не склоняется) и не нужно
+                        // для кораблей/станций, где склоняется только последнее слово.
                         text = LangPack.Resolver.Resolve(ent.CondOwner.strName, ent.CondOwner.ShortName,
-                            declineAs, animate, entityGender);
+                            declineAs, animate, entityGender, animate);
                     }
 
                     AppendEntityText(ent, text);
@@ -1007,7 +1010,7 @@ namespace OstraI18n
                     }
                     catch { }
                     text = LangPack.Resolver.Resolve(ent.CondOwner.strName, ent.CondOwner.ShortName,
-                        declineAs, animate, entityGender);
+                        declineAs, animate, entityGender, animate);
                 }
                 AppendEntityText(ent, text);
                 ent.lastSubjectiveWasPronoun = false;

@@ -266,8 +266,10 @@ static class Program
             Console.WriteLine("GrammarPackLoader overlay (Task 5.4)");
             True(!oldPack.OverlayValid, "старая раскладка (grammar.json) не содержит overlay -> OverlayValid=false");
             True(newPack.OverlayValid, "новая раскладка (pack.json) содержит overlay -> OverlayValid=true");
-            True(newPack.OverlayCategoryToField.Count >= 26,
-                 "categoryToField: не меньше 26 записей (сейчас " + newPack.OverlayCategoryToField.Count + ")");
+            // installables убран из pack.json (JsonInstallable не имеет strTooltip -- категория
+            // была мёртвой, файл лежит в langs/ru/data_archived/), поэтому порог 25.
+            True(newPack.OverlayCategoryToField.Count >= 25,
+                 "categoryToField: не меньше 25 записей (сейчас " + newPack.OverlayCategoryToField.Count + ")");
             // Состав, а не магическое число: поля добавлялись по ходу проекта
             // (strLookup -- вместе с infoNodes), поэтому замороженный счётчик
             // ломался при каждом законном расширении.
@@ -330,6 +332,15 @@ static class Program
             // Доп. проверки устойчивости: пустой/null вход не должен падать с исключением.
             Eq(resolver.Resolve(null, null, "gen"), "", "null strName и null shortName не роняют резолвер, отдают пустую строку");
             Eq(resolver.Resolve("QA_EMPTY", "", "gen"), "", "пустая строка ShortName возвращается как есть, без исключения");
+
+            // (d) имена собственные: фамилии на -е/-о в контексте имени не склоняются
+            // (morph_rules.json, правило "proper": true), а имя перед фамилией склоняется.
+            Eq(resolver.Resolve(null, "Спенсер Лове", "dat", true, "m", true), "Спенсеру Лове",
+               "имя: фамилия на -е не склоняется, имя перед ней склоняется");
+            Eq(resolver.Resolve(null, "Гюго", "gen", false, null, true), "Гюго",
+               "имя: фамилия на -о в родительном остаётся как есть");
+            Eq(resolver.Resolve(null, "море", "dat"), "морю",
+               "нарицательное на -е склоняется как прежде: правило не задело общий род");
         }
 
         Console.WriteLine("PrepositionCase / @-сахар (Задача A)");
