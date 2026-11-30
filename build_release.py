@@ -354,6 +354,26 @@ def build_release(version=None, only=None):
     elif os.path.exists(ov):
         print("[qa] оверлей: установка игры не найдена, проверка сирот пропущена")
 
+    # 2c. Картинки: размер предметной текстуры задаёт размер объекта в мире --
+    # Item.cs, установка предмета: vScale = round(tex / 16), то есть 16 пикселей
+    # на тайл. Вывеска 320x64 на предмете 5x1 рисуется на 20x4 тайла, и киоск
+    # выходит вчетверо больше ванильного. Проверка сверяет каждый PNG с ванильным
+    # файлом по тому же пути и с законом тайла.
+    img_chk = os.path.join(SCRIPT_DIR, "tools", "check_images.py")
+    if os.path.exists(img_chk):
+        print("")
+        print("[qa] Проверка разрешений картинок...")
+        res = subprocess.run([sys.executable, img_chk], cwd=SCRIPT_DIR,
+                             capture_output=True, text=True, encoding="utf-8")
+        lines = [x for x in (res.stdout or "").splitlines() if x.strip()]
+        for ln in lines[:6]:
+            print("   " + ln)
+        if res.returncode != 0:
+            print("   ОШИБКА: картинки не прошли проверку, релиз остановлен")
+            for ln in [x.strip() for x in lines if "ОШИБКА" in x][:10]:
+                print("     " + ln)
+            raise SystemExit(1)
+
     # 3. Сборка одного архива с обеими версиями
     print("")
     print(f"[{len(targets) + 1}/{len(targets) + 1}] Сборка архива в 'Релиз'...")
