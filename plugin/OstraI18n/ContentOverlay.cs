@@ -230,6 +230,8 @@ namespace OstraI18n
                 ApplyCategory(kv.Key, kv.Value, jsonPath);
             }
 
+            EnvironmentOverlay.Apply(dataDir);
+
             ApplyNameLists(dataDir);
 
             RebuildInflections();

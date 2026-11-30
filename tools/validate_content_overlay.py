@@ -315,6 +315,90 @@ def validate_fields(ru_val, en_val):
     return errors, warnings
 
 
+# ============================================================================
+# environments.json — отдельный, не табличный формат:
+#   { "entityNames": { "<EN имя объекта>": "<RU имя>" } }
+# Плагин (EnvironmentOverlay.cs) проходит по DataHandler.dictEnvironmentMaps ->
+# карта.aEntities[] и меняет strName по ТОЧНОМУ совпадению с ключом. Поэтому
+# проверяем не id объекта (у environment-объектов его нет), а существование
+# самого английского имени среди текущих данных игры: если игра переименовала
+# объект, ключ перестаёт совпадать и перевод молча не применяется.
+# ============================================================================
+# Файлы, которые плагин применяет своим слоем, а не общим оверлеем по
+# pack.json -> overlay.categoryToField: у них другой формат, и общий
+# валидатор к ним неприменим.
+CODE_APPLIED = {"environments", "clone_overlay"}
+
+GAME_ENV_DIR = os.path.join(CUR_DATA, "blueprints", "environments")
+LATIN_RE = re.compile(r"[A-Za-z]")
+
+
+def game_environment_names():
+    names = set()
+    if not os.path.isdir(GAME_ENV_DIR):
+        return names
+    for fn in sorted(os.listdir(GAME_ENV_DIR)):
+        if not fn.endswith(".json"):
+            continue
+        try:
+            data = _load_json_lenient(os.path.join(GAME_ENV_DIR, fn))
+        except Exception as exc:  # noqa: BLE001
+            print("  ОШИБКА: не читается %s: %s" % (fn, exc))
+            continue
+        items = data if isinstance(data, list) else list(data.values())
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            for ent in item.get("aEntities") or []:
+                if isinstance(ent, dict) and isinstance(ent.get("strName"), str):
+                    names.add(ent["strName"])
+    return names
+
+
+def validate_environments():
+    path = os.path.join(RU_DATA, "environments.json")
+    if not os.path.exists(path):
+        return 0, 0
+    errors = 0
+    warnings = 0
+    try:
+        doc = json.loads(io.open(path, encoding="utf-8-sig").read(), strict=False)
+    except Exception as exc:  # noqa: BLE001
+        print("=== environments: ОШИБКА разбора JSON: %s" % exc)
+        return 1, 0
+    table = doc.get("entityNames")
+    print("=== environments: %d имён в оверлее ===" % (len(table) if isinstance(table, dict) else 0))
+    if not isinstance(table, dict):
+        print("  ОШИБКА: нет секции entityNames")
+        return 1, 0
+
+    known = game_environment_names()
+    for en, ru in sorted(table.items()):
+        if en not in known:
+            print("  ОШИБКА: ключ '%s' — такого объекта в environment-картах игры нет" % en)
+            errors += 1
+            continue
+        if not isinstance(ru, str) or not ru.strip():
+            print("  ОШИБКА: '%s' — пустой перевод" % en)
+            errors += 1
+            continue
+        if LATIN_RE.search(ru):
+            print("  ОШИБКА: '%s' — в переводе латиница: %s" % (en, ru))
+            errors += 1
+        if "[" in ru or "]" in ru:
+            print("  ОШИБКА: '%s' — токен в имени объекта: %s" % (en, ru))
+            errors += 1
+        if ru.strip() == en.strip():
+            print("  ПРЕДУПРЕЖДЕНИЕ: '%s' — перевод совпадает с оригиналом" % en)
+            warnings += 1
+
+    missed = sorted(known - set(table))
+    if missed:
+        print("  ПРЕДУПРЕЖДЕНИЕ: без перевода %d имён: %s" % (len(missed), ", ".join(missed[:10])))
+        warnings += 1
+    return errors, warnings
+
+
 def main():
     if not os.path.isdir(RU_DATA):
         print("нет langs/ru/data — нечего проверять")
@@ -336,6 +420,10 @@ def main():
         if not fn.endswith(".json"):
             continue
         category = fn[:-5]
+        if category in CODE_APPLIED:
+            # Формат не табличный, проверяется отдельной функцией (см. ниже):
+            # environments — EnvironmentOverlay.cs, clone_overlay — CloneOverlay.
+            continue
         if applied and category not in applied:
             print("=== %s: не применяется сборкой, пропущен ===" % category)
             continue
@@ -373,6 +461,10 @@ def main():
                     continue
                 if isinstance(ru_val, str) and isinstance(en_val, str) and ru_val.strip() == en_val.strip() and len(en_val.strip()) > 3:
                     warnings += 1
+
+    env_errors, env_warnings = validate_environments()
+    errors += env_errors
+    warnings += env_warnings
 
     print("итого: ошибок %d, предупреждений %d" % (errors, warnings))
     return 1 if errors else 0

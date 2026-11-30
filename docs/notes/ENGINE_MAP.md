@@ -143,6 +143,34 @@
 (мёртв, см. §12), `glossary.json` (справочник терминов для людей и валидаторов,
 игра его не читает), `retry_queue.json` и `test_interactions.json` — рабочие файлы пайплайна.
 
+### 4.1.1. Environment-карты: отдельный слой (`EnvironmentOverlay.cs`)
+
+`blueprints/environments/environments.json` — не плоский словарь, а 20 карт, у каждой
+массив `aEntities[]`. Имя объекта (`aEntities[].strName`) — это не id, а **готовый текст**:
+`AIShipManager.cs:2358-2364` кладёт его в `Ship.publicName` (иначе берёт
+`DataHandler.GetShipName()`), а `strShipName` там же — идентификатор класса корабля.
+Видят его списки целей, работы и транзит, поэтому «Freight Dock» и «Nav Buoy» были
+заметной английской строкой посреди русского интерфейса.
+
+Общий оверлей эту категорию не берёт: `ApplyCategory` умеет менять только поля самой
+записи словаря. Поэтому отдельный слой:
+
+- файл пака — `langs/<код>/data/environments.json`, формат
+  `{ "entityNames": { "<английское имя>": "<русское имя>" } }`;
+- ключ — именно английское имя, а не индекс массива (индексы зависят от версии игры и
+  модов, имя стабильно); нет ключа — имя остаётся как есть, ничего не ломается;
+- вызывается из `ContentOverlay.Apply` **до** `ApplyNameLists`/`RebuildInflections`;
+- в лог пишется `environment-оверлей: переименовано объектов N из M (ключей K)`, а ключи,
+  не совпавшие ни с одним объектом, выводятся отдельным предупреждением — это сигнал,
+  что игра переименовала объект и перевод перестал применяться;
+- `strShipName` не трогается (идентификатор класса), `strDescription` карты — тоже
+  (заметки разработчика для сборки карт, игра их не показывает).
+
+Проверка: `tools/validate_content_overlay.py` (функция `validate_environments`) сверяет
+ключи с текущими данными игры, требует кириллицу и отсутствие токенов/латиницы.
+Категория помечена в валидаторе как `CODE_APPLIED` — применяется своим слоем, а не по
+`pack.json`.
+
 ### 4.2. Списки имён
 
 `names_first.json`, `names_last.json`, `names_full.json`, `names_robots.json`,
@@ -321,12 +349,19 @@ CJK-глифов в паке нет: их закрывают ванильные 
    (20 штук) игрой не читаются -- исторический мусор ванильной таблицы.
 3. **`guipropmaps`** — `dictGUIPropMap` живёт полем внутри `JsonGUIPM`, а не словарём
    `DataHandler`; оверлею недоступен без спец-кода.
-4. **`blueprints/environments`** (20 описаний, `JsonEnvironmentMap.strDescription`) --
-   заметки для редактора чертежей, а не текст для игрока: переводить не нужно, поэтому
-   категории в оверлее нет.
-5. **`installables`** — `JsonInstallable` не имеет `strTooltip` (поле объявлено только у
-   `Interaction`/`JsonInteraction`, и `Installables.cs` его не читает). Файл убран в
-   `langs/ru/data_archived/`, категория исключена из `pack.json`. Мёртвая ветка.
+4. **`blueprints/environments`** — две разные вещи в одном файле. `strDescription` карты
+   (20 записей) — заметки для редактора чертежей, игроку не показываются, переводить нечего.
+   А вот `aEntities[].strName` — **имя объекта для игрока** (`Ship.publicName`), и оно
+   переводится отдельным слоем `EnvironmentOverlay` (см. §4.1.1); раньше эти имена
+   («Freight Dock», «Nav Buoy») оставались английскими.
+5. **`installables`** — перепроверено 30.11.2026 по всем 2189 записям: `JsonInstallable`
+   (**кроме** `strName`) состоит из id-полей (`strActionCO`, `strStartInstall`,
+   `strInteractionName`, `CTUs`…); свойства `strTooltip` у класса **нет вообще**, хотя
+   в данных игры и лежит `"strTooltip": "Installs item."` — это мёртвое поле, которое
+   класс не читает (`grep strTooltip` по `decompiled/` даёт только `Interaction`).
+   `dictInstallables`/`dictInstallables2` используются как `ContainsKey(interaction.strName)`
+   и для `showLongbar`, то есть исключительно как справочники. Переводить нечего:
+   файл убран в `langs/ru/data_archived/`, категория исключена из `pack.json`.
 6. **`tutorial_objectives.json`** -- читается (`Patches.cs`, 329 ключей), но 25 записей с ключами-
    выражениями C# (`"Hold " + InputManager.GetGlyphString("Show Hotkeys") + " ..."`) никогда не
    совпадут с рантайм-текстом, а в значениях кавычки испорчены (`\"` → `\»`). Эти 25 удалены

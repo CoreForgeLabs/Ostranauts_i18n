@@ -1,0 +1,13 @@
+{
+  "entityNames": {
+    "Nav Buoy": "Навигационный буй",
+    "NAV": "Буй",
+    "Nav Buoy Ext": "Навигационный буй (внешний)",
+    "Security Checkpoint": "Контрольный пункт",
+    "Freight Dock": "Грузовой док",
+    "Repair Dock": "Ремонтный док",
+    "Fuel Depot": "Топливная база",
+    "GalCon SPAWN": "Маяк: ГалКон",
+    "Xinhua SPAWN": "Маяк: Синьхуа"
+  }
+}
