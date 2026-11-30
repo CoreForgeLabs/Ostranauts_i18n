@@ -58,6 +58,11 @@ namespace OstraI18n
                     if (!_seenActions.Add(id)) continue;
                     string text = !string.IsNullOrEmpty(m.strMessage) ? m.strMessage : (m.strMessageShort ?? "");
                     _actions.WriteLine("[" + m.fTime.ToString("0.0") + "] " + text.Replace("\r", " ").Replace("\n", " "));
+                    // Короткая строка журнала -- отдельное поле: по ней видно,
+                    // что именно капсит движок («Получает Ободрение»), а что
+                    // приходит из шаблона. Без неё не понять, где править.
+                    if (!string.IsNullOrEmpty(m.strMessageShort) && m.strMessageShort != text)
+                        _actions.WriteLine("    кратко: " + m.strMessageShort.Replace("\r", " ").Replace("\n", " "));
                     _actionLines++;
                 }
             }

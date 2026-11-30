@@ -2879,7 +2879,7 @@
   },
   "PLGAIMaintenanceTechWorkRestoreDoFailNoDamage": {
     "strTitle": "Невозможно провести техобслуживание",
-    "strDesc": "У [them-gen] [has] больше нет повреждений, которые [us] мог бы устранить в данный момент."
+    "strDesc": "У [them-gen] [has] больше нет повреждений, которые можно устранить прямо сейчас."
   },
   "PLGAIMaintenanceTechWorkRestoreDoFail": {
     "strTitle": "Невозможно провести техобслуживание",
@@ -15330,7 +15330,7 @@
   },
   "PLOT_Merga_SD_Trader_ReplyNegative1": {
     "strTitle": "Отрицательный ответ о шопинге 1",
-    "strDesc": "[us] [says], что [us-subj] [sees] столько людей за день, что никак не мог бы запомнить кого-то такого."
+    "strDesc": "[us] [says], что [us-subj] [sees] столько людей за день, что никак не запомнить кого-то такого."
   },
   "PLOT_Merga_SD_Trader_ReplyNegative2": {
     "strTitle": "Отрицательный ответ о шопинге 2",
@@ -18199,7 +18199,7 @@
   },
   "PLOT_MedHeist_PlanInMotionResistTrigger": {
     "strTitle": "Триггер сцены сопротивления Medheist",
-    "strDesc": "[us] мог бы сдать [them] до того, как [they-obj] попытаются реализовать свой опасный план."
+    "strDesc": "[us] [can] сдать [them] до того, как [they-obj] попытаются реализовать свой опасный план."
   },
   "PLOT_MedHeist_SupportReturn_FailTrigger": {
     "strTitle": "Триггер сцены провала возврата Medheist",
@@ -22654,7 +22654,7 @@
     "strDesc": "[us] [says], что проверка этого алиби через адвоката владельца крупного клуба может оказаться тяжёлой задачей. Похоже, пока это тупик."
   },
   "Plot_Whodunnit_CollectCluesSplitNoMore": {
-    "strDesc": "Убийца [them-pos] не оставил больше никаких очевидных улик, которые [us] мог бы найти."
+    "strDesc": "Убийца [them-pos] не оставил больше никаких очевидных улик, которые [us] [can] найти."
   },
   "PLOTLEOSnitchTargetGratefulDeny": {
     "strTitle": "Защитить источник",
