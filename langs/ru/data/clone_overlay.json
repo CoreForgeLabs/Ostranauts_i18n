@@ -1,0 +1,238 @@
+{
+  "PLOTBoopTarget": {
+    "strTitle": "Буп",
+    "strDesc": "[us] делает буп [them] для [3rd]."
+  },
+  "PLOTBoopTurnIn": {
+    "strTitle": "Сдать буп",
+    "strDesc": "[us] сдаёт буп [them] для [3rd]."
+  },
+  "PLOTAyoCorpSnitchTarget": {
+    "strTitle": "Спросить о вызове от P.A.",
+    "strDesc": "[us] [mentions] вызов от P.A., который велел [us-obj] связаться с [them]."
+  },
+  "PLOTAyoCorpSnitchTurnIn": {
+    "strTitle": "Незаметно подбросить устройство",
+    "strDesc": "[us] [feigns], будто едва не столкнулся с [them]. Одно извинение, пара раздражённых жестов — и просьба [3rd-pos] выполнена."
+  },
+  "PLOTWrongfullyAccusedBreakerBEGTarget": {
+    "strTitle": "Спросить о звонке",
+    "strDesc": "[us] [asks] [them], что так их напугало."
+  },
+  "PLOTWrongfullyAccusedBreakerBEGTurnIn": {
+    "strTitle": "Убедить отступить",
+    "strDesc": "[us] [uses] доступные [us-pos] социальные приёмы, чтобы убедить [3rd] на время отстать от [them]."
+  },
+  "PLOTWrongfullyAccusedManagerBEGTarget": {
+    "strTitle": "Спросить о звонке",
+    "strDesc": "[us] [asks] [them], что так напугало [them-obj]."
+  },
+  "PLOTWrongfullyAccusedManagerBEGTurnIn": {
+    "strTitle": "Передать послание с угрозой",
+    "strDesc": "[us] [uses] доступные [us-pos] социальные приёмы, чтобы убедить [3rd] отстать от [them]."
+  },
+  "PLOTWrongfullyAccusedLEOBEGTarget": {
+    "strTitle": "Спросить о звонке",
+    "strDesc": "[us] [asks] [them], почему [them-subj] [seems] таким расстроенным."
+  },
+  "PLOTWrongfullyAccusedLEOBEGTurnIn": {
+    "strTitle": "Напугать, чтобы отступил",
+    "strDesc": "[us] [tells] [them] отстать, иначе боли станет больше."
+  },
+  "PLOTWrongfullyAccusedCrimBEGTarget": {
+    "strTitle": "Спросить о звонке",
+    "strDesc": "[us] [asks] [them], почему [them-subj] позвонил."
+  },
+  "PLOTWrongfullyAccusedCrimBEGTurnIn": {
+    "strTitle": "Напугать, чтобы отступил",
+    "strDesc": "[us] [tells] [them] похоронить отчёт о страховом мошенничестве, иначе будет хуже."
+  },
+  "PLOTWrongfullyAccusedCrimMIDTarget": {
+    "strTitle": "Спросить о звонке",
+    "strDesc": "[us] [asks] [them], почему [them-subj] позвонил."
+  },
+  "PLOTWrongfullyAccusedCrimMIDTurnIn": {
+    "strTitle": "Осмотреть мёртвое тело",
+    "strDesc": "[us] [recognizes] в теле [them-pos] того, с кем [3rd] когда-то проводил время. Бывшего любовника или, по крайней мере, очень близкого друга."
+  },
+  "PLOTWrongfullyAccusedPrisonerCellmateBEGTarget": {
+    "strTitle": "Посоветоваться с бывшим сокамерником",
+    "strDesc": "[us] [asks] [them], почему [them-subj] позвонил после стольких лет."
+  },
+  "PLOTWrongfullyAccusedPrisonerCellmateBEGTurnIn": {
+    "strTitle": "Напугать, чтобы отступил",
+    "strDesc": "[us] [tells] [3rd] прекратить травить [them], иначе будет хуже."
+  },
+  "PLOTChoiceXYZ01a": {
+    "strTitle": "Вариант A",
+    "strDesc": "[us] говорит [them]: «Я выбираю вариант A».",
+    "strTooltip": "Этот текст подробнее и богаче объясняет выбор, чтобы игрок понимал, на что идёт."
+  },
+  "PLOTChoiceXYZ01b": {
+    "strTitle": "Вариант B",
+    "strDesc": "[us] говорит [them]: «Я выбираю вариант B».",
+    "strTooltip": "Этот текст подробнее и богаче объясняет выбор, чтобы игрок понимал, на что идёт."
+  },
+  "PLOTChoiceXYZ02a": {
+    "strTitle": "Вариант 2A",
+    "strDesc": "[us] говорит [them]: «Я выбираю вариант A».",
+    "strTooltip": "Этот текст подробнее и богаче объясняет выбор, чтобы игрок понимал, на что идёт."
+  },
+  "PLOTChoiceXYZ02b": {
+    "strTitle": "Вариант 2B",
+    "strDesc": "[us] говорит [them]: «Я выбираю вариант B».",
+    "strTooltip": "Этот текст подробнее и богаче объясняет выбор, чтобы игрок понимал, на что идёт."
+  },
+  "PLOTChoiceXYZ03a": {
+    "strTitle": "Финальный вариант A",
+    "strDesc": "[us] говорит [them]: «Я выбираю вариант A».",
+    "strTooltip": "Этот текст подробнее и богаче объясняет выбор, чтобы игрок понимал, на что идёт."
+  },
+  "PLOTChoiceXYZ03b": {
+    "strTitle": "Финальный вариант B",
+    "strDesc": "[us] говорит [them]: «Я выбираю вариант B».",
+    "strTooltip": "Этот текст подробнее и богаче объясняет выбор, чтобы игрок понимал, на что идёт."
+  },
+  "PLOTChoiceFanBreakoutTeam01": {
+    "strTitle": "Болтовня о спорте",
+    "strDesc": "[us] [smiles] в сторону [them] и [us-welcomes] болтовню о спорте."
+  },
+  "PLOTChoiceFanBreakoutTeam01Reply": {
+    "strTitle": "Обсудить команды «Прорыва»",
+    "strDesc": "[us] [is] в предвкушении и готов взахлёб говорить с [them] о командах «Прорыва», игроках и последних событиях. Разумеется, только Внешняя лига."
+  },
+  "PLOTChoiceFanBreakoutTeam02a": {
+    "strTitle": "Восторгаться «Воинами» Ганимеда",
+    "strDesc": "[us] [says] [them]: «Воины — до конца». Эта команда несёт надежды всех, кто жаждет второго шанса.",
+    "strTooltip": "Покажите, что вам по душе «Воины» Ганимеда.\nКоманда несгибаемого духа и стойкости, вернувшаяся чемпионом после допинговых скандалов."
+  },
+  "PLOTChoiceFanBreakoutTeam02b": {
+    "strTitle": "Восторгаться «Стрелками» Цереры",
+    "strDesc": "[us] [says] [them]: «Стрелки — первые и лучшие». Эта команда пробуждает ностальгию по виду спорта, изобретённому десятилетия назад.",
+    "strTooltip": "Покажите, что вам по душе «Стрелки» Цереры.\nБезопасный выбор: старая гвардия, ведущая якобы родословную от основателей спорта."
+  },
+  "PLOTChoiceFanBreakoutTeam02c": {
+    "strTitle": "Восторгаться «Бунтарями» Цереры",
+    "strDesc": "[us] [says] [them]: «Бунтари или ничего». Эта команда поднимает дух аутсайдеров Системы и отчаянных рисковых людей из любых слоёв.",
+    "strTooltip": "Покажите, что вам по душе «Бунтари» Цереры.\nКультовые аутсайдеры, кошмар «Стрелков», ставка на сенсацию, антиистеблишментный вариант."
+  },
+  "PLOTChoiceFanBreakoutTeam02d": {
+    "strTitle": "Восторгаться 3ФЦ вместо этого",
+    "strDesc": "[us] [opines], что «Прорыв» — детская забава по сравнению с настоящим спортом вроде Чемпионата по боям в свободном падении.",
+    "strTooltip": "Покажите, что «Прорыв» вам вовсе не по душе по сравнению с другим главным спортом Системы — Чемпионатом по боям в свободном падении (3ФЦ)."
+  },
+  "PLOTChoiceFanSmokes01": {
+    "strTitle": "Болтовня о сигаретах",
+    "strDesc": "[us] [gives] [them] [us-pos] внимание и [us-welcomes] болтовню о марках сигарет."
+  },
+  "PLOTChoiceFanSmokes01Reply": {
+    "strTitle": "Обсудить марки сигарет",
+    "strDesc": "[us] [raises] извечный спор спейсеров о лучшей марке сигарет: Viceroys или «Дамасская роза»?"
+  },
+  "PLOTChoiceFanSmokes02a": {
+    "strTitle": "Предпочесть Sungura Viceroys",
+    "strDesc": "[us] [extols] перед [them] достоинства Viceroys: «Viceroy’s orders. Слаще кислорода».",
+    "strTooltip": "Покажите, что вам по душе сигареты Sungura Viceroys\n\nКлассический выбор: табачные Viceroys без фильтра — обязательный атрибут работяг-спейсеров по всей Системе."
+  },
+  "PLOTChoiceFanSmokes02b": {
+    "strTitle": "Предпочесть «Дамасскую розу»",
+    "strDesc": "[us] [extols] перед [them] достоинства «Дамасской розы»: «Затянись розой. Улетай».",
+    "strTooltip": "Покажите, что вам по душе сигареты «Дамасская роза».\n\nВы знаете, что вам по вкусу: любимый бренд марихуаны в Системе, флагманский продукт Green Energy Company."
+  },
+  "PLOTChoiceFanSmokes02c": {
+    "strTitle": "«Я не курю.»",
+    "strDesc": "[us] [says] [them]: «Курение — не совсем моё».",
+    "strTooltip": "Покажите, что предпочитаете не курить."
+  },
+  "PLOTTEMP3ActMIDTarget": {
+    "strTitle": "Цель TEMP3ActMID",
+    "strDesc": "[us] TEMP3ActMIDs [them] для [3rd]."
+  },
+  "PLOTTEMP3ActMIDTurnIn": {
+    "strTitle": "Сдать TEMP3ActMID",
+    "strDesc": "[us] сдаёт TEMP3ActMID [them] для [3rd]."
+  },
+  "PLOTTEMP3ActENDTarget": {
+    "strTitle": "Цель TEMP3ActEND",
+    "strDesc": "[us] TEMP3ActENDs [them] для [3rd]."
+  },
+  "PLOTTEMP3ActENDTurnIn": {
+    "strTitle": "Сдать TEMP3ActEND",
+    "strDesc": "[us] сдаёт TEMP3ActEND [them] для [3rd]."
+  },
+  "PLOTBoopStartTrigger": {
+    "strDesc": "[them] [messages] [us] с просьбой сделать буп [3rd]."
+  },
+  "PLOTBoopTargetTrigger": {
+    "strDesc": "[us] стоит сказать [them], что буп для [3rd] уже сделан."
+  },
+  "PLOTBoopTurnInTrigger": {
+    "strDesc": "[us] запускает событие 2 сюжета «Буп» с целью [3rd] и контактом [them]."
+  },
+  "PLOTAyoCorpSnitchStartTrigger": {
+    "strDesc": "Громкоговоритель станции хрипит: «[us-fullname], прошу явиться к [them-surname] в портовую администрацию в торговом секторе Азикиве при первой возможности»."
+  },
+  "PLOTAyoCorpSnitchTargetTrigger": {
+    "strDesc": "[them] [hands] нечто похожее на маячок слежения. [them-subj] буднично [instructs] [us] подбросить его [3rd] без [3rd-pos] ведома."
+  },
+  "PLOTAyoCorpSnitchTurnInTrigger": {
+    "strDesc": "Устройство подброшено, но [us] [wonders], что это может значить для [3rd]. И для [us-obj]. На этой скале Айотимива вольна и благословить, и проклясть."
+  },
+  "PLOTAyoCorpSnitchCancel": {
+    "strDesc": "[us] [cancels] установку жучка [3rd] в интересах [them]."
+  },
+  "PLOTWrongfullyAccusedCrimMIDStartTrigger": {
+    "strDesc": "[us] принимает звонок от [them] — менеджера Ogiso, который обвинил [3rd] в мошенничестве. Говорят, что хотят поговорить, и что дело срочное."
+  },
+  "PLOTWrongfullyAccusedCrimMIDTurnInTrigger": {
+    "strDesc": "Значит, [them] всё это время говорил правду. Выходит, [3rd] — лжец."
+  },
+  "PLOTChoiceXYZStartTrigger": {
+    "strDesc": "[them] пишет, прося [us] прийти поговорить и выбрать между вариантами."
+  },
+  "PLOTChoiceXYZ01aTrigger": {
+    "strDesc": "[them] предлагает [us] второй вариант."
+  },
+  "PLOTChoiceXYZ01bTrigger": {
+    "strDesc": "[them] предлагает [us] второй вариант."
+  },
+  "PLOTChoiceXYZ02aTrigger": {
+    "strDesc": "[them] предлагает [us] третий вариант."
+  },
+  "PLOTChoiceXYZ02bTrigger": {
+    "strDesc": "[them] предлагает [us] третий вариант."
+  },
+  "PLOTChoiceXYZ03aTrigger": {
+    "strDesc": "[them] больше не предлагает [us] никаких вариантов."
+  },
+  "PLOTChoiceXYZ03bTrigger": {
+    "strDesc": "[them] больше не предлагает [us] никаких вариантов."
+  },
+  "PLOTChoiceFanBreakoutTeamStartTrigger": {
+    "strDesc": "[them] жестикулирует в сторону [us]. Похоже, [them-subj] [them-wants] поболтать."
+  },
+  "PLOTChoiceFanSmokesStartTrigger": {
+    "strDesc": "[them] [gestures] в сторону [us]. Похоже, [them-subj] [them-wants] поболтать."
+  },
+  "PLOTChoiceFanSmokes01Trigger": {
+    "strDesc": "[them] [asks] [us], какие сигареты лучше: Sungura Viceroys или «Дамасская роза»? Извечное соперничество вновь даёт о себе знать."
+  },
+  "PLOTTEMP3ActMIDStartTrigger": {
+    "strDesc": "[them] пишет [us] с просьбой о TEMP3ActMID для [3rd]."
+  },
+  "PLOTTEMP3ActMIDTargetTrigger": {
+    "strDesc": "[us] стоит сказать [them], что TEMP3ActMID для [3rd] выполнен."
+  },
+  "PLOTTEMP3ActMIDTurnInTrigger": {
+    "strDesc": "[us] запускает событие 2 сюжета TEMP3ActMID с целью [3rd] и контактом [them]."
+  },
+  "PLOTTEMP3ActENDStartTrigger": {
+    "strDesc": "[them] пишет [us] с просьбой о TEMP3ActEND для [3rd]."
+  },
+  "PLOTTEMP3ActENDTargetTrigger": {
+    "strDesc": "[us] стоит сказать [them], что TEMP3ActEND для [3rd] выполнен."
+  },
+  "PLOTTEMP3ActENDTurnInTrigger": {
+    "strDesc": "[us] запускает событие 2 сюжета TEMP3ActEND с целью [3rd] и контактом [them]."
+  }
+}
