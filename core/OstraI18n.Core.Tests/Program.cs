@@ -1232,6 +1232,13 @@ static class Program
             Eq(TextNormalizer.CleanPunctuation("привет , мир"), "привет, мир", "пунктуация: пробел перед запятой убран");
             Eq(TextNormalizer.CleanPunctuation("a  b"), "a b", "пунктуация: двойной пробел сжат");
             Eq(TextNormalizer.Normalize("иди с мной .", variants), "иди со мной.", "нормализация: предлог + пунктуация вместе");
+            // Шаблоны, которые игра пишет кодом (Installables.Create), переводятся
+            // картой пака; значение обязано быть РУССКИМ текстом, иначе в журнале
+            // действий останется английское «[us] [finishes].».
+            Eq(ruPack.CodeTemplates.ContainsKey("[us] is done.") ? "есть" : "нет", "есть",
+                "codeTemplates: литерал '[us] is done.' переведён");
+            Eq(ruPack.CodeTemplates["[us] is done."], "Вы завершаете.",
+                "codeTemplates: '[us] is done.' -> русская строка (не английский токен)");
             // «с» + «с/з» + согласная требует «со»: правило из пака, не хардкод.
             Eq(TextNormalizer.ApplyEuphony("иду с своим другом", variants), "иду со своим другом",
                 "текст: 'с своим' -> 'со своим'");

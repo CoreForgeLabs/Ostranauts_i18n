@@ -404,7 +404,15 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
   `Installables.Create`: находит созданную запись в `DataHandler.dictInteractions`
   (ключ = `ji.strFinishInteraction` либо `"MS" + ji.strName`) и заменяет `strDesc`
   на перевод из карты. Ключ карты — английский литерал как в коде.
-  Другие литералы в коде того же рода: `DataHandler` (`"blank"`),
+
+  Значение карты обязано быть **готовой русской строкой**, а не шаблоном с токенами:
+  взаимодействие, созданное кодом, минует `DataHandler.UnpackTokens`, поэтому кэш
+  `GrammarUtils.inflectedStrings` у него пуст и `[us]`/`[finishes]` в тексте так и останутся
+  квадратными скобками. Проверено на 1823 записях: пока в карте стоял шаблон
+  `"[us] [finishes]."`, проба грамматики печатала этот шаблон как итоговый текст
+  (11 094 строки с токенами); после замены значения на «Вы завершаете.» строк с этим
+  шаблоном 0, а всего строк с токенами стало 9 271. Для данных из JSON такого
+  ограничения нет — там UnpackTokens отрабатывает и токены раскрываются.  Другие литералы в коде того же рода: `DataHandler` (`"blank"`),
   `NodeVizUnlock`/`NodeWidget` (`"Completed " + …`) — это интерфейс, не описания.
 
 - `PlaceholderNamePatch` — postfix на `DataHandler.GetCOPlaceholder`. Движок создаёт
