@@ -109,33 +109,33 @@
 
 ### 4.1. Категории
 
-| категория игры | словарь `DataHandler` | файл данных |
-| --- | --- | --- |
-| `interactions` | `dictInteractions` | `interactions.json` |
-| `careers` | `dictCareers` | `careers.json` |
-| `conditions` | `dictConds` | `conditions.json` |
-| `pda_apps` | `dictPDAAppIcons` | `pda_apps.json` |
-| `cooverlays` | `dictCOOverlays` | `cooverlays.json` |
-| `condowners` | `dictCOs` | `condowners.json` |
-| `ledgerdefs` | `dictLedgerDefs` | `ledgerdefs.json` |
-| `pledges` | `dictPledges` | `pledges.json` |
-| `slots` | `dictSlots` | `slots.json` |
-| `headlines` | `dictHeadlines` | `headlines.json` |
-| `plots` | `dictPlots` | `plots.json` |
-| `market/CoCollections` | `dictSupersTemp` | `market_CoCollections.json` |
-| `ads` | `dictAds` | `ads.json` |
-| `rooms` | `dictRoomSpecsTemp` | `rooms.json` |
-| `jobitems` | `dictJobitems` | `jobitems.json` |
-| `racing/tracks` | `dictRaceTracks` | `racing_tracks.json` |
-| `context` | `dictContext` | `context.json` |
-| `racing/leagues` | `dictRacingLeagues` | `racing_leagues.json` |
-| `info` | `dictInfoNodes` | `info.json` |
-| `market/Production` | `dictProductionMaps` | `market_Production.json` |
-| `tips` | `dictTips` | `tips.json` |
-| `attackmodes/coAttacks` | `dictAModes` | `attackmodes_coAttacks.json` |
-| `attackmodes/shipAttacks` | `dictShipAttacks` | **файла нет** — категория объявлена, но пуста |
-| `ships` | `dictShips` | `ships.json` |
-| `homeworlds` | `dictHomeworlds` | `homeworlds.json` |
+| категория игры | словарь `DataHandler` | файл данных | записей в `langs/ru/data/` |
+| --- | --- | --- | --- |
+| `interactions` | `dictInteractions` | `interactions.json` | 6279 |
+| `careers` | `dictCareers` | `careers.json` | 12 |
+| `conditions` | `dictConds` | `conditions.json` | 3859 |
+| `pda_apps` | `dictPDAAppIcons` | `pda_apps.json` | 20 |
+| `cooverlays` | `dictCOOverlays` | `cooverlays.json` | 1303 |
+| `condowners` | `dictCOs` | `condowners.json` | 1148 |
+| `ledgerdefs` | `dictLedgerDefs` | `ledgerdefs.json` | 151 |
+| `pledges` | `dictPledges` | `pledges.json` | 146 |
+| `slots` | `dictSlots` | `slots.json` | 107 |
+| `headlines` | `dictHeadlines` | `headlines.json` | 43 |
+| `plots` | `dictPlots` | `plots.json` | 40 |
+| `market/CoCollections` | `dictSupersTemp` | `market_CoCollections.json` | 28 |
+| `ads` | `dictAds` | `ads.json` | 27 |
+| `rooms` | `dictRoomSpecsTemp` | `rooms.json` | 18 |
+| `jobitems` | `dictJobitems` | `jobitems.json` | 12 |
+| `racing/tracks` | `dictRaceTracks` | `racing_tracks.json` | 8 |
+| `context` | `dictContext` | `context.json` | 9 |
+| `racing/leagues` | `dictRacingLeagues` | `racing_leagues.json` | 5 |
+| `info` | `dictInfoNodes` | `info.json` | 68 |
+| `market/Production` | `dictProductionMaps` | `market_Production.json` | 239 |
+| `tips` | `dictTips` | `tips.json` | 23 |
+| `attackmodes/coAttacks` | `dictAModes` | `attackmodes_coAttacks.json` | 97 |
+| `attackmodes/shipAttacks` | `dictShipAttacks` | **файла нет** — категория объявлена, но пуста | — |
+| `ships` | `dictShips` | `ships.json` | 214 |
+| `homeworlds` | `dictHomeworlds` | `homeworlds.json` | 21 |
 
 Встроенный дефолт кода (`DefaultCategoryToField`) содержит ещё `installables → dictInstallables`;
 в `pack.json` его нет, и это осознанно (см. §12). Файлы данных вне оверлея:
@@ -249,6 +249,15 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
   (`ТВ`, `КПК-2`, `ТВ Renbao` -- аббревиатуры; `Карта данных`, одиночная `Я` -- нет).
   Действует только на путь `AppendEntityText`: собственные имена и так не опускаются,
   а обычные названия предметов по-прежнему получают строчную в середине фразы.
+- **и вторая половина того же правила: пост-проход по готовой строке.**
+  `Core.TextCase.RestoreAcronymCase` вызывается **последним** шагом
+  `Patches.GetInflectedStringPostfix` (`CollapseDoubleNegation` → `NumeralAgreement.Agree` →
+  `TextNormalizer.Normalize` → `RestoreAcronymCase`). Это нужно потому, что первая буква
+  опускается не только игровым `SetCase`, но и префиксами подстановки, а значение токена
+  между `PrepareToken` и колбэком вывода нигде не хранится: восстановить регистр «там, где
+  потеряли» нельзя, поэтому проверка идёт по строке. Аббревиатура = две и более буквы, первая
+  строчная, остальные заглавные (`«…на тВ» → «…на ТВ»`); `iPhone`, `eBay`, одиночная «я» не
+  трогаются. Тесты ядра: `TextCase.RestoreAcronymCase`.
 
 Известные ограничения: родительный множественного у прилагательных не выводится
 («Громовые аплодисменты» остаются в именительном); одушевлённость главного слова берётся
@@ -256,10 +265,7 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 верно); три и более слова с главным прилагательным («Титановый белый») не согласуются;
 имя, у которого последнее слово уже в родительном («Оракул Ориона»), склоняется по нему.
 
-Данные: `strings.json` (3137 ключей), `verbs.json` (539), `named_forms.json` (1207),
-`morph_rules.json` (9 правил), `cond_names.json`, `pack.json` (`pronounCategories` 22,
-`cases` 6, `prepCases` 28, `you`, `adjStems`, `animateConds`, `numeralNouns`,
-`motionVerbs`, `prepVariants`, `dualPrepCases`, `nameParticles`).
+Данные: `strings.json` (3137 ключей), `verbs.json` (538 парадигм + служебный `_comment`), `named_forms.json` (1756), `morph_rules.json` (10 правил), `cond_names.json` (1981), `pack.json` (`pronounCategories` 26, `cases` 6, `prepCases` 28, `you`, `adjStems`, `animateConds`, `numeralNouns`, `motionVerbs`, `prepVariants`, `dualPrepCases`, `nameParticles`).
 
 Фонетические варианты предлогов (`о/об/обо`, `с/со`, `к/ко`, `в/во`, `из/изо`) живут ЦЕЛИКОМ
 в данных: `prepVariants` перечисляет литеральные НАЧАЛА следующего слова,
@@ -352,6 +358,7 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 | лицо глагола | `VerbPrefix` + `ThirdPersonFallback` | голый глагол берёт лицо у последнего подлежащего, а не у унаследованного алиаса |
 | падеж дополнения | `TryCaseFromWrittenVerb` | слово перед токеном — известный глагол: падеж из `LangPack.VerbGovernments` (умолчание винительный, `"case"` в verbs.json переопределяет) |
 | падеж после предлога | `TryCaseFromWrittenPreposition` | слово перед токеном — предлог: падеж из `pack.json → prepCases`, а 3-е лицо получает «н-» («у него», «с ним») |
+| склейка `[алиас-глагол]` | `VerbPrefix` + `FusedVerbAlias(TokenData)` | алиас зашит в токен: `args.Count == 2`, `args[1]` — ключ в `DataHandler.dictVerbs`; лицо берётся от алиаса (`us` → 2-е, иначе 1-е) с тем же `ThirdPersonFallback`, а не от порядка токенов |
 
 Почему это понадобилось: ваниль привязывает голый глагол к последнему алиасу
 в строке, а не к подлежащему, поэтому «[us] тянет [them] в сторону и [starts]»
@@ -364,6 +371,18 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 Признак «падеж в шаблоне не задан» ставит `PrepareTokenPrepositionPrefix`
 (длина `args` == 1): `[them-subj]` написан явно, и его падеж не
 переопределяется.
+
+**Память строки живёт ровно одну строку.** `lastSubjectAlias`/`lastVerbKey`
+обнуляются в `GetInflectedStringPrefix()` — это единственный хук, который игра
+вызывает в начале рендера каждой строки (там же сбрасывается признак «больше
+не»). Раньше они забывались только по признаку «буфер
+`interactionOutput` стал короче отметки», и этого мало: новая строка успевает
+стать длиннее старой отметки **до** первого глагола, поэтому подхватывалось
+подлежащее предыдущей строки («У [them-gen] [has] больше нет повреждений» →
+«У Кассандры Коста имеете…»). Правило для будущих правок: любое новое
+запоминание, влияющее на выбор формы, обязано обнуляться в этом префиксе.
+Буфер `interactionOutput` **не** общий между строками по смыслу: длина — не
+признак строки.
 
 Две оговорки, найденные на живом тексте:
 

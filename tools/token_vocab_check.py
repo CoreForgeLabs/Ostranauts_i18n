@@ -152,6 +152,12 @@ for t, cnt_ in used.items():
     a, _sep, suf = t.partition("-")
     if suf not in VERBS or a in FUSED_OK:
         continue
+    # "ends"/"endsadj"/"endsrefl" есть и в verbs.json (глагол "ends" -- «завершает»),
+    # и в категориях пака как окончание прошедшего времени. Победитель зависит от
+    # того, как движок разобрал токен: [racing_icon-ends] -- это окончание ("был...
+    # трезв"), лицо для него не нужно, поэтому предупреждение было ложным.
+    if suf in cases or suf in pron:
+        continue
     fused_risky.append(t)
     print("  ПРЕДУПРЕЖДЕНИЕ: склейка [%s] с алиасом '%s' -- лицо не выводится, "
           "форма пойдёт по лицу предыдущего субъекта (%d шт.)" % (t, a, cnt_))

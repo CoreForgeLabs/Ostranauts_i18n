@@ -90,6 +90,8 @@ namespace OstraI18n
 
             try { ProbeObjects(dir); }
             catch (Exception ex) { Plugin.Log.LogWarning("[i18n] объектная проба не удалась: " + ex.Message); }
+            try { ProbeNames(dir); }
+            catch (Exception ex) { Plugin.Log.LogWarning("[i18n] проба имён не удалась: " + ex.Message); }
         }
 
         // Вторая половина пробы: те же взаимодействия, но в роли [them] -- НЕ человек, а
@@ -101,6 +103,69 @@ namespace OstraI18n
             "ACTTVChannelDrama", "ACTTVChannelNews", "ACTSwitchLightColorRed",
             "ACTSwitchLightColorBlue", "ACTTogglePower"
         };
+
+        /// Проба склонения ИМЁН на живых персонажах. Отвечает на вопрос, который иначе
+        /// не проверить: игра отдаёт полное имя одной строкой («Ванесса Васкуез»), и
+        /// раньше многословное название без признака имени собственного возвращалось в
+        /// именительном («перед Ванесса Васкуез»). Пишем оба пути: 5-арг Resolve (как
+        /// зовёт большинство подстановок, без подсказок) и 6-арг с живыми состояниями --
+        /// имена, которые остаются в именительном, видны сразу.
+        private static void ProbeNames(string dir)
+        {
+            var sb = new StringBuilder();
+            // Левая часть -- путь БЕЗ подсказок (animate/gender не переданы): так
+            // движок ведёт себя только там, где персонаж неизвестен. Правая часть --
+            // то, что реально видит игра: animate из IsAnimate и пол из IsFemale/IsMale.
+            sb.AppendLine("# склонение имён живых персонажей: 5-арг путь (без подсказок) и 6-арг (как в игре: animate+пол+properName)");
+            sb.AppendLine("# имя | gen | dat | acc | ins | prep | имя-через-6-арг: ins");
+            var all = Resources.FindObjectsOfTypeAll<CondOwner>();
+            var seen = new HashSet<string>(StringComparer.Ordinal);
+            int rows = 0;
+            for (int i = 0; i < all.Length && rows < 400; i++)
+            {
+                CondOwner co = all[i];
+                if (co == null) continue;
+                try { if (!co.gameObject.scene.IsValid()) continue; } catch { continue; }
+                bool human = false;
+                try { human = co.HasCond("IsHuman"); } catch { }
+                if (!human) continue;
+                string name = null;
+                try { name = co.strName; } catch { }
+                if (string.IsNullOrEmpty(name) || name.IndexOf(' ') < 0) continue;
+                if (!seen.Add(name)) continue;
+                string gender = null;
+                try
+                {
+                    if (co.HasCond("IsFemale")) gender = "f";
+                    else if (co.HasCond("IsMale")) gender = "m";
+                }
+                catch { }
+                rows++;
+                string line = name;
+                string[] cases = { "gen", "dat", "acc", "ins", "prep" };
+                for (int c = 0; c < cases.Length; c++)
+                {
+                    string form;
+                    try { form = LangPack.Resolver.Resolve(name, null, cases[c]); }
+                    catch (Exception ex) { form = "ОШИБКА " + ex.GetType().Name; }
+                    line += " | " + form;
+                }
+                try
+                {
+                    line += " | " + (gender ?? "-") + ":"
+                        + LangPack.Resolver.Resolve(name, null, "ins", true, gender, true);
+                }
+                catch (Exception ex) { line += " | ОШИБКА " + ex.GetType().Name; }
+                sb.AppendLine(line);
+            }
+            sb.AppendLine("# персонажей " + rows);
+            try
+            {
+                File.WriteAllText(Path.Combine(dir, "name_probe.txt"), sb.ToString(), new UTF8Encoding(false));
+                Plugin.Log.LogInfo("[i18n] проба имён записана -> name_probe.txt, персонажей " + rows);
+            }
+            catch { }
+        }
 
         private static void ProbeObjects(string dir)
         {

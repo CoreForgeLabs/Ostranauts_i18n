@@ -132,6 +132,12 @@ def _mod_suffixes():
 
 MOD_SUFFIXES = _mod_suffixes()
 
+# Алиасы, для которых мод умеет склейку [<алиас>-<глагол>] с выводом лица
+# (plugin/OstraI18n/Patches.cs, FusedVerbAlias): us -> 2-е лицо, them/3rd ->
+# 3-е лицо по роду владельца. Остальные алиасы лица не задают, склейка с ними
+# остаётся подозрительной и уходит в отчёт как раньше.
+FUSED_ALIASES = {"us", "them", "3rd", "they", "it"}
+
 def token_problem(t):
     """Внятная причина, почему движок не поймёт @-токен, либо None.
 
@@ -162,6 +168,12 @@ def known_token(t):
         return True
     if "-" in t:
         base, suffix = t.rsplit("-", 1)
+        # Склейка "[<алиас>-<глагол>]": [them-agrees], [us-looks], [3rd-knows].
+        # Лицо движок выводит из самого алиаса (Patches.FusedVerbAlias), поэтому
+        # такой токен валиден, если ключ есть в verbs.json. Без этой ветки сканер
+        # объявлял BAD_TOKEN'ом рабочий синтаксис мода -- [them-agrees] ли [them].
+        if base in FUSED_ALIASES and (suffix in VERB_KEYS or suffix.split(".")[0] in VERB_KEYS):
+            return True
         if suffix in MOD_SUFFIXES and (base in EN_TOKENS or any(
                 x == base or x.startswith(base + "-") for x in EN_TOKENS)):
             return True

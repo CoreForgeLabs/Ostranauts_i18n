@@ -368,7 +368,7 @@
     "strNameFriendly": "Самоуважение: Достоинство"
   },
   "DcSelfRespect02": {
-    "strDesc": "[us] [feels] уверенность в [us-reflexive].",
+    "strDesc": "[us] [feels] уверенность в [us-preprefl].",
     "strNameFriendly": "Самоуважение: Уверенность"
   },
   "DcSelfRespect03": {
@@ -376,7 +376,7 @@
     "strNameFriendly": "Самоуважение: Компетентность"
   },
   "DcSelfRespect04": {
-    "strDesc": "[us] [has] сомнения в [us-reflexive].",
+    "strDesc": "[us] [has] сомнения в [us-preprefl].",
     "strNameFriendly": "Самоуважение: Самокритичность"
   },
   "DcSelfRespect05": {
@@ -392,11 +392,11 @@
     "strNameFriendly": "Отдохнувший"
   },
   "DcSleep02": {
-    "strDesc": "[us] [is] устал[us-endsadj] и готов ко сну после целого дня бодрствования.",
+    "strDesc": "[us] [is] устал[us-endsadj] и готов[us-endsadj] ко сну после целого дня бодрствования.",
     "strNameFriendly": "Усталость"
   },
   "DcSleep03": {
-    "strDesc": "[us] [suffers] от сонливости, словно [us-contractHas] не спал всю ночь.",
+    "strDesc": "[us] [suffers] от сонливости, словно [us-contractHas] не спал[us-ends] всю ночь.",
     "strNameFriendly": "Сонливость"
   },
   "DcSleep04": {
@@ -1898,7 +1898,7 @@
   },
   "IsPowerObservable": {
     "strNameFriendly": "Наблюдаемая энергия",
-    "strDesc": "[us] [shows], сколько энергии у [us-reflexive]."
+    "strDesc": "[us] [shows], сколько энергии у [us-genrefl]."
   },
   "IsPowerRecalc": {
     "strNameFriendly": "Запускает пересчёт энергии",
@@ -1982,7 +1982,7 @@
   },
   "IsRaceLeagueRegistered": {
     "strNameFriendly": "Регистрация на гонку",
-    "strDesc": "[us] [has] зарегистрирован в гоночной лиге"
+    "strDesc": "[us] [is] зарегистрирован[us-endsadj] в гоночной лиге."
   },
   "IsRaceLeagueFinished": {
     "strNameFriendly": "Лига завершена",
@@ -2866,7 +2866,7 @@
   },
   "IsDamageable": {
     "strNameFriendly": "Уязвимый",
-    "strDesc": "[us] [can] быть повреждён тем или иным способом."
+    "strDesc": "[us] [can] быть поврежден[us-endsadj] тем или иным способом."
   },
   "IsDamaged": {
     "strNameFriendly": "Повреждён",
@@ -4357,7 +4357,7 @@
     "strNameFriendly": "Сильная кровопотеря"
   },
   "DcBlood04": {
-    "strDesc": "[us] умер от кровопотери.",
+    "strDesc": "[us] [is] мёртв[us-endsadj] от кровопотери.",
     "strNameFriendly": "Гиповолемический шок"
   },
   "DcBloodDrink01": {
@@ -4413,7 +4413,7 @@
     "strNameFriendly": "Отказ органов"
   },
   "DcBodyTempFatal": {
-    "strDesc": "[us] умер от отказа органов из-за теплового удара.",
+    "strDesc": "[us] [is] мёртв[us-endsadj] от отказа органов из-за теплового удара.",
     "strNameFriendly": "Отказ органов"
   },
   "DcCO2Poisoning01": {
@@ -4589,7 +4589,7 @@
     "strDesc": "[us] [is] на грани своего физического предела."
   },
   "DcFatigue05": {
-    "strDesc": "[us] [is] слишком истощён, чтобы двигаться.",
+    "strDesc": "[us] [is] слишком истощен[us-endsadj], чтобы двигаться.",
     "strNameFriendly": "Обессилен"
   },
   "DcFood01": {
@@ -4739,7 +4739,7 @@
     "strNameFriendly": "Обезвоживание"
   },
   "DcHydration05": {
-    "strDesc": "[us] умер от обезвоживания.",
+    "strDesc": "[us] [is] мёртв[us-endsadj] от обезвоживания.",
     "strNameFriendly": "Умер от обезвоживания"
   },
   "DcHygiene01": {
@@ -6550,7 +6550,7 @@
   },
   "IsAwkward": {
     "strNameFriendly": "Неудобный",
-    "strDesc": "[us] [is] неудобен[us-endsadj] или сложен в использовании."
+    "strDesc": "[us] [is] неудобен[us-endsadj] или сложен[us-endsadj] в использовании."
   },
   "IsBackpack": {
     "strNameFriendly": "Рюкзак",
@@ -6606,7 +6606,7 @@
   },
   "IsBiohazard": {
     "strNameFriendly": "Биологическая опасность",
-    "strDesc": "[us] [is] биологически опасен."
+    "strDesc": "[us] представляет биологическую опасность."
   },
   "IsBismertnaya": {
     "strNameFriendly": "Бисмертная",
@@ -7253,7 +7253,7 @@
     "strNameFriendly": "Почищенные зубы"
   },
   "Tipsy": {
-    "strDesc": "[us] слегка пьян.",
+    "strDesc": "[us] слегка пьян[us-endsadj].",
     "strNameFriendly": "Лёгкое опьянение"
   },
   "TraumaBrainSevere": {
@@ -7305,7 +7305,7 @@
     "strNameFriendly": "Отдохнувший"
   },
   "Refreshed3": {
-    "strDesc": "[us] [is] в состоянии прилива сил после продолжительного сна. Это ощущение [can] длиться час или два.",
+    "strDesc": "[us] [is] в состоянии прилива сил после продолжительного сна. [us-subj] [can] чувствовать этот прилив ещё час или два.",
     "strNameFriendly": "Прилив сил"
   },
   "Refreshed4": {
@@ -8633,7 +8633,7 @@
     "strNameFriendly": "Социальные предметы очищены"
   },
   "IsReadyTransponderReset": {
-    "strDesc": "[us] готов к сбросу regID нашего транспондера.",
+    "strDesc": "[us] готов[us-endsadj] к сбросу regID нашего транспондера.",
     "strNameFriendly": "Готов к сбросу транспондера"
   },
   "IsRecentHire": {
@@ -8681,11 +8681,11 @@
     "strNameFriendly": "Перезарядка поиска скафандра"
   },
   "IsSelfish": {
-    "strDesc": "[us] [is] значительно более склонен[us-endsadj] служить [us-reflexive], чем другим.",
+    "strDesc": "[us] [is] значительно более склонен[us-endsadj] служить [us-datrefl], чем другим.",
     "strNameFriendly": "Эгоистичный"
   },
   "IsSelfless": {
-    "strDesc": "[us] [is] значительно более склонен[us-endsadj] служить другим, чем [us-reflexive].",
+    "strDesc": "[us] [is] значительно более склонен[us-endsadj] служить другим, чем [us-datrefl].",
     "strNameFriendly": "Самоотверженный"
   },
   "IsShakedownCooldown": {
@@ -11290,11 +11290,11 @@
     "strNameFriendly": "СюжетОКЛГ-существо04Завершён"
   },
   "PlotOKLGCritter04Dog": {
-    "strDesc": "[us] иногда приютил энергичного щенка.",
+    "strDesc": "[us] иногда приютил[us-ends] энергичного щенка.",
     "strNameFriendly": "Щенок в вентиляции"
   },
   "PlotOKLGCritter04Cat": {
-    "strDesc": "[us] иногда приютил уютного котенка.",
+    "strDesc": "[us] иногда приютил[us-ends] уютного котенка.",
     "strNameFriendly": "Кот в вентиляции"
   },
   "PlotOKLGCritter04Rat": {
@@ -11302,7 +11302,7 @@
     "strNameFriendly": "Крыса в вентиляции"
   },
   "PlotOKLGCritter04Dragon": {
-    "strDesc": "[us] иногда приютил всеведущую бородатую агаму.",
+    "strDesc": "[us] иногда приютил[us-ends] всеведущую бородатую агаму.",
     "strNameFriendly": "Агама в вентиляции"
   },
   "PlotOKLGCritter05Cooldown": {
@@ -12173,7 +12173,7 @@
     "strNameFriendly": "Неограниченные порты"
   },
   "IsElectricalBox": {
-    "strDesc": "[us] занят электрощитом.",
+    "strDesc": "[us] занят[us-endsadj] электрощитом.",
     "strNameFriendly": "Электрощит"
   },
   "IsConnected": {
@@ -12181,7 +12181,7 @@
     "strNameFriendly": "Подключен"
   },
   "IsSignalledOn": {
-    "strDesc": "[us] включён электрическим сигналом.",
+    "strDesc": "[us] включается электрическим сигналом.",
     "strNameFriendly": "Включён по сигналу"
   },
   "IsInCombat": {
@@ -12509,7 +12509,7 @@
     "strNameFriendly": "Опьянение"
   },
   "DrunkPassingOut": {
-    "strDesc": "[us] [is] достаточно пьян, чтобы потерять сознание.",
+    "strDesc": "[us] [is] достаточно пьян[us-endsadj], чтобы потерять сознание.",
     "strNameFriendly": "Потеря сознания"
   },
   "DrunkPassedOut": {
@@ -14802,7 +14802,7 @@
     "strDesc": "Скорость заживления ран [us] в час."
   },
   "TaskBusy": {
-    "strDesc": "Сейчас [us] — нечто занят."
+    "strDesc": "Сейчас [us] занят[us-endsadj] другим делом."
   },
   "UniqueID": {
     "strDesc": "Уникальный ID, используемый для отслеживания CondOwners."

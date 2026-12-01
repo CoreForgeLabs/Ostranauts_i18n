@@ -272,7 +272,7 @@ namespace OstraI18n
                 // «спрашивает». Если унаследованный алиас расходится с последним
                 // подлежащим, лицо и род берём у подлежащего.
                 var subjectAlias = tokenData.alias;
-                if (bareVerbToken
+                if (IsBareVerbToken(tokenData)
                     && !string.IsNullOrEmpty(lastSubjectAlias)
                     && !string.Equals(lastSubjectAlias, subjectAlias, StringComparison.Ordinal)
                     && GrammarUtils.interactionOutput.Length >= lastSubjectOutputLen
@@ -395,6 +395,15 @@ namespace OstraI18n
             noLongerGuardLen = -1;
             noLongerRequested = GrammarUtils.insertNoLonger;
             noLongerInserted = false;
+            // Подлежащее и глагол запоминаются ТОЛЬКО в пределах строки. Признак
+            // «буфер очистился» (длина стала меньше отметки) для этого негоден:
+            // новая строка успевает стать длиннее старой отметки, и тогда бралось
+            // подлежащее из предыдущей строки -- «У [them-gen] [has] больше нет
+            // повреждений» рендерилось как «У Кассандры Коста имеете...».
+            lastSubjectAlias = null;
+            lastSubjectOutputLen = -1;
+            lastVerbKey = null;
+            lastVerbOutputLen = -1;
         }
 
         // «Больше не» ставится один раз на предложение. В строке бывает
@@ -457,14 +466,34 @@ namespace OstraI18n
         // Текущий токен пришёл в PrepareToken без падежа ("[them]"): категорию
         // "subj" ему назначила ваниль, а не переводчик. Сбрасывается на каждом
         // токене, поэтому к чужому вызову не прилипает.
-        private static bool barePronounToken;
+        // Признак «голый токен» ВЫЧИСЛЯЕТСЯ из токена в момент подстановки. Раньше он
+        // запоминался статическим полем на проходе PrepareToken, а читался позже, в
+        // проходе вывода: до потребителя доезжало значение ПОСЛЕДНЕГО токена строки,
+        // и лицо глагола зависело от соседей («[us] [pulls] [them] ... и [starts]» ->
+        // «начинает»). PrepareToken проходит ВСЕ токены строки, поэтому любой такой
+        // флаг недействителен по построению.
+        private static bool IsBareVerbToken(TokenData t)
+        {
+            if (DataHandler.dictVerbs == null) return false;
+            var a = t.args;
+            return a != null && a.Count == 1 && DataHandler.dictVerbs.ContainsKey(a[0]);
+        }
+
+        private static bool IsBarePronounToken(TokenData t)
+        {
+            var a = t.args;
+            if (a == null || a.Count != 1) return false;
+            return string.Equals(a[0], "us", StringComparison.Ordinal)
+                || string.Equals(a[0], "them", StringComparison.Ordinal)
+                || string.Equals(a[0], "3rd", StringComparison.Ordinal);
+        }
 
         // Голый глагольный токен ("[has]", "[starts]") -- ваниль даёт ему алиас
         // последнего алиаса в строке, а не подлежащего. Только для таких токенов
         // лицо переопределяется по подлежащему: явный "[them-has]" написан
         // автором шаблона, и трогать его нельзя ("[them-has] ли [them-subj]" ->
         // "имеет ли она", а не "имеете").
-        private static bool bareVerbToken;
+
 
         // Склейка "[алиас-глагол]" ("[them-has]", "[us-asks]"): ваниль разбирает её как
         // alias + verb, и лицо глагола тогда берётся из InflectionIndex алиаса. У "them"
@@ -833,12 +862,9 @@ namespace OstraI18n
                 // AttemptSubstitution мог взять падеж у написанного глагола.
                 // "[them-subj]" тоже даёт "subj", но он написан явно, и его
                 // падеж переопределять нельзя -- отсюда проверка длины args.
-                barePronounToken = args.Length == 1
-                    && (string.Equals(args[0], "us", StringComparison.Ordinal)
-                        || string.Equals(args[0], "them", StringComparison.Ordinal)
-                        || string.Equals(args[0], "3rd", StringComparison.Ordinal));
-                bareVerbToken = args.Length == 1 && DataHandler.dictVerbs != null
-                    && DataHandler.dictVerbs.ContainsKey(args[0]);
+                // Признаки «голый токен» здесь НЕ запоминаются: этот проход идёт по всем
+                // токенам строки, а потребители работают в отдельном проходе вывода (см.
+                // IsBareVerbToken/IsBarePronounToken).
                 // [x-num]: согласование числительного с существительным.
                 // Ванильный PrepareToken такой категории не знает и выбросил
                 // бы токен, поэтому разбираем сами: дальше AttemptSubstitution
@@ -965,7 +991,7 @@ namespace OstraI18n
                 // токеном -- известный глагол, дополнение берёт его управление.
                 // Для настоящего подлежащего правило не срабатывает: перед ним
                 // глагола нет (строка начинается с "[us] ...").
-                if (string.Equals(category, "subj", StringComparison.Ordinal) && barePronounToken)
+                if (string.Equals(category, "subj", StringComparison.Ordinal) && IsBarePronounToken(tokenData))
                 {
                     string verbCase;
                     if (TryCaseFromWrittenVerb(out verbCase)) { category = verbCase; fromWrittenVerb = true; }
@@ -1184,7 +1210,7 @@ namespace OstraI18n
                 }
                 // То же для голого "[them]"/"[us]": ваниль даёт им "subj", и объект
                 // после глагола выходил в именительном («успокаивает вы»).
-                if (string.Equals(category, "subj", StringComparison.Ordinal) && barePronounToken)
+                if (string.Equals(category, "subj", StringComparison.Ordinal) && IsBarePronounToken(tokenData))
                 {
                     string verbCase2;
                     if (TryCaseFromWrittenVerb(out verbCase2)) category = verbCase2;

@@ -53,7 +53,8 @@ namespace OstraI18n.Core
                 if (wordStart >= j) continue;
                 var word = text.Substring(wordStart, j - wordStart);
                 string form;
-                if (!TryPick(table, number, word, out form) || string.IsNullOrEmpty(form) || form == word)
+                var forced = IsRangeContext(text, numStart) ? RangeFormIndex(number) : -1;
+                if (!TryPick(table, number, word, out form, forced) || string.IsNullOrEmpty(form) || form == word)
                 {
                     i = numEnd;
                     continue;
@@ -75,14 +76,47 @@ namespace OstraI18n.Core
         /// -> три формы по порядку [одно, два-четыре, много]», поэтому в
         /// паке ключом может быть та форма, которую удобнее писать в
         /// шаблоне («скрипов», «предмет», «часа»).
+        /// Предлоги, после которых число стоит в родительном падеже: «от 1 до 2
+        /// миллионов», «около 5 минут». Без них форма бралась по последней цифре
+        /// и выходило «от 1 до 2 миллиона».
+        private static readonly string[] RangePrepositions =
+        {
+            "до", "от", "с", "со", "около", "более", "менее", "свыше", "порядка", "между", "вплоть"
+        };
+
+        /// Форма слова для числа в родительном контексте: для 1 -- родительный
+        /// единственного («до 1 миллиона»), для остальных -- родительный
+        /// множественного («до 2 миллионов»).
+        public static int RangeFormIndex(long n)
+        {
+            return FormIndex(n) == 0 ? 1 : 2;
+        }
+
+        /// Стоит ли перед числом предлог диапазона. Смотрим слово слева от
+        /// числа (пропуская пробелы), сравниваем целиком.
+        public static bool IsRangeContext(string text, int numStart)
+        {
+            if (text == null || numStart <= 0 || numStart > text.Length) return false;
+            var i = numStart - 1;
+            while (i >= 0 && (text[i] == ' ' || text[i] == '\u00A0')) i--;
+            var end = i + 1;
+            while (i >= 0 && (char.IsLetter(text[i]) || text[i] == '-')) i--;
+            var start = i + 1;
+            if (end <= start) return false;
+            var word = text.Substring(start, end - start).ToLowerInvariant();
+            foreach (var p in RangePrepositions)
+                if (word == p) return true;
+            return false;
+        }
+
         public static bool TryPick(
-            IReadOnlyDictionary<string, string[]> table, long n, string word, out string form)
+            IReadOnlyDictionary<string, string[]> table, long n, string word, out string form, int forcedIndex = -1)
         {
             form = null;
             if (table == null || string.IsNullOrEmpty(word)) return false;
             string[] forms;
             if (!table.TryGetValue(word, out forms) || forms == null || forms.Length < 3) return false;
-            var idx = FormIndex(n);
+            var idx = forcedIndex >= 0 && forcedIndex < forms.Length ? forcedIndex : FormIndex(n);
             var picked = forms[idx];
             if (string.IsNullOrEmpty(picked)) return false;
             form = picked;

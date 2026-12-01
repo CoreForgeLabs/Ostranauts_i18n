@@ -1787,6 +1787,19 @@ static class Program
                 "уже правильную форму таблица не знает -- не трогаем");
             Eq(NumeralAgreement.Agree("3 ящиков", ruPack.NumeralNouns), "3 ящиков",
                 "слова нет в numeralNouns -- текст не меняется");
+            // Диапазон: число стоит после предлога, значит родительный падеж.
+            Eq(NumeralAgreement.Agree("от 1 до 2 миллионов долларов", ruPack.NumeralNouns),
+                "от 1 до 2 миллионов долларов", "диапазон: «до 2» -> родительный множественного");
+            Eq(NumeralAgreement.Agree("до 1 миллионов долларов", ruPack.NumeralNouns),
+                "до 1 миллиона долларов", "диапазон: «до 1» -> родительный единственного");
+            Eq(NumeralAgreement.Agree("около 21 миллионов долларов", ruPack.NumeralNouns),
+                "около 21 миллиона долларов", "диапазон: 21 после предлога не даёт «миллион»");
+            Eq(NumeralAgreement.Agree("с 3 до 5 скрипов", ruPack.NumeralNouns),
+                "с 3 до 5 скрипов", "диапазон: 5 -> родительный множественного (уже верно)");
+            Eq(NumeralAgreement.Agree("3 скрипов", ruPack.NumeralNouns), "3 скрипа",
+                "без предлога диапазона правило не включается");
+            True(NumeralAgreement.IsRangeContext("до 2 миллионов", 3), "IsRangeContext: «до»");
+            True(!NumeralAgreement.IsRangeContext("есть 2 миллиона", 5), "IsRangeContext: обычное слово -- не диапазон");
             Eq(NumeralAgreement.Agree("3скрипов", ruPack.NumeralNouns), "3скрипов",
                 "без пробела число и слово не считаются парой");
             Eq(NumeralAgreement.Agree("Вен Фан 3", ruPack.NumeralNouns), "Вен Фан 3",
