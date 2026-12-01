@@ -13,61 +13,61 @@
     "strNameFriendly": "Палуба A: Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04Dmg": {
-    "strNameFriendly": "Палуба A (повреждёна): Langdon-Phillips «Capitol»"
+    "strNameFriendly": "Палуба A (повреждена): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04Patch": {
     "strNameFriendly": "Палуба A (залатана): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04Loose": {
-    "strNameFriendly": "Палуба A (не закреплёна): Langdon-Phillips «Capitol»"
+    "strNameFriendly": "Палуба A (не закреплена): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04B": {
     "strNameFriendly": "Палуба B: Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04bDmg": {
-    "strNameFriendly": "Палуба B (повреждёна): Langdon-Phillips «Capitol»"
+    "strNameFriendly": "Палуба B (повреждена): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04bPatch": {
     "strNameFriendly": "Палуба B (залатана): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04bLoose": {
-    "strNameFriendly": "Палуба B (не закреплёна): Langdon-Phillips «Capitol»"
+    "strNameFriendly": "Палуба B (не закреплена): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04C": {
     "strNameFriendly": "Палуба C: Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04cDmg": {
-    "strNameFriendly": "Палуба C (повреждёна): Langdon-Phillips «Capitol»"
+    "strNameFriendly": "Палуба C (повреждена): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04cPatch": {
     "strNameFriendly": "Палуба C (залатана): Langdon-Phillips «Capitol»"
   },
   "ItmFloorLDPH04cLoose": {
-    "strNameFriendly": "Палуба C (не закреплёна): Langdon-Phillips «Capitol»"
+    "strNameFriendly": "Палуба C (не закреплена): Langdon-Phillips «Capitol»"
   },
   "ItmFloorMSSWindow03": {
     "strNameFriendly": "Палуба A-2: Mobile Space Systems «Panorama»"
   },
   "ItmFloorMSSWindow03Dmg": {
-    "strNameFriendly": "Палуба A-2 (повреждёна): Mobile Space Systems «Panorama»"
+    "strNameFriendly": "Палуба A-2 (повреждена): Mobile Space Systems «Panorama»"
   },
   "ItmFloorMSSWindow03Patch": {
     "strNameFriendly": "Палуба A-2 (залатана): Mobile Space Systems «Panorama»"
   },
   "ItmFloorMSSWindow03Loose": {
-    "strNameFriendly": "Палуба A-2 (не закреплёна): Mobile Space Systems «Panorama»"
+    "strNameFriendly": "Палуба A-2 (не закреплена): Mobile Space Systems «Panorama»"
   },
   "ItmFloorMSSWindow04": {
     "strNameFriendly": "Палуба B-2: Mobile Space Systems «Iris»"
   },
   "ItmFloorMSSWindow04Dmg": {
-    "strNameFriendly": "Палуба B-2 (повреждёна): Mobile Space Systems «Iris»"
+    "strNameFriendly": "Палуба B-2 (повреждена): Mobile Space Systems «Iris»"
   },
   "ItmFloorMSSWindow04Patch": {
     "strNameFriendly": "Палуба B-2 (залатана): Mobile Space Systems «Iris»"
   },
   "ItmFloorMSSWindow04Loose": {
-    "strNameFriendly": "Палуба B-2 (не закреплёна): Mobile Space Systems «Iris»"
+    "strNameFriendly": "Палуба B-2 (не закреплена): Mobile Space Systems «Iris»"
   },
   "ItmFactionKiosk01BCRSWin": {
     "strNameFriendly": "Киоск фракции (победа CCRE)",
@@ -247,7 +247,7 @@
     "strNameFriendly": "Стена (Повреждена): Testudo «Серия Aero»"
   },
   "ItmWallAERO01Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Testudo «Серия Aero»"
+    "strNameFriendly": "Стена (Не закреплена): Testudo «Серия Aero»"
   },
   "ItmWallAERO01Patch": {
     "strNameFriendly": "Стена (Залатана): Testudo «Серия Aero»"
@@ -259,7 +259,7 @@
     "strNameFriendly": "Стена (Повреждена): Testudo «Серия Aero II»"
   },
   "ItmWallAERO01bLoose": {
-    "strNameFriendly": "Стена (Не закреплёна): Testudo «Серия Aero II»"
+    "strNameFriendly": "Стена (Не закреплена): Testudo «Серия Aero II»"
   },
   "ItmWallAERO01bPatch": {
     "strNameFriendly": "Стена (Залатана): Testudo «Серия Aero II»"
@@ -271,7 +271,7 @@
     "strNameFriendly": "Стена (Повреждена): Testudo «Серия LA»"
   },
   "ItmWallAERO02Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Testudo «Серия LA»"
+    "strNameFriendly": "Стена (Не закреплена): Testudo «Серия LA»"
   },
   "ItmWallAERO02Patch": {
     "strNameFriendly": "Стена (Залатана): Testudo «Серия LA»"
@@ -283,7 +283,7 @@
     "strNameFriendly": "Стена (Повреждена): Caylon «Интерьерная зелёная серия DuraWal»"
   },
   "ItmWallCAYL02Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Caylon «Интерьерная зелёная серия DuraWal»"
+    "strNameFriendly": "Стена (Не закреплена): Caylon «Интерьерная зелёная серия DuraWal»"
   },
   "ItmWallCAYL02Patch": {
     "strNameFriendly": "Стена (Залатана): Caylon «Интерьерная зелёная серия DuraWal»"
@@ -295,7 +295,7 @@
     "strNameFriendly": "Стена (Повреждена): Caylon «Интерьерная оранжевая серия DuraWal»"
   },
   "ItmWallCAYL03Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Caylon «Интерьерная оранжевая серия DuraWal»"
+    "strNameFriendly": "Стена (Не закреплена): Caylon «Интерьерная оранжевая серия DuraWal»"
   },
   "ItmWallCAYL03Patch": {
     "strNameFriendly": "Стена (Залатана): Caylon «Интерьерная оранжевая серия DuraWal»"
@@ -307,7 +307,7 @@
     "strNameFriendly": "Стена (Повреждена): Caylon «Интерьерная красная серия DuraWal»"
   },
   "ItmWallCAYL04Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Caylon «Интерьерная красная серия DuraWal»"
+    "strNameFriendly": "Стена (Не закреплена): Caylon «Интерьерная красная серия DuraWal»"
   },
   "ItmWallCAYL04Patch": {
     "strNameFriendly": "Стена (Залатана): Caylon «Внешняя серия DuraWal»"
@@ -319,7 +319,7 @@
     "strNameFriendly": "Стена (Повреждена): Caylon «Внешняя серия DuraWal»"
   },
   "ItmWallCAYL05Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Caylon «Внешняя серия DuraWal»"
+    "strNameFriendly": "Стена (Не закреплена): Caylon «Внешняя серия DuraWal»"
   },
   "ItmWallCAYL05Patch": {
     "strNameFriendly": "Стена (Залатана): Caylon «Внешняя серия DuraWal»"
@@ -331,7 +331,7 @@
     "strNameFriendly": "Стена (Повреждена): Langdon-Phillips «Серия Glory»"
   },
   "ItmWallLDPH01Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Langdon-Phillips «Серия Glory»"
+    "strNameFriendly": "Стена (Не закреплена): Langdon-Phillips «Серия Glory»"
   },
   "ItmWallLDPH01Patch": {
     "strNameFriendly": "Стена (Залатана): Langdon-Phillips «Серия Glory»"
@@ -343,7 +343,7 @@
     "strNameFriendly": "Стена (Повреждена): Minsheng «Серия 和平»"
   },
   "ItmWallMSHG01Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Minsheng «Серия 和平»"
+    "strNameFriendly": "Стена (Не закреплена): Minsheng «Серия 和平»"
   },
   "ItmWallMSHG01Patch": {
     "strNameFriendly": "Стена (Залатана): Minsheng «Серия 和平»"
@@ -355,7 +355,7 @@
     "strNameFriendly": "Стена (Повреждена): Minsheng «Серия 昌盛»"
   },
   "ItmWallMSHG02Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Minsheng «Серия 昌盛»"
+    "strNameFriendly": "Стена (Не закреплена): Minsheng «Серия 昌盛»"
   },
   "ItmWallMSHG02Patch": {
     "strNameFriendly": "Стена (Залатана): Minsheng «Серия 昌盛»"
@@ -367,7 +367,7 @@
     "strNameFriendly": "Стена (Повреждена): Minsheng «Серия 神仙»"
   },
   "ItmWallMSHG03Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Minsheng «Серия 神仙»"
+    "strNameFriendly": "Стена (Не закреплена): Minsheng «Серия 神仙»"
   },
   "ItmWallMSHG03Patch": {
     "strNameFriendly": "Стена (Залатана): Minsheng «Серия 神仙»"
@@ -379,7 +379,7 @@
     "strNameFriendly": "Стена (Повреждена): Minsheng «Серия 纯度»"
   },
   "ItmWallMSHG04Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Minsheng «Серия 纯度»"
+    "strNameFriendly": "Стена (Не закреплена): Minsheng «Серия 纯度»"
   },
   "ItmWallMSHG04Patch": {
     "strNameFriendly": "Стена (Залатана): Minsheng «Серия 纯度»"
@@ -391,7 +391,7 @@
     "strNameFriendly": "Стена (Повреждена): Mobile Space Systems «Облегченный каркас»"
   },
   "ItmWallMSSLFWhiteLoose": {
-    "strNameFriendly": "Стена (Не закреплёна): Mobile Space Systems «Облегченный каркас»"
+    "strNameFriendly": "Стена (Не закреплена): Mobile Space Systems «Облегченный каркас»"
   },
   "ItmWallMSSLFWhitePatch": {
     "strNameFriendly": "Стена (Залатана): Mobile Space Systems «Облегченный каркас»"
@@ -403,7 +403,7 @@
     "strNameFriendly": "Стена (Повреждена): Ryokka «B-01»"
   },
   "ItmWallRYOB01Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Ryokka «B-01»"
+    "strNameFriendly": "Стена (Не закреплена): Ryokka «B-01»"
   },
   "ItmWallRYOB01Patch": {
     "strNameFriendly": "Стена (Залатана): Ryokka «B-01»"
@@ -415,7 +415,7 @@
     "strNameFriendly": "Стена (Повреждена): Ryokka «B-02»"
   },
   "ItmWallRYOB02Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Ryokka «B-02»"
+    "strNameFriendly": "Стена (Не закреплена): Ryokka «B-02»"
   },
   "ItmWallRYOB02Patch": {
     "strNameFriendly": "Стена (Залатана): Ryokka «B-02»"
@@ -427,7 +427,7 @@
     "strNameFriendly": "Стена (Повреждена): Testudo «Серия 55»"
   },
   "ItmWallTSDO01Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Testudo «Серия 55»"
+    "strNameFriendly": "Стена (Не закреплена): Testudo «Серия 55»"
   },
   "ItmWallTSDO01Patch": {
     "strNameFriendly": "Стена (Залатана): Testudo «Серия 55»"
@@ -439,7 +439,7 @@
     "strNameFriendly": "Стена (Повреждена): Testudo «Серия 44»"
   },
   "ItmWallTSDO44Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Testudo «Серия 44»"
+    "strNameFriendly": "Стена (Не закреплена): Testudo «Серия 44»"
   },
   "ItmWallTSDO44Patch": {
     "strNameFriendly": "Стена (Залатана): Testudo «Серия 44»"
@@ -451,7 +451,7 @@
     "strNameFriendly": "Стена (Повреждена): Van Hummel «Banner»"
   },
   "ItmWallVHRBLoose": {
-    "strNameFriendly": "Стена (Не закреплёна): Van Hummel «Banner»"
+    "strNameFriendly": "Стена (Не закреплена): Van Hummel «Banner»"
   },
   "ItmWallVHRBPatch": {
     "strNameFriendly": "Стена (Залатана): Van Hummel «Banner»"
@@ -499,7 +499,7 @@
     "strNameFriendly": "Стена (Повреждена): Minsheng «Серия 神仙»"
   },
   "ItmWallMSHG05Loose": {
-    "strNameFriendly": "Стена (Не закреплёна): Minsheng «Серия 神仙»"
+    "strNameFriendly": "Стена (Не закреплена): Minsheng «Серия 神仙»"
   },
   "ItmWallMSHG05Patch": {
     "strNameFriendly": "Стена (Залатана): Minsheng «Серия 神仙»"

@@ -1925,7 +1925,7 @@
     "strDesc": "[us] [emits] сигнал тревоги при приближении."
   },
   "IsProxMuted": {
-    "strNameFriendly": "Сигнализация приближения отключёна",
+    "strNameFriendly": "Сигнализация приближения отключена",
     "strDesc": "[us] [has] сигнализацию приближения, установленную на беззвучный режим."
   },
   "IsPSHelmet": {
@@ -1985,7 +1985,7 @@
     "strDesc": "[us] [has] зарегистрирован в гоночной лиге"
   },
   "IsRaceLeagueFinished": {
-    "strNameFriendly": "Лига завершёна",
+    "strNameFriendly": "Лига завершена",
     "strDesc": "[us] завершил[us-ends] гоночную лигу"
   },
   "IsInPracticeSession": {
@@ -3845,7 +3845,7 @@
     "strDesc": "[us] — промышленное буксировочное оборудование."
   },
   "IsTowingSecured": {
-    "strNameFriendly": "Буксируемое судно закреплёно",
+    "strNameFriendly": "Буксируемое судно закреплено",
     "strDesc": "[us] [is] закреплен[us-endsadj] на другом судне."
   },
   "IsEVAHelmet": {
@@ -4149,7 +4149,7 @@
     "strDesc": "[us] [includes] ремни безопасности для защиты человеческого тела."
   },
   "IsHarrassExsNewDone": {
-    "strNameFriendly": "Домогательство завершёно",
+    "strNameFriendly": "Домогательство завершено",
     "strDesc": "[us] [seeks] нового возлюбленного Exs."
   },
   "IsHatch": {
@@ -4249,7 +4249,7 @@
     "strNameFriendly": "Абляционная обшивка реактора: Опасность"
   },
   "DcABLWall05": {
-    "strDesc": "[us] [has] абляционную радиационную обшивку, которая полностью истощёна.",
+    "strDesc": "[us] [has] абляционную радиационную обшивку, которая полностью истощена.",
     "strNameFriendly": "Абляционная обшивка реактора: Истощена"
   },
   "DcAchievement01": {
@@ -6869,7 +6869,7 @@
     "strDesc": "[us] ещё не видел[us-ends] обучение по кнопке наличных."
   },
   "TutorialNoCashButtonYetComplete": {
-    "strNameFriendly": "Обучение: Кнопка наличных (ещё не завершёно)",
+    "strNameFriendly": "Обучение: Кнопка наличных (ещё не завершено)",
     "strDesc": "[us] ещё не завершил[us-ends] обучение по кнопке наличных."
   },
   "TutorialNoDockedDerelictYet": {
@@ -9016,11 +9016,11 @@
     "strNameFriendly": "Альтруизм"
   },
   "StatArmorBlunt": {
-    "strDesc": "Сколько тупого урона [us] [can] поглотить до того, как он перейдет в рану.",
+    "strDesc": "Сколько тупого урона [us] [can] поглотить до того, как он перейдёт в рану.",
     "strNameFriendly": "Броня: Тупой урон"
   },
   "StatArmorCut": {
-    "strDesc": "Сколько проникающего режущего урона [us] [can] поглотить до того, как он перейдет в рану.",
+    "strDesc": "Сколько проникающего режущего урона [us] [can] поглотить до того, как он перейдёт в рану.",
     "strNameFriendly": "Броня: Режущий урон"
   },
   "StatAutonomy": {
@@ -9469,7 +9469,7 @@
     "strNameFriendly": "Дальность датчика"
   },
   "IsRadarJammerOn": {
-    "strNameFriendly": "Глушилка включёна",
+    "strNameFriendly": "Глушилка включена",
     "strDesc": "[us] — включённая радарная глушилка."
   },
   "IsRadarJammer": {
@@ -12250,11 +12250,11 @@
   },
   "IsReportingCrimeArrestEnd": {
     "strDesc": "[us] [is] закончил[us-ends] сообщать о преступлении, караемом арестом.",
-    "strNameFriendly": "Сообщение о преступлении завершёно"
+    "strNameFriendly": "Сообщение о преступлении завершено"
   },
   "IsReportingCrimeThreatEnd": {
     "strDesc": "[us] [is] закончил[us-ends] сообщать об угрозе.",
-    "strNameFriendly": "Сообщение об угрозе завершёно"
+    "strNameFriendly": "Сообщение об угрозе завершено"
   },
   "IsReportingCrimeImmune": {
     "strDesc": "[us] [is] временно невосприимчив к новым сообщениям о преступлениях.",
@@ -13394,7 +13394,7 @@
   },
   "Plot_Whodunnit_Done": {
     "strDesc": "[us] участвовал[us-ends] в ныне завершённом деле «Кто убийца».",
-    "strNameFriendly": "Дело «Кто убийца» завершёно"
+    "strNameFriendly": "Дело «Кто убийца» завершено"
   },
   "Stat_Plot_Whodunnit_Solved": {
     "strDesc": "количество раскрытых [us] дел об убийствах.",
@@ -13914,7 +13914,7 @@
   },
   "Plot_Merga_RacingIcon_Done": {
     "strDesc": "Гоночная Икона осуждена в сюжете Миддлмиста.",
-    "strNameFriendly": "Дело Миддлмиста: Гоночная Икона завершёна"
+    "strNameFriendly": "Дело Миддлмиста: Гоночная Икона завершена"
   },
   "Plot_Merga_Superfan_Done": {
     "strDesc": "Суперфан осужден в сюжете Миддлмиста.",
@@ -14006,7 +14006,7 @@
   },
   "TutorialDockingFeesComplete": {
     "strDesc": "[us] завершил[us-ends] обучение по оплате сборов за стыковку.",
-    "strNameFriendly": "Обучение завершёно: Сборы"
+    "strNameFriendly": "Обучение завершено: Сборы"
   },
   "TutorialNavDockingRangeShow": {
     "strDesc": "[us] ещё не просмотрел[us-ends][us-ends] обучение по радиусу стыковки.",
@@ -14402,7 +14402,7 @@
   },
   "TutorialFerryComplete": {
     "strDesc": "[us] завершил[us-ends] обучение по парому.",
-    "strNameFriendly": "Обучение завершёно: Паром"
+    "strNameFriendly": "Обучение завершено: Паром"
   },
   "StationHasGrav": {
     "strDesc": "[us] — станция, которая всегда должна использовать гравитацию близлежащих планет.",

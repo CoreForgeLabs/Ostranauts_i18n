@@ -1239,6 +1239,31 @@ static class Program
                 "codeTemplates: литерал '[us] is done.' переведён");
             Eq(ruPack.CodeTemplates["[us] is done."], "Вы завершаете.",
                 "codeTemplates: '[us] is done.' -> русская строка (не английский токен)");
+            // «ё» в кратких причастиях в безударной позиции -- орфографическая
+            // ошибка («завершёно», «повреждёна»). Мужские формы на «-ён» и
+            // наречия на «-ённо» верны, поэтому образец узкий: «ё» + «но/на/ны».
+            try
+            {
+                var yoRegex = new System.Text.RegularExpressions.Regex("[а-яё]ё(?:но|на|ны)(?![а-яё])",
+                    System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+                var yoHits = new System.Collections.Generic.List<string>();
+                foreach (var jsonFile in System.IO.Directory.GetFiles(
+                    System.IO.Path.Combine(langsDir, "ru"), "*.json", System.IO.SearchOption.AllDirectories))
+                {
+                    if (jsonFile.Contains("data_translated")) continue;
+                    var body = System.IO.File.ReadAllText(jsonFile, System.Text.Encoding.UTF8);
+                    foreach (System.Text.RegularExpressions.Match mm in yoRegex.Matches(body))
+                    {
+                        if (yoHits.Count < 5) yoHits.Add(mm.Value + " (" + System.IO.Path.GetFileName(jsonFile) + ")");
+                    }
+                }
+                Eq(string.Join(", ", yoHits), string.Empty,
+                    "орфография: краткие причастия без лишней «ё» (завершено, повреждена)");
+            }
+            catch (System.Exception yoEx)
+            {
+                Console.WriteLine("  пропуск проверки «ё»: " + yoEx.Message);
+            }
             // «с» + «с/з» + согласная требует «со»: правило из пака, не хардкод.
             Eq(TextNormalizer.ApplyEuphony("иду с своим другом", variants), "иду со своим другом",
                 "текст: 'с своим' -> 'со своим'");
