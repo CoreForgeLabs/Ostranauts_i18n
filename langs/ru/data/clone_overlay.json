@@ -243,7 +243,7 @@
   },
   "PLOTWrongfullyAccusedBreakerBEGTargetTrigger": {
     "strTitle": "Расспросить",
-    "strDesc": "[them] белее мела. [them-subj] [says], что кто-то из высокого руководства AyoSec по имени [3rd] обвиняет [them-obj] в контрабанде: будто [them] замешан[them-ends] в сомнительной конторе по сканированию деталей. [them] просит [us-obj] поговорить с [3rd-ins] и всё уладить."
+    "strDesc": "[them] белее мела. [them-subj] [says], что кто-то из высокого руководства АйоСека по имени [3rd] обвиняет [them-obj] в контрабанде: будто [them] замешан[them-ends] в сомнительной конторе по сканированию деталей. [them] просит [us-obj] поговорить с [3rd-ins] и всё уладить."
   },
   "PLOTWrongfullyAccusedBreakerBEGTurnInTrigger": {
     "strTitle": "Довести до конца",
@@ -295,7 +295,7 @@
   },
   "PLOTWrongfullyAccusedPrisonerCellmateBEGTargetTrigger": {
     "strTitle": "Расспросить",
-    "strDesc": "[them] плохо выглядит: в синяках и порезах, растрёпан[them-ends]. [them-subj] [says], что высокомерный сотрудник AyoSec по имени [3rd] взял[3rd-ends] [them-obj] на прицел и настаивает, будто [them] верну[them-endsrefl] к прежней криминальной жизни. [3rd] [says], что приставания не прекратятся, пока [them] не заплатит «плату за защиту», которая всё растёт. [them] просит [us-obj] поговорить с копом и вправить ему мозги любым способом."
+    "strDesc": "[them] плохо выглядит: в синяках и порезах, растрёпан[them-ends]. [them-subj] [says], что высокомерный сотрудник АйоСека по имени [3rd] взял[3rd-ends] [them-obj] на прицел и настаивает, будто [them] верну[them-endsrefl] к прежней криминальной жизни. [3rd] [says], что приставания не прекратятся, пока [them] не заплатит «плату за защиту», которая всё растёт. [them] просит [us-obj] поговорить с копом и вправить ему мозги любым способом."
   },
   "PLOTWrongfullyAccusedPrisonerCellmateBEGTurnInTrigger": {
     "strTitle": "Довести до конца",

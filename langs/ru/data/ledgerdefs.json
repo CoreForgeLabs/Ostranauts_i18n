@@ -1,9 +1,9 @@
 {
   "ENCHeatAyoSecFinePublicDisorder": {
-    "strDesc": "Штраф AyoSec (Нарушение общественного порядка)"
+    "strDesc": "Штраф АйоСека (Нарушение общественного порядка)"
   },
   "ENCHeatAyoSecFinePublicDisorderDebt": {
-    "strDesc": "Штраф AyoSec (Нарушение общественного порядка)"
+    "strDesc": "Штраф АйоСека (Нарушение общественного порядка)"
   },
   "ENCHeatVenusFinePublicDisorder": {
     "strDesc": "Штраф Венеры (Нарушение общественного порядка)"
@@ -279,19 +279,19 @@
     "strDesc": "Штраф SVIR (Нарушение общественного порядка)"
   },
   "ENCEmbassyServicesBCERVisaInvestor": {
-    "strDesc": "Посольство GalCon: Заявка на визу инвестора"
+    "strDesc": "Посольство ГалКона: Заявка на визу инвестора"
   },
   "ENCEmbassyServicesBCERVisaSkilledLabor": {
-    "strDesc": "Посольство GalCon: Заявка на визу квалифицированного работника"
+    "strDesc": "Посольство ГалКона: Заявка на визу квалифицированного работника"
   },
   "ENCEmbassyServicesBCERVisaSkilledLaborIllicit": {
-    "strDesc": "Посольство GalCon: Заявка на визу «квалифицированного работника»"
+    "strDesc": "Посольство ГалКона: Заявка на визу «квалифицированного работника»"
   },
   "ENCEmbassyServicesBCERVisaFactionSponsored": {
-    "strDesc": "Посольство GalCon: Заявка на визу за национальную службу"
+    "strDesc": "Посольство ГалКона: Заявка на визу за национальную службу"
   },
   "ENCEmbassyServicesBCERVisaLocalSponsored": {
-    "strDesc": "Посольство GalCon: Заявка на визу, спонсируемую местным жителем"
+    "strDesc": "Посольство ГалКона: Заявка на визу, спонсируемую местным жителем"
   },
   "ENCEmbassyServicesBCRSVisaInvestor": {
     "strDesc": "Посольство CCRE: Заявка на визу инвестора"
@@ -315,10 +315,10 @@
     "strDesc": "Штраф EJDR (Нарушение общественного порядка)"
   },
   "ENCHeatGalConFinePublicDisorder": {
-    "strDesc": "Штраф GalCon (Нарушение общественного порядка)"
+    "strDesc": "Штраф ГалКона (Нарушение общественного порядка)"
   },
   "ENCHeatGalConFinePublicDisorderDebt": {
-    "strDesc": "Штраф GalCon (Нарушение общественного порядка)"
+    "strDesc": "Штраф ГалКона (Нарушение общественного порядка)"
   },
   "ENCHeatHQCHFinePublicDisorder": {
     "strDesc": "Штраф HQCH (Нарушение общественного порядка)"

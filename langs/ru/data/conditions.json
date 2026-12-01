@@ -3045,8 +3045,8 @@
     "strDesc": "[us] родом с Цюаньчжаня / Кольцевой станции."
   },
   "IsHomeTharsis": {
-    "strNameFriendly": "Из Фарсида",
-    "strDesc": "[us] родом из Фарсид-Лэндинга."
+    "strNameFriendly": "Из Тарсиса",
+    "strDesc": "[us] родом из Тарсис-Лэндинга."
   },
   "IsHomeVessel": {
     "strNameFriendly": "Уроженец корабля",
@@ -3418,7 +3418,7 @@
   },
   "IsMTRS": {
     "strNameFriendly": "Относится к MTRS",
-    "strDesc": "[us] [is] связан[us-endsadj] с МТРС (Фарсид-Лендинг, Марс)."
+    "strDesc": "[us] [is] связан[us-endsadj] с МТРС (Тарсис-Лэндинг, Марс)."
   },
   "IsHQCH": {
     "strNameFriendly": "Относится к HQCH",
@@ -3737,8 +3737,8 @@
     "strDesc": "[us] уже видел[us-ends] вступительное событие Сучжоу."
   },
   "IsENCFirstDockMTRS": {
-    "strNameFriendly": "Просмотрено вступление Тарсисской посадки",
-    "strDesc": "[us] уже видел[us-ends] вступительное событие Тарсисской посадки."
+    "strNameFriendly": "Просмотрено вступление Тарсис-Лэндинга",
+    "strDesc": "[us] уже видел[us-ends] вступительное событие Тарсис-Лэндинга."
   },
   "IsENCFirstDockMVOL": {
     "strNameFriendly": "Просмотрено вступление Вольтера",
@@ -6032,11 +6032,11 @@
     "strNameFriendly": "Безобидные цели"
   },
   "CrimeMTRSStolenShip": {
-    "strDesc": "[us] [has] активный ордер на арест от Тарсисской посадки за кражу корабля",
+    "strDesc": "[us] [has] активный ордер на арест от Тарсис-Лэндинга за кражу корабля",
     "strNameFriendly": "Ордер MTRS на арест за кражу корабля"
   },
   "CrimeMTRSNoUndock": {
-    "strDesc": "[us] [has] активный ордер на арест в Тарсисской посадке за отказ отстыковаться во время инспекции офицера",
+    "strDesc": "[us] [has] активный ордер на арест в Тарсис-Лэндинге за отказ отстыковаться во время инспекции офицера",
     "strNameFriendly": "Ордер MTRS на арест за отказ отстыковаться"
   },
   "StatCrimeMVOLArrestWarning": {
@@ -6071,7 +6071,7 @@
     "strDesc": "Степень атрофии ваших мышц."
   },
   "CrimeJATLNoUndock": {
-    "strDesc": "[us] [has] активный ордер на арест в Атлантисе за отказ отстыковаться во время инспекции офицера",
+    "strDesc": "[us] [has] активный ордер на арест в Атлантиде за отказ отстыковаться во время инспекции офицера",
     "strNameFriendly": "Ордер JATL на арест за отказ отстыковаться"
   },
   "StatCrimeJFTSArrestWarning": {
@@ -6185,19 +6185,19 @@
     "strNameFriendly": "Количество предупреждений JATL об аресте"
   },
   "CrimeJATLArrest": {
-    "strDesc": "[us] [has] активный ордер на арест в Атлантисе.",
+    "strDesc": "[us] [has] активный ордер на арест в Атлантиде.",
     "strNameFriendly": "Ордер JATL на арест"
   },
   "CrimeJATLThreat": {
-    "strDesc": "[us] — в розыске «живым или мёртвым» у правоохранителей Атлантиса; враг общества.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у правоохранителей Атлантиды; враг общества.",
     "strNameFriendly": "Враг общества JATL"
   },
   "CrimeJATLTrespass": {
-    "strDesc": "[us] [has] активный ордер на арест за нарушение границ от Атлантиса.",
+    "strDesc": "[us] [has] активный ордер на арест за нарушение границ от Атлантиды.",
     "strNameFriendly": "Ордер JATL за нарушение границ"
   },
   "CrimeJATLStolenShip": {
-    "strDesc": "[us] [has] активный ордер на арест от Атлантиса за кражу корабля",
+    "strDesc": "[us] [has] активный ордер на арест от Атлантиды за кражу корабля",
     "strNameFriendly": "Ордер JATL на арест за кражу корабля"
   },
   "StatPoison": {
@@ -10754,15 +10754,15 @@
     "strNameFriendly": "Количество предупреждений об аресте МТРС"
   },
   "CrimeMTRSArrest": {
-    "strDesc": "[us] [has] действующий ордер на арест в Тарсис-Лендинг.",
+    "strDesc": "[us] [has] действующий ордер на арест в Тарсис-Лэндинге.",
     "strNameFriendly": "Ордер на арест в ТАРС"
   },
   "CrimeMTRSThreat": {
-    "strDesc": "[us] — в розыске «живым или мёртвым» у ЛА Тарсис-Лендинг; враг народа.",
+    "strDesc": "[us] — в розыске «живым или мёртвым» у ЛА Тарсис-Лэндинга; враг народа.",
     "strNameFriendly": "Враг народа ТАРС"
   },
   "CrimeMTRSTrespass": {
-    "strDesc": "[us] [has] действующий ордер на арест за незаконное проникновение в Тарсис-Лендинг.",
+    "strDesc": "[us] [has] действующий ордер на арест за незаконное проникновение в Тарсис-Лэндинге.",
     "strNameFriendly": "Ордер на арест за незаконное проникновение в ТАРС"
   },
   "IsDockSysInUse": {
@@ -12030,8 +12030,8 @@
     "strDesc": "Завершён AVClub_FirstWatch_Intrigued"
   },
   "Plot_IsTitanAgent": {
-    "strDesc": "Является агентом GalCon",
-    "strNameFriendly": "Агент GalCon"
+    "strDesc": "Является агентом ГалКона",
+    "strNameFriendly": "Агент ГалКона"
   },
   "Plot_AVClub_FirstWatch_Extras_FF2_Completed": {
     "strDesc": "Завершён AVClub_FirstWatch_Extras_FF2"
@@ -12041,8 +12041,8 @@
     "strNameFriendly": "Агент Синьхуа"
   },
   "Plot_IsSuspiciousLocal_Titan": {
-    "strDesc": "Ведёт себя подозрительно в пространстве GalCon",
-    "strNameFriendly": "Подозрительный агент в пространстве GalCon"
+    "strDesc": "Ведёт себя подозрительно в пространстве ГалКона",
+    "strNameFriendly": "Подозрительный агент в пространстве ГалКона"
   },
   "Plot_IsSuspiciousLocal_Xinhua": {
     "strDesc": "Ведёт себя подозрительно в пространстве Синьхуа",
