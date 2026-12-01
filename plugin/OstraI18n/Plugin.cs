@@ -104,6 +104,8 @@ namespace OstraI18n
             catch (Exception ex) { Log.LogWarning("[i18n] подпись заполнителя: " + ex.Message); }
             try { CodeTemplatePatch.Init(new Harmony(GUID + ".codetpl")); }
             catch (Exception ex) { Log.LogWarning("[i18n] шаблоны из кода: " + ex.Message); }
+            try { PossessiveOrderPatch.Init(new Harmony(GUID + ".posorder")); }
+            catch (Exception ex) { Log.LogWarning("[i18n] порядок притяжательных: " + ex.Message); }
             try { TransitLabels.Init(DataDir.Value, LangPack.Code, new Harmony(GUID + ".transit")); }
             catch (Exception ex) { Log.LogWarning("[i18n] метро: " + ex.Message); }
             try { MenuLanguageAstronaut.Init(DataDir.Value); }

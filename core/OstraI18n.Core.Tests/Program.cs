@@ -296,6 +296,24 @@ static class Program
             new[] { "Root", "A", "B" });
         Eq(eq3 ? "yes" : "no", "no", "разная длина пути не совпадает");
 
+        Console.WriteLine("Притяжательный падеж: порядок слов (PossessiveOrder)");
+        {
+            // Шаблон ставит притяжательное перед существительным; по-русски имя идёт после.
+            string W(string name) => PossessiveOrder.Wrap(name);
+            Eq(PossessiveOrder.Fix("Вы получаете " + W("Кассандры Коста") + " внимание."), "Вы получаете внимание Кассандры Коста.",
+                "pos: имя переносится за существительное");
+            Eq(PossessiveOrder.Fix("это всё в " + W("Кассандры Коста") + " голове, и хватит"), "это всё в голове Кассандры Коста, и хватит",
+                "pos: перенос не съедает запятую и остаток фразы");
+            Eq(PossessiveOrder.Fix("сидите за " + W("Кассандры Коста") + " панель"), "сидите за панель Кассандры Коста",
+                "pos: предлог перед токеном якорем не считается");
+            Eq(PossessiveOrder.Fix("это не " + W("Кассандры Коста")), "это не Кассандры Коста",
+                "pos: в конце строки имя остаётся на месте, маркеры снимаются");
+            Eq(PossessiveOrder.Fix("её " + W("Анны") + " слово, а это " + W("Бориса") + " буква."), "её слово Анны, а это буква Бориса.",
+                "pos: две вставки в одной строке обрабатываются обе");
+            True(PossessiveOrder.Fix("просто текст без вставок") == "просто текст без вставок", "pos: строка без маркеров не меняется");
+            True(PossessiveOrder.Fix(W("Анны") + " текст").IndexOf('\uE000') < 0, "pos: маркеры не остаются в результате");
+        }
+
         Console.WriteLine("TokenResolver / MorphRules (Task 6.3)");
         {
             // Table + rules loaded from the real production data (langs/ru/named_forms.json,
@@ -306,6 +324,14 @@ static class Program
             Eq(resolver.Resolve("AABarTechnoLowPass", null, "gen"), "Раковины", "таблица: strName в named_forms.json отдаёт запрошенный падеж (gen)");
             Eq(resolver.Resolve("AABarTechnoLowPass", null, "dat"), "Раковине", "таблица: тот же strName, другой падеж (dat)");
             Eq(resolver.Resolve("AABarTechnoLowPass", null, "nom"), "Раковина", "таблица: nom отдаёт исходный текст без изменений");
+            // Телевизор: в игре было «переключать тВ на канал драм» -- движок опускает
+            // первую букву имени в середине строки, и аббревиатура ТВ превращалась в «тВ».
+            // Запись в named_forms.json даёт обычную парадигму существительного.
+            Eq(resolver.Resolve("ItmTV01", null, "nom"), "Телевизор", "ТВ: именительный -- обычное слово, не аббревиатура");
+            Eq(resolver.Resolve("ItmTV01", null, "gen"), "Телевизора", "ТВ: родительный");
+            Eq(resolver.Resolve("ItmTV01", null, "acc"), "Телевизор", "ТВ: винительный");
+            Eq(resolver.Resolve("ItmTV01", null, "ins"), "Телевизором", "ТВ: творительный");
+            True(resolver.Resolve("ItmTV01", null, "gen") != "ТВ", "ТВ: падеж не остаётся аббревиатурой");
 
             var missBefore = resolver.MissCount;
 

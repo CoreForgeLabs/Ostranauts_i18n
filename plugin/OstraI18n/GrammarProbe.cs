@@ -113,7 +113,11 @@ namespace OstraI18n
 
             var all = Resources.FindObjectsOfTypeAll<CondOwner>();
             int rows = 0, objs = 0;
-            for (int i = 0; i < all.Length && rows < 400; i++)
+            // Один и тот же тип предмета встречается десятки раз (батареи, панели), и без
+            // отсева по имени файл заполнялся копиями одного объекта, а телевизор так и
+            // не попадал в пробу. Поэтому каждый ключ -- один раз.
+            var seen = new HashSet<string>(StringComparer.Ordinal);
+            for (int i = 0; i < all.Length && rows < 600 && objs < 120; i++)
             {
                 CondOwner co = all[i];
                 if (co == null || co == us) continue;
@@ -126,9 +130,10 @@ namespace OstraI18n
                 try { shortName = co.strNameShort; } catch { }
                 try { friendly = co.strNameFriendly; } catch { }
                 if (string.IsNullOrEmpty(key) && string.IsNullOrEmpty(friendly)) continue;
+                if (!seen.Add((key ?? "") + "|" + (shortName ?? ""))) continue;
                 objs++;
 
-                for (int k = 0; k < ItemInteractions.Length && rows < 400; k++)
+                for (int k = 0; k < ItemInteractions.Length && rows < 600; k++)
                 {
                     Interaction ia = null;
                     try

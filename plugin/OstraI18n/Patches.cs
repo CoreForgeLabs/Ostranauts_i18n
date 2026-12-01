@@ -859,7 +859,16 @@ namespace OstraI18n
                     // ему соответствует винительный падеж. Для местоимений своя
                     // таблица (меня/тебя/его), а вот именованная сущность до сих
                     // пор оставалась в именительном: "Я вижу Вен Фан".
-                    var declineAs = category == "obj" ? "acc" : category;
+                    // Роль "pos" -- притяжательность; у имени собственного она выражается
+                    // родительным падежом («крышка корпуса [them-pos]» -> «телевизора»).
+                    // Местоимения сюда не попадают: у них своя таблица (ваш/её).
+                    // Порядок слов: по-русски «семья Кассандры Коста», а в шаблоне токен
+                    // стоит ПЕРЕД существительным («о [them-pos] семье»). Поэтому имя
+                    // помечается маркерами, а PossessiveOrderPatch после сборки строки
+                    // переставляет его за существительное. Местоимение («о её семье»)
+                    // переставлять нельзя -- оно остаётся на месте.
+                    bool possessiveName = category == "pos";
+                    var declineAs = category == "obj" ? "acc" : (possessiveName ? "gen" : category);
                     if (declineAs != null && DeclinableCases.Contains(declineAs) && LangPack.Resolver != null)
                     {
                         // D-09: падеж зависит не только от строки, но и от сущности.
@@ -882,7 +891,9 @@ namespace OstraI18n
                             declineAs, animate, entityGender, animate);
                     }
 
-                    AppendEntityText(ent, text);
+                    AppendEntityText(ent, possessiveName
+                        ? PossessiveOrderPatch.Wrap(text)
+                        : text);
                     if (category == "subj")
                     {
                         ent.lastSubjectiveWasPronoun = false;
