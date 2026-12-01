@@ -572,7 +572,7 @@
   },
   "ACTPlayGameContBossWin": {
     "strTitle": "Победа!",
-    "strDesc": "[us] [has] победоносно преодолел[us-ends] напряженный кульминационный этап в [them-prep] и [levels] уровень."
+    "strDesc": "[us] победоносно преодолеваете кульминационное испытание в [them-prep] и [levels] уровень."
   },
   "Wander": {
     "strDesc": "[us] [is] в блуждании.",
@@ -1073,7 +1073,7 @@
   },
   "SOCNameDropCrim": {
     "strTitle": "Упомянуть криминального знакомого",
-    "strDesc": "[us] [says], что [us-pos] друг [3rd] сказал [us-obj], что [them] [was] мировым парнем. [3rd] сказал, что [them] [was] надёжным человеком."
+    "strDesc": "[us] [says], что [us-pos] друг [3rd] сказал [us-dat], что [them] [was] мировым парнем. [3rd] сказал, что [them] [was] надёжным человеком."
   },
   "SOCNameDropLEO": {
     "strTitle": "Упомянуть знакомого из правоохранительных органов",
@@ -1113,7 +1113,7 @@
   },
   "SOCAskCareer": {
     "strTitle": "Спросить о навыках",
-    "strDesc": "[us] [asks] [them], [has] ли [them-subj] какие-нибудь интересные навыки."
+    "strDesc": "[us] [asks] [them], [them-has] ли [them-subj] какие-нибудь интересные навыки."
   },
   "SOCBackAwaySlow": {
     "strTitle": "Медленно отступить",
@@ -2839,7 +2839,7 @@
   },
   "PLGAICrimeOKLGLEOThreat": {
     "strTitle": "Правоохранитель ОКЛГ атакует преступника",
-    "strDesc": "«Эй, это тот самый преступник! Взять его!» — [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый преступник! Взять его!» — [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAIMaintenanceTechWorkOKLGBreak": {
     "strTitle": "Истощение: Передышка",
@@ -2975,7 +2975,7 @@
   },
   "PLGAIFaction": {
     "strTitle": "ИИ преследует врага фракции",
-    "strDesc": "«Эй, это тот самый отброс! Взять его!» — [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый отброс! Взять его!» — [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAIFactionInterruptSelf": {
     "strTitle": "ИИ отвлечён конфликтом фракций",
@@ -3043,7 +3043,7 @@
   },
   "PLGAICrimeVenusLEOThreat": {
     "strTitle": "Правоохранитель Венеры атакует преступника",
-    "strDesc": "«Эй, это тот самый преступник! Взять его!» — [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый преступник! Взять его!» — [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAICrimeVenusLEOArrestStolenShip": {
     "strTitle": "Правоохранитель Венеры начинает арест преступника за кражу корабля",
@@ -5361,7 +5361,7 @@
   },
   "SOCPortAuthorityBluffAuthority": {
     "strTitle": "Притвориться важным",
-    "strDesc": "[us] [asks], [knows] ли [them], с кем [them-subj] [is] в разговоре."
+    "strDesc": "[us] [asks], [them-knows] ли [them], с кем [them-subj] [is] в разговоре."
   },
   "SOCPortAuthorityBluffAuthorityFail": {
     "strTitle": "Заявить о личных полномочиях",
@@ -6056,7 +6056,7 @@
   },
   "PLGAICrimeCCRELEOThreat": {
     "strTitle": "Правоохранитель CCRE атакует преступника",
-    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAICrimeCCRELEOArrestStolenShip": {
     "strTitle": "Правоохранитель CCRE начинает арест преступника за угон корабля",
@@ -6450,15 +6450,15 @@
   },
   "SOCInviteToLoopAcceptMonoManCheck": {
     "strTitle": "Уточнение ожиданий о моногамии",
-    "strDesc": "[us] [is] заинтересован[us-endsadj], но [clarifies], что [us-subj] [expects] иметь лишь одного романтического партнёра, спрашивая, [agrees] ли [them] перед скреплением цикла."
+    "strDesc": "[us] [is] заинтересован[us-endsadj], но [clarifies], что [us-subj] [expects] иметь лишь одного романтического партнёра, спрашивая, [them-agrees] ли [them] перед скреплением цикла."
   },
   "SOCInviteToLoopAcceptMonoWomanCheck": {
     "strTitle": "Уточнение ожиданий о моногамии",
-    "strDesc": "[us] [is] заинтересована, но [clarifies], что [us-subj] [expects] иметь лишь одного романтического партнёра, спрашивая, [agrees] ли [them] перед скреплением цикла."
+    "strDesc": "[us] [is] заинтересована, но [clarifies], что [us-subj] [expects] иметь лишь одного романтического партнёра, спрашивая, [them-agrees] ли [them] перед скреплением цикла."
   },
   "SOCInviteToLoopAcceptMonoNBCheck": {
     "strTitle": "Уточнение ожиданий о моногамии",
-    "strDesc": "[us] [is] не без интереса, но [clarifies], что [us-subj] [expects] иметь лишь одного романтического партнёра, спрашивая, [agrees] ли [them] перед скреплением цикла."
+    "strDesc": "[us] [is] не без интереса, но [clarifies], что [us-subj] [expects] иметь лишь одного романтического партнёра, спрашивая, [them-agrees] ли [them] перед скреплением цикла."
   },
   "SOCInviteToLoopAcceptMonoMan": {
     "strTitle": "Скрепление романтического цикла",
@@ -8790,7 +8790,7 @@
   },
   "PLOT_Meat_SignsDiscussed06Reply": {
     "strTitle": "Пожимает плечами",
-    "strDesc": "[us] [shrugs] и [asks] [them], [looks] ли [us-subj] как врач или учёный."
+    "strDesc": "[us] [shrugs] и [asks] [them], [us-looks] ли [us-subj] как врач или учёный."
   },
   "PLOT_Meat_MeatEngaged01": {
     "strTitle": "Осмотреть мясо",
@@ -10755,7 +10755,7 @@
   },
   "PLGAICrimeEJDRLEOThreat": {
     "strTitle": "ПОО EJDR атакует преступника",
-    "strDesc": "«Эй, это тот самый преступник! Взять его!» — [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый преступник! Взять его!» — [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAICrimeEJDRLEOArrestStolenShip": {
     "strTitle": "ПОО EJDR начинает арест преступника за кражу корабля",
@@ -13704,7 +13704,7 @@
   },
   "FFWDEventHumble": {
     "strTitle": "Поделиться заслугами (Скромный)",
-    "strDesc": "[us] [lets] [them] насладиться славой за совместные усилия."
+    "strDesc": "[us] [allows] [them] насладиться славой за совместные усилия."
   },
   "FFWDEventHumorless": {
     "strTitle": "Испортить веселье (Без чувства юмора)",
@@ -13994,7 +13994,7 @@
   },
   "SOCTradeFixerConvoNameDropManager": {
     "strTitle": "Упомянуть своего менеджера ОКЛГ",
-    "strDesc": "[us] [asks] [them], [knows] ли [3rd] о чёрном рынке, который работает в подсобке единственного бара Кей-Лег."
+    "strDesc": "[us] [asks] [them], [3rd-knows] ли [3rd] о чёрном рынке, который работает в подсобке единственного бара Кей-Лег."
   },
   "SOCTradeFixerConvoNameDropManagerAllow": {
     "strTitle": "Реакция на упоминание менеджера ОКЛГ",
@@ -14632,7 +14632,7 @@
   },
   "Plot_Whodunnit_AccuseMurderEnoughManager": {
     "strTitle": "Ой, да ладно",
-    "strDesc": "[us] [asks] [them-acc], [realizes] ли [them-subj], с кем [them-contractIs] говорит, а затем [warns] [them-acc] следить за своими словами. Кто поверит диким обвинениям, а не слову человека, занимающего свой уважаемый пост?"
+    "strDesc": "[us] [asks] [them-acc], [them-realizes] ли [them-subj], с кем [them-contractIs] говорит, а затем [warns] [them-acc] следить за своими словами. Кто поверит диким обвинениям, а не слову человека, занимающего свой уважаемый пост?"
   },
   "Plot_Whodunnit_AccuseMurderOther": {
     "strTitle": "Обвинить другого",
@@ -15326,7 +15326,7 @@
   },
   "PLOT_Merga_SignsDiscussed08": {
     "strTitle": "Спросить о походах по магазинам суперфаната",
-    "strDesc": "[us] [asks] [them], [remembers] ли [them-subj], как видел [3rd] в ночь в вопросе."
+    "strDesc": "[us] [asks] [them], [them-remembers] ли [them-subj], как видел [3rd] в ночь в вопросе."
   },
   "PLOT_Merga_SD_Trader_ReplyNegative1": {
     "strTitle": "Отрицательный ответ о шопинге 1",
@@ -15522,7 +15522,7 @@
   },
   "PLGAICrimeGalConLEOThreat": {
     "strTitle": "СБ ГалКон атакует преступника",
-    "strDesc": "«Эй, это тот самый преступник! Взять его!» — [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый преступник! Взять его!» — [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAICrimeGalConLEOArrestStolenShip": {
     "strTitle": "СБ ГалКон начинает арест преступника за угон корабля",
@@ -16977,7 +16977,7 @@
   },
   "Plot_Ceres_Clandestine_Interventions_Xinhua_Codeword": {
     "strTitle": "Спросить, выращивают ли они паслен",
-    "strDesc": "[us] [asks] [them], [has] ли [them-subj] когда-нибудь выращивал паслен."
+    "strDesc": "[us] [asks] [them], [them-has] ли [them-subj] когда-нибудь выращивал паслен."
   },
   "PLOT_ProspectorBCRSFetchGoldStartTriggerRequestDeny": {
     "strTitle": "Отказаться помогать",
@@ -19657,7 +19657,7 @@
   },
   "PLGAICrimeHQCHLEOThreat": {
     "strTitle": "Правоохранитель HQCH атакует преступника",
-    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAIReportCrimeEJDRTrespassNPCDone": {
     "strTitle": "Отменить сообщение о преступлении",
@@ -19843,7 +19843,7 @@
   },
   "PLGAICrimeJATLLEOThreat": {
     "strTitle": "Правоохранитель JATL атакует преступника",
-    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAICrimeJATLLEOArrestStolenShip": {
     "strTitle": "Правоохранитель JATL начинает арест преступника за угон корабля",
@@ -19975,7 +19975,7 @@
   },
   "PLGAICrimeMHNGLEOThreat": {
     "strTitle": "Правоохранитель MHNG атакует преступника",
-    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAICrimeMHNGLEOArrestStolenShip": {
     "strTitle": "Правоохранитель MHNG начинает арест преступника за угон корабля",
@@ -20115,7 +20115,7 @@
   },
   "PLGAICrimeJFTSLEOThreat": {
     "strTitle": "Правоохранитель JFTS атакует преступника",
-    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAICrimeJFTSLEOArrestStolenShip": {
     "strTitle": "Правоохранитель JFTS начинает арест преступника за угон корабля",
@@ -20215,7 +20215,7 @@
   },
   "PLGAICrimeMSUZLEOThreat": {
     "strTitle": "Правоохранитель MSUZ атакует преступника",
-    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAICrimeMSUZLEOArrestStolenShip": {
     "strTitle": "Правоохранитель MSUZ начинает арест преступника за угон корабля",
@@ -22163,7 +22163,7 @@
   },
   "PLGAICrimeSVIRLEOThreat": {
     "strTitle": "Правоохранитель SVIR атакует преступника",
-    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAICrimeSVIRLEOArrestStolenShip": {
     "strTitle": "Правоохранитель SVIR начинает арест преступника за кражу корабля",
@@ -22363,7 +22363,7 @@
   },
   "PLGAICrimeMTRSLEOThreat": {
     "strTitle": "Сотрудник правоохранительных органов MTRS атакует преступника",
-    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот самый преступник! Берите его!» [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAICrimeMTRSLEOArrestStolenShip": {
     "strTitle": "Сотрудник правоохранительных органов MTRS начинает арест преступника за кражу корабля",
@@ -22555,7 +22555,7 @@
   },
   "SOCPoliceShakedownAdmitInfractionOgisoPosterCheckYes": {
     "strTitle": "Положительная проверка плаката Огисо",
-    "strDesc": "[us] [says], что, похоже, команда добросовестно старалась соблюдать правила, и [lets] [them] отделаться предупреждением."
+    "strDesc": "[us] [says], что, похоже, команда добросовестно старалась соблюдать правила, и [allows] [them] отделаться предупреждением."
   },
   "SOCPoliceShakedownAdmitInfractionOgisoPosterCheckNo": {
     "strTitle": "Отрицательная проверка плаката Огисо",
@@ -22826,7 +22826,7 @@
   },
   "SOCPoliceShakedownRecognizeFriendEvidenceLocker": {
     "strTitle": "Спросить про хранилище вещдоков",
-    "strDesc": "[us] [asks] [them], [has] ли [them-subj] конфисковал что-нибудь стоящее в последнее время."
+    "strDesc": "[us] [asks] [them], [them-has] ли [them-subj] конфисковал что-нибудь стоящее в последнее время."
   },
   "SOCPoliceShakedownRecognizeFriendEvidenceReply1": {
     "strTitle": "Предложить орудие убийства",
@@ -22995,7 +22995,7 @@
   },
   "SOCPoliceShakedownSuckUpSuccess": {
     "strTitle": "Поддаться на лесть",
-    "strDesc": "[us] [agrees] от всей души и [says], что [us-subj] [appreciates] встречу с тем, кто понимает роль значка. [us-subj] [lets] [them] отделаться предупреждением и [wishes] им хорошего дня."
+    "strDesc": "[us] [agrees] от всей души и [says], что [us-subj] [appreciates] встречу с тем, кто понимает роль значка. [us-subj] [allows] [them] отделаться предупреждением и [wishes] им хорошего дня."
   },
   "ENCMemorySecondSuppressFoliage": {
     "strTitle": "Снова подавить воспоминание о листве",
@@ -23183,7 +23183,7 @@
   },
   "PLGAICrimeMVOLLEOThreat": {
     "strTitle": "Сотрудник правоохранительных органов MVOL атакует преступника",
-    "strDesc": "«Эй, это тот преступник! Взять его!» — [us-shouts] [us], указывая на [them-acc]."
+    "strDesc": "«Эй, это тот преступник! Взять его!» — [us-shouts] [us-subj], указывая на [them-acc]."
   },
   "PLGAICrimeMVOLLEOArrestStolenShip": {
     "strTitle": "Сотрудник правоохранительных органов MVOL приступает к аресту преступника за кражу корабля",
@@ -23787,7 +23787,7 @@
   },
   "SOCPoliceIntroduction": {
     "strTitle": "Допросить гражданина",
-    "strDesc": "[us] [asks] [them], [knows] ли [them-subj], почему их взяли на абордаж."
+    "strDesc": "[us] [asks] [them], [them-knows] ли [them-subj], почему их взяли на абордаж."
   },
   "SOCPoliceShakedownOpenUI": {
     "strTitle": "Открыть интерфейс",
