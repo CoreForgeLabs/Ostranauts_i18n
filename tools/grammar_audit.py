@@ -188,6 +188,14 @@ for path in files:
                 if prep in PREPS:
                     add('D6_nominative_after_prep', rel, key, raw, m.group(0))
 
+            # D8: родовое окончание [x-ends] перед возвратным «ся/сь». Мужской род
+            # случайно верен ("добрался"), женский и множественное -- нет
+            # ("добралася"/"добралыся"): движок клеит строку из pronounCategories,
+            # а для возвратных глаголов есть отдельный токен [x-endsrefl] --
+            # основа БЕЗ "-л-" ("добра[x-endsrefl]" -> добрался/добралась/добрались).
+            for m in re.finditer(r'([А-Яа-яЁё-]+)\[(us|them|3rd)-ends\]\s*(ся|сь)', raw):
+                add('D8_refl_after_ends', rel, key, raw, m.group(0))
+
             # D7: рассогласование прилагательного и существительного
             ws = WORD.findall(text)
             for i in range(len(ws) - 1):
@@ -223,3 +231,5 @@ for k in sorted(findings, key=lambda x: -len(findings[x])):
         print('  ', r[0], '|', r[1], '|', r[3][:110])
         print('     ', r[2][:150])
 json.dump({k: v for k, v in findings.items()}, open(os.path.join(ROOT, 'tools', '_audit_findings.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+# Блокирующий гейт (вызывается из build_release.py): находки -- это провал.
+sys.exit(1 if total else 0)

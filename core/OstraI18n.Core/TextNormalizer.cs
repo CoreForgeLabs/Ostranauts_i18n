@@ -133,7 +133,7 @@ namespace OstraI18n.Core
                 var replacement = word;
                 // Предлог -- это слово, за которым сразу пробел: «о/об» в
                 // тексте или слово в конце фразы предлогом не считаются.
-                if (end < text.Length && text[end] == ' ')
+                if (end < text.Length && (text[end] == ' ' || text[end] == '\u00A0'))
                 {
                     var next = PeekNextWord(text, end + 1);
                     string form;
@@ -203,7 +203,9 @@ namespace OstraI18n.Core
             while (i < text.Length)
             {
                 var c = text[i];
-                if (c == ' ') { i++; continue; }
+                // Неразрывный пробел -- тоже разделитель: "о<NBSP>этом" требует "об",
+                // иначе euphony молча не срабатывает на тексте из игры.
+                if (c == ' ' || c == '\u00A0') { i++; continue; }
                 if (c == '<')
                 {
                     var close = text.IndexOf('>', i + 1);

@@ -342,6 +342,8 @@ def main():
         if by_kind.get(k):
             print("  %-16s %5d" % (k, by_kind[k]))
     print("\nотчёт:", OUT)
+    # Блокирующий гейт: находка -- это непереведённый/битый текст в поставке.
+    return 1 if all_f else 0
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

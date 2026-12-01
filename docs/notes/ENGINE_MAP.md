@@ -11,11 +11,11 @@
 | слой | версия |
 | --- | --- |
 | игра | Unity **6000.3.27**, сборка логики — `Assembly-CSharp.dll` |
-| загрузчик | BepInEx **5.4.23.5** (`Release_v5`) и **6** (`Release_v6`) — два одинаковых DLL из одного исходника |
-| патчи | HarmonyX (`new Harmony(GUID)`, 47 патчей основной таблицы + 19 точечных хуков в своих классах) |
+| загрузчик | BepInEx **5.4.23.5** (`Release_v5`) и **6** (`Release_v6`) — две сборки из одного исходника (DLL не побайтово идентичны: 233 472 и 233 984 Б) |
+| патчи | HarmonyX (`new Harmony(GUID)`, 47 патчей основной таблицы + 26 точечных хуков в 12 классах — `.Patch(` вне `Plugin.cs`) |
 | мод | `plugin/OstraI18n` (netstandard2.1) + `core/OstraI18n.Core` (чистая логика, тестируется без Unity) |
 
-Исходники: `plugin/OstraI18n/*.cs` (19 файлов), `core/OstraI18n.Core/*.cs` (16).
+Исходники: `plugin/OstraI18n/*.cs` (28 файлов), `core/OstraI18n.Core/*.cs` (20).
 Данные пака: `langs/<код>/`, каталоги подмены литералов: `catalog/` в корне репозитория.
 Сборка релиза: `build_release.py` в корне (не `tools/build_release.py` — тот устарел и в архиве).
 
@@ -256,7 +256,7 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 верно); три и более слова с главным прилагательным («Титановый белый») не согласуются;
 имя, у которого последнее слово уже в родительном («Оракул Ориона»), склоняется по нему.
 
-Данные: `strings.json` (3136 ключей), `verbs.json` (519), `named_forms.json` (1150),
+Данные: `strings.json` (3137 ключей), `verbs.json` (539), `named_forms.json` (1207),
 `morph_rules.json` (9 правил), `cond_names.json`, `pack.json` (`pronounCategories` 22,
 `cases` 6, `prepCases` 28, `you`, `adjStems`, `animateConds`, `numeralNouns`,
 `motionVerbs`, `prepVariants`, `dualPrepCases`, `nameParticles`).
@@ -272,7 +272,7 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 «с своим» или «с страхом», это НЕ ошибка движка, а пропуск в списке начал.
 Правило применяется к готовой строке (`Core.TextNormalizer.ApplyEuphony`),
 поэтому работает и в тексте без токенов; тесты ядра закрепляют оба края.
-### 5.1. Журнал и лог-сообщения
+### 5.2. Журнал и лог-сообщения
 
 Порядок обработки строки лога: точное совпадение по `strings.json` →
 `ApplyLogTemplates` (`_logSentencePatterns` в `Patches.cs`, затем `pack.json→logTemplates`,
@@ -280,7 +280,7 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 **токены в значениях фрагментов не раскрываются**) → пост-проход « no longer ».
 Практический вывод: в шаблон можно ставить токены, во фрагмент — нельзя.
 
-### 5.1 Падеж дополнения от глагола (`Core.WrittenVerb`)
+### 5.3. Падеж дополнения от глагола (`Core.WrittenVerb`)
 
 В английском объект не отличается от субъекта формой слова, поэтому в шаблонах
 вида `[us] [calms] [them]` падежа нет — токен голый. По-русски падеж обязан
@@ -311,7 +311,7 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 и имя, и местоимение получают падеж из одного источника. Явная категория
 (`[them-dat]`, `[them-acc]`) по-прежнему старше глагола — если в данных стоит
 явно неверный падеж, движок его не исправит, это правится в данных.
-### 5.2 Порядок слов: притяжательное имя (`Core.PossessiveOrder`)
+### 5.4. Порядок слов: притяжательное имя (`Core.PossessiveOrder`)
 
 Шаблон ставит притяжательное ПЕРЕД существительным («о [them-pos] семье»), и
 по-русски это верно, пока токен разрешается в местоимение («о её семье»). Если
@@ -339,7 +339,7 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 движок разорвать не может — там токен в данных уже стоит за всей группой и
 падеж задан явно (`[them-gen]`). Примеры: «за панель управления [them-gen]»,
 «к текущему жалованью [them-gen]», «крышку корпуса [them-gen]».
-### 5.4 Лицо и падеж по живому тексту строки
+### 5.5. Лицо и падеж по живому тексту строки
 
 Английский шаблон не различает подлежащее и дополнение формой слова, поэтому
 токены приходят «голыми»: `[us]`, `[them]`, `[3rd]`, а глагол — `[asks]`.

@@ -85,6 +85,58 @@ FILENAME_TO_CATEGORY = {
 TOKEN_RE = re.compile(r"\[([^\[\]]+)\]")
 
 
+# ---------------------------------------------------------------------------
+# Обратная сверка (ваниль -> оверлей) на уровне ПОЛЕЙ.
+#
+# Дыра (аудит QA): forward-проверка в main() идёт только от оверлея к ванили и
+# ловит "поле есть, а в игре его нет". Обратного случая -- "запись переведена,
+# а конкретное переводимое поле в неё не попало" -- не видел никто: info.json
+# держал 33 записи без strTutorialKey, и игрок читал заголовки обучающих задач
+# ("Unpause World", "Get Dressed") по-английски, хотя запись считалась
+# переведённой.
+#
+# FIELD_WHITELIST: (категория, поле) -> предикат по английскому значению.
+# Поле, которое НЕ является текстом (машинный идентификатор/маркер), переводить
+# не нужно; всё, что не перечислено здесь, обязано быть переведено.
+# ---------------------------------------------------------------------------
+FIELD_WHITELIST = {
+    # "$TEMPLATE" -- маркер "имя верфи как в шаблоне", не текст для игрока.
+    ("ships", "origin"): lambda en: en.strip() == "$TEMPLATE",
+    # Коды моделей кораблей (TU-47, ...) -- идентификаторы, их не переводят.
+    ("ships", "model"): lambda en: True,
+    # strTutorialKey -- машинный ключ этапа обучения (без пробелов); настоящий
+    # заголовок ("Unpause World") обязан быть переведён.
+    ("info", "strTutorialKey"): lambda en: " " not in en.strip(),
+}
+
+
+def reverse_field_gaps(category, cur, overlay):
+    """Ваниль -> оверлей: какие объявленные переводимыми поля потеряны.
+
+    Возвращает список (strName, поле, английское значение). Пустое/пробельное
+    английское значение полем не считается -- переводить нечего.
+    """
+    gaps = []
+    for str_name, en_obj in cur.items():
+        if not isinstance(en_obj, dict):
+            continue
+        if str_name.startswith("_"):
+            continue   # служебные записи (dev-заглушки вида _Placeholder)
+        ru_obj = overlay.get(str_name)
+        for field in TRANSLATABLE:
+            en_val = en_obj.get(field)
+            if not isinstance(en_val, str) or not en_val.strip():
+                continue
+            predicate = FIELD_WHITELIST.get((category, field))
+            if predicate is not None and predicate(en_val):
+                continue
+            ru_val = ru_obj.get(field) if isinstance(ru_obj, dict) else None
+            if isinstance(ru_val, str) and ru_val.strip():
+                continue
+            gaps.append((str_name, field, en_val))
+    return gaps
+
+
 def _is_token_candidate(content):
     """True если содержимое скобок ВООБЩЕ может быть игровым токеном (ASCII-
     идентификаторного вида), а не просто декоративными квадратными скобками
@@ -416,6 +468,7 @@ def main():
 
     errors = 0
     warnings = 0
+    gap_by_category = {}
     for fn in sorted(os.listdir(RU_DATA)):
         if not fn.endswith(".json"):
             continue
@@ -462,10 +515,31 @@ def main():
                 if isinstance(ru_val, str) and isinstance(en_val, str) and ru_val.strip() == en_val.strip() and len(en_val.strip()) > 3:
                     warnings += 1
 
+        # Обратная сверка: что игра требует перевести, а оверлей потерял.
+        gaps = reverse_field_gaps(category, cur, overlay)
+        if gaps:
+            gap_by_category[category] = len(gaps)
+            by_field = {}
+            for _name, _field, _en in gaps:
+                by_field[_field] = by_field.get(_field, 0) + 1
+            print("  ПОТЕРЯННЫЕ ПОЛЯ: %d (%s)" % (
+                len(gaps), ", ".join("%s: %d" % (f, n) for f, n in
+                                     sorted(by_field.items(), key=lambda kv: -kv[1]))))
+            for _name, _field, _en in gaps[:5]:
+                print("    '%s'.%s -- в ванили '%s'" % (_name, _field, _en.strip()[:48]))
+            if len(gaps) > 5:
+                print("    ... и ещё %d" % (len(gaps) - 5))
+            errors += len(gaps)
+
     env_errors, env_warnings = validate_environments()
     errors += env_errors
     warnings += env_warnings
 
+    total_gaps = sum(gap_by_category.values())
+    print("пропущенных полей: %d (%s)" % (
+        total_gaps,
+        ", ".join("%s: %d" % (c, n) for c, n in sorted(gap_by_category.items(), key=lambda kv: -kv[1]))
+        or "нет"))
     print("итого: ошибок %d, предупреждений %d" % (errors, warnings))
     return 1 if errors else 0
 

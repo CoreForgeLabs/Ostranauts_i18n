@@ -49,6 +49,106 @@ def run_cmd(cmd, cwd=None):
         sys.exit(1)
     return res.stdout
 
+# --- Гейты качества -------------------------------------------------------
+# Найденная дыра (аудит QA): скрипты ниже запускались, их вывод печатался, но
+# КОД ВОЗВРАТА игнорировался -- то есть гейт был мёртвым: находки (непереведённый
+# текст, битые токены) уезжали в релиз вместе с зелёной консолью. Теперь каждый
+# гейт проверяется по returncode, как validate_content_overlay/check_images.
+
+# Зафиксированная база находок qa_scan_grammar.py ПО КЛАССАМ (ratchet, а не
+# "разрешение"). Эти находки существуют в данных на момент включения гейта и
+# разобраны по классам в docs/qa_grammar_report.json. Сборка падает, если ЛЮБОЙ
+# класс вырос выше базы; когда находки разберут -- число надо понизить, а новый
+# класс (которого нет в словаре) считается регрессией с нулевой базой.
+KNOWN_GRAMMAR_FINDINGS = {
+    "VERB_SWAPPED": 43,      # осознанные замены глагола без allowlist-записи
+    "FROZEN_VERB": 24,       # застывшие формы служебного глагола
+    "BAD_TOKEN": 12,
+    "POS_TOKEN": 3,
+    "POSSESSIVE_LOST": 1,
+}
+
+def _grammar_findings_by_kind():
+    """Находки qa_scan_grammar.py по классам (None -- отчёта нет)."""
+    import json
+    report = os.path.join(SCRIPT_DIR, "docs", "qa_grammar_report.json")
+    if not os.path.exists(report):
+        return None
+    try:
+        with io.open(report, encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception:
+        return None
+    by_kind = {}
+    for f_ in data.get("findings") or []:
+        kind = f_.get("kind") or "<без класса>"
+        by_kind[kind] = by_kind.get(kind, 0) + 1
+    return by_kind
+
+def run_gate(script_name, tail=6, head=0):
+    """Запускает tools/<script_name> и печатает хвост вывода."""
+    path = os.path.join(SCRIPT_DIR, "tools", script_name)
+    if not os.path.exists(path):
+        print(f"[qa] {script_name}: файла нет, пропущено")
+        return None
+    print("")
+    print(f"[qa] {script_name}...")
+    res = subprocess.run([sys.executable, path], cwd=SCRIPT_DIR,
+                         capture_output=True, text=True, encoding="utf-8", errors="replace")
+    lines = [x for x in (res.stdout or "").splitlines() if x.strip()]
+    for ln in lines[:head] + lines[-tail:]:
+        print("   " + ln)
+    if res.returncode != 0:
+        for ln in [x.strip() for x in lines if ("ОШИБКА" in x or "FAIL" in x)][:10]:
+            print("     " + ln)
+        if res.stderr and res.stderr.strip():
+            for ln in res.stderr.strip().splitlines()[-5:]:
+                print("     " + ln)
+    return res
+
+def gate_must_pass(script_name, **kw):
+    res = run_gate(script_name, **kw)
+    if res is None:
+        return
+    if res.returncode != 0:
+        print(f"   ОШИБКА: {script_name} вернул {res.returncode}, релиз остановлен")
+        raise SystemExit(1)
+
+def run_core_tests(config="Debug_v5", timeout_sec=900):
+    """Тесты ядра. OutputType=Exe, поэтому это "dotnet run", а не "dotnet test".
+
+    Тесты -- такой же гейт, как проверки данных: красный тест означает регрессию
+    в грамматике/загрузчике, и релиз уезжать не должен (раньше build_release.py
+    тесты не запускал вообще).
+    """
+    proj = os.path.join(SCRIPT_DIR, "core", "OstraI18n.Core.Tests", "OstraI18n.Core.Tests.csproj")
+    if not os.path.exists(proj):
+        print("[tests] проекта тестов нет, пропущено")
+        return
+    print("")
+    print(f"[tests] Тесты ядра ({config})...")
+    cmd = 'dotnet run --project "' + proj + '" -c ' + config
+    print(f">> Running: {cmd}")
+    try:
+        res = subprocess.run(cmd, shell=True, cwd=SCRIPT_DIR, capture_output=True,
+                             text=True, encoding="utf-8", errors="replace", timeout=timeout_sec)
+    except subprocess.TimeoutExpired:
+        print(f"   ОШИБКА: тесты не уложились в {timeout_sec} с, релиз остановлен")
+        raise SystemExit(1)
+    lines = [x for x in (res.stdout or "").splitlines() if x.strip()]
+    for ln in lines[-4:]:
+        print("   " + ln)
+    if res.returncode != 0:
+        print("   ОШИБКА: тесты ядра красные, релиз остановлен")
+        for ln in [x.strip() for x in lines if "FAIL" in x][:15]:
+            print("     " + ln)
+        if res.stderr and res.stderr.strip():
+            for ln in res.stderr.strip().splitlines()[-8:]:
+                print("     " + ln)
+        raise SystemExit(1)
+    print("   тесты ядра: зелёные")
+
+
 def copy_filtered_tree(src, dst, ignore_exts=None, ignore_dirs=None):
     ignore_exts = ignore_exts or {".pdb", ".pyc", ".tmp", ".bak", ".log"}
     ignore_dirs = ignore_dirs or {"obj", "bin", ".vs", ".git", ".idea", "__pycache__"}
@@ -312,21 +412,36 @@ def build_release(version=None, only=None):
         print(f"\n[{i}/{len(targets) + 1}] Building OstraI18n ({config}) for BepInEx {bep}...")
         run_cmd(f"dotnet build plugin/OstraI18n/OstraI18n.csproj -c {config}")
 
+    # 1b. Тесты ядра -- до упаковки: красный тест останавливает релиз.
+    run_core_tests("Debug_v5")
+
     # 2. Проверка качества шаблонов: релиз не должен молча увозить регрессию.
+    # Каждый гейт проверяется по коду возврата (см. комментарий у run_gate).
     print("")
     print("[qa] Проверка грамматики шаблонов...")
-    qa_script = os.path.join(SCRIPT_DIR, "tools", "qa_scan_grammar.py")
-    if os.path.exists(qa_script):
-        res = subprocess.run([sys.executable, qa_script], cwd=SCRIPT_DIR,
-                             capture_output=True, text=True, encoding="utf-8")
-        for ln in [x for x in (res.stdout or "").splitlines() if x.strip()][-8:]:
-            print("   " + ln)
-    cov = os.path.join(SCRIPT_DIR, "tools", "qa_check_coverage.py")
-    if os.path.exists(cov):
-        res = subprocess.run([sys.executable, cov], cwd=SCRIPT_DIR,
-                             capture_output=True, text=True, encoding="utf-8")
-        for ln in [x for x in (res.stdout or "").splitlines() if x.strip()][:3]:
-            print("   " + ln)
+    res = run_gate("qa_scan_grammar.py", tail=8)
+    if res is not None and res.returncode != 0:
+        # Ratchet по классам: старые находки зафиксированы базой, новые валят сборку.
+        by_kind = _grammar_findings_by_kind()
+        if by_kind is None:
+            print("   ОШИБКА: qa_scan_grammar.py упал, отчёт о находках не создан -- релиз остановлен")
+            raise SystemExit(1)
+        grown = []
+        for kind, count in sorted(by_kind.items()):
+            base = KNOWN_GRAMMAR_FINDINGS.get(kind, 0)
+            if count > base:
+                grown.append("%s: %d > базы %d" % (kind, count, base))
+        if grown:
+            print("   ОШИБКА: находок больше зафиксированной базы -- это новая регрессия, релиз остановлен")
+            for g in grown:
+                print("     " + g)
+            raise SystemExit(1)
+        print("   находок " + str(sum(by_kind.values())) + " по классам: "
+              + ", ".join("%s=%d" % (k, v) for k, v in sorted(by_kind.items()))
+              + " -- в пределах базы, сборка продолжается")
+    gate_must_pass("qa_check_coverage.py", head=3)
+    gate_must_pass("qa_check_ends.py", tail=4)
+    gate_must_pass("grammar_audit.py", tail=3)
 
     # 2b. Оверлей контента: сироты (записи без строки-оригинала в текущих данных
     # игры) и расхождения разметки. Именно такая проверка не сработала, когда

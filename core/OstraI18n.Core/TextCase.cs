@@ -17,10 +17,19 @@ namespace OstraI18n.Core
         {
             if (string.IsNullOrEmpty(text)) return false;
             var letters = 0;
+            var inFirstWord = false;
             for (var i = 0; i < text.Length; i++)
             {
                 var c = text[i];
-                if (c == ' ' || c == '\t' || c == '\n' || c == '\r') break;
+                if (char.IsWhiteSpace(c))
+                {
+                    // Ведущие пробелы/табы распознавание не глушат: сборка строки
+                    // токенами легко даёт " ТВ", и раньше такая строка переставала
+                    // считаться аббревиатурой -- игровой SetCase выдавал "тВ".
+                    if (!inFirstWord) continue;
+                    break;
+                }
+                inFirstWord = true;
                 if (!char.IsLetter(c)) continue;
                 letters++;
                 if (!char.IsUpper(c)) return false;

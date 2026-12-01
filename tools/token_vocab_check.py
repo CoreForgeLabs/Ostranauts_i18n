@@ -22,6 +22,10 @@ def suffix(t):
     return t.split("-", 1)[1] if "-" in t else ""
 # 1) какие суффиксы эмитит сама игра
 game_suffix = set()
+# Алиасы, которые игра реально пишет в своих данных: [<алиас>-<суффикс>].
+# Нужны для проверки 5: опечатка в алиасе ("themm-obj") не даёт ошибки в игре --
+# движок просто не находит алиас в entityMap, и токен остаётся текстом в предложении.
+game_aliases = set()
 cats = [c for c in (PACK.get("overlay") or {}).get("categoryToField") or {}]
 for c in cats:
     try: d = load_category(CUR_DATA, c)
@@ -37,6 +41,8 @@ for c in cats:
                     # токена нет -- в набор суффиксов игры ему нельзя.
                     continue
                 if t.split("-")[0] in alias: game_suffix.add(suffix(t))
+                if "-" in t and t.split("-")[0].isalpha():
+                    game_aliases.add(t.split("-")[0])
 allowed = game_suffix | cases | pron | set(VERBS)
 print("суффиксов из данных игры:", len(game_suffix), sorted(game_suffix)[:12])
 print("наших грамматических:", sorted({s for s in pron} | cases - game_suffix)[:14])
@@ -101,6 +107,55 @@ for t in verb_gap:
     bad["verb-no-paradigm:" + t].append("verbs.json")
     bad_note["verb-no-paradigm:" + t] = "глагол игры без русской парадигмы"
 print("глаголов игры:", len(game_verbs), "| без парадигмы:", len(verb_gap))
+
+# 5) Опечатка в алиасе. Движок ищет алиас в GrammarUtils.entityMap, который
+# строится из data/tokens/aliases.json; неизвестный алиас не даёт ни ошибки, ни
+# лога -- "[themm-gen]" просто остаётся в тексте на экране игрока.
+vanilla_aliases = set()
+_ALIASES_JSON = os.path.join(CUR_DATA, "tokens", "aliases.json")
+if os.path.isfile(_ALIASES_JSON):
+    try:
+        for _blk in json.loads(io.open(_ALIASES_JSON, encoding="utf-8-sig").read()):
+            for _a in _blk.get("tokens") or []:
+                if isinstance(_a, str):
+                    vanilla_aliases.add(_a)
+    except Exception as e:
+        print("aliases.json не разобран, проверка опечаток алиасов пропущена:", e)
+known_aliases = vanilla_aliases | game_aliases
+alias_typos = []
+for t in used:
+    if "-" not in t:
+        continue
+    a = t.split("-")[0]
+    if not a.isalpha():
+        continue
+    if a in known_aliases or a in VERBS or t.startswith(("is.", "has.", "was")):
+        continue
+    alias_typos.append(t)
+    bad["alias-typo:" + t].append("langs/ru/data")
+    bad_note["alias-typo:" + t] = ("алиаса '%s' нет ни в tokens/aliases.json, ни в данных игры -- "
+                                   "опечатка; движок оставит токен как текст" % a)
+print("алиасов игры:", len(vanilla_aliases), sorted(vanilla_aliases),
+      "| плюс из её текстов:", len(game_aliases - vanilla_aliases),
+      sorted(game_aliases - vanilla_aliases)[:6])
+print("опечаток в алиасах:", len(alias_typos))
+
+# 6) Склейка "[<алиас>-<глагол>]": лицо глагола движок выводит ТОЛЬКО из трёх
+# алиасов (Patches.cs, поле fusedVerbAlias: "us" -> 2-е лицо, "them"/"3rd" ->
+# 3-е лицо по роду владельца). Для остальных алиасов (например racing_icon-ends)
+# форма берётся по лицу ПРЕДЫДУЩЕГО субъекта -- это лотерея, поэтому warning.
+FUSED_OK = {"us", "them", "3rd"}
+fused_risky = []
+for t, cnt_ in used.items():
+    if "-" not in t:
+        continue
+    a, _sep, suf = t.partition("-")
+    if suf not in VERBS or a in FUSED_OK:
+        continue
+    fused_risky.append(t)
+    print("  ПРЕДУПРЕЖДЕНИЕ: склейка [%s] с алиасом '%s' -- лицо не выводится, "
+          "форма пойдёт по лицу предыдущего субъекта (%d шт.)" % (t, a, cnt_))
+print("рискованных склеек [<алиас>-глагол]:", len(fused_risky))
 print("\nаномалий:", len(bad))
 for t, fs_ in sorted(bad.items(), key=lambda kv: -used[kv[0]])[:15]:
     note = bad_note.get(t)

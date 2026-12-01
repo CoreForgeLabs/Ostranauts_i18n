@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Text.Json;
 using OstraI18n.Core;
 
 static class Program
@@ -36,7 +37,18 @@ static class Program
     static List<string> MissingKeys(string enPath, string ruPath)
     {
         var missing = new List<string>();
-        if (!System.IO.File.Exists(enPath) || !System.IO.File.Exists(ruPath)) return missing;
+        // Находка 8 аудита: раньше отсутствующий файл давал ПУСТОЙ список, и проверка
+        // полноты печатала "непереведённых ключей 0" -- зелёный результат без работы.
+        if (!System.IO.File.Exists(enPath))
+        {
+            missing.Add("<нет файла-эталона: " + System.IO.Path.GetFileName(enPath) + ">");
+            return missing;
+        }
+        if (!System.IO.File.Exists(ruPath))
+        {
+            missing.Add("<нет файла перевода: " + System.IO.Path.GetFileName(ruPath) + ">");
+            return missing;
+        }
         using (var en = System.Text.Json.JsonDocument.Parse(System.IO.File.ReadAllText(enPath)))
         using (var ru = System.Text.Json.JsonDocument.Parse(System.IO.File.ReadAllText(ruPath)))
         {
@@ -47,6 +59,154 @@ static class Program
         }
         return missing;
     }
+    /// Поля, которые пак объявляет переводимыми (pack.json -> overlay.translatableFields).
+    /// Копия нужна, чтобы тест сверял ваниль с ru ровно по тем полям, которые
+    /// оверлей реально применяет.
+    static readonly string[] TranslatableFields =
+    {
+        "strTitle", "strDesc", "strTooltip", "strNameFriendly", "strNameShort",
+        "strFriendlyName", "strArticleBody", "strArticleTitle", "strNodeLabel", "strBody",
+        "strDescription", "strRequirementDescription", "strFriendlyDescription",
+        "description", "strColonyName", "strMetonym", "designation", "model", "make",
+        "origin", "aPhaseTitles", "strLookup",
+    };
+
+    /// Корень ванильных данных игры (Ostranauts_Data/StreamingAssets/data) или null.
+    /// Те же приоритеты, что у tools/game_path.py: переменные окружения, game_path.txt,
+    /// типовые каталоги Steam. Нужен для проверки "ru покрывает ваниль": en-зеркало
+    /// в репозитории заморожено и отстаёт от игры.
+    static string FindVanillaData(string langsDir)
+    {
+        var candidates = new List<string>();
+        foreach (var env in new[] { "OSTRANAUTS_DIR", "OSTRANAUTS_PATH" })
+        {
+            var v = Environment.GetEnvironmentVariable(env);
+            if (!string.IsNullOrEmpty(v)) candidates.Add(v);
+        }
+        var repoRoot = System.IO.Path.GetDirectoryName(langsDir);
+        var pathFile = string.IsNullOrEmpty(repoRoot) ? null : System.IO.Path.Combine(repoRoot, "game_path.txt");
+        if (pathFile != null && System.IO.File.Exists(pathFile))
+        {
+            try
+            {
+                var line = System.IO.File.ReadAllLines(pathFile)[0].Trim();
+                if (line.Length > 0 && !line.StartsWith("#")) candidates.Add(line);
+            }
+            catch { }
+        }
+        var subs = new[]
+        {
+            System.IO.Path.Combine("Game", "steamapps", "steamapps", "common", "Ostranauts"),
+            System.IO.Path.Combine("Game", "steamapps", "common", "Ostranauts"),
+            System.IO.Path.Combine("Games", "Steam", "steamapps", "common", "Ostranauts"),
+            System.IO.Path.Combine("SteamLibrary", "steamapps", "common", "Ostranauts"),
+            System.IO.Path.Combine("steamapps", "common", "Ostranauts"),
+        };
+        foreach (var drive in "CDEFGHIJ")
+            foreach (var sub in subs) candidates.Add(drive + ":\\" + sub);
+        var vdfRoots = new[]
+        {
+            @"C:\Program Files (x86)\Steam\steamapps",
+            @"C:\Program Files\Steam\steamapps",
+            @"C:\Steam\steamapps",
+        };
+        foreach (var root in vdfRoots) candidates.AddRange(SteamLibraryGames(root));
+        foreach (var drive in "CDEFGHIJ")
+        {
+            candidates.AddRange(SteamLibraryGames(drive + @":\Steam\steamapps"));
+            candidates.AddRange(SteamLibraryGames(drive + @":\SteamLibrary\steamapps"));
+        }
+        foreach (var c in candidates)
+        {
+            if (string.IsNullOrEmpty(c)) continue;
+            var dir = System.IO.Path.Combine(c, "Ostranauts_Data", "StreamingAssets", "data");
+            if (System.IO.Directory.Exists(dir)) return dir;
+        }
+        return null;
+    }
+
+    static IEnumerable<string> SteamLibraryGames(string steamApps)
+    {
+        var vdf = System.IO.Path.Combine(steamApps, "libraryfolders.vdf");
+        if (!System.IO.File.Exists(vdf)) yield break;
+        string text;
+        try { text = System.IO.File.ReadAllText(vdf); }
+        catch { yield break; }
+        foreach (System.Text.RegularExpressions.Match m in
+                 System.Text.RegularExpressions.Regex.Matches(text, "\"path\"\\s*\"([^\"]+)\""))
+        {
+            var lib = m.Groups[1].Value.Replace("\\\\", "\\");
+            yield return System.IO.Path.Combine(lib, "steamapps", "common", "Ostranauts");
+        }
+    }
+
+    /// Собирает ванильную категорию так же, как это делает игра через
+    /// DataHandler.LoadModJsons: рекурсивно все *.json из data/<cat>/ (плюс
+    /// дополнительные папки tsv/output/stakes/*, которые движок грузит в те же
+    /// словари), результат -- strName -> { поле: строка }. Неразобранные файлы
+    /// попадают в broken, чтобы вызов печатал их явно, а не молча пропускал.
+    static Dictionary<string, Dictionary<string, string>> LoadVanillaCategory(
+        string vanillaRoot, string cat, List<string> broken)
+    {
+        var result = new Dictionary<string, Dictionary<string, string>>(StringComparer.Ordinal);
+        var folders = new List<string>
+        {
+            System.IO.Path.Combine(vanillaRoot, cat.Replace('/', System.IO.Path.DirectorySeparatorChar))
+        };
+        // DataHandler.cs: tsv/output/stakes/{interactions,conditions,contexts} грузятся
+        // ДОПОЛНИТЕЛЬНО к одноимённым папкам, в те же словари.
+        if (cat == "interactions") folders.Add(System.IO.Path.Combine(vanillaRoot, "tsv", "output", "stakes", "interactions"));
+        if (cat == "conditions") folders.Add(System.IO.Path.Combine(vanillaRoot, "tsv", "output", "stakes", "conditions"));
+        if (cat == "context") folders.Add(System.IO.Path.Combine(vanillaRoot, "tsv", "output", "stakes", "contexts"));
+        foreach (var folder in folders)
+        {
+            if (!System.IO.Directory.Exists(folder)) continue;
+            var files = System.IO.Directory.GetFiles(folder, "*.json", System.IO.SearchOption.AllDirectories);
+            Array.Sort(files, StringComparer.Ordinal);
+            foreach (var file in files)
+            {
+                JsonDocument doc = TryLoadJson(file);
+                if (doc == null) { broken.Add(cat + "/" + System.IO.Path.GetFileName(file)); continue; }
+                using (doc)
+                {
+                    var rootEl = doc.RootElement;
+                    if (rootEl.ValueKind == JsonValueKind.Array)
+                    {
+                        foreach (var e in rootEl.EnumerateArray())
+                        {
+                            if (e.ValueKind != JsonValueKind.Object) continue;
+                            JsonElement nm;
+                            if (!e.TryGetProperty("strName", out nm) || nm.ValueKind != JsonValueKind.String) continue;
+                            var rec = new Dictionary<string, string>(StringComparer.Ordinal);
+                            foreach (var p in e.EnumerateObject())
+                                if (p.Value.ValueKind == JsonValueKind.String) rec[p.Name] = p.Value.GetString();
+                            result[nm.GetString()] = rec;
+                        }
+                    }
+                    else if (rootEl.ValueKind == JsonValueKind.Object)
+                    {
+                        foreach (var p in rootEl.EnumerateObject())
+                        {
+                            if (p.Value.ValueKind != JsonValueKind.Object) continue;
+                            var rec = new Dictionary<string, string>(StringComparer.Ordinal);
+                            foreach (var q in p.Value.EnumerateObject())
+                                if (q.Value.ValueKind == JsonValueKind.String) rec[q.Name] = q.Value.GetString();
+                            result[p.Name] = rec;
+                        }
+                    }
+                }
+            }
+        }
+        return result;
+    }
+
+    static JsonDocument TryLoadJson(string path)
+    {
+        if (!System.IO.File.Exists(path)) return null;
+        try { return JsonDocument.Parse(System.IO.File.ReadAllText(path)); }
+        catch { return null; }
+    }
+
     static bool StringsEqual(Dictionary<string, string> a, Dictionary<string, string> b)
     {
         if (a.Count != b.Count) return false;
@@ -178,10 +338,19 @@ static class Program
         var langsDir = System.IO.Path.GetFullPath(
             System.IO.Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", "..", "langs"));
         Console.WriteLine("  langs: " + langsDir);
+        // Находка 15 аудита: ключ-сентинел лежал в ПОСТАВЛЯЕМЫХ данных
+        // (langs/ru/ui/common.json, langs/en/ui/common.json) -- тестовая строка
+        // уезжала в релиз и попадала в игру. Сам загрузчик проверяется на фикстуре,
+        // а поставка -- на реальных ключах, которые видны игроку.
+        var sentinelDir = System.IO.Path.GetFullPath(
+            System.IO.Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "testdata"));
+        var packFixture = PackLoader.Load(sentinelDir, "pack_sentinel");
+        Eq(packFixture?.Get("GUI_TEST_PACKLOADER_SENTINEL"), "тест-пакета",
+            "фикстура: русская строка загружена");
         var packRu = PackLoader.Load(langsDir, "ru");
-        Eq(packRu.Get("GUI_TEST_PACKLOADER_SENTINEL"), "тест-пакета", "русская строка загружена");
+        Eq(packRu?.Get("Load"), "Загрузить", "production ru: строка интерфейса загружена");
         var packEn = PackLoader.Load(langsDir, "en");
-        Eq(packEn.Get("GUI_TEST_PACKLOADER_SENTINEL"), "test-pack", "английская строка загружена");
+        Eq(packEn?.Get("Load"), "Load", "production en: строка интерфейса загружена");
 
         Console.WriteLine("GrammarPackLoader (старая vs новая раскладка ru)");
         {
@@ -284,7 +453,7 @@ static class Program
             True(newPack.OverlayValid, "новая раскладка (pack.json) содержит overlay -> OverlayValid=true");
             // installables убран из pack.json (JsonInstallable не имеет strTooltip -- категория
             // была мёртвой, файл лежит в langs/ru/data_archived/), поэтому порог 25.
-            True(newPack.OverlayCategoryToField.Count >= 25,
+            True(newPack.OverlayCategoryToField.Count == 25,
                  "categoryToField: не меньше 25 записей (сейчас " + newPack.OverlayCategoryToField.Count + ")");
             // Состав, а не магическое число: поля добавлялись по ходу проекта
             // (strLookup -- вместе с infoNodes), поэтому замороженный счётчик
@@ -292,7 +461,7 @@ static class Program
             foreach (var requiredField in new[] { "strDesc", "strTitle", "strTooltip", "strNameFriendly", "strArticleBody", "strLookup" })
                 True(newPack.OverlayTranslatableFields.Contains(requiredField),
                      "translatableFields содержит '" + requiredField + "'");
-            True(newPack.OverlayTranslatableFields.Count >= 21,
+            True(newPack.OverlayTranslatableFields.Count == 22,
                  "translatableFields: не меньше 21 (сейчас " + newPack.OverlayTranslatableFields.Count + ")");
         }
 
@@ -727,7 +896,7 @@ static class Program
                             { shipPinyin++; break; }
                     }
                 }
-                True(shipCount >= 229, "ships.json: записей не меньше 229 (сейчас " + shipCount + ")");
+                True(shipCount == 229, "ships.json: ровно 229 записей (сейчас " + shipCount + ")");
                 True(shipCjk == 0, "ships.json: ни в designation/make/model/description нет иероглифов");
                 True(shipDouble == 0, "ships.json: в названиях нет двойных пробелов");
                 True(shipSameMake == 0, "ships.json: model не повторяет make");
@@ -910,7 +1079,7 @@ static class Program
             True(resolver.IsNameParticle("Миссис") && resolver.IsNameParticle("мл.") && resolver.IsNameParticle("фон"),
                  "дефолт/пак: частицы «Миссис», «фон», «Мл.»");
             True(!resolver.IsNameParticle("Спенсер"), "обычное имя частицей не считается");
-            True(resolver.NameParticleCount >= 9, "частиц всего: " + resolver.NameParticleCount);
+            True(resolver.NameParticleCount == 9, "частиц всего ровно 9 (сейчас " + resolver.NameParticleCount + ")");
 
             var testDataDir = System.IO.Path.GetFullPath(
                 System.IO.Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "testdata"));
@@ -960,7 +1129,7 @@ static class Program
                 True(!ruPack.PrepCases.ContainsKey(ambiguous), "prepCases намеренно НЕ содержит двоякий предлог '" + ambiguous + "'");
 
             var prepCases = PrepositionCase.FromPack(ruPack);
-            True(prepCases.Count >= 24, "@-таблица собрана из пака (предлогов: " + prepCases.Count + ")");
+            True(prepCases.Count == 27, "@-таблица собрана из пака (предлогов ровно 27, сейчас " + prepCases.Count + ")");
 
             string alias, caseCode, preposition;
 
@@ -1213,7 +1382,7 @@ static class Program
             var variants = PrepositionVariants.FromPack(ruPack);
 
             // --- фонетические варианты (pack.json -> prepVariants) ---
-            True(variants.Count >= 10, "prepVariants прочитан: не меньше 10 предлогов с вариантами");
+            True(variants.Count == 10, "prepVariants прочитан: ровно 10 предлогов с вариантами (сейчас " + variants.Count + ")");
             string picked;
             string alias, caseCode, preposition;
             True(variants.TryPick("о", "этом", out picked), "[о этом]: вариант найден");
@@ -1257,11 +1426,20 @@ static class Program
                 "codeTemplates: '[us] is done.' -> русская строка (не английский токен)");
             // Полнота: пропущенный ключ = английский текст в игре. Тест ловит такие
             // дыры сразу после правки данных, а не в отладочном прогоне.
-            foreach (var cat in new[] { "interactions", "condowners", "ships", "conditions", "info" })
+            // Находка 5 аудита: раньше сверка шла по зашитой пятёрке категорий из 25,
+            // и дыры в остальных 20 категориях тест не видел вообще.
+            var overlayCategories = new List<string>(ruPack.OverlayCategoryToField.Keys);
+            overlayCategories.Sort(StringComparer.Ordinal);
+            foreach (var cat in overlayCategories)
             {
-                var miss = MissingKeys(
-                    System.IO.Path.Combine(langsDir, "en", "data", cat + ".json"),
-                    System.IO.Path.Combine(langsDir, "ru", "data", cat + ".json"));
+                var catFile = cat.Replace('/', '_') + ".json";
+                var enCat = System.IO.Path.Combine(langsDir, "en", "data", catFile);
+                if (!System.IO.File.Exists(enCat))
+                {
+                    Console.WriteLine("  SKIP полнота (зеркало): " + cat + " -- нет en/data/" + catFile);
+                    continue;
+                }
+                var miss = MissingKeys(enCat, System.IO.Path.Combine(langsDir, "ru", "data", catFile));
                 // В en-зеркале остались записи, которых в текущих данных игры уже нет
                 // (проверка оверлея зовёт их сиротами и блокирует релиз: ACTRefillHelmet*,
                 // CGEncShipPAX2020*, ItmCanisterO2Small*, Halberd Empty). Переводить их
@@ -1273,6 +1451,8 @@ static class Program
                     "ACTRefillHelmetInjectPickup", "ACTRefillHelmetInjectAllow",
                     "CGEncShipPAX2020Intro", "CGEncShipPAX2020Take",
                     "ItmCanisterO2SmallRefill", "ItmCanisterO2SmallInject", "Halberd Empty",
+                    // "plots": заглушки вида TEMP*/ChoiceXYZ живут только в en-зеркале.
+                    "TEMPChoices", "TEMPChoicesDialogue", "ChoiceXYZ",
                 };
                 var real = new List<string>();
                 foreach (var m in miss) if (!stale.Contains(m)) real.Add(m);
@@ -1281,6 +1461,123 @@ static class Program
                 Eq(string.Join(", ", shown), string.Empty,
                     "полнота: data/" + cat + ".json, непереведённых ключей " + real.Count
                     + " (устаревших в зеркале " + (miss.Count - real.Count) + ")");
+            }
+
+            // Находка 5 аудита: сверка только с en-зеркалом пропускала дыры, которых в
+            // зеркале нет (оно заморожено на снимке 14.08.2026 и отстаёт от игры).
+            // Здесь эталон -- сама игра: каждая ванильная запись с переводимым текстом
+            // обязана иметь запись в langs/ru, и каждое объявленное переводимым поле --
+            // значение. Исключения перечислены поимённо, как и stale выше.
+            var vanillaRoot = FindVanillaData(langsDir);
+            if (vanillaRoot == null)
+            {
+                Console.WriteLine("  SKIP полнота (ваниль): установка игры не найдена -- проверка «ru покрывает ваниль» НЕ ВЫПОЛНЕНА");
+            }
+            else
+            {
+                Console.WriteLine("  эталон ванили: " + vanillaRoot);
+                // Поля, которые пак объявляет переводимыми, но игра держит в них
+                // машинные идентификаторы: "$TEMPLATE" в ships.origin и коды моделей
+                // (TU-47, ...) в ships.model -- переводить нечего. Список намеренно
+                // поимённый: новое поле-исключение обязано быть здесь записано.
+                var untranslatedByDesign = new HashSet<string>(StringComparer.Ordinal)
+                {
+                    "ships.model", "ships.origin",
+                };
+                var missingRecords = new List<string>();
+                var missingFields = new List<string>();
+                var brokenFiles = new List<string>();
+                int catsChecked = 0, recordsChecked = 0, tutorialGaps = 0;
+                foreach (var cat in overlayCategories)
+                {
+                    var catFile = cat.Replace('/', '_') + ".json";
+                    var ruCat = System.IO.Path.Combine(langsDir, "ru", "data", catFile);
+                    if (!System.IO.File.Exists(ruCat))
+                    {
+                        // Категория, которой нет ни в переводе, ни в en-зеркале, не
+                        // поставляется вовсе (например attackmodes/shipAttacks).
+                        var enCatFile = System.IO.Path.Combine(langsDir, "en", "data", catFile);
+                        if (!System.IO.File.Exists(enCatFile))
+                        {
+                            Console.WriteLine("  SKIP полнота (ваниль): " + cat + " -- категория не поставляется");
+                            continue;
+                        }
+                        missingRecords.Add(cat + ": нет ru/data/" + catFile);
+                        continue;
+                    }
+                    var vanillaCat = LoadVanillaCategory(vanillaRoot, cat, brokenFiles);
+                    if (vanillaCat.Count == 0)
+                    {
+                        Console.WriteLine("  SKIP полнота (ваниль): " + cat + " -- нет ванильных данных");
+                        continue;
+                    }
+                    JsonDocument rDoc = TryLoadJson(ruCat);
+                    if (rDoc == null)
+                    {
+                        missingRecords.Add(cat + ": ru-файл не разобран");
+                        continue;
+                    }
+                    catsChecked++;
+                    using (rDoc)
+                    {
+                        foreach (var vRec in vanillaCat)
+                        {
+                            var id = vRec.Key;
+                            if (id.StartsWith("_")) continue;              // служебные записи
+                            var rec = vRec.Value;
+                            var need = new List<string>();
+                            foreach (var f in TranslatableFields)
+                            {
+                                string fv;
+                                if (rec.TryGetValue(f, out fv) && !string.IsNullOrWhiteSpace(fv)) need.Add(f);
+                            }
+                            // strTutorialKey не объявлен в контракте pack.json, но это
+                            // ГОТОВЫЙ текст заголовков обучения ("Unpause World", "Get Dressed"),
+                            // который игрок видит по-английски -- считаем отдельно.
+                            string tutorialTitle;
+                            var hasTutorial = rec.TryGetValue("strTutorialKey", out tutorialTitle)
+                                && !string.IsNullOrWhiteSpace(tutorialTitle);
+                            if (need.Count == 0 && !hasTutorial) continue;   // запись без переводимого текста
+                            recordsChecked++;
+                            JsonElement ruRec;
+                            if (!rDoc.RootElement.TryGetProperty(id, out ruRec) || ruRec.ValueKind != JsonValueKind.Object)
+                            {
+                                missingRecords.Add(cat + "/" + id);
+                                continue;
+                            }
+                            if (hasTutorial)
+                            {
+                                JsonElement tutVal;
+                                if (!ruRec.TryGetProperty("strTutorialKey", out tutVal)
+                                    || tutVal.ValueKind != JsonValueKind.String
+                                    || string.IsNullOrWhiteSpace(tutVal.GetString()))
+                                    tutorialGaps++;
+                            }
+                            foreach (var f in need)
+                            {
+                                if (untranslatedByDesign.Contains(cat + "." + f)) continue;
+                                JsonElement rv;
+                                if (ruRec.TryGetProperty(f, out rv) && rv.ValueKind == JsonValueKind.String
+                                    && !string.IsNullOrWhiteSpace(rv.GetString())) continue;
+                                missingFields.Add(cat + "/" + id + "." + f);
+                            }
+                        }
+                    }
+                }
+                Console.WriteLine("  сверено ванильных записей с текстом: " + recordsChecked + " в " + catsChecked + " категориях");
+                if (brokenFiles.Count > 0)
+                    Console.WriteLine("  ванильных файлов не разобрано: " + brokenFiles.Count + " (" + string.Join(", ", brokenFiles.GetRange(0, Math.Min(5, brokenFiles.Count))) + ")");
+                if (tutorialGaps > 0)
+                    Console.WriteLine("  ВНИМАНИЕ: info.strTutorialKey без перевода: " + tutorialGaps
+                        + " -- готовые заголовки обучения видны игроку по-английски (блокирующий гейт: tools/validate_content_overlay.py)");
+                var shownRecs = new List<string>();
+                for (int i = 0; i < missingRecords.Count && i < 8; i++) shownRecs.Add(missingRecords[i]);
+                Eq(string.Join(", ", shownRecs), string.Empty,
+                    "полнота (ваниль): записей без перевода " + missingRecords.Count);
+                var shownFields = new List<string>();
+                for (int i = 0; i < missingFields.Count && i < 8; i++) shownFields.Add(missingFields[i]);
+                Eq(string.Join(", ", shownFields), string.Empty,
+                    "полнота (ваниль): объявленных полей без перевода " + missingFields.Count);
             }
             // «ё» в кратких причастиях в безударной позиции -- орфографическая
             // ошибка («завершёно», «повреждёна»). Мужские формы на «-ён» и
@@ -1338,7 +1635,10 @@ static class Program
             }
             catch (System.Exception yoEx)
             {
-                Console.WriteLine("  пропуск проверки «ё»: " + yoEx.Message);
+                // Находка 12 аудита: тихий catch превращал падение проверки в
+                // строку "пропуск" в логе, и релиз проходил с непроверенной «ё».
+                failed++;
+                Console.WriteLine("  FAIL проверка «ё» упала с исключением: " + yoEx.Message);
             }
             // Аббревиатура в середине фразы: игровой SetCase опускает первую букву,
             // поэтому «ТВ» -> «тВ», «КПК» -> «кПК». Правило -- в ядре, под тестами.
@@ -1354,6 +1654,16 @@ static class Program
                 "регистр: в названии из двух слов первое остаётся аббревиатурой");
             Eq(TextCase.IsAcronymWord("") ? "да" : "нет", "нет",
                 "регистр: пустая строка аббревиатурой не считается");
+            // Находка 11 аудита: сборка строки токенами легко даёт " ТВ", и ведущий
+            // пробел глушил распознавание -- игровой SetCase выдавал "тВ".
+            Eq(TextCase.IsAcronymWord(" ТВ") ? "да" : "нет", "да",
+                "регистр: ведущий пробел не мешает аббревиатуре");
+            Eq(TextCase.IsAcronymWord("ТВ ") ? "да" : "нет", "да",
+                "регистр: хвостовой пробел не мешает аббревиатуре");
+            Eq(TextCase.IsAcronymWord("\tКПК") ? "да" : "нет", "да",
+                "регистр: ведущий таб не мешает аббревиатуре");
+            Eq(TextCase.IsAcronymWord("   ") ? "да" : "нет", "нет",
+                "регистр: строка из пробелов аббревиатурой не считается");
             // «с» + «с/з» + согласная требует «со»: правило из пака, не хардкод.
             Eq(TextNormalizer.ApplyEuphony("иду с своим другом", variants), "иду со своим другом",
                 "текст: 'с своим' -> 'со своим'");
@@ -1362,6 +1672,22 @@ static class Program
             Eq(TextNormalizer.ApplyEuphony("с работы", variants), "с работы", "текст: 'с работы' -- короткая форма верна");
             Eq(TextNormalizer.ApplyEuphony("с собой", variants), "с собой", "текст: исключение 'с собой' не превращается в 'со собой'");
             Eq(TextNormalizer.Normalize("%s", null), "%s", "null-таблица: текст не меняется");
+            // Находка 11 аудита: разделитель после предлога проверялся только как
+            // U+0020, а игра отдаёт и неразрывный пробел -- euphony молча не срабатывала.
+            Eq(TextNormalizer.ApplyEuphony("о\u00A0этом", variants), "об\u00A0этом",
+                "текст: неразрывный пробел -- тоже разделитель для 'об'");
+            Eq(new PrepositionVariant { Default = "о" }.Pick(null), "о",
+                "вариант: null вместо слова даёт форму по умолчанию");
+            Eq(new PrepositionVariant { Default = "о" }.Pick("  "), "о",
+                "вариант: слово из одних пробелов даёт форму по умолчанию");
+            Eq(WrittenVerb.DefaultCase, "acc", "глагол: падеж по умолчанию -- винительный");
+            {
+                var emptyGov = new Dictionary<string, string> { { "успокаивает", "" } };
+                string govCase;
+                True(WrittenVerb.TryResolve("он успокаивает", emptyGov, out govCase),
+                    "глагол: пустая строка управления всё равно разрешается");
+                Eq(govCase, WrittenVerb.DefaultCase, "глагол: пустое управление даёт винительный");
+            }
 
             // --- двоякие предлоги (pack.json -> dualPrepCases) ---
             var prep2 = PrepositionCase.FromPack(ruPack);
@@ -1385,7 +1711,7 @@ static class Program
             Eq(caseCode ?? "<null>", "prep", "[us@в]: без контекста берётся default пака, предлог не считается неизвестным");
 
             // --- числительные (pack.json -> numeralNouns) ---
-            True(ruPack.NumeralNouns.Count >= 20, "numeralNouns прочитан: не меньше 20 слов");
+            True(ruPack.NumeralNouns.Count == 30, "numeralNouns прочитан: ровно 30 слов (сейчас " + ruPack.NumeralNouns.Count + ")");
             Eq(NumeralAgreement.FormIndex(1).ToString(), "0", "число 1 -> форма 'одно'");
             Eq(NumeralAgreement.FormIndex(2).ToString(), "1", "число 2 -> форма 'два-четыре'");
             Eq(NumeralAgreement.FormIndex(4).ToString(), "1", "число 4 -> форма 'два-четыре'");
@@ -1576,7 +1902,7 @@ static class Program
                 True(verbPack.Verbs.ContainsKey(pair[0]), "глагол '" + pair[0] + "' есть в production verbs.json");
                 if (!verbPack.Verbs.ContainsKey(pair[0])) continue;
                 var vb = verbPack.Verbs[pair[0]].Present;
-                True(vb != null && vb.Length >= 6, "глагол '" + pair[0] + "': шесть форм настоящего времени");
+                True(vb != null && vb.Length == 6, "глагол '" + pair[0] + "': ровно шесть форм настоящего времени");
                 Eq(vb != null && vb.Length > 2 ? vb[2] : "<null>", pair[1], "глагол '" + pair[0] + "': 3-е лицо ед. числа");
             }
         }

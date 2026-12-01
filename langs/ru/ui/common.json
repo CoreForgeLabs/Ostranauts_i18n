@@ -2,7 +2,6 @@
   "strName": "Game Strings",
   "strLanguage": "Russian",
   "dict": {
-    "GUI_TEST_PACKLOADER_SENTINEL": "тест-пакета",
     "GUI_SLICE_TEST": "ПРОВЕРКА_ПРЕФАБА",
     "GUI_ASSET_SLICE_TEST": "ПРОВЕРКА_АССЕТА"
   }

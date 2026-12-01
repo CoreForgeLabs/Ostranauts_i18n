@@ -95,7 +95,7 @@
   },
   "PLOTChoiceFanBreakoutTeam01": {
     "strTitle": "Болтовня о спорте",
-    "strDesc": "[us] [smiles] в сторону [them] и [us-welcomes] болтовню о спорте."
+    "strDesc": "[us] [smiles] в сторону [them] и поддерживаете болтовню о спорте."
   },
   "PLOTChoiceFanBreakoutTeam01Reply": {
     "strTitle": "Обсудить команды «Прорыва»",
@@ -123,7 +123,7 @@
   },
   "PLOTChoiceFanSmokes01": {
     "strTitle": "Болтовня о сигаретах",
-    "strDesc": "[us] [gives] [them] своё внимание и [us-welcomes] болтовню о марках сигарет."
+    "strDesc": "[us] [gives] [them] [us-pos] внимание и поддерживаете болтовню о марках сигарет."
   },
   "PLOTChoiceFanSmokes01Reply": {
     "strTitle": "Обсудить марки сигарет",
@@ -211,10 +211,10 @@
     "strDesc": "[them] больше не предлагает [us] никаких вариантов."
   },
   "PLOTChoiceFanBreakoutTeamStartTrigger": {
-    "strDesc": "[them] жестикулирует в сторону [us]. Похоже, [them-subj] [them-wants] поболтать."
+    "strDesc": "[them] жестикулирует в сторону [us]. Похоже, [them-subj] [wants] поболтать."
   },
   "PLOTChoiceFanSmokesStartTrigger": {
-    "strDesc": "[them] [gestures] в сторону [us]. Похоже, [them-subj] [them-wants] поболтать."
+    "strDesc": "[them] [gestures] в сторону [us]. Похоже, [them-subj] [wants] поболтать."
   },
   "PLOTChoiceFanSmokes01Trigger": {
     "strDesc": "[them] [asks] [us], какие сигареты лучше: Sungura Viceroys или «Дамасская роза»? Извечное соперничество вновь даёт о себе знать."
@@ -247,7 +247,7 @@
   },
   "PLOTWrongfullyAccusedBreakerBEGTurnInTrigger": {
     "strTitle": "Довести до конца",
-    "strDesc": "[3rd] согласил[3rd-ends]ся на время оставить [them-acc] в покое, но настаивает: [3rd-subj] подозревает, что [them] всё-таки связан[them-ends] с контрабандой."
+    "strDesc": "[3rd] согласи[3rd-endsrefl] на время оставить [them-acc] в покое, но настаивает: [3rd-subj] подозревает, что [them] всё-таки связан[them-ends] с контрабандой."
   },
   "PLOTWrongfullyAccusedManagerBEGStartTrigger": {
     "strTitle": "Звонок",
@@ -255,7 +255,7 @@
   },
   "PLOTWrongfullyAccusedManagerBEGTargetTrigger": {
     "strTitle": "Расспросить",
-    "strDesc": "[them] нервничает. [them-subj] [says], что коллега из Айотимивы по имени [3rd] несправедливо обвиняет [them-obj] в организации враждебного поглощения отдела переработки пищи. [them] просит [us-obj] напугать [3rd-obj] так, чтобы [3rd] отказал[3rd-ends]ся от своего замысла."
+    "strDesc": "[them] нервничает. [them-subj] [says], что коллега из Айотимивы по имени [3rd] несправедливо обвиняет [them-obj] в организации враждебного поглощения отдела переработки пищи. [them] просит [us-obj] напугать [3rd-obj] так, чтобы [3rd] отказа[3rd-endsrefl] от своего замысла."
   },
   "PLOTWrongfullyAccusedManagerBEGTurnInTrigger": {
     "strTitle": "Довести до конца",
@@ -283,7 +283,7 @@
   },
   "PLOTWrongfullyAccusedCrimBEGTurnInTrigger": {
     "strTitle": "Довести до конца",
-    "strDesc": "[3rd] поддал[3rd-ends]ся давлению. [3rd-subj] [agrees] отозвать расследование против [them-gen], но настаивает, что дело сложнее, чем кажется."
+    "strDesc": "[3rd] подда[3rd-endsrefl] давлению. [3rd-subj] [agrees] отозвать расследование против [them-gen], но настаивает, что дело сложнее, чем кажется."
   },
   "PLOTWrongfullyAccusedCrimMIDTargetTrigger": {
     "strTitle": "Расспросить",
@@ -295,10 +295,10 @@
   },
   "PLOTWrongfullyAccusedPrisonerCellmateBEGTargetTrigger": {
     "strTitle": "Расспросить",
-    "strDesc": "[them] плохо выглядит: в синяках и порезах, растрёпан[them-ends]. [them-subj] [says], что высокомерный сотрудник AyoSec по имени [3rd] взял[3rd-ends] [them-obj] на прицел и настаивает, будто [them] вернул[them-ends]ся к прежней криминальной жизни. [3rd] [says], что приставания не прекратятся, пока [them] не заплатит «плату за защиту», которая всё растёт. [them] просит [us-obj] поговорить с копом и вправить ему мозги любым способом."
+    "strDesc": "[them] плохо выглядит: в синяках и порезах, растрёпан[them-ends]. [them-subj] [says], что высокомерный сотрудник AyoSec по имени [3rd] взял[3rd-ends] [them-obj] на прицел и настаивает, будто [them] верну[them-endsrefl] к прежней криминальной жизни. [3rd] [says], что приставания не прекратятся, пока [them] не заплатит «плату за защиту», которая всё растёт. [them] просит [us-obj] поговорить с копом и вправить ему мозги любым способом."
   },
   "PLOTWrongfullyAccusedPrisonerCellmateBEGTurnInTrigger": {
     "strTitle": "Довести до конца",
-    "strDesc": "[3rd] поддал[3rd-ends]ся давлению. [3rd-subj] [agrees] перестать требовать деньги с [them-gen], но продолжает настаивать, что [them] связан[them-ends] с криминальными сетями из прошлого."
+    "strDesc": "[3rd] подда[3rd-endsrefl] давлению. [3rd-subj] [agrees] перестать требовать деньги с [them-gen], но продолжает настаивать, что [them] связан[them-ends] с криминальными сетями из прошлого."
   }
 }

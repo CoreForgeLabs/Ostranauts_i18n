@@ -321,6 +321,14 @@ namespace OstraI18n
                 var idx = (ent.CondOwner == null && string.Equals(subjectAlias, "us", StringComparison.Ordinal))
                     ? (int)GrammarUtils.PronounInflection.Second
                     : (int)ent.InflectionIndex;
+                // Склейка "[them-has]"/"[us-asks]": лицо берём по алиасу из самого токена.
+                // Для "them"/"3rd" ставим First -- ThirdPersonFallback ниже превратит его
+                // в 3-е лицо с родом владельца (как для любого не-"us" алиаса).
+                var fusedAlias = FusedVerbAlias(tokenData);
+                if (fusedAlias != null)
+                    idx = string.Equals(fusedAlias, "us", StringComparison.Ordinal)
+                        ? (int)GrammarUtils.PronounInflection.Second
+                        : (int)GrammarUtils.PronounInflection.First;
                 idx = ThirdPersonFallback(subjectAlias, ent, idx);
 
                 var form = "";
@@ -454,6 +462,31 @@ namespace OstraI18n
         // автором шаблона, и трогать его нельзя ("[them-has] ли [them-subj]" ->
         // "имеет ли она", а не "имеете").
         private static bool bareVerbToken;
+
+        // Склейка "[алиас-глагол]" ("[them-has]", "[us-asks]"): ваниль разбирает её как
+        // alias + verb, и лицо глагола тогда берётся из InflectionIndex алиаса. У "them"
+        // это значение зависит от того, успел ли ранее по строке пройти "[them-subj]":
+        // во фразах "[them-has] ли [them-subj]" выходило «имеете ли она» (2-е лицо),
+        // хотя соседний "[them-subj] [them-needs]" даёт верное «она нуждается».
+        // Поэтому лицо склейки определяем по алиасу из самого токена (tokenData.args),
+        // а не по InflectionIndex. Статический флаг тут не годится: ваниль вызывает
+        // PrepareToken для всех токенов строки, а output-колбэки -- отдельным проходом
+        // после них, поэтому флаг успевал бы перезаписаться следующим токеном.
+        private static string FusedVerbAlias(TokenData t)
+        {
+            try
+            {
+                var args = t.args;
+                if (args == null || args.Count != 2) return null;
+                if (DataHandler.dictVerbs == null || !DataHandler.dictVerbs.ContainsKey(args[1])) return null;
+                var who = args[0];
+                if (string.Equals(who, "us", StringComparison.Ordinal)
+                    || string.Equals(who, "them", StringComparison.Ordinal)
+                    || string.Equals(who, "3rd", StringComparison.Ordinal)) return who;
+            }
+            catch { }
+            return null;
+        }
 
         private static string lastSubjectAlias;
         private static int lastSubjectOutputLen = -1;
