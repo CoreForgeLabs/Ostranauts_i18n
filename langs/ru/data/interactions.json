@@ -225,7 +225,7 @@
     "strTooltip": "Закрывает дверь. Внимание: атмосферные условия по ту сторону могут значительно отличаться!"
   },
   "ACTHatch01CloseAllow": {
-    "strDesc": "[us] закрывается.",
+    "strDesc": "[us] [closes].",
     "strTooltip": "Закрывает дверь. Внимание: атмосферные условия по ту сторону могут значительно отличаться!"
   },
   "ACTHatchOpenStart": {
@@ -234,7 +234,7 @@
     "strTooltip": "Открывает дверь. Внимание: атмосферные условия по ту сторону могут значительно отличаться!"
   },
   "ACTHatch01OpenAllow": {
-    "strDesc": "[us] открывается.",
+    "strDesc": "[us] [opens].",
     "strTooltip": "Открывает дверь. Внимание: атмосферные условия по ту сторону могут значительно отличаться!"
   },
   "ACTInstallNoSparksTEMP": {
@@ -753,7 +753,7 @@
     "strDesc": "[us] снова [starts] работать, и [them] в последний момент [places] свою флягу в гнездо."
   },
   "BreakPermanently": {
-    "strDesc": "Что-то внутри [us] жалобно хрустит, давая понять, что [us] теперь сломан окончательно и быстрому ремонту не подлежит."
+    "strDesc": "Что-то внутри [us-gen] жалобно хрустит, давая понять, что [us] теперь сломан окончательно и быстрому ремонту не подлежит."
   },
   "SOCOfferHelp": {
     "strTitle": "Предложить помощь",
@@ -1186,7 +1186,7 @@
   },
   "HackRobotReboot": {
     "strTitle": "Перезагрузка",
-    "strDesc": "[us] перезагружается."
+    "strDesc": "[us] перезагружаете."
   },
   "HackRobotRebootEnd": {
     "strTitle": "Проверка прошивки",
@@ -1577,7 +1577,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSArcadeGame01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSAntenna01Destroy": {
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
@@ -1748,7 +1748,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSChairStrap01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSChargerBattDrill01Damage": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -2499,10 +2499,10 @@
     "strDesc": "[us] [attempts] выстрелить в [them-acc]."
   },
   "MSTerminal01OffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSTerminal01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSToolBox01Dmg": {
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
@@ -2529,16 +2529,16 @@
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
   },
   "MSTowingBrace01OffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSTowingBrace01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSTowingBrace01OffSecuredAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSTowingBrace01OnSecuredAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSTransponder01Destroy": {
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
@@ -2550,10 +2550,10 @@
     "strDesc": "[us] [is] поврежден[us-endsadj]."
   },
   "MSTransponder01SwitchOffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSTransponder01SwitchOnAllow": {
-    "strDesc": "[us] [switches] включается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSTreadmill01Damage": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -2565,10 +2565,10 @@
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
   },
   "MSTreadmill01OffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSTreadmill01OnAllow": {
-    "strDesc": "[us] [powers] включается."
+    "strDesc": "[us] [powers] питание."
   },
   "MSTV01Destroy": {
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
@@ -2577,10 +2577,10 @@
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
   },
   "MSTV01SwitchOffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSTV01SwitchOnAllow": {
-    "strDesc": "[us] [powers] включается."
+    "strDesc": "[us] [powers] питание."
   },
   "MSVent01Dmg": {
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
@@ -2617,10 +2617,10 @@
     "strDesc": "[us] [opens]."
   },
   "MSVent02OffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSVent02OnAllow": {
-    "strDesc": "[us] [powers] включается."
+    "strDesc": "[us] [powers] питание."
   },
   "MSWall1x1Destroy": {
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
@@ -2668,10 +2668,10 @@
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
   },
   "MSWorkLampSwitchOffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSWorkLampSwitchOnAllow": {
-    "strDesc": "[us] [switches] включается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSCigStub": {
     "strDesc": "[us] [is] преврати[us-endsrefl] в окурок."
@@ -2686,10 +2686,10 @@
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
   },
   "MSStabilizerActive01SwitchOffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSStabilizerActive01SwitchOnAllow": {
-    "strDesc": "[us] [switches] включается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSDestroyDrillMining01": {
     "strDesc": "[us] уничтожен."
@@ -2761,7 +2761,7 @@
     "strDesc": "[us] уничтожен."
   },
   "MSExplosionDestroy": {
-    "strDesc": "[us] рассеивается."
+    "strDesc": "Обломки рассеиваются."
   },
   "MSExplosionSmall": {
     "strDesc": "[us] взрывается"
@@ -3127,7 +3127,7 @@
   },
   "PLGAutoClose": {
     "strTitle": "Автозакрытие",
-    "strDesc": "[us] автоматически закрывается."
+    "strDesc": "[us] включаете автозакрытие."
   },
   "PLGBartend": {
     "strTitle": "Работа барменом",
@@ -3527,7 +3527,7 @@
   },
   "PLOT_Messenger_Offer": {
     "strTitle": "Спросить о карьерной проблеме",
-    "strDesc": "[us] [asks] [them], какая помощь [them-subj] [them-needs] для решения своей проблемы."
+    "strDesc": "[us] [asks] [them], какая помощь нужна [them-dat] для решения своей проблемы."
   },
   "PLOT_Messenger_OfferReply": {
     "strTitle": "Предложение",
@@ -3717,7 +3717,7 @@
   },
   "PLOT_Messenger02_OfferReply": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [explains], что карьера процветает с тех пор, как [them] помог. К сожалению, успех привлёк завистливых соперников, худший из которых — [3rd].\n[us-subj] [wants], чтобы [them] заставил [3rd] отступить, используя слова или страх, если потребуется."
+    "strDesc": "[us] [explains], что карьера процветает с тех пор, как [them] помогает. К сожалению, успех привлёк завистливых соперников, худший из которых — [3rd].\n[us-subj] [wants], чтобы [them] заставил[them-ends] [3rd] отступить, используя слова или страх, если потребуется."
   },
   "PLOT_Messenger02_OfferTrigger": {
     "strTitle": "Триггер для этапа предложения курьера",
@@ -3950,7 +3950,7 @@
   },
   "SOCWitnessCancel": {
     "strTitle": "Свидетель передумал",
-    "strDesc": "[them] заметил, как [us] [makes] что-то с [3rd-ins], и остановился."
+    "strDesc": "[them] заметил[them-ends], как [us] [makes] что-то с [3rd-ins], и остановил[them-ends]ся."
   },
   "SOCKiss": {
     "strTitle": "Поцеловать",
@@ -3990,7 +3990,7 @@
   },
   "STKFollow_Intro_Allow_Enemy": {
     "strTitle": "Согласиться обсудить следование за врагом",
-    "strDesc": "[us] отшатывается и спрашивает, с чего бы это им вообще куда-то идти с вами."
+    "strDesc": "[us] отшатываетесь и спрашивает, с чего бы это им вообще куда-то идти с вами."
   },
   "STKFollow_Intro_Allow_Criminal": {
     "strTitle": "Согласиться обсудить следование за преступником",
@@ -3998,7 +3998,7 @@
   },
   "STKFollow_Intro_Allow_HygieneBad": {
     "strTitle": "Согласиться обсудить следование за грязнулей",
-    "strDesc": "[us] отшатывается от [them-gen] и спрашивает, с чего бы это им следовать за таким грязнулей."
+    "strDesc": "[us] отшатываетесь от [them-gen] и спрашивает, с чего бы это им следовать за таким грязнулей."
   },
   "STKFollow_Intro_Allow_PhysioBad": {
     "strTitle": "Согласиться обсудить следование за раненым",
@@ -4050,7 +4050,7 @@
   },
   "STK_SOCFollowCommandAllowSecurity": {
     "strTitle": "Согласиться последовать",
-    "strDesc": "[us] соглашается последовать за [them-ins]."
+    "strDesc": "[us] [agrees] последовать за [them-ins]."
   },
   "STKFollow_Gambit_Security_Fail_Soft": {
     "strTitle": "Пока отказаться следовать",
@@ -4074,7 +4074,7 @@
   },
   "STK_SOCFollowCommandAllowAutonomy": {
     "strTitle": "Согласиться последовать",
-    "strDesc": "[us] соглашается последовать за [them-ins]."
+    "strDesc": "[us] [agrees] последовать за [them-ins]."
   },
   "STKFollow_Gambit_Autonomy_Fail_Soft": {
     "strTitle": "Пока отказаться следовать",
@@ -4098,7 +4098,7 @@
   },
   "STKTemplate_Intro": {
     "strTitle": "Обсудить услуги",
-    "strDesc": "[us] здоровается с [them-ins]: можем мы поговорить об услугах?"
+    "strDesc": "[us] здороваетесь с [them-ins]: можем мы поговорить об услугах?"
   },
   "STKTemplate_Intro_Allow_Divider": {
     "strTitle": "-",
@@ -4982,7 +4982,7 @@
   },
   "PLOTChoices01ClearTrigger": {
     "strTitle": "Триггер бита выбора 01a",
-    "strDesc": "[us] движется дальше, сделав выбор."
+    "strDesc": "[us] движетесь дальше, сделав выбор."
   },
   "PLOTChoices02aTrigger": {
     "strTitle": "Триггер бита выбора 2a",
@@ -5668,10 +5668,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSShipWeaponMissileLauncher01OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSShipWeaponMissileLauncher01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSShipWeaponMissileLauncher02Damage": {
     "strDesc": "[us] повреждён."
@@ -5686,10 +5686,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSShipWeaponMissileLauncher02OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSShipWeaponMissileLauncher02OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "PLGAIReportCrimeMVOLThreat": {
     "strTitle": "Сообщить о преступлении",
@@ -5880,7 +5880,7 @@
     "strDesc": "[us] [is] поврежден[us-endsadj]."
   },
   "MSDockSys03AutoCloseAllow": {
-    "strDesc": "[us] автоматически закрывается."
+    "strDesc": "[us] включаете автозакрытие."
   },
   "MSDockSys03CloseAllow": {
     "strDesc": "[us] [closes]."
@@ -5919,7 +5919,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSSensorRadar02OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSShipCladding01Damage": {
     "strDesc": "[us] повреждён."
@@ -5949,10 +5949,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSShipWeaponPDC01OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSShipWeaponPDC01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSShipWeaponPDC02Damage": {
     "strDesc": "[us] повреждён."
@@ -6159,10 +6159,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSShipWeaponMissileLauncher03OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSShipWeaponMissileLauncher03OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSVent03Dmg": {
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
@@ -7381,7 +7381,7 @@
   },
   "SeekSleepSimpleLieDownMedical": {
     "strTitle": "Попытка отдохнуть и восстановиться",
-    "strDesc": "[us] [lies] ложится, чтобы восстановиться на [them-acc].",
+    "strDesc": "[us] [lies], чтобы восстановиться на [them-acc].",
     "strTooltip": "Пытается поспать здесь."
   },
   "ACTActivateDroneDecoy": {
@@ -7483,7 +7483,7 @@
   },
   "Unconscious": {
     "strTitle": "Без сознания",
-    "strDesc": "[us] [goes] обмякает."
+    "strDesc": "[us] обмякаете."
   },
   "Undraft": {
     "strTitle": "Освободить",
@@ -7495,7 +7495,7 @@
   },
   "Wait": {
     "strTitle": "Ждать",
-    "strDesc": "[us] [is] немного ждёт."
+    "strDesc": "[us] немного ждёте."
   },
   "QuickWait": {
     "strTitle": "Ждать",
@@ -8603,15 +8603,15 @@
   },
   "PLOT_VLAFetch05_OfferTrigger": {
     "strTitle": "Триггер события предложения сбора для VLA",
-    "strDesc": "[us-dat] нужно принести [them] файл данных ОС дрона."
+    "strDesc": "[us-dat] нужно принести [them-dat] файл данных ОС дрона."
   },
   "PLOT_VLAFetch05_Deliver": {
     "strTitle": "Доставить ОС дрона",
-    "strDesc": "[us] [gives] [them] файл данных ОС дрона."
+    "strDesc": "[us] [gives] [them-dat] файл данных ОС дрона."
   },
   "PLOT_VLAFetch05_DeliverAllow01": {
     "strTitle": "Доставить ОС дрона",
-    "strDesc": "[us] [gives] [them] файл данных ОС дрона."
+    "strDesc": "[us] [gives] [them-dat] файл данных ОС дрона."
   },
   "PLOT_VLAFetch05_DeliverReply": {
     "strTitle": "Спасибо",
@@ -9951,11 +9951,11 @@
   },
   "JOBMVPCourierTestSetupClient00": {
     "strTitle": "КУРЬЕР",
-    "strDesc": "[us] [seeks] безопасную и быструю доставку [itm] [them], который в настоящее время находится на [them-shipfriendly]. [them] нуждается в данном предмете [txt1]."
+    "strDesc": "[us] [seeks] безопасную и быструю доставку [itm] для [them-gen], который в настоящее время находится на [them-shipfriendly]. [them-dat] нужен этот предмет [txt1]."
   },
   "JOBMVPCourierTestSetupClientLocker": {
     "strTitle": "КУРЬЕР",
-    "strDesc": "[us] [seeks] безопасную и быструю доставку [itm] [them], который нуждается в данном предмете [txt1]."
+    "strDesc": "[us] [seeks] безопасную и быструю доставку [itm] для [them-gen], которому нужен этот предмет [txt1]."
   },
   "JOBMVPPowerItemSetupClientLocker": {
     "strTitle": "ДОСТАВКА ЧУВСТВИТЕЛЬНОГО ПРЕДМЕТА (ЭНЕРГИЯ, ТЕМП.)",
@@ -10955,11 +10955,11 @@
   },
   "PLOT_MessengerCorp_Offer": {
     "strTitle": "Спросить о корпоративных проблемах",
-    "strDesc": "[us] [asks] [them], какая помощь [them-subj] [them-needs] для решения своих проблем с корпорацией."
+    "strDesc": "[us] [asks] [them], какая помощь нужна [them-dat] для решения своих проблем с корпорацией."
   },
   "PLOT_MessengerCorp_OfferReply": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [explains] проблемы, с которыми [us-contractIs] сталкивается с местной корпорацией, и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
+    "strDesc": "[us] [explains] проблемы во взаимодействии с местной корпорацией, с которыми [us-subj] сталкиваетесь, и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
   },
   "PLOT_MessengerCorp_OfferReply01": {
     "strTitle": "Предложение",
@@ -10991,7 +10991,7 @@
   },
   "PLOT_MessengerCorp_OfferReply08": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [is.aux] собрать доказательства этических проблем в трудовой практике местной корпорации и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
+    "strDesc": "[us] [wants] собрать доказательства этических проблем в трудовой практике местной корпорации и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
   },
   "PLOT_MessengerCorp_OfferReply09": {
     "strTitle": "Предложение",
@@ -11161,7 +11161,7 @@
   },
   "PLOT_MessengerFamily_Offer": {
     "strTitle": "Спросить о семейных проблемах",
-    "strDesc": "[us] [asks] [them], какая помощь [them-subj] [them-needs] для решения своих семейных проблем."
+    "strDesc": "[us] [asks] [them], какая помощь нужна [them-dat] для решения своих семейных проблем."
   },
   "PLOT_MessengerFamily_OfferReply": {
     "strTitle": "Предложение",
@@ -11205,7 +11205,7 @@
   },
   "PLOT_MessengerFamily_OfferReply10": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [is] отчаянно нуждается в консультировании по вопросам отношений для урегулирования семейных разногласий и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
+    "strDesc": "[us] отчаянно [needs] в консультировании по вопросам отношений для урегулирования семейных разногласий и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
   },
   "PLOT_MessengerFamily_OfferReply11": {
     "strTitle": "Предложение",
@@ -11351,7 +11351,7 @@
   },
   "PLOT_MessengerLegal_Offer": {
     "strTitle": "Спросить о юридических проблемах",
-    "strDesc": "[us] [asks] [them], какая помощь [them-subj] [them-needs] для своих проблем."
+    "strDesc": "[us] [asks] [them], какая помощь нужна [them-dat] для своих проблем."
   },
   "PLOT_MessengerLegal_OfferReply": {
     "strTitle": "Предложение",
@@ -11391,7 +11391,7 @@
   },
   "PLOT_MessengerLegal_OfferReply09": {
     "strTitle": "Предложение",
-    "strDesc": "[us-obj] судят за клевету, и [us-subj] считает, что ситуация вышла из-под контроля. [us-subj] [asks] [them-obj] поговорить с офицером [3rd] о поиске более чистого урегулирования."
+    "strDesc": "[us-obj] судят за клевету, и [us-subj] [thinks], что ситуация вышла из-под контроля. [us-subj] [asks] [them-obj] поговорить с офицером [3rd] о поиске более чистого урегулирования."
   },
   "PLOT_MessengerLegal_OfferReply10": {
     "strTitle": "Предложение",
@@ -12606,7 +12606,7 @@
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
   },
   "MSDestroyCanister": {
-    "strDesc": "[us] уничтожается."
+    "strDesc": "Цель уничтожена."
   },
   "MSDestroyMech": {
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
@@ -12750,7 +12750,7 @@
     "strDesc": "[us] [is] поврежден[us-endsadj]."
   },
   "MSDockSysAutoCloseAllow": {
-    "strDesc": "[us] автоматически закрывается."
+    "strDesc": "[us] включаете автозакрытие."
   },
   "MSDockSysCloseAllow": {
     "strDesc": "[us] [closes]."
@@ -12777,7 +12777,7 @@
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
   },
   "MSDoor01ClosedLockedPowerupAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSDoor01ClosedLockedShutdownAllow": {
     "strDesc": "[us] [switches]."
@@ -12810,7 +12810,7 @@
     "strDesc": "[us] [powers] up."
   },
   "MSDoor01OpenOnAutoCloseAllow": {
-    "strDesc": "[us] автоматически закрывается."
+    "strDesc": "[us] включаете автозакрытие."
   },
   "MSDoor01OpenOnCloseAllow": {
     "strDesc": "[us] [closes]."
@@ -12998,7 +12998,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSFusionCorePump01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSFusionCryoPump01Damage": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -13016,7 +13016,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSFusionCryoPump01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSFusionFieldCoils01Damage": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -13034,7 +13034,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSFusionFieldCoils01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSFusionFuelRegulator01Damage": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -13052,7 +13052,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSFusionFuelRegulator01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSFusionLaserArray01Damage": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -13070,13 +13070,13 @@
     "strDesc": "[us] [switches]."
   },
   "MSFusionLaserArray01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSFusionMHDGenerator01OffAllow": {
     "strDesc": "[us] [switches]."
   },
   "MSFusionMHDGenerator01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSFusionMHDGenerator01Damage": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -13106,7 +13106,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSFusionPelletFeeder01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSHeater01Damage": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -13124,7 +13124,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSHeater01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSHeavyLiftRotor01Dmg": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -13297,7 +13297,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSRCSCluster01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSRCSDistro01Damage": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -13315,7 +13315,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSRCSDistro01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSRCSDistro02Damage": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -13333,7 +13333,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSRCSDistro02OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSReactor02SwitchBattAllow": {
     "strDesc": "[us] [switches] шину питания на аккумулятор."
@@ -13396,7 +13396,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSSignNeon01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSSignNeon01Destroy": {
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
@@ -13435,7 +13435,7 @@
     "strDesc": "[us] [switches]."
   },
   "MSStrengthTrainer01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSSwitch01Damage": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -13904,7 +13904,7 @@
     "strDesc": "[us] [spends] много времени у [them-gen], прихорашиваясь и улучшая свой внешний вид."
   },
   "FFWDEventTendingAppearanceUgly": {
-    "strDesc": "[us] погружается в ненависть к себе у [them-gen], критикуя свою внешность."
+    "strDesc": "[us] погружаетесь в ненависть к себе у [them-gen], критикуя свою внешность."
   },
   "FFWDEventTemperate": {
     "strDesc": "[us] [resists] соблазну насладиться маленькой слабостью."
@@ -13966,15 +13966,15 @@
   },
   "SOCTradeFixerConvoCharmSuccumbMan": {
     "strTitle": "Поддаться очарованию",
-    "strDesc": "[us] [puts] суровое выражение лица, но видно, что [us-subj] [blushes]. [us-subj] [keeps] свою собственную руку там, где она есть, и [tells] [them], что чёрный рынок открыт для [them-obj], когда [them-subj] [needs] в нем нужду."
+    "strDesc": "[us] [puts] суровое выражение лица, но видно, что [us-subj] [blushes]. [us-subj] [keeps] свою собственную руку там, где она есть, и [tells] [them], что чёрный рынок открыт для [them-obj], когда [them-dat] нужен «друг»."
   },
   "SOCTradeFixerConvoCharmSuccumbWoman": {
     "strTitle": "Поддаться очарованию",
-    "strDesc": "[us] [puts] суровое выражение лица, но видно, что [us-subj] [blushes]. [us-subj] [keeps] свою собственную руку там, где она есть, и [tells] [them], что чёрный рынок открыт для [them-obj], когда [them-subj] [needs] в нем нужду."
+    "strDesc": "[us] [puts] суровое выражение лица, но видно, что [us-subj] [blushes]. [us-subj] [keeps] свою собственную руку там, где она есть, и [tells] [them], что чёрный рынок открыт для [them-obj], когда [them-dat] нужен «друг»."
   },
   "SOCTradeFixerConvoCharmSuccumbNB": {
     "strTitle": "Поддаться очарованию",
-    "strDesc": "[us] [puts] суровое выражение лица, но видно, что [us-subj] [blushes]. [us-subj] [keeps] свою собственную руку там, где она есть, и [tells] [them], что чёрный рынок открыт для [them-obj], когда [them-subj] [needs] в нем нужду."
+    "strDesc": "[us] [puts] суровое выражение лица, но видно, что [us-subj] [blushes]. [us-subj] [keeps] свою собственную руку там, где она есть, и [tells] [them], что чёрный рынок открыт для [them-obj], когда [them-dat] нужен «друг»."
   },
   "SOCTradeFixerConvoPrivacyFail": {
     "strTitle": "Послать их подальше",
@@ -15446,7 +15446,7 @@
   },
   "ACTWitnessCancel": {
     "strTitle": "Отмена свидетеля",
-    "strDesc": "[them] видел, как [us] что-то [makes] с [3rd-ins], и остановился."
+    "strDesc": "[them] видел[them-ends], как [us] что-то [makes] с [3rd-ins], и остановил[them-ends]ся."
   },
   "SOCBegMercy": {
     "strTitle": "Молить о пощаде",
@@ -17372,10 +17372,10 @@
     "strDesc": "[us] [switches] на зелёный."
   },
   "MSAlarmSmokeSwitchOffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSAlarmSmokeSwitchOnAllow": {
-    "strDesc": "[us] [switches] включается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSAlarmSmokeSwitchRedAllow": {
     "strTitle": "Тревога: Дым",
@@ -17447,10 +17447,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSSensorEOIR01OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSSensorEOIR01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSSensorIR01Damage": {
     "strDesc": "[us] повреждён."
@@ -17465,10 +17465,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSSensorIR01OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSSensorIR01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSSensorIR02Damage": {
     "strDesc": "[us] повреждён."
@@ -17483,7 +17483,7 @@
     "strDesc": "[us] уничтожен."
   },
   "MSSensorIR02OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "ENCMemoryChildhood": {
     "strTitle": "Настигнуты воспоминанием о детстве",
@@ -17542,7 +17542,7 @@
     "strDesc": "Тяжёлое воспоминание снова возвращается к вам без приглашения. Вы можете подавить его, получив краткую передышку от страха, который оно вызывает. Или вы можете проделать трудную работу по его проработке, всколыхнув тяжёлые эмоции в настоящем в надежде, что это приведёт к устойчивому росту в будущем."
   },
   "MSSensorIR02OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSSensorOptical01Damage": {
     "strDesc": "[us] повреждён."
@@ -17557,10 +17557,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSSensorOptical01OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSSensorOptical01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSSensorLidar01Damage": {
     "strDesc": "[us] повреждён."
@@ -17575,10 +17575,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSSensorLidar01OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSSensorLidar01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSSensorLidar02Damage": {
     "strDesc": "[us] повреждён."
@@ -17630,10 +17630,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSSensorEM01OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSSensorEM01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSSensorEM02Damage": {
     "strDesc": "[us] повреждён."
@@ -17648,10 +17648,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSSensorEM02OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSSensorEM02OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSSensorEOIR01Damage": {
     "strDesc": "[us] повреждён."
@@ -17672,10 +17672,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSShipWeaponMassThrower02OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSShipWeaponMassThrower02OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSShipWeaponMassThrower03Damage": {
     "strDesc": "[us] повреждён."
@@ -17690,10 +17690,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSShipWeaponMassThrower03OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSShipWeaponMassThrower03OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSShipWeaponDecoyLauncher01Damage": {
     "strDesc": "[us] повреждён."
@@ -17739,10 +17739,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSSensorLidar02OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSSensorLidar02OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSSensorRadar01Damage": {
     "strDesc": "[us] повреждён."
@@ -17757,10 +17757,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSSensorRadar01OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSSensorRadar01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSSensorRadar02Damage": {
     "strDesc": "[us] повреждён."
@@ -17775,16 +17775,16 @@
     "strDesc": "[us] уничтожен."
   },
   "MSSensorRadar02OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSShipWeaponPDC02LooseDestroy": {
     "strDesc": "[us] уничтожен."
   },
   "MSShipWeaponPDC02OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSShipWeaponPDC02OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSShipWeaponPDC03Damage": {
     "strDesc": "[us] повреждён."
@@ -17799,10 +17799,10 @@
     "strDesc": "[us] уничтожен."
   },
   "MSShipWeaponPDC03OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSShipWeaponPDC03OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSShipWeaponMassThrower01Damage": {
     "strDesc": "[us] повреждён."
@@ -17817,19 +17817,19 @@
     "strDesc": "[us] уничтожен."
   },
   "MSShipWeaponMassThrower01OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSShipWeaponMassThrower01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSShipWeaponDecoyLauncher01LooseDestroy": {
     "strDesc": "[us] уничтожен."
   },
   "MSShipWeaponDecoyLauncher01OffAllow": {
-    "strDesc": "[us] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSShipWeaponDecoyLauncher01OnAllow": {
-    "strDesc": "[us] включается."
+    "strDesc": "[us] включаете питание."
   },
   "MSShipWeaponMissileLauncher01Damage": {
     "strDesc": "[us] повреждён."
@@ -18067,7 +18067,7 @@
   },
   "Plot_Snitch_Mojave_Offer_Reply_GalCon_Push": {
     "strTitle": "Настаивать на лояльности Синьхуа",
-    "strDesc": "[us] соглашается и говорит, что [them] испытывает редкие чувства в этих краях, а затем спрашивает, как далеко простирается [them-pos] лояльность."
+    "strDesc": "[us] [agrees] и говорит, что [them] испытывает редкие чувства в этих краях, а затем спрашивает, как далеко простирается [them-pos] лояльность."
   },
   "Plot_Snitch_Mojave_Offer_Reply_GalCon_Push_Accept": {
     "strTitle": "Показать безграничную лояльность CCRE"
@@ -20247,7 +20247,7 @@
   },
   "SOCHire2DenyAutonomy": {
     "strTitle": "Отказ от работы (Автономия)",
-    "strDesc": "[us] [cuts] переговоры и [tells] [them], что теперь никто не будет указывать [us-obj], что делать. [us-subj] [prefers] быть [us-pos] собственным начальником."
+    "strDesc": "[us] [stops] переговоры и [tells] [them], что теперь никто не будет указывать [us-obj], что делать. [us-subj] [prefers] быть [us-pos] собственным начальником."
   },
   "SOCHire2DenyAutonomyMinor": {
     "strTitle": "Незначительный отказ от работы (Автономия)",
@@ -20255,7 +20255,7 @@
   },
   "SOCHire2DenyEsteem": {
     "strTitle": "Отказ от работы (Уважение)",
-    "strDesc": "[us] [cuts] переговоры и [says], что в команде [us-obj] никто не уважает, поэтому [us-subj] [prefers] не присоединяться к экипажу."
+    "strDesc": "[us] [stops] переговоры и [says], что в команде [us-obj] никто не уважает, поэтому [us-subj] [prefers] не присоединяться к экипажу."
   },
   "SOCHire2DenyEsteemMinor": {
     "strTitle": "Незначительный отказ от работы (Уважение)",
@@ -20263,7 +20263,7 @@
   },
   "SOCHire2DenySecurity": {
     "strTitle": "Отказ от работы (Безопасность)",
-    "strDesc": "[us] [cuts] переговоры и [says], что работа слишком опасна."
+    "strDesc": "[us] [stops] переговоры и [says], что работа слишком опасна."
   },
   "SOCHire2DenySecurityMinor": {
     "strTitle": "Незначительный отказ от работы (Безопасность)",
@@ -20271,7 +20271,7 @@
   },
   "SOCHire2DenySelfRespect": {
     "strTitle": "Отказ от работы (Самоуважение)",
-    "strDesc": "[us] [cuts] переговоры и [says], что [us-subj] всё равно погубит корабль. Так что нет."
+    "strDesc": "[us] [stops] переговоры и [says], что [us-subj] всё равно погубит корабль. Так что нет."
   },
   "SOCHire2DenySelfRespectMinor": {
     "strTitle": "Незначительный отказ от работы (Самоуважение)",
@@ -23543,7 +23543,7 @@
   },
   "SOCPoliceShakedownBasicBribeAcceptCritSuccess": {
     "strTitle": "Принятие взятки: критический успех",
-    "strDesc": "[us] [grins], [adds] взятку в свой журнал и [gives] [them] свои контактные данные на случай, если в ближайшем будущем [them-subj] когда-нибудь [needs] в «друге»."
+    "strDesc": "[us] [grins], [adds] взятку в свой журнал и [gives] [them] свои контактные данные на случай, если в ближайшем будущем [them-dat] когда-нибудь понадобится «друг»."
   },
   "SOCPoliceShakedownBasicBribeDenyAutonomy": {
     "strTitle": "Отказ от взятки (автономия)",
@@ -23853,26 +23853,26 @@
     "strDesc": "[us] [is] поврежден[us-endsadj]."
   },
   "MSEVA01ASwitchOffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSEVA01ASwitchOnAllow": {
-    "strDesc": "[us] [switches] включается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSEVA11SwitchOffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSEVA11SwitchOnAllow": {
-    "strDesc": "[us] [switches] включается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSFusionReactorCore01DamageSwitch": {
     "strTitle": "Может взорваться или получить базовые повреждения.",
     "strDesc": "[us] [is] поврежден[us-endsadj]."
   },
   "MSPS05SwitchOffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSPS05SwitchOnAllow": {
-    "strDesc": "[us] [switches] включается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSRCSCluster02Damage": {
     "strDesc": "[us] [is] поврежден[us-endsadj]."
@@ -23887,7 +23887,7 @@
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
   },
   "MSRCSCluster02OffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSRCSCluster02OnAllow": {
     "strDesc": "[us] [launches]ся."
@@ -23905,7 +23905,7 @@
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
   },
   "MSRCSCluster03OffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSRCSCluster03OnAllow": {
     "strDesc": "[us] [launches]ся."
@@ -23923,7 +23923,7 @@
     "strDesc": "[us] [is] уничтожен[us-endsadj]."
   },
   "MSRCSCluster04OffAllow": {
-    "strDesc": "[us] [switches] выключается."
+    "strDesc": "[us] выключаете питание."
   },
   "MSRCSCluster04OnAllow": {
     "strDesc": "[us] [launches]ся."
