@@ -77,7 +77,7 @@
   },
   "ACTKioskUseNPC": {
     "strTitle": "Воспользоваться услугой",
-    "strDesc": "[us] [uses] услуги [them].",
+    "strDesc": "[us] [uses] услуги [them-gen].",
     "strTooltip": "Пользуется услугами киоска."
   },
   "ACTKioskUseNPCAllow": {
@@ -116,11 +116,11 @@
   },
   "ACTDebugFinish": {
     "strTitle": "Завершить отладку ошибок",
-    "strDesc": "[us] больше не [has] ошибок."
+    "strDesc": "У [us-gen] больше нет ошибок."
   },
   "ACTDecorAdmire": {
     "strTitle": "Полюбоваться",
-    "strDesc": "[us] [spends] время, любуясь изящными деталями [them].",
+    "strDesc": "[us] [spends] время, любуясь изящными деталями [them-gen].",
     "strTooltip": "Поднимает себе настроение, созерцая красоту. Цель должна быть установлена."
   },
   "ACTDecorAdmireAllow": {
@@ -387,7 +387,7 @@
   },
   "ACTWall1x1RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTWall1x1RepairNPCAllow": {
     "strTitle": "Починить",
@@ -395,7 +395,7 @@
   },
   "ACTWallPlastic1x1RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTWallPlastic1x1RepairNPCAllow": {
     "strTitle": "Починить",
@@ -403,7 +403,7 @@
   },
   "ACTWallWindow1x1RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTWallWindow1x1RepairNPCAllow": {
     "strTitle": "Починить",
@@ -411,7 +411,7 @@
   },
   "ACTFloorGrate01RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTFloorGrate01RepairNPCAllow": {
     "strTitle": "Починить",
@@ -419,7 +419,7 @@
   },
   "ACTAlarmN2RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTAlarmN2RepairNPCAllow": {
     "strTitle": "Починить",
@@ -427,7 +427,7 @@
   },
   "ACTAlarmO2RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTAlarmO2RepairNPCAllow": {
     "strTitle": "Починить",
@@ -435,7 +435,7 @@
   },
   "ACTAlarmCO2RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTAlarmCO2RepairNPCAllow": {
     "strTitle": "Починить",
@@ -447,7 +447,7 @@
   },
   "ACTAlarmTempRepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTAlarmTempRepairNPCAllow": {
     "strTitle": "Починить",
@@ -455,7 +455,7 @@
   },
   "ACTConduit00RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTConduit00RepairNPCAllow": {
     "strTitle": "Починить",
@@ -463,7 +463,7 @@
   },
   "ACTCooler01RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTCooler01RepairNPCAllow": {
     "strTitle": "Починить",
@@ -471,7 +471,7 @@
   },
   "ACTHeater01RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTHeater01RepairNPCAllow": {
     "strTitle": "Починить",
@@ -479,7 +479,7 @@
   },
   "ACTAirPump02RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTAirPump02RepairNPCAllow": {
     "strTitle": "Починить",
@@ -487,7 +487,7 @@
   },
   "ACTAtmoScrubber01RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTAtmoScrubber01RepairNPCAllow": {
     "strTitle": "Починить",
@@ -495,7 +495,7 @@
   },
   "ACTAtmoScrubber02RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTAtmoScrubber02RepairNPCAllow": {
     "strTitle": "Починить",
@@ -503,7 +503,7 @@
   },
   "ACTRTAO2RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTRTAO2RepairNPCAllow": {
     "strTitle": "Починить",
@@ -511,7 +511,7 @@
   },
   "ACTRTAN2RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTRTAN2RepairNPCAllow": {
     "strTitle": "Починить",
@@ -519,7 +519,7 @@
   },
   "ACTRTACO2RepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] чинить повреждения [them]."
+    "strDesc": "[us] [starts] чинить повреждения [them-gen]."
   },
   "ACTRTACO2RepairNPCAllow": {
     "strTitle": "Починить",
@@ -568,7 +568,7 @@
   },
   "ACTPlayGameContBoss": {
     "strTitle": "Прохождение кульминационного уровня",
-    "strDesc": "[us] [has] достиг напряженной кульминационной точки в [them-prep]."
+    "strDesc": "[us] [attains] напряжённой кульминационной точки в [them-prep]."
   },
   "ACTPlayGameContBossWin": {
     "strTitle": "Победа!",
@@ -761,7 +761,7 @@
   },
   "SOCOfferStepAside": {
     "strTitle": "Отойти в сторону",
-    "strDesc": "[us] [steps] в сторону, чтобы дать дорогу [them]."
+    "strDesc": "[us] [steps] в сторону, чтобы дать дорогу [them-dat]."
   },
   "SOCWarnOff": {
     "strTitle": "Прогнать",
@@ -865,7 +865,7 @@
   },
   "SOCFashionNotClean": {
     "strTitle": "Раскритиковать за плохую гигиену",
-    "strDesc": "[us] [makes] брезгливую гримасу в адрес [them]. «Фу, ну вы и неряха!»"
+    "strDesc": "[us] [makes] брезгливую гримасу в адрес [them-gen]. «Фу, ну вы и неряха!»"
   },
   "SOCYay": {
     "strTitle": "Ура!",
@@ -1109,7 +1109,7 @@
   },
   "SOCStopBurdening": {
     "strTitle": "Перестать грузить",
-    "strDesc": "[us] [asks], почему [them] [has] необходимость грузить других [them-pos] проблемами."
+    "strDesc": "[us] [asks], зачем [them-dat] грузить других [them-pos] проблемами."
   },
   "SOCAskCareer": {
     "strTitle": "Спросить о навыках",
@@ -2018,7 +2018,7 @@
   },
   "SOCBadmouthEnemyAgree": {
     "strTitle": "Поддержать ругань",
-    "strDesc": "[us] [agrees] и [says], что у [us-gen] [has] давняя ненависть к [3rd-dat], особенно к [3rd-pos] ужасной самодовольной роже."
+    "strDesc": "[us] [agrees] и [says], что у [us-gen] давняя ненависть к [3rd-dat], особенно к [3rd-pos] ужасной самодовольной роже."
   },
   "SOCBadmouthEnemyDisagree": {
     "strTitle": "Не согласиться",
@@ -2050,11 +2050,11 @@
   },
   "SOCBragToEnemy2": {
     "strTitle": "Похвастаться новой работой",
-    "strDesc": "[us] [says], что у [us-gen] [has] слишком много работы по новому выгодному контракту, чтобы тратить время на то, чтобы ошиваться в такой дыре, как эта."
+    "strDesc": "[us] [says], что у [us-gen] слишком много работы по новому выгодному контракту, чтобы тратить время на то, чтобы ошиваться в такой дыре, как эта."
   },
   "SOCBragToEnemy3": {
     "strTitle": "Похвастаться новыми отношениями",
-    "strDesc": "[us] [says], что у [us-gen] [has] роман с новой пассией, и что на этом фоне [them] [looks] немного одиноко."
+    "strDesc": "[us] [says], что у [us-gen] роман с новой пассией, и что на этом фоне [them] [looks] немного одиноко."
   },
   "SOCBragToEnemy4": {
     "strTitle": "Похвастаться новым кораблём",
@@ -2062,7 +2062,7 @@
   },
   "SOCSnubEnemy1": {
     "strTitle": "Отшить",
-    "strDesc": "[us] [says], что у [us-gen] [has] дела поважнее, чем препираться с космической швалью."
+    "strDesc": "[us] [says], что у [us-gen] дела поважнее, чем препираться с космической швалью."
   },
   "SOCDisembarkCommand": {
     "strTitle": "Приказать покинуть корабль",
@@ -2106,7 +2106,7 @@
   },
   "SOCFollowCommand": {
     "strTitle": "Следуйте за мной",
-    "strDesc": "[us] [orders] [them] следовать за [us-obj]."
+    "strDesc": "[us] [orders] [them] следовать за [us-ins]."
   },
   "SOCFollowCommandAllow": {
     "strTitle": "Согласиться следовать",
@@ -2114,7 +2114,7 @@
   },
   "SOCFollowCommandStop": {
     "strTitle": "Перестаньте следовать за мной",
-    "strDesc": "[us] [orders] [them] перестать идти за [us-obj]."
+    "strDesc": "[us] [orders] [them] перестать идти за [us-ins]."
   },
   "SOCFollowCommandStopSelf": {
     "strTitle": "Перестать следовать",
@@ -2959,7 +2959,7 @@
   },
   "PLGAIRobberyDoAllow": {
     "strTitle": "Сдаться грабителю",
-    "strDesc": "[us] [submits] ограблению со стороны [them]."
+    "strDesc": "[us] [submits] ограблению со стороны [them-gen]."
   },
   "PLGShipAIRobberyEnd": {
     "strTitle": "Грабитель грабит преступника",
@@ -2987,11 +2987,11 @@
   },
   "PLGAIReportCrimeOKLGArrestAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении со стороны [them]."
+    "strDesc": "[us] успешно [reports] о преступлении со стороны [them-gen]."
   },
   "PLGAIReportCrimeDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении со стороны [them]."
+    "strDesc": "[us] [fails] сообщить о преступлении со стороны [them-gen]."
   },
   "PLGAIReportCrimeOKLGArrestDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -3003,7 +3003,7 @@
   },
   "PLGAIReportCrimeOKLGThreatAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении со стороны [them]."
+    "strDesc": "[us] успешно [reports] о преступлении со стороны [them-gen]."
   },
   "PLGAIReportCrimeOKLGThreatDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -3055,7 +3055,7 @@
   },
   "PLGAIReportCrimeVenusArrestAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении со стороны [them]."
+    "strDesc": "[us] успешно [reports] о преступлении со стороны [them-gen]."
   },
   "PLGAIReportCrimeVenusArrestDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -3067,7 +3067,7 @@
   },
   "PLGAIReportCrimeVenusTrespassAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении со стороны [them]."
+    "strDesc": "[us] успешно [reports] о преступлении со стороны [them-gen]."
   },
   "PLGAIReportCrimeVenusTrespassDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -3083,7 +3083,7 @@
   },
   "PLGAIReportCrimeVenusThreatAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении со стороны [them]."
+    "strDesc": "[us] успешно [reports] о преступлении со стороны [them-gen]."
   },
   "PLGAIReportCrimeVenusThreatDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -3491,27 +3491,27 @@
   },
   "PLOTSnapPhotoStartTrigger": {
     "strTitle": "Неожиданное сообщение.",
-    "strDesc": "[them] [messages] [us] с просьбой сделать фото [3rd]."
+    "strDesc": "[them] [messages] [us] с просьбой сделать фото [3rd-gen]."
   },
   "PLOTSnapPhotoTargetTrigger": {
     "strTitle": "Триггер для этапа цели съёмки фото",
-    "strDesc": "[us-dat] нужно вернуть это фото [them]."
+    "strDesc": "[us-dat] нужно вернуть это фото [them-gen]."
   },
   "PLOTSnapPhotoTurnInTrigger": {
     "strTitle": "Триггер для этапа сдачи фото",
-    "strDesc": "[us] вернул[us-ends] фото [them]."
+    "strDesc": "[us] вернул[us-ends] фото [them-gen]."
   },
   "PLOTSnapPhotoTarget": {
     "strTitle": "Сделать фото",
-    "strDesc": "[us] [snaps] фото [them] для [3rd-gen]."
+    "strDesc": "[us] [snaps] фото [them-gen] для [3rd-gen]."
   },
   "PLOTSnapPhotoTurnIn": {
     "strTitle": "Сдать",
-    "strDesc": "[us] [turns] фото [3rd] [them]."
+    "strDesc": "[us] [turns] фото [3rd-gen] [them]."
   },
   "PLOTSnapPhotoCancel": {
     "strTitle": "Отмена",
-    "strDesc": "[us] [cancels] получение фото [3rd] для [them-gen]."
+    "strDesc": "[us] [cancels] получение фото [3rd-gen] для [them-gen]."
   },
   "PLOT_Messenger_StartTrigger": {
     "strTitle": "Триггер для начала сюжета с курьером по карьерным вопросам",
@@ -3579,7 +3579,7 @@
   },
   "PLOT_Messenger_OfferReply12": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [seeks] создать профсоюз для лучшего представительства и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
+    "strDesc": "[us] [wants] создать профсоюз для лучшего представительства и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
   },
   "PLOT_Messenger_OfferTrigger": {
     "strTitle": "Триггер для этапа предложения курьера",
@@ -3918,7 +3918,7 @@
   },
   "SOCMildFunny": {
     "strTitle": "Слегка забавный комментарий",
-    "strDesc": "[us] [makes] слегка забавный комментарий в адрес [them]."
+    "strDesc": "[us] [makes] слегка забавный комментарий в адрес [them-gen]."
   },
   "SOCLookAtUs": {
     "strTitle": "Посмотрите на нас",
@@ -5097,11 +5097,11 @@
   },
   "Plot_Whodunnit_ReportDeathToFactionOKLGLEO": {
     "strTitle": "Отчёт об инциденте",
-    "strDesc": "[us] [takes] краткие заметки о безвременной кончине [3rd-pos] со слов [them], с подозрением поглядывая на [them-obj]."
+    "strDesc": "[us] [takes] краткие заметки о безвременной кончине [3rd-pos] со слов [them-gen], с подозрением поглядывая на [them-obj]."
   },
   "Plot_Whodunnit_ReportToFactionOKLGLEODeadShipbreaker": {
     "strTitle": "Отчёт об инциденте",
-    "strDesc": "[us] [takes] краткие заметки о безвременной кончине [3rd-pos] со слов [them], с подозрением поглядывая на [them-obj]. Тем не менее, [us-subj] [transfers] плату за [them-pos] усилия.\nЗакройте расследование через файл дела."
+    "strDesc": "[us] [takes] краткие заметки о безвременной кончине [3rd-pos] со слов [them-gen], с подозрением поглядывая на [them-obj]. Тем не менее, [us-subj] [transfers] плату за [them-pos] усилия.\nЗакройте расследование через файл дела."
   },
   "Plot_Whodunnit_ReportToFactionOKLGLEODeadShipbreakerShim": {
     "strTitle": "Шим выплаты за расследование",
@@ -5181,7 +5181,7 @@
   },
   "Plot_Whodunnit_ReportToFactionOKLGManagerDeadOther": {
     "strTitle": "Безразличие",
-    "strDesc": "[us] не [has] никакого интереса к смерти [3rd-pos]."
+    "strDesc": "У [us-gen] нет никакого интереса к смерти [3rd-pos]."
   },
   "Plot_Whodunnit_ReportToFactionOKLGCriminal": {
     "strTitle": "Благодарность",
@@ -5357,7 +5357,7 @@
   },
   "SOCPortAuthorityConnectSucceed": {
     "strTitle": "Найти общий язык",
-    "strDesc": "[us] [appears] под очарованием истории [them-pos]. [us-subj] [wishes], чтобы было что-то, чем [us-subj] в силах помочь."
+    "strDesc": "[us] [appears] под очарованием [them-pos] истории. [us-subj] [wishes], чтобы было что-то, чем [us-subj] в силах помочь."
   },
   "SOCPortAuthorityBluffAuthority": {
     "strTitle": "Притвориться важным",
@@ -5365,7 +5365,7 @@
   },
   "SOCPortAuthorityBluffAuthorityFail": {
     "strTitle": "Заявить о личных полномочиях",
-    "strDesc": "[us] [says] «нет», [us-subj] не [has] понятия, кто [them-subj] [is]."
+    "strDesc": "[us] [says] «нет», у [us-gen] нет понятия, кто [them-subj] [is]."
   },
   "SOCPortAuthorityBluffAuthoritySucceed": {
     "strTitle": "Поддаться угрозе",
@@ -5697,7 +5697,7 @@
   },
   "PLGAIReportCrimeMVOLThreatAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeMVOLThreatDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -6068,7 +6068,7 @@
   },
   "PLGAIReportCrimeCCREArrestAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeCCREArrestDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -6080,7 +6080,7 @@
   },
   "PLGAIReportCrimeCCRETrespassAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "SHIPMultiDockSelectForced": {
     "strTitle": "Стыковка",
@@ -6426,27 +6426,27 @@
   },
   "SOCInviteToLoopAcceptMan": {
     "strTitle": "Скрепление романтического цикла",
-    "strDesc": "[us] [accepts] предложение [them] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
+    "strDesc": "[us] [accepts] предложение [them-gen] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
   },
   "SOCInviteToLoopAcceptWoman": {
     "strTitle": "Скрепление романтического цикла",
-    "strDesc": "[us] [accepts] предложение [them] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
+    "strDesc": "[us] [accepts] предложение [them-gen] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
   },
   "SOCInviteToLoopAcceptNB": {
     "strTitle": "Скрепление романтического цикла",
-    "strDesc": "[us] [accepts] предложение [them] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
+    "strDesc": "[us] [accepts] предложение [them-gen] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
   },
   "SOCInviteToLoopAcceptManAI": {
     "strTitle": "Скрепление романтического цикла",
-    "strDesc": "[us] [accepts] предложение [them] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
+    "strDesc": "[us] [accepts] предложение [them-gen] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
   },
   "SOCInviteToLoopAcceptWomanAI": {
     "strTitle": "Скрепление романтического цикла",
-    "strDesc": "[us] [accepts] предложение [them] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
+    "strDesc": "[us] [accepts] предложение [them-gen] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
   },
   "SOCInviteToLoopAcceptNBAI": {
     "strTitle": "Скрепление романтического цикла",
-    "strDesc": "[us] [accepts] предложение [them] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
+    "strDesc": "[us] [accepts] предложение [them-gen] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
   },
   "SOCInviteToLoopAcceptMonoManCheck": {
     "strTitle": "Уточнение ожиданий о моногамии",
@@ -6462,15 +6462,15 @@
   },
   "SOCInviteToLoopAcceptMonoMan": {
     "strTitle": "Скрепление романтического цикла",
-    "strDesc": "[us] [accepts] предложение [them] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
+    "strDesc": "[us] [accepts] предложение [them-gen] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
   },
   "SOCInviteToLoopAcceptMonoWoman": {
     "strTitle": "Скрепление романтического цикла",
-    "strDesc": "[us] [accepts] предложение [them] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
+    "strDesc": "[us] [accepts] предложение [them-gen] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
   },
   "SOCInviteToLoopAcceptMonoNB": {
     "strTitle": "Скрепление романтического цикла",
-    "strDesc": "[us] [accepts] предложение [them] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
+    "strDesc": "[us] [accepts] предложение [them-gen] вступить в официальные романтические отношения, завершая традицию спейсеров по скреплению цикла."
   },
   "SOCInviteToLoopAcceptNotMono": {
     "strTitle": "Скрепление романтического цикла",
@@ -6594,11 +6594,11 @@
   },
   "SOCJealousTowardPartner": {
     "strTitle": "Устроить сцену ревности",
-    "strDesc": "[us] ревниво [confronts] [them] за измену [us-obj]."
+    "strDesc": "[us] ревниво [confronts] [them] в измене [us-dat]."
   },
   "SOCJealousAboutPartner": {
     "strTitle": "Устроить сцену ревности",
-    "strDesc": "[us] ревниво [confronts] претензии [them] за ухаживания за [3rd-ins]."
+    "strDesc": "[us] ревниво [confronts] [them] с претензиями за ухаживания за [3rd-ins]."
   },
   "SOCJealousAboutAffection": {
     "strTitle": "Устроить сцену ревности",
@@ -6954,7 +6954,7 @@
   },
   "JOBMVPTestSetupClient01": {
     "strTitle": "РАЗВЕДКА ОХРАНЫ",
-    "strDesc": "[us] [seeks] информацию о местонахождении [them], который [txt1]\n\nВам нужно найти [them] на [them-shipfriendly] и использовать КПК, чтобы сделать фотографию, подтверждающую его текущее местоположение."
+    "strDesc": "[us] [seeks] информацию о местонахождении [them-gen], который [txt1]\n\nВам нужно найти [them] на [them-shipfriendly] и использовать КПК, чтобы сделать фотографию, подтверждающую его текущее местоположение."
   },
   "JOBViolentHeavy1SetupClient": {
     "strTitle": "СИЛОВОЕ ДАВЛЕНИЕ",
@@ -8395,7 +8395,7 @@
   },
   "PLGAI_VLAFetch_SolicitPlayerDo": {
     "strTitle": "Предложить выгодную работу",
-    "strDesc": "[us] [says], что у [them-gen] [has] свежее лицо, и [asks], не хотят ли они заработать 10 000–100 000 $, просто перемещая вещи по Венере."
+    "strDesc": "[us] [says], что у [them-gen] свежее лицо, и [asks], не хотят ли они заработать 10 000–100 000 $, просто перемещая вещи по Венере."
   },
   "PLOT_VLAFetchStartTriggerRequestDeny": {
     "strTitle": "Отказать в интересе к заработку",
@@ -9358,7 +9358,7 @@
   },
   "Plot_Whodunnit_KinFoundReplyNone": {
     "strTitle": "Нет родственников для раскрытия",
-    "strDesc": "[us] не [has] родственников, о которых можно рассказать [them-dat]."
+    "strDesc": "У [us-gen] нет родственников, о которых можно рассказать [them-dat]."
   },
   "Plot_Whodunnit_KinEnemyFoundTrigger": {
     "strTitle": "Поиск врагов жертвы",
@@ -9370,7 +9370,7 @@
   },
   "Plot_Whodunnit_KinEnemyFoundReplyNone": {
     "strTitle": "Нет врагов для раскрытия",
-    "strDesc": "[us] не [has] врагов, о которых можно рассказать [them-dat]."
+    "strDesc": "У [us-gen] нет врагов, о которых можно рассказать [them-dat]."
   },
   "Plot_Whodunnit_KinAssignTrigger": {
     "strTitle": "Назначить родственника",
@@ -9642,7 +9642,7 @@
   },
   "GUIOneSheetInspectAdmire": {
     "strTitle": "Полюбоваться",
-    "strDesc": "[us] [spends] немного времени, любуясь тонкими деталями [them].",
+    "strDesc": "[us] [spends] немного времени, любуясь тонкими деталями [them-gen].",
     "strTooltip": "Поднимите себе настроение, созерцая красоту. Цель должна быть установлена."
   },
   "GUIOneSheetInspectAdmireAllowClue": {
@@ -9998,11 +9998,11 @@
   "JOBMVPTestDo": {
     "strTitle": "Сделать снимок",
     "strTooltip": "Делает снимок цели для подработки.",
-    "strDesc": "[us] [attempts] сделать снимок [them]."
+    "strDesc": "[us] [attempts] сделать снимок [them-gen]."
   },
   "JOBMVPTestDoAllow": {
     "strTitle": "Съемка фото",
-    "strDesc": "[us] [snaps] снимок [them].",
+    "strDesc": "[us] [snaps] снимок [them-gen].",
     "strTooltip": "Делает снимок цели для подработки."
   },
   "JOBHeavy1DoInvis": {
@@ -10049,7 +10049,7 @@
   "JOBMVPTestDoDeny": {
     "strTitle": "Не удалось сделать снимок",
     "strTooltip": "Не удаётся сделать снимок цели для подработки.",
-    "strDesc": "[us] не [can] сделать хороший снимок [them] отсюда."
+    "strDesc": "[us] не [can] сделать хороший снимок [them-gen] отсюда."
   },
   "JOBMVPHoneypotDo": {
     "strTitle": "Попытка извлечь конфиденциальную информацию",
@@ -10106,7 +10106,7 @@
   },
   "JOBMVPTestSetupClient00": {
     "strTitle": "РАЗВЕДКА БЕЗОПАСНОСТИ",
-    "strDesc": "[us] [wants] подставить [them] на [them-shipfriendly], но сначала [us] нужен кто-то, чтобы осмотреться и проверить, [them-contractIs] ли там.\n\n - Высадиться на [them-shipfriendly]\n - Использовать КПК, чтобы сделать разведывательный снимок [them]\n - Вернуться к киоску заданий и сдать подработку."
+    "strDesc": "[us] [wants] подставить [them] на [them-shipfriendly], но сначала [us] нужен кто-то, чтобы осмотреться и проверить, [them-contractIs] ли там.\n\n - Высадиться на [them-shipfriendly]\n - Использовать КПК, чтобы сделать разведывательный снимок [them-gen]\n - Вернуться к киоску заданий и сдать подработку."
   },
   "STKStrangerMeet_Gambit_SharedCareer": {
     "strTitle": "Поговорить о работе (Карьера)",
@@ -10523,7 +10523,7 @@
   },
   "ACTAlarmSmokeRepairNPC": {
     "strTitle": "Починить",
-    "strDesc": "[us] [starts] ремонтировать повреждения [them]."
+    "strDesc": "[us] [starts] ремонтировать повреждения [them-gen]."
   },
   "ACTAlarmSmokeRepairNPCAllow": {
     "strTitle": "Ремонт",
@@ -10568,7 +10568,7 @@
   },
   "ClaimBountyAllow": {
     "strTitle": "Получение награды",
-    "strDesc": "[us] [claims] награду за [them-ins].",
+    "strDesc": "[us] [takes] награду за [them-acc].",
     "strTooltip": "Получает награду."
   },
   "ClaimBountyDeny": {
@@ -10578,12 +10578,12 @@
   },
   "JOBMVPTest01Do": {
     "strTitle": "Сделать фото",
-    "strDesc": "[us] [attempts] сделать фото [them].",
+    "strDesc": "[us] [attempts] сделать фото [them-gen].",
     "strTooltip": "Делает фото цели для задания."
   },
   "JOBMVPTest01DoAllow": {
     "strTitle": "Съемка фото",
-    "strDesc": "[us] [snaps] фото [them].",
+    "strDesc": "[us] [snaps] фото [them-gen].",
     "strTooltip": "Делает фото цели для задания."
   },
   "JOBHeavy1TellThemWhoSentYouFaildead": {
@@ -10767,7 +10767,7 @@
   },
   "PLGAIReportCrimeEJDRArrestAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeEJDRArrestDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -10779,7 +10779,7 @@
   },
   "PLGAIReportCrimeEJDRTrespassAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeEJDRTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Неудача",
@@ -10991,23 +10991,23 @@
   },
   "PLOT_MessengerCorp_OfferReply08": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [is.aux] доказательства этических проблем в трудовой практике местной корпорации и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
+    "strDesc": "[us] [is.aux] собрать доказательства этических проблем в трудовой практике местной корпорации и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
   },
   "PLOT_MessengerCorp_OfferReply09": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [seeks] распространить конфиденциальную информацию о планируемом партнёрстве между местной корпорацией и Синьхуа и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
+    "strDesc": "[us] [wants] распространить конфиденциальную информацию о планируемом партнёрстве между местной корпорацией и Синьхуа и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
   },
   "PLOT_MessengerCorp_OfferReply10": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [seeks] распространить конфиденциальную информацию о планируемом партнёрстве между местной корпорацией и Титаном и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
+    "strDesc": "[us] [wants] распространить конфиденциальную информацию о планируемом партнёрстве между местной корпорацией и Титаном и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
   },
   "PLOT_MessengerCorp_OfferReply11": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [seeks] распространить конфиденциальную информацию о планируемом партнёрстве между местной корпорацией и CCRE и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
+    "strDesc": "[us] [wants] распространить конфиденциальную информацию о планируемом партнёрстве между местной корпорацией и CCRE и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
   },
   "PLOT_MessengerCorp_OfferReply12": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [seeks] распространить конфиденциальную информацию о планируемом партнёрстве между местной корпорацией и Галилеевой Конфедерацией и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
+    "strDesc": "[us] [wants] распространить конфиденциальную информацию о планируемом партнёрстве между местной корпорацией и Галилеевой Конфедерацией и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj]."
   },
   "PLOT_MessengerCorp_OfferReply13": {
     "strTitle": "Предложение",
@@ -11023,7 +11023,7 @@
   },
   "PLOT_MessengerCorp_OfferReply16": {
     "strTitle": "Предложение",
-    "strDesc": "[us] [seeks] получить условия лицензирования для использования технологии местной корпорации и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj] обойти клубок бюрократических проволочек."
+    "strDesc": "[us] [wants] получить условия лицензирования для использования технологии местной корпорации и [asks] [them] поговорить с [3rd-ins], чтобы помочь [us-obj] обойти клубок бюрократических проволочек."
   },
   "PLOT_MessengerCorp_OfferTrigger": {
     "strTitle": "Триггер для бита предложения Посыльного",
@@ -11105,7 +11105,7 @@
     "strDesc": "[us] [speaks] с [them-ins] о корпоративной проблеме, затрагивающей [3rd]."
   },
   "PLOT_MessengerCorp_TargetReply": {
-    "strDesc": "После разговора с [them-ins] у [us-gen] [has] несколько идей, как уладить кое-какие дела для [3rd-gen], и [us-subj] начнёт предпринимать шаги."
+    "strDesc": "После разговора с [them-ins] у [us-gen] несколько идей, как уладить кое-какие дела для [3rd-gen], и [us-subj] начнёт предпринимать шаги."
   },
   "PLOT_MessengerCorp_TargetTrigger": {
     "strTitle": "Триггер для бита цели Посыльного",
@@ -11610,7 +11610,7 @@
   },
   "PLOT_OKLGEmbassy_StartTrigger": {
     "strTitle": "Триггер начала сюжета с посольством ОКЛГ",
-    "strDesc": "[us] не [has] юридического статуса за пределами Кей-Лег."
+    "strDesc": "У [us-gen] нет юридического статуса за пределами Кей-Лег."
   },
   "PLOT_OKLGEmbassy_PreReadyTrigger": {
     "strTitle": "Триггер готовности сюжета с посольством ОКЛГ",
@@ -11711,12 +11711,12 @@
   },
   "PLOTChoicePanhandlingStartTriggerRequestAllowSelfless": {
     "strTitle": "Дать $250",
-    "strDesc": "[us] радостно [transfers] кредиты [them].",
+    "strDesc": "[us] радостно [transfers] кредиты [them-dat].",
     "strTooltip": "Дать [them-obj] денег. Жизнь тяжела, и каждый человек заслуживает уважения, не говоря уже о куске хлеба, а не только те, кто имеет экономическую ценность."
   },
   "PLOTChoicePanhandlingStartTriggerRequestAllowSelfish": {
     "strTitle": "Дать $250",
-    "strDesc": "[us] неохотно [transfers] кредиты [them], стараясь не слишком громко ворчать о трудовой этике.",
+    "strDesc": "[us] неохотно [transfers] кредиты [them-dat], стараясь не слишком громко ворчать о трудовой этике.",
     "strTooltip": "Дать [them-obj] денег. Некоторые люди — потребители, паразиты, высасывающие все, что другие готовы бросить в их сторону."
   },
   "PLOTChoicePanhandlingStartTriggerRequestDeny": {
@@ -12090,7 +12090,7 @@
   },
   "ACTPlayToyDinoBoth": {
     "strTitle": "Игра с: Оба динозавра",
-    "strDesc": "Во время осмотра этой плодородной земли [them] внезапно и неизбежно предают!"
+    "strDesc": "Во время осмотра этой плодородной земли [them-gen] внезапно и неизбежно предают!"
   },
   "ACTPryOpen": {
     "strTitle": "Вскрыть",
@@ -12321,7 +12321,7 @@
   },
   "ACTStudySkillContChallenge": {
     "strTitle": "Изучение: Испытание",
-    "strDesc": "[us] [has] достиг(ла) сложного этапа, требующего практических, интерактивных занятий."
+    "strDesc": "[us] [attains] сложного этапа, требующего практических, интерактивных занятий."
   },
   "ACTStudySkillContChallengeWin": {
     "strTitle": "Изучение: Эврика!",
@@ -13716,7 +13716,7 @@
   },
   "FFWDEventKind": {
     "strTitle": "Подтверждение (Добрый)",
-    "strDesc": "[us] тепло [affirms] положительные стороны [them]."
+    "strDesc": "[us] тепло [affirms] положительные стороны [them-gen]."
   },
   "FFWDEventLeader": {
     "strTitle": "Координация (Лидер)",
@@ -13788,7 +13788,7 @@
   },
   "FFWDEventMoodMerga": {
     "strTitle": "Наблюдение за пустотой",
-    "strDesc": "[us] [confides] [them-dat], что чувствует, будто нечто зловещее и могущественное охотится за [us-obj]."
+    "strDesc": "[us] [confides] [them-dat], что чувствует, будто нечто зловещее и могущественное охотится за [us-ins]."
   },
   "FFWDEventSkillSong": {
     "strTitle": "Развлечение (Песня)",
@@ -13978,7 +13978,7 @@
   },
   "SOCTradeFixerConvoPrivacyFail": {
     "strTitle": "Послать их подальше",
-    "strDesc": "[us] [says], что [them] — слишком любопытен, и велит [them-obj] убираться."
+    "strDesc": "[us] [says], что [them] — слишком любопытен, и велит [them-dat] убираться."
   },
   "SOCTradeFixerConvoAltruismFail": {
     "strTitle": "Послать их на хрен",
@@ -14146,13 +14146,13 @@
     "strDesc": "[them] — ребёнок."
   },
   "Plot_WhodunnitBasicsYoungMale": {
-    "strDesc": "Этот мужской труп когда-то был ребёнком по имени [them], но теперь определённо мёртв."
+    "strDesc": "Этот мужской труп когда-то был ребёнком по имени [them-gen], но теперь определённо мёртв."
   },
   "Plot_WhodunnitBasicsYoungFemale": {
-    "strDesc": "Этот женский труп когда-то был ребёнком по имени [them], но теперь определённо мёртв."
+    "strDesc": "Этот женский труп когда-то был ребёнком по имени [them-gen], но теперь определённо мёртв."
   },
   "Plot_WhodunnitBasicsYoungNB": {
-    "strDesc": "Этот небинарный труп когда-то был ребёнком по имени [them], но теперь определённо мёртв."
+    "strDesc": "Этот небинарный труп когда-то был ребёнком по имени [them-gen], но теперь определённо мёртв."
   },
   "Plot_WhodunnitBasicsAge02": {
     "strDesc": "[them] — молодой человек."
@@ -14207,7 +14207,7 @@
     "strDesc": "Раскрывает одно из смертельных состояний [them-gen]."
   },
   "Plot_WhodunnitBasicsDeathHandprint": {
-    "strDesc": "[them] не [has] явной причины смерти, но [them-pos] кожа некротизирована и почернела в форме руки с неестественно длинными пальцами. Эта смерть выглядит явно неестественной."
+    "strDesc": "У [them-gen] нет явной причины смерти, но [them-pos] кожа некротизирована и почернела в форме руки с неестественно длинными пальцами. Эта смерть выглядит явно неестественной."
   },
   "Plot_WhodunnitBasicsPulmonaryHemorrhage": {
     "strDesc": "У [them-gen] было острое легочное кровотечение."
@@ -14608,7 +14608,7 @@
   },
   "Plot_Whodunnit_AccuseMurderEnoughReplyRemorseAccident": {
     "strTitle": "Признается",
-    "strDesc": "[us] [admits] в убийстве [3rd-gen] и [seems] полным раскаяния. [us-subj] [claims], что это была случайность."
+    "strDesc": "[us] [confesses] в убийстве [3rd-gen] и [seems] полным раскаяния. [us-subj] [claims], что это была случайность."
   },
   "Plot_Whodunnit_AccuseMurderEnoughReplyRemorse": {
     "strTitle": "Признается",
@@ -14616,7 +14616,7 @@
   },
   "Plot_Whodunnit_AccuseMurderEnoughReplySelfDefense": {
     "strTitle": "Признается",
-    "strDesc": "[us] [confesses] в убийстве [3rd-gen], но [claims], что это была самооборона. [us-subj] [asks], неужели [them] никогда не [has] в подобной ситуации, где решается вопрос жизни и смерти."
+    "strDesc": "[us] [confesses] в убийстве [3rd-gen], но [claims], что это была самооборона. [us-subj] [asks], неужели [them] никогда не [was] в подобной ситуации, где решается вопрос жизни и смерти."
   },
   "Plot_Whodunnit_AccuseMurderEnoughReplyVengeance": {
     "strTitle": "Признается",
@@ -14640,7 +14640,7 @@
   },
   "Plot_Whodunnit_AccuseMurderOtherReply": {
     "strTitle": "Отстань",
-    "strDesc": "[us] [says] отстать. [us-subj] [claims] не знать, о чем [them] [talking], и [us-contractIs] не заинтересован[us-endsadj] ни в каких неприятностях."
+    "strDesc": "[us] [says] отстать. [us-subj] [says], что не [knows], о чём [them] [talking], и [us-contractIs] не заинтересован[us-endsadj] ни в каких неприятностях."
   },
   "Plot_Whodunnit_AskAboutVictim": {
     "strTitle": "Спросить о жертве убийства",
@@ -15498,7 +15498,7 @@
   },
   "PLGAICrimeGalConLEOArrestDo": {
     "strTitle": "Арест преступника",
-    "strDesc": "«Стоять! Вы арестованы!» — [shouts] [us] в адрес [them]."
+    "strDesc": "«Стоять! Вы арестованы!» — [shouts] [us] в адрес [them-gen]."
   },
   "PLGAICrimeGalConLEOArrestDoAllow": {
     "strTitle": "Сдаться офицеру",
@@ -15534,7 +15534,7 @@
   },
   "PLGAIReportCrimeGalConArrestAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeGalConArrestDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -15546,7 +15546,7 @@
   },
   "PLGAIReportCrimeGalConTrespassAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeGalConTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
@@ -15566,7 +15566,7 @@
   },
   "PLGAIReportCrimeGalConThreatAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeGalConThreatDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -16352,7 +16352,7 @@
   },
   "CGEncRichSchmuckExAddPartner": {
     "strTitle": "Добавляет нам партнёра Айотимива",
-    "strDesc": "[us] [gains] партнёра Айотимива: [3rd]."
+    "strDesc": "[us] [gains] партнёра Айотимива."
   },
   "DEBUGAskSkills": {
     "strTitle": "Спросить о навыках.",
@@ -16685,7 +16685,7 @@
   },
   "PLOT_ProspectorFetchGold_DeliverFail": {
     "strTitle": "Нет предмета",
-    "strDesc": "Невозможно выполнить задание: [us] не [has] при себе золотой руды."
+    "strDesc": "Невозможно выполнить задание: у [us-gen] нет при себе золотой руды."
   },
   "PLOT_ProspectorFetchGold_DeliverReplyFail": {
     "strTitle": "Не торопитесь",
@@ -16705,7 +16705,7 @@
   },
   "PLOT_ProspectorFetchGold_DeliverDrillMining02Fail": {
     "strTitle": "Нет предмета",
-    "strDesc": "Невозможно выполнить задание: [us] не [has] при себе неповреждённого горнодобывающего лазера Halvorson."
+    "strDesc": "Невозможно выполнить задание: у [us-gen] нет при себе неповреждённого горнодобывающего лазера Halvorson."
   },
   "PLOT_MedHeist_Dissuade": {
     "strDesc": "[us] [attempts] отговорить [them] от реализации такого опасного плана.",
@@ -16877,7 +16877,7 @@
   },
   "PLOT_ProspectorFetchGold_DeliverPDCFail": {
     "strTitle": "Нет предмета",
-    "strDesc": "Невозможно выполнить задание: [us] не [has] при себе отдельного, неповреждённого PDC."
+    "strDesc": "Невозможно выполнить задание: у [us-gen] нет при себе отдельного, неповреждённого PDC."
   },
   "PLOT_ProspectorFetchGold_DeliverPDCReplyFail": {
     "strTitle": "Не торопитесь",
@@ -17041,7 +17041,7 @@
   },
   "PLOT_ProspectorBCERFetchGold_DeliverFail": {
     "strTitle": "Недостаточно предметов",
-    "strDesc": "Невозможно выполнить задание: [us] не [has] при себе золотой руды."
+    "strDesc": "Невозможно выполнить задание: у [us-gen] нет при себе золотой руды."
   },
   "PLOT_ProspectorBCERFetchGold_DeliverReplyFail": {
     "strTitle": "Не торопитесь",
@@ -18143,7 +18143,7 @@
   },
   "PLOT_Ceres_The_Scholar_Trigger": {
     "strTitle": "Триггер продвижения Ученого",
-    "strDesc": "Учёный пропал. Единственные зацепки, которые остались у [us-gen] [has] для расследования, были его."
+    "strDesc": "Учёный пропал. Единственные зацепки, оставшиеся у [us-gen] для расследования, были его."
   },
   "PLOT_Ceres_Clandestine_Interventions_Trigger": {
     "strTitle": "Триггер продвижения Тайных Взаимодействий",
@@ -18479,7 +18479,7 @@
   },
   "PLGAIReportCrimeCCREThreatAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeCCREThreatDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -19728,11 +19728,11 @@
   },
   "SeekDrugAntiHypoVPrescDirect": {
     "strTitle": "Ввести лекарства",
-    "strDesc": "[us] [decides] ввести лекарство [them].",
+    "strDesc": "[us] [decides] ввести лекарство [them-dat].",
     "strTooltip": "Вводит лекарство для последующего облегчения симптомов гиповолемии в организме."
   },
   "SeekDrugAntiHypoVPrescDirectAllow": {
-    "strDesc": "[them] вводит лекарство [us]."
+    "strDesc": "[them] вводит лекарство [us-dat]."
   },
   "SeekDrugAntiHypoVPrescDirectAllowDone": {
     "strTitle": "Выбрасывание использованного инъектора",
@@ -19811,7 +19811,7 @@
   },
   "PLGAIReportCrimeJATLTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them]."
+    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
   },
   "PLGAIReportCrimeJATLTrespassDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -19999,7 +19999,7 @@
   },
   "PLGAIReportCrimeJFTSTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them]."
+    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
   },
   "PLGAIReportCrimeJFTSTrespassDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -20075,7 +20075,7 @@
   },
   "PLGAIReportCrimeHQCHTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them]."
+    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
   },
   "ENCHeatMSUZPrisonStart": {
     "strTitle": "В брига Сучжоу",
@@ -20183,7 +20183,7 @@
   },
   "PLGAIReportCrimeMSUZTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them]."
+    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
   },
   "PLGAIReportCrimeMSUZTrespassDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -20239,7 +20239,7 @@
   },
   "PLGAIReportCrimeMHNGTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them]."
+    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
   },
   "SOCHire2DenyAcquaint": {
     "strTitle": "Отказ от работы",
@@ -20303,7 +20303,7 @@
   },
   "PLGAIReportCrimeMHNGThreatAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeMHNGThreatDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -20315,7 +20315,7 @@
   },
   "PLGAIReportCrimeMTRSThreatAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeMTRSThreatDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -20395,7 +20395,7 @@
   },
   "PLGAIReportCrimeSVIRThreatAllow": {
     "strTitle": "Донесение о преступлении: успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeSVIRThreatDone": {
     "strTitle": "Донос о преступлении завершён",
@@ -21132,7 +21132,7 @@
   },
   "PLGAIReportCrimeMTRSArrestAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeMTRSArrestDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -21144,7 +21144,7 @@
   },
   "PLGAIReportCrimeMTRSTrespassAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeMTRSTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
@@ -22175,7 +22175,7 @@
   },
   "PLGAIReportCrimeSVIRArrestAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeSVIRArrestDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -22187,11 +22187,11 @@
   },
   "PLGAIReportCrimeSVIRTrespassAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeSVIRTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them]."
+    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
   },
   "PLGAIReportCrimeSVIRTrespassDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -22379,7 +22379,7 @@
   },
   "PLGAIReportCrimeMVOLArrestAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeMVOLArrestDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -22391,11 +22391,11 @@
   },
   "PLGAIReportCrimeMVOLTrespassAllow": {
     "strTitle": "Сообщить о преступлении: Успех",
-    "strDesc": "[us] успешно [reports] о преступлении [them]."
+    "strDesc": "[us] успешно [reports] о преступлении [them-gen]."
   },
   "PLGAIReportCrimeMVOLTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them]."
+    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
   },
   "PLGAIReportCrimeMVOLTrespassDone": {
     "strTitle": "Сообщение о преступлении завершёно",
@@ -22963,11 +22963,11 @@
   },
   "SOCPoliceShakedownSoftenTheirMood": {
     "strTitle": "Смягчить настроение",
-    "strDesc": "[us] [attempts] изменить настроение [them] с другой стороны."
+    "strDesc": "[us] [attempts] изменить настроение [them-gen] с другой стороны."
   },
   "SOCPoliceShakedownSoftenMoodList": {
     "strTitle": "Список смягчения настроения",
-    "strDesc": "[us] [attempts] изменить настроение [them] с другой стороны."
+    "strDesc": "[us] [attempts] изменить настроение [them-gen] с другой стороны."
   },
   "SOCPoliceShakedownCredentialsDenyAutonomy": {
     "strTitle": "Отказаться показать документы",
@@ -23379,7 +23379,7 @@
   },
   "SOCHireQuitSecurity": {
     "strTitle": "Уволиться (Безопасность)",
-    "strDesc": "[us] [says], что работа слишком опасна. [us-contractIs] расторгнут."
+    "strDesc": "[us] [says], что работа слишком опасна. Контракт расторгнут."
   },
   "SOCHireQuitSelfRespect": {
     "strTitle": "Уволиться (Самоуважение)",
