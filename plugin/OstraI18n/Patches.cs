@@ -1834,10 +1834,14 @@ namespace OstraI18n
         /// «сбить меня со следа» вместо «его». Настоящее время в русском рода не
         /// различает, поэтому 3-е лицо единственного числа здесь безопасно;
         /// если владелец всё же известен, род берётся у него.
+        // Первое лицо бывает только у игрока ("us"): у любого другого алиаса
+        // InflectionIndex = First -- это значение по умолчанию, а не «я».
+        // Так "[racing_icon-subj]" превращалось в «я» вместо «он» (сюжет
+        // Whodunnit: «так как я, вероятно, был трезв»).
         private static int ThirdPersonFallback(string alias, GrammarUtils.SentenceEntity ent, int idx)
         {
             if (idx != (int)GrammarUtils.PronounInflection.First) return idx;
-            if (!string.Equals(alias, "3rd", StringComparison.Ordinal)) return idx;
+            if (string.Equals(alias, "us", StringComparison.Ordinal)) return idx;
             try
             {
                 if (ent.CondOwner != null && ent.CondOwner.HasCond("IsFemale"))

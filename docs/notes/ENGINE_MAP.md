@@ -350,6 +350,13 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 (род в настоящем времени не различается); если владелец известен и женского
 пола — женский слот.
 
+**Первое лицо — только у игрока.** `GrammarUtils.PronounInflection.First` — значение
+по умолчанию у любого алиаса, а не признак «я». Поэтому `ThirdPersonFallback`
+переводит `First` в третье лицо для всех алиасов, кроме `us`: иначе
+`[racing_icon-subj]` (сюжет Whodunnit) рендерился как «я» («так как я, вероятно,
+был трезв»). Род при этом берётся у `CondOwner` (`IsFemale`), иначе мужской.
+
+
 ## 6. Текст, который игра пишет кодом
 
 - `uiText` (446 записей) и `uiTemplates` (28) в `pack.json`; ловятся в
