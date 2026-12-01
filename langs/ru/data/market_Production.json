@@ -465,7 +465,7 @@
     "strFriendlyDescription": "Производит мебель из мусора"
   },
   "OKLGToolsToHullsConverter": {
-    "strFriendlyDescription": "Производит обшивку из инструментов"
+    "strFriendlyDescription": "Производит детали обшивки из инструментов"
   },
   "OKLGToolsToSensorsConverter": {
     "strFriendlyDescription": "Производит сенсоры из инструментов"

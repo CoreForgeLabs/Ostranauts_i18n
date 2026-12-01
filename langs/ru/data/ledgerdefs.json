@@ -51,7 +51,7 @@
     "strDesc": "Посольство VNCA: Заявка на визу, спонсируемую местным жителем"
   },
   "ENCOKLGMedServiceNanoFirstAid": {
-    "strDesc": "Медицинские услуги: Нанороботическая первая помощь"
+    "strDesc": "Медицинские услуги: Нанороботическая неотложная помощь"
   },
   "ENCOKLGMedServiceAntiMeat": {
     "strDesc": "Медицинские услуги: Экспериментальное вирусное лечение"
@@ -189,7 +189,7 @@
     "strDesc": "Награда за пирата предоставлена АйоСек."
   },
   "Plot_Whodunnit_ReportDeadBartenderToLEO": {
-    "strDesc": "Смерть бармена зарегистрирована АйоСек."
+    "strDesc": "АйоСек сообщила о смерти бармена."
   },
   "Plot_Whodunnit_ReportDeadShipbreakerToManager": {
     "strDesc": "Смерть утилизатора зарегистрирована корпорацией Айотимива."
@@ -201,7 +201,7 @@
     "strDesc": "Смерть артиста зарегистрирована корпорацией Айотимива."
   },
   "Plot_Whodunnit_ReportDeadBartenderToBartender": {
-    "strDesc": "Смерть бармена сообщена народу."
+    "strDesc": "Смерть бармена объявлена публично."
   },
   "Plot_Whodunnit_ReportToFactionUnofficial": {
     "strDesc": "Смерть зарегистрирована."
@@ -366,7 +366,7 @@
     "strDesc": "Посольство Титана: Заявка на визу инвестора"
   },
   "ENCMedServiceNanoFirstAidAdv": {
-    "strDesc": "Медицинские услуги: Нанороботическая первая помощь"
+    "strDesc": "Медицинские услуги: Нанороботическая неотложная помощь"
   },
   "ENCMedServiceAntiHypoV": {
     "strDesc": "Медицинские услуги: Выдана 1 доза препарата от гиповолемии"
