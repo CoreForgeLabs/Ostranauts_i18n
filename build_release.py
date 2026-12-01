@@ -79,6 +79,11 @@ KNOWN_GRAMMAR_FINDINGS = {
     "BAD_TOKEN": 0,          # выдуманных токенов в поставке нет
     "POS_TOKEN": 5,
     "POSSESSIVE_LOST": 1,
+    # 2026-12-02 (ночь, второй заход): новый класс YO_MISSING -- «ё» в словарных
+    # словах по закрытому списку (омонимы «все/всё», «черт/чёрт» и краткие
+    # причастия женского рода в список не входят, см. YO_SAFE). База 0: пак чист,
+    # и любая новая строка без «ё» уронит сборку.
+    "YO_MISSING": 0,
 }
 
 def _grammar_findings_by_kind():
@@ -454,6 +459,7 @@ def build_release(version=None, only=None):
               + " -- в пределах базы, сборка продолжается")
     gate_must_pass("qa_check_coverage.py", head=3)
     gate_must_pass("qa_check_ends.py", tail=4)
+    gate_must_pass("qa_check_terms.py", tail=3)
     gate_must_pass("grammar_audit.py", tail=3)
 
     # 2b. Оверлей контента: сироты (записи без строки-оригинала в текущих данных

@@ -329,6 +329,7 @@ GATES = (
     ("vco", "tools/validate_content_overlay.py", "ошибки оверлея"),
     ("tvc", "tools/token_vocab_check.py", "аномалии словаря токенов"),
     ("ends", "tools/qa_check_ends.py", "подозрительные словоформы"),
+    ("terms", "tools/qa_check_terms.py", "слова-запреты терминологии"),
     ("audit", "tools/grammar_audit.py", "находки D1-D8"),
     ("cov", "tools/qa_check_coverage.py", "покрытие data-оверлея"),
     ("gverify", "tools/grammar_verify.py", "аномалии grammar_verify"),
@@ -381,6 +382,13 @@ def run_gates():
             m = re.search(r"возвратный постфикс после \[x-ends\][^:]*: (\d+)", text)
             if m:
                 entry["refl_after_ends"] = int(m.group(1))
+        elif key == "terms":
+            m = re.search(r"ИТОГО НАХОДОК: (\d+)", text)
+            if m:
+                entry["total"] = int(m.group(1))
+            m = re.search(r"проверено запретов: (\d+)", text)
+            if m:
+                entry["terms"] = int(m.group(1))
         elif key == "audit":
             m = re.search(r"ПРОВЕРЕНО СТРОК С ТОКЕНАМИ: (\d+)", text)
             if m:
@@ -466,6 +474,7 @@ def apply_runtime_facts(opts, cache):
     take("tvc", "alias_typos", "tvc_typos")
     take("ends", "total", "ends_total")
     take("ends", "refl_after_ends", "ends_refl")
+    take("terms", "total", "terms_total")
     take("audit", "total", "audit_total")
     take("audit", "lines", "audit_lines")
     take("cov", "condowners", "cov_condowners")
@@ -656,6 +665,12 @@ def build_markers():
                    % (v("cov_full"), v("cov_condowners"), v("cov_cases"),
                       v("vco_errors"), v("vco_warnings"))),
         "qa_check_coverage.py + validate_content_overlay.py")
+    add("S2.terms", REPORT,
+        r"^`\| Слова-запреты терминологии \|.*$`",
+        lambda m: ("| Слова-запреты терминологии | `qa_check_terms.py` | находок %s "
+                   "(«причаливание», «лор» — под запретом, канон в §16.22) |"
+                   % v("terms_total")),
+        "tools/qa_check_terms.py")
     add("S2.ends", REPORT,
         r"^`\| Словоформы перед токенами окончаний \|.*$`",
         lambda m: ("| Словоформы перед токенами окончаний | `qa_check_ends.py` | находок %s, "

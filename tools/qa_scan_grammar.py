@@ -18,7 +18,7 @@ QA-скан качества RU-перевода по шаблонам взаи�
 
 Выход: docs/qa_grammar_report.json + сводка в stdout.
 """
-import json, io, os, re, sys, collections
+import json, io, os, re, sys, collections, glob as glob_mod
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # Единый разбор токена (алиас / алиас-категория / алиас@предлог) — см.
@@ -314,6 +314,65 @@ def scan_file(name):
                     add("UNTRANSLATED", "совпадает с оригиналом, есть непереведённый текст")
     return out
 
+
+# --- «ё» в словарных словах -------------------------------------------------
+# Список только тех слов, где «ё» обязательна и форма однозначна. Слова с
+# омонимией («все»/«всё», «черт»/«чёрт» — родительный падеж мн. числа от
+# «черта») сюда НЕ входят: их нельзя решать сканером. Краткие причастия — только
+# мужской род: «истощён», но «истощена́/истощены́» без «ё» (ударение ушло на
+# окончание), поэтому «завершена», «лишена», «решены» — правильные формы. Позиция перед токеном
+# окончания («истощен[us-endsadj]») пропускается: движок добавит окончание к
+# основе, и «ё» там сломает форму («истощёны»).
+YO_SAFE = [
+    "еще", "ее", "пошел", "пришел", "ушел", "нашел", "зашел", "подошел",
+    "отошел", "дошел", "прошел", "вошел", "придет", "пойдет", "уйдет",
+    "найдет", "зайдет", "подойдет", "отойдет", "дойдет", "пройдет", "войдет",
+    "идет", "счет", "расчет", "учет", "четкий", "четкая", "четкое", "четкие",
+    "жесткий", "жесткая", "жесткое", "жесткие", "мертвый", "мертвая",
+    "мертвое", "желтый", "желтая", "желтое", "теплый", "теплая", "теплое",
+    "веселый", "веселая", "веселое", "истощен", "лишен", "завершен",
+    "решен", "нанесен", "перенесен",
+    "отнесен", "привезен", "проведен", "берет", "дает", "создает", "узнает",
+    "признает", "поймет", "начнет", "займет", "сдает", "остается", "сожжен",
+    "освещен", "включен", "щетка", "учеба",
+]
+YO_RE = re.compile(r"(?<![А-Яа-яЁёA-Za-z])(%s)(?![А-Яа-яЁёA-Za-z])" % "|".join(YO_SAFE), re.I)
+YO_TECH = {"verbs.json", "pack.json", "named_forms.json", "morph_rules.json",
+           "glossary.json", "meta.json", "baseline.json"}
+
+def scan_yo():
+    """«Ё»-скан по всем значениям RU-пака, кроме технических таблиц."""
+    out = []
+    for path in sorted(glob_mod.glob(os.path.join(ROOT, "langs", "ru", "**", "*.json"),
+                                     recursive=True)):
+        name = os.path.basename(path)
+        if name in YO_TECH:
+            continue
+        try:
+            with io.open(path, encoding="utf-8-sig") as f:
+                data = json.load(f, strict=False)
+        except Exception:
+            continue
+        rel = os.path.relpath(path, ROOT).replace("\\", "/")
+        for key, value in _walk_strings(data):
+            for m in YO_RE.finditer(value):
+                if value[m.end():m.end() + 1] == "[":
+                    continue  # перед токеном окончания движок сам добавит букву
+                out.append({"file": rel, "id": key, "field": "", "kind": "YO_MISSING",
+                            "note": "без «ё»: %s" % m.group(0),
+                            "en": "", "ru": value})
+    return out
+
+def _walk_strings(node, path=""):
+    if isinstance(node, dict):
+        for k, v in node.items():
+            yield from _walk_strings(v, "%s/%s" % (path, k))
+    elif isinstance(node, list):
+        for i, v in enumerate(node):
+            yield from _walk_strings(v, "%s[%d]" % (path, i))
+    elif isinstance(node, str):
+        yield path.lstrip("/"), node
+
 def main():
     global EN_TOKENS, BRANDS
     EN_TOKENS = _harvest_en_tokens()
@@ -324,6 +383,7 @@ def main():
     for n in names:
         if n.endswith(".json") and not n.endswith("_translated.json"):
             all_f.extend(scan_file(n))
+    all_f.extend(scan_yo())
     allow = _pos_allowlist()
     exempt = [f for f in all_f if f["kind"] == "POS_TOKEN" and f.get("id") in allow]
     if exempt:
@@ -349,7 +409,7 @@ def main():
         for b in BRAND_SKIPPED:
             print("    %s %s.%s = %s" % (b["file"], b["id"], b["field"], b["value"]))
     order = ["VERB_SWAPPED", "FROZEN_AUX", "FROZEN_VERB", "BAD_TOKEN", "BAD_PREP",
-             "POSSESSIVE_LOST", "POS_TOKEN", "UNTRANSLATED"]
+             "POSSESSIVE_LOST", "POS_TOKEN", "UNTRANSLATED", "YO_MISSING"]
     for k in order:
         if by_kind.get(k):
             print("  %-16s %5d" % (k, by_kind[k]))

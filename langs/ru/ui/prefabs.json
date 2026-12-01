@@ -223,7 +223,7 @@
       "GUI_OFFSCREENDRAW_TXTVALUES_COLOR_009900_ONLINE_COLOR_COLO": "<color=#009900>В СЕТИ</color>\n<color=#990000>НЕ НАЙДЕНО</color>\n<color=#990000>НЕ НАЙДЕНО</color>\n<color=#990000>НЕ НАЙДЕНО</color>\n<color=#009900>4/4</color>\n<color=#009900>В СЕТИ</color>\n<color=#009900>1200 кг</color>\n<color=#009900>80.3 кВт·ч</color>\n",
       "GUI_CANVAS_STACK_TXT_DISCORD": "DISCORD",
       "GUI_CANVAS_STACK_TEXTMESHPRO_TEXT_100": "-100\n",
-      "GUI_CANVAS_STACK_TEXT_TEMPLATE_UNLOCKED_LORE_TEXT_GO": "$ЗДЕСЬ БУДЕТ ТЕКСТ ЛОРА ЗА РАЗБЛОКИРОВКУ\n\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ",
+      "GUI_CANVAS_STACK_TEXT_TEMPLATE_UNLOCKED_LORE_TEXT_GO": "$ЗДЕСЬ БУДЕТ ТЕКСТ ИСТОРИИ ЗА РАЗБЛОКИРОВКУ\n\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ",
       "GUI_CANVAS_STACK_LBL_SHIFT": "СМЕНА:",
       "GUI_CANVAS_STACK_LABEL_CURRENT": "ТЕКУЩЕЕ\n",
       "GUI_CANVAS_STACK_LABEL_DAMAGE": "Повреждения",

@@ -4585,7 +4585,7 @@
     "strNameFriendly": "Утомлен"
   },
   "DcFatigue04": {
-    "strNameFriendly": "Истощен",
+    "strNameFriendly": "Истощён",
     "strDesc": "[us] [is] на грани своего физического предела."
   },
   "DcFatigue05": {
@@ -4602,7 +4602,7 @@
   },
   "DcFood03": {
     "strDesc": "[us] [undereats].",
-    "strNameFriendly": "Истощен"
+    "strNameFriendly": "Истощён"
   },
   "DcFood04": {
     "strDesc": "[us] истощается.",
@@ -6873,15 +6873,15 @@
     "strDesc": "[us] ещё не завершил[us-ends] обучение по кнопке наличных."
   },
   "TutorialNoDockedDerelictYet": {
-    "strNameFriendly": "Обучение: Причаливание к брошенному кораблю (ещё не было)",
+    "strNameFriendly": "Обучение: Стыковка с брошенным кораблём (ещё не было)",
     "strDesc": "[us] ещё не стыкова[us-endsrefl] с брошенным кораблём."
   },
   "TutorialNoDockedOKLGYet": {
-    "strNameFriendly": "Обучение: Причаливание к ОКЛГ (ещё не было)",
+    "strNameFriendly": "Обучение: Стыковка с ОКЛГ (ещё не было)",
     "strDesc": "[us] ещё не стыкова[us-endsrefl] с ОКЛГ."
   },
   "TutorialNoDockedYet": {
-    "strNameFriendly": "Обучение: Причаливание (ещё не было)",
+    "strNameFriendly": "Обучение: Стыковка (ещё не было)",
     "strDesc": "[us] ещё ни с чем не стыкова[us-endsrefl]."
   },
   "TutorialNoInstallDerelictYet": {
@@ -6905,11 +6905,11 @@
     "strDesc": "[us] ещё не видел[us-ends] обучение по удержанию позиции."
   },
   "TutorialNavDockWithDerelictShow": {
-    "strNameFriendly": "Показ обучения: Причаливание к брошенному кораблю",
+    "strNameFriendly": "Показ обучения: Стыковка с брошенным кораблём",
     "strDesc": "[us] ещё не видел[us-ends] обучение по стыковке с брошенным кораблём."
   },
   "TutorialNavDockWithDerelictWaiting": {
-    "strNameFriendly": "Ожидание обучения: Причаливание к брошенному кораблю",
+    "strNameFriendly": "Ожидание обучения: Стыковка с брошенным кораблём",
     "strDesc": "[us] ещё не завершил[us-ends] обучение по стыковке с брошенным кораблём."
   },
   "TutorialNavNoteShow": {
@@ -7865,11 +7865,11 @@
     "strNameFriendly": "Зона спавна"
   },
   "IsZoneTrigger": {
-    "strDesc": "Эта зона может запускать события, если в неё войдет цель нужного ранга.",
+    "strDesc": "Эта зона может запускать события, если в неё войдёт цель нужного ранга.",
     "strNameFriendly": "Зона-триггер"
   },
   "IsZoneTriggerOwner": {
-    "strDesc": "Эта зона может запускать события, если в неё войдет владелец.",
+    "strDesc": "Эта зона может запускать события, если в неё войдёт владелец.",
     "strNameFriendly": "Зона-триггер владельца"
   },
   "TriggerPOI": {
