@@ -13,7 +13,7 @@
   },
   "PLOTAyoCorpSnitchTurnIn": {
     "strTitle": "Незаметно подбросить устройство",
-    "strDesc": "[us] [feigns], будто едва не столкнулся с [them]. Одно извинение, пара раздражённых жестов — и просьба [3rd-pos] выполнена."
+    "strDesc": "[us] [feigns], будто едва не столкнулись с [them]. Одно извинение, пара раздражённых жестов — и просьба [3rd-pos] выполнена."
   },
   "PLOTWrongfullyAccusedBreakerBEGTarget": {
     "strTitle": "Спросить о звонке",
@@ -95,7 +95,7 @@
   },
   "PLOTChoiceFanBreakoutTeam01": {
     "strTitle": "Болтовня о спорте",
-    "strDesc": "[us] [smiles] в сторону [them] и поддерживаете болтовню о спорте."
+    "strDesc": "[us] [smiles] в сторону [them-gen] и поддерживаете болтовню о спорте."
   },
   "PLOTChoiceFanBreakoutTeam01Reply": {
     "strTitle": "Обсудить команды «Прорыва»",
@@ -179,7 +179,7 @@
     "strDesc": "Устройство подброшено, но [us] [wonders], что это может значить для [3rd]. И для [us-obj]. На этой скале Айотимива вольна и благословить, и проклясть."
   },
   "PLOTAyoCorpSnitchCancel": {
-    "strDesc": "[us] [cancels] установку жучка [3rd] в интересах [them]."
+    "strDesc": "[us] [cancels] установку жучка [3rd] в интересах [them-gen]."
   },
   "PLOTWrongfullyAccusedCrimMIDStartTrigger": {
     "strTitle": "Звонок",

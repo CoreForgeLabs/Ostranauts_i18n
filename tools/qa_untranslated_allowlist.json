@@ -5,6 +5,8 @@
     "Van Buren": "бренд Van Buren: состояние IsVB (strNameFriendly и strDesc «предмет бренда»); имя собственное, в тексте стоит в кавычках как марка",
     "Mobile Space Systems": "верфь/бренд Mobile Space Systems: ships.make у Vector2/Vector3-реффитов; корпорация-производитель, по политике проекта остаётся латиницей (как Ryokka, Testudo, Van Hummel)",
     "Renske International": "верфь/бренд Renske International: ships.make; корпорация-производитель, по политике проекта остаётся латиницей",
-    "Farrow Independent Shipwrights": "верфь/бренд Farrow Independent Shipwrights: ships.make; корпорация-производитель, по политике проекта остаётся латиницей"
+    "Farrow Independent Shipwrights": "верфь/бренд Farrow Independent Shipwrights: ships.make; корпорация-производитель, по политике проекта остаётся латиницей",
+    "Li Bai Gen II": "модель корабля: имя собственное, по политике латиницей",
+    "Li Bai": "имя собственное (модель), латиницей"
   }
 }

@@ -40,7 +40,7 @@
     "strNameFriendly": "Нет боли"
   },
   "DcPain01": {
-    "strDesc": "[us] [notices] легкую боль.",
+    "strDesc": "[us] [notices] лёгкую боль.",
     "strNameFriendly": "Лёгкая боль"
   },
   "DcPain02": {
@@ -1109,11 +1109,11 @@
     "strNameFriendly": "Контакт Романтического свата"
   },
   "IsMessengerRomantic_TargetAgree": {
-    "strDesc": "Является согласным партнером для сюжета Романтического свата.",
+    "strDesc": "Является согласным партнёром для сюжета Романтического свата.",
     "strNameFriendly": "Цель Романтического свата (согласна)"
   },
   "IsMessengerRomantic_TargetFail": {
-    "strDesc": "Не является согласным партнером для сюжета Романтического свата.",
+    "strDesc": "Не является согласным партнёром для сюжета Романтического свата.",
     "strNameFriendly": "Цель Романтического свата (отказ)"
   },
   "IsAttractedMen": {
@@ -2746,7 +2746,7 @@
   },
   "IsOKLG": {
     "strNameFriendly": "Связано с ОКЛГ",
-    "strDesc": "[us] [is] связано с ОКЛГ (станция Ннамди Азикиве/К-Лег)."
+    "strDesc": "[us] [is] связан[us-endsadj] с ОКЛГ (станция Ннамди Азикиве/К-Лег)."
   },
   "IsVENC": {
     "strNameFriendly": "Связано с VENC",
@@ -3326,7 +3326,7 @@
   },
   "IsLocked": {
     "strNameFriendly": "Заперто",
-    "strDesc": "[us] [is.aux] в данный момент заперт."
+    "strDesc": "[us] [is] в данный момент заперт[us-endsadj]."
   },
   "IsLockKey": {
     "strNameFriendly": "Ключевой замок",
@@ -4421,11 +4421,11 @@
     "strNameFriendly": "Недомогание"
   },
   "DcCO2Poisoning02": {
-    "strDesc": "[us] [experiences] легкую гиперкапнию.",
+    "strDesc": "[us] [experiences] лёгкую гиперкапнию.",
     "strNameFriendly": "Лёгкая гиперкапния"
   },
   "DcCO2Poisoning02a": {
-    "strDesc": "[us] [experiences] легкую гиперкапнию.",
+    "strDesc": "[us] [experiences] лёгкую гиперкапнию.",
     "strNameFriendly": "Лёгкая гиперкапния"
   },
   "DcCO2Poisoning03": {
@@ -5627,7 +5627,7 @@
     "strNameFriendly": "Боль: Сильная"
   },
   "Death": {
-    "strDesc": "[us] умер.",
+    "strDesc": "[us] мёртв[us-endsadj].",
     "strNameFriendly": "Внезапная смерть"
   },
   "DeathHandprintSoon": {
@@ -5808,7 +5808,7 @@
     "strNameFriendly": "Перезарядка обыска правоохранителя: Вступление"
   },
   "IsClumsy": {
-    "strDesc": "[us] [is] крайне неуклюж.",
+    "strDesc": "[us] [is] крайне неуклюж[us-endsadj].",
     "strNameFriendly": "Неуклюжесть"
   },
   "IsClumsyTemp": {
@@ -6402,7 +6402,7 @@
   },
   "IsActive": {
     "strNameFriendly": "Активен",
-    "strDesc": "[us] [is] в настоящее время активен."
+    "strDesc": "[us] [is] в настоящее время в активном состоянии."
   },
   "IsAeroParts": {
     "strNameFriendly": "Деталь аэростата",
@@ -7249,7 +7249,7 @@
     "strNameFriendly": "Обильное потоотделение"
   },
   "TeethBrushed": {
-    "strDesc": "[us] недавно почистил зубы.",
+    "strDesc": "[us] недавно почистил[us-ends] зубы.",
     "strNameFriendly": "Почищенные зубы"
   },
   "Tipsy": {
@@ -7257,7 +7257,7 @@
     "strNameFriendly": "Лёгкое опьянение"
   },
   "TraumaBrainSevere": {
-    "strDesc": "[us] умер от тяжёлой черепно-мозговой травмы.",
+    "strDesc": "[us] мёртв[us-endsadj] от тяжёлой черепно-мозговой травмы.",
     "strNameFriendly": "Тяжёлая ЧМТ"
   },
   "Unconscious": {
@@ -7269,7 +7269,7 @@
     "strNameFriendly": "Рвота"
   },
   "Vulnerable": {
-    "strDesc": "[us] уязвим для атак.",
+    "strDesc": "[us] уязвим[us-endsadj] для атак.",
     "strNameFriendly": "Уязвимость"
   },
   "Weakness": {
@@ -7573,11 +7573,11 @@
     "strNameFriendly": "Боль в шраме: Ранение из арбалета"
   },
   "TraitChronicScarSnooker": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезной травмы в снукере.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзной травмы в снукере.",
     "strNameFriendly": "Шрам: Травма в снукере"
   },
   "ChronicScarSnooker": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезной травмы в снукере.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзной травмы в снукере.",
     "strNameFriendly": "Шрам: Травма в снукере"
   },
   "ChronicScarSnooker2": {
@@ -7585,11 +7585,11 @@
     "strNameFriendly": "Боль в шраме: Травма в снукере"
   },
   "TraitChronicScarFightClub": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезной травмы в драке.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзной травмы в драке.",
     "strNameFriendly": "Шрам: Травма в драке"
   },
   "ChronicScarFightClub": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезной травмы в драке.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзной травмы в драке.",
     "strNameFriendly": "Шрам: Травма в драке"
   },
   "ChronicScarFightClub2": {
@@ -7693,11 +7693,11 @@
     "strNameFriendly": "Боль в шраме: Сильный ожог"
   },
   "TraitChronicScarHuntCat": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезной травмы, нанесенной охотничьим котом.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзной травмы, нанесенной охотничьим котом.",
     "strNameFriendly": "Шрам: Охотничий кот"
   },
   "ChronicScarHuntCat": {
-    "strDesc": "У [us-gen] почти заживший шрам от серьезной травмы, нанесенной охотничьим котом.",
+    "strDesc": "У [us-gen] почти заживший шрам от серьёзной травмы, нанесенной охотничьим котом.",
     "strNameFriendly": "Шрам: Травма от охотничьего кота"
   },
   "ChronicScarHuntCat2": {
@@ -7910,7 +7910,7 @@
   },
   "RELAcquaintance": {
     "strNameFriendly": "Знакомый",
-    "strDesc": "[us] [has] ранее пересекался с кем-то, но не более того."
+    "strDesc": "[us] [knows] кого-то лишь поверхностно, но не более того."
   },
   "RELBioChild": {
     "strNameFriendly": "Биологический ребёнок",
@@ -8837,7 +8837,7 @@
     "strNameFriendly": "Турбо вкл"
   },
   "IsUgly": {
-    "strDesc": "[us] [is] физически неприятен для взгляда.",
+    "strDesc": "[us] [is] физически уродлив[us-endsadj] на вид.",
     "strNameFriendly": "Уродливый"
   },
   "IsUnfit": {
@@ -12473,11 +12473,11 @@
     "strNameFriendly": "Сильный кашель"
   },
   "CrippledArm": {
-    "strDesc": "[us] [has] навсегда выведенная из строя рука, что снижает скорость работы и грузоподъемность.",
+    "strDesc": "[us] [has] навсегда выведенная из строя рука, что снижает скорость работы и грузоподъёмность.",
     "strNameFriendly": "Замедленная работа (Повреждённая рука)"
   },
   "CrippledLeg": {
-    "strDesc": "[us] [has] навсегда выведенная из строя нога, что снижает скорость передвижения и грузоподъемность.",
+    "strDesc": "[us] [has] навсегда выведенная из строя нога, что снижает скорость передвижения и грузоподъёмность.",
     "strNameFriendly": "Замедление (Повреждённая нога)"
   },
   "CRS1": {
@@ -12809,11 +12809,11 @@
     "strNameFriendly": "Недомогание"
   },
   "DcCOPoisoning02": {
-    "strDesc": "[us] [experiences] легкую гиперкапнию.",
+    "strDesc": "[us] [experiences] лёгкую гиперкапнию.",
     "strNameFriendly": "Лёгкая гиперкапния"
   },
   "DcCOPoisoning02a": {
-    "strDesc": "[us] [experiences] легкую гиперкапнию.",
+    "strDesc": "[us] [experiences] лёгкую гиперкапнию.",
     "strNameFriendly": "Лёгкая гиперкапния"
   },
   "DcCOPoisoning03": {

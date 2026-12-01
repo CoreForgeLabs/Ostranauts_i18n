@@ -74,7 +74,13 @@ def run_cmd(cmd, cwd=None):
 # женщине-владельцу: «Ашлин Ортега биологически опасен»). Оборот лишён рода, токена
 # в нём нет -- класс FROZEN_VERB, находка осознанная.
 KNOWN_GRAMMAR_FINDINGS = {
-    "VERB_SWAPPED": 49,      # осознанные замены глагола без allowlist-записи
+    # 2026-12-02 (ночь, второй заход): 49 -> 52 после правок аудита рендера.
+    # Три новые -- осознанная замена глагола, смысл сверен по EN:
+    #   SOCPortAuthorityManagerStart: [says] hello -> [greets] (по-русски «приветствует»);
+    #   SOCInviteToLoopForceLover: [motivates] -> [encourages] «подталкивает влюбиться»;
+    #   FFWDEventCraven: [worries] to [them] about fears -> [shares] с [them-ins]
+    #     своими страхами («делится страхами» естественнее кальки «тревожится к»).
+    "VERB_SWAPPED": 52,      # осознанные замены глагола без allowlist-записи
     "FROZEN_VERB": 29,       # застывшие формы служебного глагола
     "BAD_TOKEN": 0,          # выдуманных токенов в поставке нет
     "POS_TOKEN": 5,
