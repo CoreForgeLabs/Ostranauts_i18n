@@ -689,7 +689,7 @@
     "strNameFriendly": "(КПК) Градиент: #6 «Прозрачность»"
   },
   "PDAGradient07": {
-    "strDesc": "Включает использование черно-желтого визуального фильтра.",
+    "strDesc": "Включает использование черно-жёлтого визуального фильтра.",
     "strNameFriendly": "(КПК) Градиент: #7 «Золотой»"
   },
   "PDAGradient08": {
@@ -1901,8 +1901,8 @@
     "strDesc": "[us] [shows], сколько энергии у [us-reflexive]."
   },
   "IsPowerRecalc": {
-    "strNameFriendly": "Запускает пересчет энергии",
-    "strDesc": "[us] [triggers] пересчет энергии при добавлении или удалении."
+    "strNameFriendly": "Запускает пересчёт энергии",
+    "strDesc": "[us] [triggers] пересчёт энергии при добавлении или удалении."
   },
   "IsPowerStorage": {
     "strNameFriendly": "Хранит энергию",
@@ -2041,8 +2041,8 @@
     "strDesc": "[us] — сырой/неприготовленный."
   },
   "IsRawMaterial": {
-    "strNameFriendly": "Сырье",
-    "strDesc": "[us] — необработанное промышленное сырье."
+    "strNameFriendly": "Сырьё",
+    "strDesc": "[us] — необработанное промышленное сырьё."
   },
   "IsRCSCluster": {
     "strNameFriendly": "Блок РСУ",
@@ -2141,7 +2141,7 @@
     "strDesc": "[us] [has] режим реверса."
   },
   "IsRigid": {
-    "strNameFriendly": "Жесткий",
+    "strNameFriendly": "Жёсткий",
     "strDesc": "[us] [has] жёсткость."
   },
   "IsRobberRobbing": {
@@ -2978,7 +2978,7 @@
   },
   "IsDead": {
     "strNameFriendly": "Мёртв",
-    "strDesc": "[us] [is] мертв[us-endsadj]."
+    "strDesc": "[us] [is] мёртв[us-endsadj]."
   },
   "IsDeltec": {
     "strNameFriendly": "Deltec",
@@ -4345,7 +4345,7 @@
     "strNameFriendly": "Автономия: Угнетение"
   },
   "DcBlood01": {
-    "strDesc": "[us] [has] нормальный объем крови.",
+    "strDesc": "[us] [has] нормальный объём крови.",
     "strNameFriendly": "Нет кровопотери"
   },
   "DcBlood02": {
@@ -6358,7 +6358,7 @@
   },
   "CareerScientistPast": {
     "strNameFriendly": "Учёный",
-    "strDesc": "[us] работал[us-ends] ученым."
+    "strDesc": "[us] работал[us-ends] учёным."
   },
   "CareerTechnician": {
     "strNameFriendly": "Техник",
@@ -6649,8 +6649,8 @@
     "strNameFriendly": "USD"
   },
   "StatVolume": {
-    "strDesc": "Ваш объем в м3. Используется в основном для расчетов газа.",
-    "strNameFriendly": "Объем"
+    "strDesc": "Ваш объём в м3. Используется в основном для расчётов газа.",
+    "strNameFriendly": "Объём"
   },
   "ToldMemoryEarth": {
     "strNameFriendly": "Рассказ о Земле",
@@ -7706,15 +7706,15 @@
   },
   "TraitChronicScarHardTransfer": {
     "strDesc": "У [us-gen] почти зажившие шрамы от необдуманного жёсткого перехода через вакуум без подходящего скафандра.",
-    "strNameFriendly": "Шрам: Жесткий переход"
+    "strNameFriendly": "Шрам: Жёсткий переход"
   },
   "ChronicScarHardTransfer": {
     "strDesc": "У [us-gen] почти зажившие шрамы от необдуманного жёсткого перехода через вакуум без подходящего скафандра.",
-    "strNameFriendly": "Шрам: Жесткий переход"
+    "strNameFriendly": "Шрам: Жёсткий переход"
   },
   "ChronicScarHardTransfer2": {
     "strDesc": "У [us-gen] боль, зуд и онемение от старой рубцовой ткани жёсткого перехода.",
-    "strNameFriendly": "Боль в шраме: Жесткий переход"
+    "strNameFriendly": "Боль в шраме: Жёсткий переход"
   },
   "TraitChronicScarSports": {
     "strDesc": "У [us-gen] почти заживший шрам от спортивного несчастного случая.",
@@ -8166,7 +8166,7 @@
   },
   "SkillRangedHeavy": {
     "strNameFriendly": "Навык: Тяжёлое оружие",
-    "strDesc": "[us] [can] обращаться с тяжелым дальнобойным оружием."
+    "strDesc": "[us] [can] обращаться с тяжёлым дальнобойным оружием."
   },
   "SkillRangedThrown": {
     "strNameFriendly": "Навык: Метательное оружие",
@@ -8277,7 +8277,7 @@
     "strNameFriendly": "Максимальный прогресс отладки"
   },
   "StatDisinfectAmount": {
-    "strNameFriendly": "Объем дезинфекции",
+    "strNameFriendly": "Объём дезинфекции",
     "strDesc": "Насколько эта рана должна быть продезинфицирована при следующем обновлении, где 1.0 [is] 100%."
   },
   "StatDismantleProgressMax": {
@@ -8297,8 +8297,8 @@
     "strDesc": "Площадь поверхности нагревательного элемента м2."
   },
   "StatHeatVol": {
-    "strDesc": "Объем газа, к которому применяется тепловая мощность, в м3.",
-    "strNameFriendly": "Объем нагрева"
+    "strDesc": "Объём газа, к которому применяется тепловая мощность, в м3.",
+    "strNameFriendly": "Объём нагрева"
   },
   "StatInstallProgress": {
     "strDesc": "Процент прогресса до полной установки.",
@@ -8394,7 +8394,7 @@
   },
   "StatWorkSpeedPenalty": {
     "strNameFriendly": "Штраф к скорости работы",
-    "strDesc": "Нормализованная скорость прогресса работы [us]. Применяется после расчета всех скоростей прогресса."
+    "strDesc": "Нормализованная скорость прогресса работы [us]. Применяется после расчёта всех скоростей прогресса."
   },
   "StatPowerMax": {
     "strDesc": "Максимальная мощность, которую [us] [can] хранить в кВт·ч.",
@@ -8413,7 +8413,7 @@
     "strDesc": "Количество градусов температуры ядра, которое [us] [restores] при безопасной температуре окружающей среды (К)."
   },
   "StatRef": {
-    "strDesc": "Справочный параметр, который можно использовать для внутренних расчетов, например, % чего-либо оставшегося.",
+    "strDesc": "Справочный параметр, который можно использовать для внутренних расчётов, например, % чего-либо оставшегося.",
     "strNameFriendly": "Справочный параметр"
   },
   "StatSafeTempMax": {
@@ -8441,7 +8441,7 @@
     "strNameFriendly": "Чувствует себя без юмора"
   },
   "IsHypovolemic2": {
-    "strDesc": "[us] [has] постоянно пониженный объем циркулирующей крови.",
+    "strDesc": "[us] [has] постоянно пониженный объём циркулирующей крови.",
     "strNameFriendly": "Гиповолемия в микрогравитации"
   },
   "IsImmunoSuppressed": {
@@ -11351,7 +11351,7 @@
   },
   "Plot_OKLGHousing_01Done": {
     "strDesc": "Сюжет Жильё: [us] приобрел[us-ends] жильё.",
-    "strNameFriendly": "Сюжет_ОКЛГ-жилье_01Завершён"
+    "strNameFriendly": "Сюжет_ОКЛГ-жильё_01Завершён"
   },
   "PlotFixerTrustIssues": {
     "strDesc": "Начат сюжет: ПроблемыДоверияФиксера.",
@@ -12077,8 +12077,8 @@
     "strNameFriendly": "Мягкий провал STKTemplate"
   },
   "IsSTKTemplate_Chitchat_Trait_Used": {
-    "strDesc": "[us] использовал[us-ends] прием светской беседы черты в STKTemplate и пока не может использовать его снова.",
-    "strNameFriendly": "Прием светской беседы STKTemplate использован"
+    "strDesc": "[us] использовал[us-ends] приём светской беседы черты в STKTemplate и пока не может использовать его снова.",
+    "strNameFriendly": "Приём светской беседы STKTemplate использован"
   },
   "IsSTKFollow_Fail_Cooldown": {
     "strDesc": "[us] пробовал[us-ends] использовать STKFollow и пока не может попробовать снова.",
@@ -12089,8 +12089,8 @@
     "strNameFriendly": "Мягкий провал STKFollow"
   },
   "IsSTKFollow_Chitchat_Trait_Used": {
-    "strDesc": "[us] использовал[us-ends] прием светской беседы черты в STKFollow и пока не может использовать его снова.",
-    "strNameFriendly": "Прием светской беседы STKFollow использован"
+    "strDesc": "[us] использовал[us-ends] приём светской беседы черты в STKFollow и пока не может использовать его снова.",
+    "strNameFriendly": "Приём светской беседы STKFollow использован"
   },
   "ValkyrieBorderForgedCreds_Completed": {
     "strDesc": "Завершён ValkyrieBorderForgedCreds",
@@ -12621,12 +12621,12 @@
     "strNameFriendly": "Зуд"
   },
   "Jaundice1": {
-    "strDesc": "[us] [has] заболевание печени, которое приведёт к желтухе.",
-    "strNameFriendly": "Начало желтухи"
+    "strDesc": "[us] [has] заболевание печени, которое приведёт к жёлтухе.",
+    "strNameFriendly": "Начало жёлтухи"
   },
   "Jaundice2": {
     "strDesc": "[us] [has] кожа и глаза неестественного желтоватого цвета.",
-    "strNameFriendly": "Желтуха"
+    "strNameFriendly": "Жёлтуха"
   },
   "Jolted": {
     "strDesc": "[us] — в судорогах от электрической боли и непроизвольных мышечных сокращений.",
@@ -12729,8 +12729,8 @@
     "strNameFriendly": "Сидит"
   },
   "SittingSecure": {
-    "strDesc": "[us] [is] надежно пристегнут.",
-    "strNameFriendly": "Надежно пристегнут"
+    "strDesc": "[us] [is] надёжно пристегнут.",
+    "strNameFriendly": "Надёжно пристегнут"
   },
   "Sleeping": {
     "strDesc": "[us] — во сне.",
@@ -14499,10 +14499,10 @@
     "strDesc": "Количество ядер с ограничением Мура в этом устройстве."
   },
   "StatComputerDataStorage": {
-    "strDesc": "Объем данных, который это устройство может хранить, в петабайтах."
+    "strDesc": "Объём данных, который это устройство может хранить, в петабайтах."
   },
   "StatComputerNRAM": {
-    "strDesc": "Объем NRAM в этом устройстве."
+    "strDesc": "Объём NRAM в этом устройстве."
   },
   "StatDamage": {
     "strDesc": "Количество урона, нанесенного [us].",
@@ -14712,7 +14712,7 @@
     "strNameFriendly": "Интеллектуальная угроза"
   },
   "StatTimer": {
-    "strDesc": "Счетчик секундного таймера [us-gen]."
+    "strDesc": "Счётчик секундного таймера [us-gen]."
   },
   "StatTrainingFeeble": {
     "strDesc": "Объём прогресса тренировок для преодоления Слабость.",

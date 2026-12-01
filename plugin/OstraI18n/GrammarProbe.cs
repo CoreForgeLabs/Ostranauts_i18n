@@ -158,6 +158,63 @@ namespace OstraI18n
                 }
             }
             sb.AppendLine("# объектов " + objs + ", строк " + rows);
+
+            // Отдельный проход по предметам, чьё имя -- аббревиатура: у них проверяется
+            // регистр в середине фразы (игровой SetCase опускает первую букву, поэтому
+            // «ТВ» превращалось в «тВ»). Таких предметов на корабле единицы, и общий
+            // проход с отсевом по первым 120 объектам их обычно не задевает.
+            var sbA = new StringBuilder();
+            sbA.AppendLine("# предмет с именем-аббревиатурой как [them]: проверка регистра");
+            sbA.AppendLine("# объект (strName / короткое / дружелюбное) | взаимодействие | готовый текст");
+            int aRows = 0, aObjs = 0;
+            var seenA = new HashSet<string>(StringComparer.Ordinal);
+            for (int i = 0; i < all.Length && aRows < 120; i++)
+            {
+                CondOwner co = all[i];
+                if (co == null || co == us) continue;
+                if (!co.gameObject.scene.IsValid()) continue;
+                if (co.ship != us.ship) continue;
+                if (co.HasCond("IsHuman")) continue;
+                string key = null, shortName = null, friendly = null;
+                try { key = co.strName; } catch { }
+                try { shortName = co.strNameShort; } catch { }
+                try { friendly = co.strNameFriendly; } catch { }
+                string shown = !string.IsNullOrEmpty(shortName) ? shortName
+                    : (!string.IsNullOrEmpty(friendly) ? friendly : key);
+                if (!OstraI18n.Core.TextCase.IsAcronymWord(shown)) continue;
+                if (!seenA.Add(shown)) continue;
+                aObjs++;
+                for (int k = 0; k < ItemInteractions.Length && aRows < 120; k++)
+                {
+                    Interaction ia = null;
+                    try
+                    {
+                        ia = DataHandler.GetInteraction(ItemInteractions[k], null, true);
+                        if (ia == null) continue;
+                        ia.objUs = us;
+                        ia.objThem = co;
+                        string text = GrammarUtils.GenerateDescription(ia, true);
+                        aRows++;
+                        sbA.AppendLine((key ?? "") + " / " + (shortName ?? "") + " / " + (friendly ?? "")
+                            + " | " + ItemInteractions[k] + " | " + Flatten(text));
+                    }
+                    catch (Exception ex)
+                    {
+                        sbA.AppendLine((key ?? "?") + " | " + ItemInteractions[k] + " | ОШИБКА " + ex.GetType().Name);
+                    }
+                    finally
+                    {
+                        try { DataHandler.ReleaseTrackedInteraction(ia); } catch { }
+                    }
+                }
+            }
+            sbA.AppendLine("# объектов " + aObjs + ", строк " + aRows);
+            try
+            {
+                File.WriteAllText(Path.Combine(dir, "acronym_probe.txt"), sbA.ToString(), new UTF8Encoding(false));
+                Plugin.Log.LogInfo("[i18n] проба аббревиатур записана -> acronym_probe.txt, объектов " + aObjs);
+            }
+            catch { }
             File.WriteAllText(Path.Combine(dir, "object_probe.txt"), sb.ToString(), new UTF8Encoding(false));
             Plugin.Log.LogInfo("[i18n] объектная проба записана -> object_probe.txt, объектов " + objs + ", строк " + rows);
         }

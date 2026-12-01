@@ -1259,6 +1259,39 @@ static class Program
                 }
                 Eq(string.Join(", ", yoHits), string.Empty,
                     "орфография: краткие причастия без лишней «ё» (завершено, повреждена)");
+                // Словарные слова с обязательной «ё»: «жёсткий», «объём», «отчёт» и т. п.
+                // Список -- то, что реально встречалось без «ё»; если переводчик напишет
+                // «жесткий» заново, тест это поймает.
+                var yoWords = new[]
+                {
+                    "жесткий", "жесткая", "жестко", "жесткость", "надежно", "надежности",
+                    "объем", "объема", "объеме", "объемах", "объемы", "объемов",
+                    "прием", "приема", "приемник", "съемка", "съемке", "съемки",
+                    "отчет", "отчеты", "отчетливо", "расчет", "расчета", "расчетов",
+                    "счет", "счету", "учет", "учета", "учетный", "учетные",
+                    "звездолетов", "мертвы", "мертв", "зеленого", "зеленый", "легкой",
+                    "твердо", "твердость", "четко", "четкость", "учебы", "ученого", "ученым",
+                    "тетя", "жилье", "желтуха", "желтухи", "пересчет", "теплым", "черных",
+                    "черными", "черный", "шепоты", "щедро", "четвертый", "темной",
+                    "щетка", "пленка", "свекла", "копченый", "печеный", "тушенка",
+                    "сгущенка", "кошелек", "поселок", "емкость", "емкий", "объемный",
+                };
+                var yoWordRegex = new System.Text.RegularExpressions.Regex(
+                    "(?<![а-яёА-ЯЁ])(?:" + string.Join("|", yoWords) + ")(?![а-яёА-ЯЁ])",
+                    System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+                var yoWordsHits = new System.Collections.Generic.List<string>();
+                foreach (var jsonFile in System.IO.Directory.GetFiles(
+                    System.IO.Path.Combine(langsDir, "ru"), "*.json", System.IO.SearchOption.AllDirectories))
+                {
+                    if (jsonFile.Contains("data_translated")) continue;
+                    var body = System.IO.File.ReadAllText(jsonFile, System.Text.Encoding.UTF8);
+                    foreach (System.Text.RegularExpressions.Match mm in yoWordRegex.Matches(body))
+                    {
+                        if (yoWordsHits.Count < 5) yoWordsHits.Add(mm.Value + " (" + System.IO.Path.GetFileName(jsonFile) + ")");
+                    }
+                }
+                Eq(string.Join(", ", yoWordsHits), string.Empty,
+                    "орфография: словарные слова с «ё» (жёсткий, объём, отчёт)");
             }
             catch (System.Exception yoEx)
             {
