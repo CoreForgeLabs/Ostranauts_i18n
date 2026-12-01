@@ -520,20 +520,8 @@ namespace OstraI18n
         // опускает первую букву, и «ТВ» превращалось в «тВ».
         private static string CaseEntityText(string text)
         {
-            if (!string.IsNullOrEmpty(text))
-            {
-                int letters = 0;
-                bool allUpper = true;
-                for (int i = 0; i < text.Length; i++)
-                {
-                    char c = text[i];
-                    if (c == ' ' || c == '\t' || c == '\n') break;
-                    if (!char.IsLetter(c)) continue;   // дефис, цифры, скобки
-                    letters++;
-                    if (!char.IsUpper(c)) { allUpper = false; break; }
-                }
-                if (letters >= 2 && allUpper) return text;
-            }
+            // Правило («слово из одних заглавных») -- в ядре, под тестами.
+            if (OstraI18n.Core.TextCase.IsAcronymWord(text)) return text;
             return GrammarUtils.SetCase(text);
         }
 
