@@ -263,6 +263,20 @@ namespace OstraI18n
             try
             {
                 if (!GrammarUtils.entityMap.TryGetValue(tokenData.alias, out var ent)) return false;
+                // Голый глагольный токен ваниль привязывает к последнему алиасу в
+                // строке, а не к подлежащему: «[us] [pulls] [them] в сторону и
+                // [starts]» давал «начинает» (алиас "them"), «..., затем [asks]» --
+                // «спрашивает». Если унаследованный алиас расходится с последним
+                // подлежащим, лицо и род берём у подлежащего.
+                var subjectAlias = tokenData.alias;
+                if (!string.IsNullOrEmpty(lastSubjectAlias)
+                    && !string.Equals(lastSubjectAlias, subjectAlias, StringComparison.Ordinal)
+                    && GrammarUtils.interactionOutput.Length >= lastSubjectOutputLen
+                    && GrammarUtils.entityMap.TryGetValue(lastSubjectAlias, out var subjEnt))
+                {
+                    ent = subjEnt;
+                    subjectAlias = lastSubjectAlias;
+                }
                 var rawKey = (tokenData.verbForms != null && tokenData.verbForms.Length > 0) ? tokenData.verbForms[0] : null;
                 if (rawKey == null) return false;
 
@@ -303,9 +317,10 @@ namespace OstraI18n
                             + "' не загружена из verbs.json -- беру формы '" + key + "'");
                 }
 
-                var idx = (ent.CondOwner == null && tokenData.alias == "us")
+                var idx = (ent.CondOwner == null && string.Equals(subjectAlias, "us", StringComparison.Ordinal))
                     ? (int)GrammarUtils.PronounInflection.Second
                     : (int)ent.InflectionIndex;
+                idx = ThirdPersonFallback(subjectAlias, ent, idx);
 
                 var form = "";
                 if (modifier != null && modifier == OstraI18n.Core.VerbModifiers.Imperative)
@@ -427,6 +442,11 @@ namespace OstraI18n
         // Нужно, чтобы отличить "он хочет его" (другой человек) от "он хочет себя".
         // Буфер interactionOutput очищается перед каждой строкой, поэтому падение
         // его длины -- это признак новой строки и повод забыть подлежащее.
+        // Текущий токен пришёл в PrepareToken без падежа ("[them]"): категорию
+        // "subj" ему назначила ваниль, а не переводчик. Сбрасывается на каждом
+        // токене, поэтому к чужому вызову не прилипает.
+        private static bool barePronounToken;
+
         private static string lastSubjectAlias;
         private static int lastSubjectOutputLen = -1;
 
@@ -654,6 +674,17 @@ namespace OstraI18n
                 LangPack.Prepositions, out caseCode);
         }
 
+        /// Предлог, написанный СЛОВОМ прямо перед токеном ("к [3rd-dat]",
+        /// "с [3rd-ins]"). Нужен не для падежа (его задал шаблон), а для формы
+        /// 3-го лица с «н-»: без него выходило «к ему», «с им».
+        private static bool PrecededByPrepositionWord()
+        {
+            var last = OstraI18n.Core.WrittenPreposition.LastWord(GrammarUtils.interactionOutput.ToString());
+            if (string.IsNullOrEmpty(last)) return false;
+            string ignored;
+            return LangPack.Prepositions != null && LangPack.Prepositions.TryResolve(last.ToLowerInvariant(), out ignored);
+        }
+
         /// Падеж, которого требует глагол, уже стоящий в тексте перед токеном
         /// ("[us] успокаивает [them]" -> «вас», «[us] жалуется [them]» -> «вам»).
         /// Разбор последнего слова и таблица управления -- в Core.WrittenVerb и
@@ -726,6 +757,17 @@ namespace OstraI18n
             try
             {
                 if (args == null || args.Length == 0) return true;
+                // Голый токен ("[them]", "[us]", "[3rd]") без падежа: ванильный
+                // разбор выдаёт ему категорию "subj", и объект после глагола
+                // выходил в именительном («успокаивает вы» вместо «вас»).
+                // Запоминаем признак «падеж в шаблоне не задан», чтобы
+                // AttemptSubstitution мог взять падеж у написанного глагола.
+                // "[them-subj]" тоже даёт "subj", но он написан явно, и его
+                // падеж переопределять нельзя -- отсюда проверка длины args.
+                barePronounToken = args.Length == 1
+                    && (string.Equals(args[0], "us", StringComparison.Ordinal)
+                        || string.Equals(args[0], "them", StringComparison.Ordinal)
+                        || string.Equals(args[0], "3rd", StringComparison.Ordinal));
                 // [x-num]: согласование числительного с существительным.
                 // Ванильный PrepareToken такой категории не знает и выбросил
                 // бы токен, поэтому разбираем сами: дальше AttemptSubstitution
@@ -816,7 +858,8 @@ namespace OstraI18n
                 // fromPreposition -- явный признак (маркер "@" в категории),
                 // а не догадка по коду падежа: от него зависит выбор
                 // предложных форм 3-го лица («у него» против «его»).
-                var fromPreposition = OstraI18n.Core.PrepositionCase.IsMarked(tokenData.category);
+                var fromPreposition = OstraI18n.Core.PrepositionCase.IsMarked(tokenData.category)
+                    || PrecededByPrepositionWord();
                 var category = PrepositionCaseCode(tokenData);
 
                 // Падеж от предлога, написанного СЛОВАМИ перед токеном. Срабатывает
@@ -840,6 +883,30 @@ namespace OstraI18n
                 {
                     string verbCase;
                     if (TryCaseFromWrittenVerb(out verbCase)) category = verbCase;
+                }
+
+                // Голый "[them]"/"[us]" ваниль помечает как "subj" -- отсюда
+                // «успокаивает вы». Если падеж в шаблоне не написан, а слово перед
+                // токеном -- известный глагол, дополнение берёт его управление.
+                // Для настоящего подлежащего правило не срабатывает: перед ним
+                // глагола нет (строка начинается с "[us] ...").
+                if (string.Equals(category, "subj", StringComparison.Ordinal) && barePronounToken)
+                {
+                    string verbCase;
+                    if (TryCaseFromWrittenVerb(out verbCase)) category = verbCase;
+                }
+
+                // Роль "obj" -- английское дополнение, а не русский падеж: после
+                // написанного предлога падеж задаёт предлог («для [us-obj]» ->
+                // «для вас», «с [them-obj]» -> «с ним», «о [3rd-obj]» -> «о нём»).
+                if (string.Equals(category, "obj", StringComparison.Ordinal) && PrecededByPrepositionWord())
+                {
+                    string prepCase;
+                    if (TryCaseFromWrittenPreposition(out prepCase))
+                    {
+                        category = prepCase;
+                        fromPreposition = true;
+                    }
                 }
 
                 // [x-num] перехвачен в начале метода (алиаса у токена нет).
@@ -907,6 +974,7 @@ namespace OstraI18n
                 var idx = (ent.CondOwner == null && tokenData.alias == "us")
                     ? (int)GrammarUtils.PronounInflection.Second
                     : (int)ent.InflectionIndex;
+                idx = ThirdPersonFallback(tokenData.alias, ent, idx);
 
                 if (GenderAgreementCategories.Contains(category))
                 {
@@ -964,9 +1032,12 @@ namespace OstraI18n
                     if (!string.IsNullOrEmpty(nominative))
                         GrammarUtils.interactionOutput.Append(GrammarUtils.SetCase(nominative));
                 }
-                if (category == "subj")
+                if (string.Equals(category, "subj", StringComparison.Ordinal) || category == null)
                 {
-                    ent.lastSubjectiveWasPronoun = true;
+                    // category == null -- падеж не определён, подставлен именительный,
+                    // значит токен стоит в роли подлежащего: запоминаем его, чтобы
+                    // следующие голые глаголы согласовались именно с ним.
+                    if (string.Equals(category, "subj", StringComparison.Ordinal)) ent.lastSubjectiveWasPronoun = true;
                     RememberSubject(tokenData.alias);
                 }
                 return false;
@@ -993,7 +1064,8 @@ namespace OstraI18n
                 // Падеж: явный в токене ("[us-obj]"), из @-предлога ("[us@у]")
                 // либо от предлога, написанного СЛОВОМ перед токеном
                 // ("о [us]") -- Core.WrittenPreposition.
-                var fromPreposition = OstraI18n.Core.PrepositionCase.IsMarked(tokenData.category);
+                var fromPreposition = OstraI18n.Core.PrepositionCase.IsMarked(tokenData.category)
+                    || PrecededByPrepositionWord();
                 var category = PrepositionCaseCode(tokenData);
                 if (string.IsNullOrEmpty(category))
                 {
@@ -1009,6 +1081,27 @@ namespace OstraI18n
                 {
                     string verbCase;
                     if (TryCaseFromWrittenVerb(out verbCase)) category = verbCase;
+                }
+                // То же для голого "[them]"/"[us]": ваниль даёт им "subj", и объект
+                // после глагола выходил в именительном («успокаивает вы»).
+                if (string.Equals(category, "subj", StringComparison.Ordinal) && barePronounToken)
+                {
+                    string verbCase2;
+                    if (TryCaseFromWrittenVerb(out verbCase2)) category = verbCase2;
+                }
+                // Роль "obj" -- английское дополнение, а не русский падеж. После
+                // написанного предлога падеж задаёт предлог, а не роль: «для
+                // [us-obj]» -> «для вас», «с [them-obj]» -> «с ним», «о [3rd-obj]»
+                // -> «о нём». Без этого получалось «для вас» в винительном
+                // («для вас» верно, но «с вас», «о вас» -- нет).
+                if (string.Equals(category, "obj", StringComparison.Ordinal) && PrecededByPrepositionWord())
+                {
+                    string prepCase;
+                    if (TryCaseFromWrittenPreposition(out prepCase))
+                    {
+                        category = prepCase;
+                        fromPreposition = true;
+                    }
                 }
                 var declineAs = category == "obj" ? "acc" : category;
                 var declinable = declineAs != null && DeclinableCases.Contains(declineAs);
@@ -1029,10 +1122,21 @@ namespace OstraI18n
                     {
                         GrammarUtils.interactionOutput.Append(GrammarUtils.SetCase(LangPack.YouWord));
                     }
-                    if (tokenData.category == "subj") ent.lastSubjectiveWasPronoun = true;
+                    if (string.Equals(tokenData.category, "subj", StringComparison.Ordinal)) ent.lastSubjectiveWasPronoun = true;
+                    if (string.IsNullOrEmpty(category) || string.Equals(category, "subj", StringComparison.Ordinal))
+                        RememberSubject(tokenData.alias);
                     return false;
                 }
-                if (ent.CondOwner == null) return false;
+                if (ent.CondOwner == null)
+                {
+                    // Сущности нет, токен пропускается -- но роль подлежащего за
+                    // ним всё равно надо запомнить: «[us-pos] друг [3rd] сказал
+                    // [us-obj]» давал «сказал себя», потому что последним
+                    // подлежащим оставался "us".
+                    if (string.IsNullOrEmpty(category) || string.Equals(category, "subj", StringComparison.Ordinal))
+                        RememberSubject(tokenData.alias);
+                    return false;
+                }
 
                 var text = ent.CondOwner.ShortName;
                 if (declinable && LangPack.Resolver != null)
@@ -1051,6 +1155,8 @@ namespace OstraI18n
                 }
                 AppendEntityText(ent, text);
                 ent.lastSubjectiveWasPronoun = false;
+                if (string.IsNullOrEmpty(category) || string.Equals(category, "subj", StringComparison.Ordinal))
+                    RememberSubject(tokenData.alias);
                 ent.named = true;
                 return false;
             }
@@ -1667,6 +1773,25 @@ namespace OstraI18n
                 }
             }
             catch { }
+        }
+
+        /// Алиас "3rd" -- третий персонаж разговора. Владельца у него в строке
+        /// нет, поэтому ваниль оставляет InflectionIndex = First (ноль), и все
+        /// формы уходили в 1-е лицо: «офицер имею сведения», «мой убийца»,
+        /// «сбить меня со следа» вместо «его». Настоящее время в русском рода не
+        /// различает, поэтому 3-е лицо единственного числа здесь безопасно;
+        /// если владелец всё же известен, род берётся у него.
+        private static int ThirdPersonFallback(string alias, GrammarUtils.SentenceEntity ent, int idx)
+        {
+            if (idx != (int)GrammarUtils.PronounInflection.First) return idx;
+            if (!string.Equals(alias, "3rd", StringComparison.Ordinal)) return idx;
+            try
+            {
+                if (ent.CondOwner != null && ent.CondOwner.HasCond("IsFemale"))
+                    return (int)GrammarUtils.PronounInflection.ThirdFeminine;
+            }
+            catch { }
+            return (int)GrammarUtils.PronounInflection.ThirdMasculine;
         }
 
         internal static string VerbPresent(string key, int personIdx, string fallback)
