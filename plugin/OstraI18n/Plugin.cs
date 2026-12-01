@@ -130,6 +130,10 @@ namespace OstraI18n
         private void Update()
         {
             if (Diag) try { FontDiag.Tick(); } catch { }
+            // Покрытие шрифтов работает всегда: русский текст не должен рисоваться
+            // шрифтом, в котором нет кириллицы (иначе «З» и другие буквы выпадают
+            // из гарнитуры). Свой шаг внутри, тяжёлого в простое нет.
+            try { FontCoverage.Tick(); } catch { }
         }
 
         private void Start()

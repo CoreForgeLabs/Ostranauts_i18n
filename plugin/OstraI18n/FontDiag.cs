@@ -72,7 +72,7 @@ namespace OstraI18n
             sb.Append("]");
             Plugin.Log.LogInfo(sb.ToString());
 
-            if (pass == 1) { try { DumpZReport(); } catch (Exception ex) { Plugin.Log.LogWarning("[i18n] fontdiag: отчёт по «З» не записан: " + ex.Message); } }
+            try { DumpZReport(pass > 1); } catch (Exception ex) { Plugin.Log.LogWarning("[i18n] fontdiag: отчёт по «З» не записан: " + ex.Message); }
 
             var all = Resources.FindObjectsOfTypeAll<TMP_Text>();
             var byFont = new Dictionary<string, int>(StringComparer.Ordinal);
@@ -133,12 +133,15 @@ namespace OstraI18n
         // атлас, TMP молча берёт букву из fallback-цепочки -- в слове появляется буква из
         // другой гарнитуры. Здесь по каждому загруженному TMP-шрифту видно, свой это глиф
         // или чужой.
-        private static void DumpZReport()
+        private static void DumpZReport(bool append)
         {
             const string RU = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя";
             var sb = new StringBuilder();
+            if (append) sb.AppendLine();
             sb.AppendLine("# глиф «З» (U+0417) по всем загруженным TMP-шрифтам");
             sb.AppendLine("# шрифт | режим атласа | З свой | З с fallback | З из своего TTF | кириллицы своих/66 | нет");
+            sb.AppendLine("# текущий проход " + (append ? "догоняющий" : "первый") + ", русских текстов на чужом неполном шрифте: "
+                + CountCyrillicOnIncompleteFonts());
             int total = 0, broken = 0;
             foreach (var fa in Resources.FindObjectsOfTypeAll<TMP_FontAsset>())
             {
@@ -176,8 +179,30 @@ namespace OstraI18n
             }
             sb.AppendLine("# текстов с «З» " + zTexts);
             string dir = Path.GetDirectoryName(typeof(FontDiag).Assembly.Location);
-            File.WriteAllText(Path.Combine(dir, "font_z_report.txt"), sb.ToString(), new UTF8Encoding(false));
+            string path = Path.Combine(dir, "font_z_report.txt");
+            if (append) File.AppendAllText(path, sb.ToString(), new UTF8Encoding(false));
+            else File.WriteAllText(path, sb.ToString(), new UTF8Encoding(false));
             Plugin.Log.LogInfo("[i18n] fontdiag: отчёт по «З» записан, шрифтов " + total + ", без своего «З» " + broken);
+        }
+
+        // Сколько живых русских текстов всё ещё висит на шрифте, который кириллицу не
+        // покрывает. Это и есть остаток проблемы «буква ушла в fallback»: должно быть 0.
+        private static int CountCyrillicOnIncompleteFonts()
+        {
+            int n = 0;
+            var ours = FontManager.ActiveFontAsset;
+            foreach (var t in Resources.FindObjectsOfTypeAll<TMP_Text>())
+            {
+                if (t == null || !t.isActiveAndEnabled) continue;
+                string txt;
+                try { txt = t.text; } catch { continue; }
+                if (!HasCyrillic(txt)) continue;
+                var fa = t.font;
+                if (fa == null || fa == ours) continue;
+                var gaps = FontCoverage.GapsFor(fa);
+                if (gaps != null && gaps.Count > 0) n++;
+            }
+            return n;
         }
 
         private static bool SafeHas(TMP_FontAsset fa, char ch, bool fallbacks)

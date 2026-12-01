@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Reflection;
 using HarmonyLib;
 using TMPro;
+using UnityEngine;
 
 namespace OstraI18n
 {
@@ -40,6 +41,82 @@ namespace OstraI18n
             {
                 Plugin.Log.LogWarning("[i18n] font coverage patch failed: " + ex.Message);
             }
+        }
+
+        // Догоняющая уборка. Патчи на SetText и на свойство text ловят только те тексты, которым строку
+        // присваивают ПОСЛЕ установки патча; часть текстов получает текст раньше (префабы,
+        // локализованные сцены) или вообще не через сеттер (SetCharArray, готовый
+        // textInfo), и они остаются на чужом неполном шрифте -- именно там «З» выпадала из
+        // гарнитуры. Поэтому раз в пару секунд проходим по живым текстам и переводим на
+        // шрифт пака те, что по-русски набраны неполным шрифтом.
+        private static float _nextSweep;
+        private static int _sweeps;
+
+        internal static void Tick()
+        {
+            if (Time.unscaledTime < _nextSweep) return;
+            _nextSweep = Time.unscaledTime + 2f;
+            var ours = FontManager.ActiveFontAsset;
+            if (ours == null) return;
+            _sweeps++;
+
+            TMP_Text[] all;
+            try { all = Resources.FindObjectsOfTypeAll<TMP_Text>(); }
+            catch { return; }
+
+            int cyr = 0, bad = 0, fixedNow = 0;
+            Dictionary<string, int> left = null;
+            for (int i = 0; i < all.Length; i++)
+            {
+                var t = all[i];
+                if (t == null || !t.isActiveAndEnabled) continue;
+                string txt;
+                try { txt = t.text; } catch { continue; }
+                if (!HasCyrillic(txt)) continue;
+                cyr++;
+                var cur = t.font;
+                if (cur == null || cur == ours) continue;
+                var gaps = GapsFor(cur);
+                if (gaps == null || gaps.Count == 0) continue;
+                bad++;
+                int before = Swapped;
+                try { Apply(t); } catch { }
+                if (Swapped != before) fixedNow++;
+                else
+                {
+                    if (left == null) left = new Dictionary<string, int>(StringComparer.Ordinal);
+                    int n;
+                    left.TryGetValue(cur.name, out n);
+                    left[cur.name] = n + 1;
+                }
+            }
+
+            if (fixedNow > 0 || _sweeps <= 3 || _sweeps % 15 == 0)
+            {
+                var sb = new System.Text.StringBuilder();
+                sb.Append("[i18n] покрытие шрифтов: проход ").Append(_sweeps)
+                  .Append(", русских текстов ").Append(cyr)
+                  .Append(", на неполном чужом шрифте ").Append(bad - fixedNow)
+                  .Append(", подменено сейчас ").Append(fixedNow)
+                  .Append(", всего подменено ").Append(Swapped);
+                if (left != null)
+                {
+                    sb.Append("; остались: ");
+                    foreach (var kv in left) sb.Append(kv.Key).Append("=").Append(kv.Value).Append(' ');
+                }
+                Plugin.Log.LogInfo(sb.ToString());
+            }
+        }
+
+        private static bool HasCyrillic(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return false;
+            for (int i = 0; i < s.Length; i++)
+            {
+                char ch = s[i];
+                if ((ch >= 'А' && ch <= 'я') || ch == 'ё' || ch == 'Ё') return true;
+            }
+            return false;
         }
 
         private static void Postfix(TMP_Text __instance)

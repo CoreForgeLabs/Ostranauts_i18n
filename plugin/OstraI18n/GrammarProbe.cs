@@ -87,6 +87,74 @@ namespace OstraI18n
                 Plugin.Log.LogInfo("[i18n] проба грамматики записана -> grammar_probe.txt");
             }
             catch { }
+
+            try { ProbeObjects(dir); }
+            catch (Exception ex) { Plugin.Log.LogWarning("[i18n] объектная проба не удалась: " + ex.Message); }
+        }
+
+        // Вторая половина пробы: те же взаимодействия, но в роли [them] -- НЕ человек, а
+        // настоящий предмет с корабля (телевизор, лампа, шкаф). Токен [them] для предмета
+        // резолвится через named_forms.json, и без живой подстановки такие строки
+        // проверить нечем: в первой пробе [them] всегда человек.
+        private static readonly string[] ItemInteractions =
+        {
+            "ACTTVChannelDrama", "ACTTVChannelNews", "ACTSwitchLightColorRed",
+            "ACTSwitchLightColorBlue", "ACTTogglePower"
+        };
+
+        private static void ProbeObjects(string dir)
+        {
+            CondOwner us = CrewSim.GetSelectedCrew();
+            if (us == null || us.ship == null) return;
+
+            var sb = new StringBuilder();
+            sb.AppendLine("# предмет как [them]: подставляем настоящий объект корабля");
+            sb.AppendLine("# объект (strName / короткое / дружелюбное) | взаимодействие | готовый текст");
+
+            var all = Resources.FindObjectsOfTypeAll<CondOwner>();
+            int rows = 0, objs = 0;
+            for (int i = 0; i < all.Length && rows < 400; i++)
+            {
+                CondOwner co = all[i];
+                if (co == null || co == us) continue;
+                if (!co.gameObject.scene.IsValid()) continue;
+                if (co.ship != us.ship) continue;
+                if (co.HasCond("IsHuman")) continue;
+
+                string key = null, shortName = null, friendly = null;
+                try { key = co.strName; } catch { }
+                try { shortName = co.strNameShort; } catch { }
+                try { friendly = co.strNameFriendly; } catch { }
+                if (string.IsNullOrEmpty(key) && string.IsNullOrEmpty(friendly)) continue;
+                objs++;
+
+                for (int k = 0; k < ItemInteractions.Length && rows < 400; k++)
+                {
+                    Interaction ia = null;
+                    try
+                    {
+                        ia = DataHandler.GetInteraction(ItemInteractions[k], null, true);
+                        if (ia == null) continue;
+                        ia.objUs = us;
+                        ia.objThem = co;
+                        string text = GrammarUtils.GenerateDescription(ia, true);
+                        rows++;
+                        sb.AppendLine((key ?? "") + " / " + (shortName ?? "") + " / " + (friendly ?? "")
+                            + " | " + ItemInteractions[k] + " | " + Flatten(text));
+                    }
+                    catch (Exception ex)
+                    {
+                        sb.AppendLine((key ?? "?") + " | " + ItemInteractions[k] + " | ОШИБКА " + ex.GetType().Name + ": " + ex.Message);
+                    }
+                    finally
+                    {
+                        try { DataHandler.ReleaseTrackedInteraction(ia); } catch { }
+                    }
+                }
+            }
+            sb.AppendLine("# объектов " + objs + ", строк " + rows);
+            File.WriteAllText(Path.Combine(dir, "object_probe.txt"), sb.ToString(), new UTF8Encoding(false));
+            Plugin.Log.LogInfo("[i18n] объектная проба записана -> object_probe.txt, объектов " + objs + ", строк " + rows);
         }
 
         private static string Flatten(string s)
