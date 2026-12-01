@@ -9,7 +9,7 @@
   },
   "PLOTAyoCorpSnitchTarget": {
     "strTitle": "Спросить о вызове от P.A.",
-    "strDesc": "[us] [mentions] вызов от P.A., который велел [us-obj] связаться с [them]."
+    "strDesc": "[us] [mentions] вызов от P.A.: тот велел [us-dat] связаться с [them]."
   },
   "PLOTAyoCorpSnitchTurnIn": {
     "strTitle": "Незаметно подбросить устройство",
@@ -21,7 +21,7 @@
   },
   "PLOTWrongfullyAccusedBreakerBEGTurnIn": {
     "strTitle": "Убедить отступить",
-    "strDesc": "[us] [uses] доступные [us-pos] социальные приёмы, чтобы убедить [3rd] на время отстать от [them]."
+    "strDesc": "[us] [uses] все доступные социальные приёмы, чтобы убедить [3rd] на время отстать от [them]."
   },
   "PLOTWrongfullyAccusedManagerBEGTarget": {
     "strTitle": "Спросить о звонке",
@@ -29,7 +29,7 @@
   },
   "PLOTWrongfullyAccusedManagerBEGTurnIn": {
     "strTitle": "Передать послание с угрозой",
-    "strDesc": "[us] [uses] доступные [us-pos] социальные приёмы, чтобы убедить [3rd] отстать от [them]."
+    "strDesc": "[us] [uses] все доступные социальные приёмы, чтобы убедить [3rd] отстать от [them]."
   },
   "PLOTWrongfullyAccusedLEOBEGTarget": {
     "strTitle": "Спросить о звонке",
@@ -41,7 +41,7 @@
   },
   "PLOTWrongfullyAccusedCrimBEGTarget": {
     "strTitle": "Спросить о звонке",
-    "strDesc": "[us] [asks] [them], почему [them-subj] позвонил."
+    "strDesc": "[us] [asks] [them], почему [them-subj] позвонил[them-ends]."
   },
   "PLOTWrongfullyAccusedCrimBEGTurnIn": {
     "strTitle": "Напугать, чтобы отступил",
@@ -49,15 +49,15 @@
   },
   "PLOTWrongfullyAccusedCrimMIDTarget": {
     "strTitle": "Спросить о звонке",
-    "strDesc": "[us] [asks] [them], почему [them-subj] позвонил."
+    "strDesc": "[us] [asks] [them], почему [them-subj] позвонил[them-ends]."
   },
   "PLOTWrongfullyAccusedCrimMIDTurnIn": {
     "strTitle": "Осмотреть мёртвое тело",
-    "strDesc": "[us] [recognizes] в теле [them-pos] того, с кем [3rd] когда-то проводил время. Бывшего любовника или, по крайней мере, очень близкого друга."
+    "strDesc": "[us] [recognizes] [them-obj]: это тот, с кем [3rd] когда-то проводил время. Бывший любовник или, по крайней мере, очень близкий друг."
   },
   "PLOTWrongfullyAccusedPrisonerCellmateBEGTarget": {
     "strTitle": "Посоветоваться с бывшим сокамерником",
-    "strDesc": "[us] [asks] [them], почему [them-subj] позвонил после стольких лет."
+    "strDesc": "[us] [asks] [them], почему [them-subj] позвонил[them-ends] после стольких лет."
   },
   "PLOTWrongfullyAccusedPrisonerCellmateBEGTurnIn": {
     "strTitle": "Напугать, чтобы отступил",
@@ -123,7 +123,7 @@
   },
   "PLOTChoiceFanSmokes01": {
     "strTitle": "Болтовня о сигаретах",
-    "strDesc": "[us] [gives] [them] [us-pos] внимание и [us-welcomes] болтовню о марках сигарет."
+    "strDesc": "[us] [gives] [them] своё внимание и [us-welcomes] болтовню о марках сигарет."
   },
   "PLOTChoiceFanSmokes01Reply": {
     "strTitle": "Обсудить марки сигарет",

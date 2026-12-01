@@ -965,6 +965,17 @@ namespace OstraI18n
                     // помечается маркерами, а PossessiveOrderPatch после сборки строки
                     // переставляет его за существительное. Местоимение («о её семье»)
                     // переставлять нельзя -- оно остаётся на месте.
+                    // Падеж дополнения задаёт написанный глагол -- и для имени
+                    // тоже, а не только для местоимения. Ниже роль "obj" жёстко
+                    // превращается в винительный ("acc"), поэтому управление из
+                    // verbs.json (поле "case") подставляем ЗАРАНЕЕ: иначе
+                    // «рассказываете [them-obj]» давало «рассказываете Кассандру
+                    // Коста» вместо «рассказываете Кассандре Коста».
+                    if (string.Equals(category, "obj", StringComparison.Ordinal) && !PrecededByPrepositionWord())
+                    {
+                        string verbCaseNamed;
+                        if (TryCaseFromWrittenVerb(out verbCaseNamed)) { category = verbCaseNamed; fromWrittenVerb = true; }
+                    }
                     bool possessiveName = category == "pos";
                     var declineAs = category == "obj" ? "acc" : (possessiveName ? "gen" : category);
                     if (declineAs != null && DeclinableCases.Contains(declineAs) && LangPack.Resolver != null)
