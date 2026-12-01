@@ -198,7 +198,7 @@
       "GUI_CANVAS_STACK_LBL_QUIT": "ВЫХОД",
       "GUI_OFFSCREENDRAW_TXT_COLOR_990000_ERROR_FACTORY_DEF": "<color=#990000>ОШИБКА: заводская прошивка PSNC блокирует доступ к системам привода термоядерного реактора.\nДля доступа к этим системам получите программы обхода у местных диспетчерских служб.</color>",
       "GUI_CANVAS_STACK_TXTATC_SERVICE_AREA": "Зона обслуживания:",
-      "GUI_CANVAS_STACK_TXT_STEAM_FORUMS": "ФОРУМЫ STEAM",
+      "GUI_CANVAS_STACK_TXT_STEAM_FORUMS": "ФОРУМЫ",
       "GUI_CANVAS_STACK_LBLTITLE_CREW_TASKS": "Задачи экипажа",
       "GUI_OFFSCREENDRAW_TXTRNGETA_RNG_1KM_ETA_52S": "ДИСТ: \t1км\nПРИБ: \t52с",
       "GUI_CANVAS_STACK_LABEL_STATUS_2": "СТАТУС",

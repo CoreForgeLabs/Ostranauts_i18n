@@ -1232,6 +1232,13 @@ static class Program
             Eq(TextNormalizer.CleanPunctuation("привет , мир"), "привет, мир", "пунктуация: пробел перед запятой убран");
             Eq(TextNormalizer.CleanPunctuation("a  b"), "a b", "пунктуация: двойной пробел сжат");
             Eq(TextNormalizer.Normalize("иди с мной .", variants), "иди со мной.", "нормализация: предлог + пунктуация вместе");
+            // «с» + «с/з» + согласная требует «со»: правило из пака, не хардкод.
+            Eq(TextNormalizer.ApplyEuphony("иду с своим другом", variants), "иду со своим другом",
+                "текст: 'с своим' -> 'со своим'");
+            Eq(TextNormalizer.ApplyEuphony("с страхом", variants), "со страхом", "текст: 'с страхом' -> 'со страхом'");
+            Eq(TextNormalizer.ApplyEuphony("с звоном", variants), "со звоном", "текст: 'с звоном' -> 'со звоном'");
+            Eq(TextNormalizer.ApplyEuphony("с работы", variants), "с работы", "текст: 'с работы' -- короткая форма верна");
+            Eq(TextNormalizer.ApplyEuphony("с собой", variants), "с собой", "текст: исключение 'с собой' не превращается в 'со собой'");
             Eq(TextNormalizer.Normalize("%s", null), "%s", "null-таблица: текст не меняется");
 
             // --- двоякие предлоги (pack.json -> dualPrepCases) ---

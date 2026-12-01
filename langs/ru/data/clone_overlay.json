@@ -182,10 +182,12 @@
     "strDesc": "[us] [cancels] установку жучка [3rd] в интересах [them]."
   },
   "PLOTWrongfullyAccusedCrimMIDStartTrigger": {
-    "strDesc": "[us] [accepts] звонок от [them] — менеджера Огисо, который обвинил [3rd] в мошенничестве. Говорят, что хотят поговорить, и что дело срочное."
+    "strTitle": "Звонок",
+    "strDesc": "[us] [takes] звонок от [them-gen] — менеджера Огисо, который обвинял [3rd-obj] в мошенничестве. [them] [says], что хочет поговорить, и что дело срочное."
   },
   "PLOTWrongfullyAccusedCrimMIDTurnInTrigger": {
-    "strDesc": "Значит, [them] всё это время говорил правду. Выходит, [3rd] — лжец."
+    "strTitle": "Довести до конца",
+    "strDesc": "Значит, [them] всё время говорил[them-ends] правду. Выходит, [3rd] лжец."
   },
   "PLOTChoiceXYZStartTrigger": {
     "strDesc": "[them] пишет, прося [us] прийти поговорить и выбрать между вариантами."
@@ -283,17 +285,9 @@
     "strTitle": "Довести до конца",
     "strDesc": "[3rd] поддал[3rd-ends]ся давлению. [3rd-subj] [agrees] отозвать расследование против [them-gen], но настаивает, что дело сложнее, чем кажется."
   },
-  "PLOTWrongfullyAccusedCrimMIDStartTrigger": {
-    "strTitle": "Звонок",
-    "strDesc": "[us] [takes] звонок от [them-gen] — менеджера Огисо, который обвинял [3rd-obj] в мошенничестве. [them] [says], что хочет поговорить, и что дело срочное."
-  },
   "PLOTWrongfullyAccusedCrimMIDTargetTrigger": {
     "strTitle": "Расспросить",
     "strDesc": "[them] [says], что отыскал[them-ends] прежнего владельца судна, на которое ваш мелкий криминальный друг подал иск, — некоего [3rd-acc]. Он мёртв. Если не верите [them-dat], можете сходить на судно [3rd-gen] и убедиться сами."
-  },
-  "PLOTWrongfullyAccusedCrimMIDTurnInTrigger": {
-    "strTitle": "Довести до конца",
-    "strDesc": "Значит, [them] всё время говорил[them-ends] правду. Выходит, [3rd] лжец."
   },
   "PLOTWrongfullyAccusedPrisonerCellmateBEGStartTrigger": {
     "strTitle": "Звонок",
