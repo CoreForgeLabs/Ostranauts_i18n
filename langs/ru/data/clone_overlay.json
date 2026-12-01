@@ -234,5 +234,77 @@
   },
   "PLOTTEMP3ActENDTurnInTrigger": {
     "strDesc": "[us] [launches] событие 2 сюжета TEMP3ActEND с целью [3rd] и контактом [them]."
+  },
+  "PLOTWrongfullyAccusedBreakerBEGStartTrigger": {
+    "strTitle": "Звонок",
+    "strDesc": "[us] [takes] звонок от [them-gen]: [them] просит о скорой встрече. Судя по голосу, [them-subj] в ужасе."
+  },
+  "PLOTWrongfullyAccusedBreakerBEGTargetTrigger": {
+    "strTitle": "Расспросить",
+    "strDesc": "[them] белее мела. [them-subj] [says], что кто-то из высокого руководства AyoSec по имени [3rd] обвиняет [them-obj] в контрабанде: будто [them] замешан[them-ends] в сомнительной конторе по сканированию деталей. [them] просит [us-obj] поговорить с [3rd-ins] и всё уладить."
+  },
+  "PLOTWrongfullyAccusedBreakerBEGTurnInTrigger": {
+    "strTitle": "Довести до конца",
+    "strDesc": "[3rd] согласил[3rd-ends]ся на время оставить [them-acc] в покое, но настаивает: [3rd-subj] подозревает, что [them] всё-таки связан[them-ends] с контрабандой."
+  },
+  "PLOTWrongfullyAccusedManagerBEGStartTrigger": {
+    "strTitle": "Звонок",
+    "strDesc": "[us] [takes] звонок от [them-gen] — руководителя высокого уровня корпорации: [them] просит о скорой встрече. Судя по голосу, [them-subj] в ужасе."
+  },
+  "PLOTWrongfullyAccusedManagerBEGTargetTrigger": {
+    "strTitle": "Расспросить",
+    "strDesc": "[them] нервничает. [them-subj] [says], что коллега из Айотимивы по имени [3rd] несправедливо обвиняет [them-obj] в организации враждебного поглощения отдела переработки пищи. [them] просит [us-obj] напугать [3rd-obj] так, чтобы [3rd] отказал[3rd-ends]ся от своего замысла."
+  },
+  "PLOTWrongfullyAccusedManagerBEGTurnInTrigger": {
+    "strTitle": "Довести до конца",
+    "strDesc": "[3rd] достаточно напуган[3rd-ends] и соглашается отказаться от [3rd-pos] плана против [them-gen]. Перед тем как [us] [leaves], [3rd] [says], что [them] может недоговаривать насчёт отдела переработки пищи."
+  },
+  "PLOTWrongfullyAccusedLEOBEGStartTrigger": {
+    "strTitle": "Звонок",
+    "strDesc": "[us] [takes] звонок от [them-gen] — сотрудника правопорядка, в голосе которого слышен страх. [them-dat] нужно встретиться с [us-ins] как можно скорее."
+  },
+  "PLOTWrongfullyAccusedLEOBEGTargetTrigger": {
+    "strTitle": "Расспросить",
+    "strDesc": "[them] [claims], что сослуживец по имени [3rd] обвиняет [them-obj] в продаже товаров из хранилища улик на чёрном рынке. [them] просит [us-obj] надавить на [3rd-obj] и убедить [3rd-obj] прекратить распускать грязные слухи."
+  },
+  "PLOTWrongfullyAccusedLEOBEGTurnInTrigger": {
+    "strTitle": "Довести до конца",
+    "strDesc": "[3rd] в изрядных мучениях. [3rd-subj] [agrees] прекратить свою кампанию против [them-gen]. Перед тем как [us] [leaves], [3rd] спрашивает [us-obj], почему [us-subj] так быстро [trusts] известному лжецу вроде [them-gen]."
+  },
+  "PLOTWrongfullyAccusedCrimBEGStartTrigger": {
+    "strTitle": "Звонок",
+    "strDesc": "[us] [takes] звонок от [them-gen] — бывшего сокамерника, который настаивает на личной встрече в самое ближайшее время. Похоже, [them-subj] нервничает, что-то скрывает и хочет поскорее закончить разговор."
+  },
+  "PLOTWrongfullyAccusedCrimBEGTargetTrigger": {
+    "strTitle": "Расспросить",
+    "strDesc": "[them] [says], что попал[them-ends] в переплёт. Агент Огисо, нанятый Айотимивой, по имени [3rd] обвиняет [them-obj] в подаче страхового иска на недавно уничтоженное гоночное судно, записанное на чужое имя. [them] просит [us-obj] поговорить с [3rd-ins] и восстановить справедливость."
+  },
+  "PLOTWrongfullyAccusedCrimBEGTurnInTrigger": {
+    "strTitle": "Довести до конца",
+    "strDesc": "[3rd] поддал[3rd-ends]ся давлению. [3rd-subj] [agrees] отозвать расследование против [them-gen], но настаивает, что дело сложнее, чем кажется."
+  },
+  "PLOTWrongfullyAccusedCrimMIDStartTrigger": {
+    "strTitle": "Звонок",
+    "strDesc": "[us] [takes] звонок от [them-gen] — менеджера Огисо, который обвинял [3rd-obj] в мошенничестве. [them] [says], что хочет поговорить, и что дело срочное."
+  },
+  "PLOTWrongfullyAccusedCrimMIDTargetTrigger": {
+    "strTitle": "Расспросить",
+    "strDesc": "[them] [says], что отыскал[them-ends] прежнего владельца судна, на которое ваш мелкий криминальный друг подал иск, — некоего [3rd-acc]. Он мёртв. Если не верите [them-dat], можете сходить на судно [3rd-gen] и убедиться сами."
+  },
+  "PLOTWrongfullyAccusedCrimMIDTurnInTrigger": {
+    "strTitle": "Довести до конца",
+    "strDesc": "Значит, [them] всё время говорил[them-ends] правду. Выходит, [3rd] лжец."
+  },
+  "PLOTWrongfullyAccusedPrisonerCellmateBEGStartTrigger": {
+    "strTitle": "Звонок",
+    "strDesc": "[us] [takes] звонок от [them-gen] — бывшего сокамерника. [them] хочет вскоре встретиться лично. Похоже, [them-subj] нервничает и даже напуган[them-ends]."
+  },
+  "PLOTWrongfullyAccusedPrisonerCellmateBEGTargetTrigger": {
+    "strTitle": "Расспросить",
+    "strDesc": "[them] плохо выглядит: в синяках и порезах, растрёпан[them-ends]. [them-subj] [says], что высокомерный сотрудник AyoSec по имени [3rd] взял[3rd-ends] [them-obj] на прицел и настаивает, будто [them] вернул[them-ends]ся к прежней криминальной жизни. [3rd] [says], что приставания не прекратятся, пока [them] не заплатит «плату за защиту», которая всё растёт. [them] просит [us-obj] поговорить с копом и вправить ему мозги любым способом."
+  },
+  "PLOTWrongfullyAccusedPrisonerCellmateBEGTurnInTrigger": {
+    "strTitle": "Довести до конца",
+    "strDesc": "[3rd] поддал[3rd-ends]ся давлению. [3rd-subj] [agrees] перестать требовать деньги с [them-gen], но продолжает настаивать, что [them] связан[them-ends] с криминальными сетями из прошлого."
   }
 }

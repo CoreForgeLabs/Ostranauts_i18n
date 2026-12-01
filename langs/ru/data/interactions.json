@@ -9951,11 +9951,11 @@
   },
   "JOBMVPCourierTestSetupClient00": {
     "strTitle": "КУРЬЕР",
-    "strDesc": "[us] [seeks] безопасную и быструю доставку [itm] для [them-gen], который в настоящее время находится на [them-shipfriendly]. [them-dat] нужен этот предмет [txt1]."
+    "strDesc": "[us] [seeks] безопасную и быструю доставку [itm] для [them-gen]. Сейчас предмет находится на [them-shipfriendly], а [them-dat] он очень нужен: [txt1]."
   },
   "JOBMVPCourierTestSetupClientLocker": {
     "strTitle": "КУРЬЕР",
-    "strDesc": "[us] [seeks] безопасную и быструю доставку [itm] для [them-gen], которому нужен этот предмет [txt1]."
+    "strDesc": "[us] [seeks] безопасную и быструю доставку [itm] для [them-gen]: [them-dat] очень нужен этот предмет — [txt1]."
   },
   "JOBMVPPowerItemSetupClientLocker": {
     "strTitle": "ДОСТАВКА ЧУВСТВИТЕЛЬНОГО ПРЕДМЕТА (ЭНЕРГИЯ, ТЕМП.)",
@@ -16533,7 +16533,7 @@
     "strDesc": "[us] [accesses] зону запуска."
   },
   "STKTemplate_Intro_Allow_TraitUs_Blank": {
-    "strDesc": "[us] [says], что обладает чертой blank, и может обсудить одолжения.",
+    "strDesc": "[us] [says], что [us-subj] обладаете чертой «Пустая» и можете обсудить одолжения.",
     "strTitle": "Согласиться обсудить: черта «Пустая»"
   },
   "STKTemplate_Intro_Allow_Blank_IgnoreCooldown": {
