@@ -180,7 +180,14 @@ def collect_install():
         VAL["dll_install"] = sha256_file_16(dll)
         VAL["dll_install_ts"] = datetime.fromtimestamp(
             os.path.getmtime(dll)).strftime("%d.%m.%Y %H:%M")
-    VAL["install_dev"] = "да" if os.path.isdir(os.path.join(inst, "langs")) else "нет"
+    # Раскладку узнаём по следам отладочного прогона, а не по каталогу langs:
+    # langs/ есть и в релизном payload. Пробы и флаги пишет только debug-сборка,
+    # поэтому их наличие -- честный признак dev-раскладки.
+    probes = [n for n in ("selftest_data.txt", "grammar_probe.txt", "name_probe.txt",
+                          "action_log.txt", "autoload.flag", "autotest.flag")
+              if os.path.exists(os.path.join(inst, n))]
+    VAL["install_probes"] = ", ".join(probes) if probes else ""
+    VAL["install_dev"] = "да" if probes else "нет"
 
 
 # --------------------------------------------------------------------------
@@ -486,6 +493,24 @@ def v(key):
     return value
 
 
+def _install_now_text():
+    """Строка о каталоге установки: релизная раскладка или dev -- по факту."""
+    files = v("install_files") or DASH
+    probes = VAL.get("install_probes") or ""   # пусто -- это норма (нет следов отладки)
+    dll = v("dll_install") or DASH
+    ts = v("dll_install_ts") or DASH
+    payload_dll = v("dll_zip_5") or ""
+    if v("install_dev") != "да" and payload_dll and dll == payload_dll:
+        return ("релизная раскладка (файлов: %s, DLL от %s, sha256[:16] `%s` совпадает "
+                "с payload; проб и флагов отладки нет)"
+                % (files, ts, dll))
+    why = ("следы отладки: " + probes) if probes else "DLL не совпадает с payload"
+    return ("dev-раскладка (файлов: %s, DLL от %s, sha256[:16] `%s`; %s). Файлов больше, "
+            "чем %s в релизной раскладке: отладочный прогон дописывает пробы и флаги; "
+            "релизную раскладку возвращает tools/deploy_release.ps1"
+            % (files, ts, dll, why, v("payload_files") or DASH))
+
+
 def build_markers():
     """Список маркеров: id, файл, регулярка (на одну строку), рендер, источник."""
     M = []
@@ -509,13 +534,7 @@ def build_markers():
         "payload zip -> BepInEx_5/BepInEx/plugins/OstraI18n")
     add("S1.install_now", REPORT,
         r"^`\| Каталог установки сейчас \|.*$`",
-        lambda m: ("| Каталог установки сейчас | dev-раскладка: в "
-                   "`BepInEx/plugins/OstraI18n` лежит `langs/` целиком и пробы "
-                   "`selftest_*.txt`, поэтому файлов заметно больше, чем %s в релизной "
-                   "раскладке (точное число — командой из §Проверяемость); DLL от %s, "
-                   "sha256[:16] `%s` — это отладочная сборка, а не релизная |"
-                   % (v("payload_files"), v("dll_install_ts") or DASH,
-                      v("dll_install") or DASH)),
+        lambda m: ("| Каталог установки сейчас | %s |" % _install_now_text()),
         "tools/game_path.py -> BepInEx/plugins/OstraI18n")
     add("S1.release", REPORT,
         r"^`\| Релиз \|.*$`",
