@@ -2290,7 +2290,7 @@
   },
   "ACTCombatLegTripFail": {
     "strTitle": "Промах подножки",
-    "strDesc": "[us] [fails] повалить [them].",
+    "strDesc": "[us] [attempts] повалить [them], но безуспешно.",
     "strTooltip": "Не удалось прервать и повалить цель."
   },
   "ACTCombatLegTripSuccess": {
@@ -2315,7 +2315,7 @@
   },
   "ACTCombatPullDownFail": {
     "strTitle": "Промах при повалке",
-    "strDesc": "[us] [fails] повалить [them].",
+    "strDesc": "[us] [attempts] повалить [them], но безуспешно.",
     "strTooltip": "Не удалось прервать и повалить цель."
   },
   "ACTCombatPullDownSuccess": {
@@ -2330,7 +2330,7 @@
   },
   "ACTCombatTakeDownFail": {
     "strTitle": "Промах при захвате",
-    "strDesc": "[us] [fails] сбить [them] с ног.",
+    "strDesc": "[us] [attempts] сбить [them] с ног, но безуспешно.",
     "strTooltip": "Не удалось прервать и повалить цель, и вместо этого вы падаете сами."
   },
   "ACTCombatTakeDownSuccess": {
@@ -2991,7 +2991,7 @@
   },
   "PLGAIReportCrimeDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении со стороны [them-gen]."
+    "strDesc": "[us] [attempts] сообщить о преступлении со стороны [them-gen], но безуспешно."
   },
   "PLGAIReportCrimeOKLGArrestDone": {
     "strTitle": "Сообщение о преступлении завершено",
@@ -6284,7 +6284,7 @@
     "strDesc": "[us] [tries] поговорить о работе с [them-ins]"
   },
   "PLGAIReportCrimeVenusTrespassDeny": {
-    "strDesc": "[us] [fails] заявить о преступлении в отношении [them-gen].",
+    "strDesc": "[us] [attempts] заявить о преступлении в отношении [them-gen], но безуспешно.",
     "strTitle": "Сообщить о преступлении: Провал"
   },
   "PSPAIAICrimeCCRELEOArrestAdd": {
@@ -10783,7 +10783,7 @@
   },
   "PLGAIReportCrimeEJDRTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Неудача",
-    "strDesc": "[us] [fails] сообщить о преступлении против [them-gen]."
+    "strDesc": "[us] [attempts] сообщить о преступлении против [them-gen], но безуспешно."
   },
   "PLGAIReportCrimeEJDRTrespassDone": {
     "strTitle": "Сообщение о преступлении завершено",
@@ -13910,7 +13910,7 @@
     "strDesc": "[us] [resists] соблазну насладиться маленькой слабостью."
   },
   "FFWDEventGluttonIndulgenceCarried": {
-    "strDesc": "[us] [fails] устоять перед соблазном насладиться маленькой слабостью и [savors] [them] в одиночку."
+    "strDesc": "[us] не [can] устоять перед соблазном насладиться маленькой слабостью и [savors] [them] в одиночку."
   },
   "SOCTradeFixerRecognizeFriend": {
     "strTitle": "Узнать друга/контакта",
@@ -15550,7 +15550,7 @@
   },
   "PLGAIReportCrimeGalConTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении на [them-acc]."
+    "strDesc": "[us] [attempts] сообщить о преступлении на [them-acc], но безуспешно."
   },
   "PLGAIReportCrimeGalConTrespassDone": {
     "strTitle": "Сообщение о преступлении завершено",
@@ -18463,7 +18463,7 @@
   },
   "PLGAIReportCrimeCCRETrespassDeny": {
     "strTitle": "Сообщить о преступлении: Неудача",
-    "strDesc": "[us] [fails] сообщить о преступлении против [them-gen]."
+    "strDesc": "[us] [attempts] сообщить о преступлении против [them-gen], но безуспешно."
   },
   "PLGAIReportCrimeCCRETrespassDone": {
     "strTitle": "Сообщение о преступлении завершено",
@@ -19811,7 +19811,7 @@
   },
   "PLGAIReportCrimeJATLTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
+    "strDesc": "[us] [attempts] сообщить о преступлении [them-gen], но безуспешно."
   },
   "PLGAIReportCrimeJATLTrespassDone": {
     "strTitle": "Сообщение о преступлении завершено",
@@ -19999,7 +19999,7 @@
   },
   "PLGAIReportCrimeJFTSTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
+    "strDesc": "[us] [attempts] сообщить о преступлении [them-gen], но безуспешно."
   },
   "PLGAIReportCrimeJFTSTrespassDone": {
     "strTitle": "Сообщение о преступлении завершено",
@@ -20075,7 +20075,7 @@
   },
   "PLGAIReportCrimeHQCHTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
+    "strDesc": "[us] [attempts] сообщить о преступлении [them-gen], но безуспешно."
   },
   "ENCHeatMSUZPrisonStart": {
     "strTitle": "В брига Сучжоу",
@@ -20183,7 +20183,7 @@
   },
   "PLGAIReportCrimeMSUZTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
+    "strDesc": "[us] [attempts] сообщить о преступлении [them-gen], но безуспешно."
   },
   "PLGAIReportCrimeMSUZTrespassDone": {
     "strTitle": "Сообщение о преступлении завершено",
@@ -20239,7 +20239,7 @@
   },
   "PLGAIReportCrimeMHNGTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
+    "strDesc": "[us] [attempts] сообщить о преступлении [them-gen], но безуспешно."
   },
   "SOCHire2DenyAcquaint": {
     "strTitle": "Отказ от работы",
@@ -21148,7 +21148,7 @@
   },
   "PLGAIReportCrimeMTRSTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении в отношении [them-gen]."
+    "strDesc": "[us] [attempts] сообщить о преступлении в отношении [them-gen], но безуспешно."
   },
   "PLGAIReportCrimeMTRSTrespassDone": {
     "strTitle": "Сообщение о преступлении завершено",
@@ -22191,7 +22191,7 @@
   },
   "PLGAIReportCrimeSVIRTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
+    "strDesc": "[us] [attempts] сообщить о преступлении [them-gen], но безуспешно."
   },
   "PLGAIReportCrimeSVIRTrespassDone": {
     "strTitle": "Сообщение о преступлении завершено",
@@ -22395,7 +22395,7 @@
   },
   "PLGAIReportCrimeMVOLTrespassDeny": {
     "strTitle": "Сообщить о преступлении: Провал",
-    "strDesc": "[us] [fails] сообщить о преступлении [them-gen]."
+    "strDesc": "[us] [attempts] сообщить о преступлении [them-gen], но безуспешно."
   },
   "PLGAIReportCrimeMVOLTrespassDone": {
     "strTitle": "Сообщение о преступлении завершено",
@@ -23827,11 +23827,11 @@
   },
   "ACTMaintenanceTechFireExtinguishNPCDeny": {
     "strTitle": "Потушить",
-    "strDesc": "[us] [fails] потушить [them]."
+    "strDesc": "[us] [attempts] потушить [them], но безуспешно."
   },
   "ACTMaintenanceTechFireExtinguishNPCCancel": {
     "strTitle": "Не удалось потушить",
-    "strDesc": "[them] [fails] потушить."
+    "strDesc": "[them] [attempts] потушить, но безуспешно."
   },
   "SeekSleepSimpleKO": {
     "strDesc": "[us] [is] выведен[us-endsadj] из строя."
