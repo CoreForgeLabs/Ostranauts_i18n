@@ -9014,7 +9014,7 @@
   },
   "PLOT_Merga_MergaEngaged05": {
     "strTitle": "Развить догадку насчёт звёзды гонок",
-    "strDesc": "[racing_icon] почти наверняка лжёт о своём алиби, так как [racing_icon-subj], вероятно, был трезв в ночь исчезновения Миддлмист. Но куда [racing_icon-subj] так спешил?"
+    "strDesc": "[racing_icon] почти наверняка лжёт о своём алиби, так как [racing_icon-subj], вероятно, был[racing_icon-ends] трезв[racing_icon-endsadj] в ночь исчезновения Миддлмист. Но куда [racing_icon-subj] так спешил[racing_icon-ends]?"
   },
   "PLOT_Merga_MergaEngaged06": {
     "strTitle": "Опровергнуть алиби",
