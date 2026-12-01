@@ -3134,5 +3134,6 @@
   "\"World unpaused.\"": "«Мир снят с паузы.»",
   "\"You have reached the end of the tutorial. From here, the stars your destination.\"": "«Вы достигли конца обучения. Отсюда ваш путь лежит к звёздам.»",
   "\"Zoom out. Find the Nav contact marked TUTORIAL DERELICT in the boneyard. Select it.\"": "«Отдалите камеру. Найдите навигационный контакт с меткой TUTORIAL DERELICT на кладбище кораблей. Выберите его.»",
-  "\"Zoom the NAV Station's view in or out with with the mouse scrollwheel. Hold the shift key to zoom faster.\\n\\nZoom in until the range is under 6km.\"": "«Меняйте масштаб колёсиком мыши (Shift — быстрее).\\n\\nПриблизьте, чтобы дальность была < 6 км.»"
+  "\"Zoom the NAV Station's view in or out with with the mouse scrollwheel. Hold the shift key to zoom faster.\\n\\nZoom in until the range is under 6km.\"": "«Меняйте масштаб колёсиком мыши (Shift — быстрее).\\n\\nПриблизьте, чтобы дальность была < 6 км.»",
+  "GUI_REFUEL_SUB": ""
 }

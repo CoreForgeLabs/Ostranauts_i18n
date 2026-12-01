@@ -226,7 +226,7 @@
       "GUI_CANVAS_STACK_TEXT_TEMPLATE_UNLOCKED_LORE_TEXT_GO": "$ЗДЕСЬ БУДЕТ ТЕКСТ ЛОРА ЗА РАЗБЛОКИРОВКУ\n\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ\nМЯУ МЯУ МЯУ",
       "GUI_CANVAS_STACK_LBL_SHIFT": "СМЕНА:",
       "GUI_CANVAS_STACK_LABEL_CURRENT": "ТЕКУЩЕЕ\n",
-      "GUI_CANVAS_STACK_LABEL_DAMAGE": "ПОВРЕЖДЕНИЯ",
+      "GUI_CANVAS_STACK_LABEL_DAMAGE": "Повреждения",
       "GUI_CANVAS_STACK_TXTENGLISH_FORCE_EXIT": "ВЫЙТИ\nСИЛОЙ",
       "GUI_CANVAS_STACK_TEXT_CONFIRM": "Подтвердить",
       "GUI_CANVAS_STACK_TEXT_QUIT_APP": "ЗАКРЫТЬ ИГРУ",

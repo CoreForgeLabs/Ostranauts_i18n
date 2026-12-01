@@ -31,6 +31,22 @@ static class Program
         return true;
     }
 
+    /// Полнота перевода: каждый ключ, который есть в en-зеркале, обязан быть и в ru.
+    /// Сравниваются только имена верхнего уровня; служебные ("_") пропускаются.
+    static List<string> MissingKeys(string enPath, string ruPath)
+    {
+        var missing = new List<string>();
+        if (!System.IO.File.Exists(enPath) || !System.IO.File.Exists(ruPath)) return missing;
+        using (var en = System.Text.Json.JsonDocument.Parse(System.IO.File.ReadAllText(enPath)))
+        using (var ru = System.Text.Json.JsonDocument.Parse(System.IO.File.ReadAllText(ruPath)))
+        {
+            var have = new HashSet<string>(StringComparer.Ordinal);
+            foreach (var p in ru.RootElement.EnumerateObject()) have.Add(p.Name);
+            foreach (var p in en.RootElement.EnumerateObject())
+                if (!have.Contains(p.Name) && !p.Name.StartsWith("_")) missing.Add(p.Name);
+        }
+        return missing;
+    }
     static bool StringsEqual(Dictionary<string, string> a, Dictionary<string, string> b)
     {
         if (a.Count != b.Count) return false;
@@ -1239,6 +1255,33 @@ static class Program
                 "codeTemplates: литерал '[us] is done.' переведён");
             Eq(ruPack.CodeTemplates["[us] is done."], "Вы завершаете.",
                 "codeTemplates: '[us] is done.' -> русская строка (не английский токен)");
+            // Полнота: пропущенный ключ = английский текст в игре. Тест ловит такие
+            // дыры сразу после правки данных, а не в отладочном прогоне.
+            foreach (var cat in new[] { "interactions", "condowners", "ships", "conditions", "info" })
+            {
+                var miss = MissingKeys(
+                    System.IO.Path.Combine(langsDir, "en", "data", cat + ".json"),
+                    System.IO.Path.Combine(langsDir, "ru", "data", cat + ".json"));
+                // В en-зеркале остались записи, которых в текущих данных игры уже нет
+                // (проверка оверлея зовёт их сиротами и блокирует релиз: ACTRefillHelmet*,
+                // CGEncShipPAX2020*, ItmCanisterO2Small*, Halberd Empty). Переводить их
+                // незачем -- они никогда не отрисуются, поэтому они в списке исключений.
+                var stale = new HashSet<string>(StringComparer.Ordinal)
+                {
+                    "ACTRefillHelmet", "ACTRefillHelmetDeny", "ACTRefillHelmetPickup",
+                    "ACTRefillHelmetAllow", "ACTRefillHelmetInject", "ACTRefillHelmetInjectDeny",
+                    "ACTRefillHelmetInjectPickup", "ACTRefillHelmetInjectAllow",
+                    "CGEncShipPAX2020Intro", "CGEncShipPAX2020Take",
+                    "ItmCanisterO2SmallRefill", "ItmCanisterO2SmallInject", "Halberd Empty",
+                };
+                var real = new List<string>();
+                foreach (var m in miss) if (!stale.Contains(m)) real.Add(m);
+                var shown = new List<string>();
+                for (int i = 0; i < real.Count && i < 6; i++) shown.Add(real[i]);
+                Eq(string.Join(", ", shown), string.Empty,
+                    "полнота: data/" + cat + ".json, непереведённых ключей " + real.Count
+                    + " (устаревших в зеркале " + (miss.Count - real.Count) + ")");
+            }
             // «ё» в кратких причастиях в безударной позиции -- орфографическая
             // ошибка («завершёно», «повреждёна»). Мужские формы на «-ён» и
             // наречия на «-ённо» верны, поэтому образец узкий: «ё» + «но/на/ны».

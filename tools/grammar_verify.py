@@ -45,11 +45,17 @@ def _inside_token(value, pos):
             return True
     return False
 NOUN_OK = {"фанат", "фанатка"}   # именная часть сказуемого
+# Категории вида "market/Production", "racing/tracks": файл на диске называется
+# через подчёркивание (market_Production.json) -- так же делает ContentOverlay.cs:227.
+def _fname(c):
+    return c.replace("/", "_")
+
+
 cats = [c for c in (PACK.get("overlay") or {}).get("categoryToField") or {}
-        if os.path.exists(os.path.join(BASE, "data", c + ".json"))]
+        if os.path.exists(os.path.join(BASE, "data", _fname(c) + ".json"))]
 hits = {"A": [], "B": [], "C": []}
 for cat in cats:
-    ru = json.loads(io.open(os.path.join(BASE, "data", cat + ".json"), encoding="utf-8-sig").read())
+    ru = json.loads(io.open(os.path.join(BASE, "data", _fname(cat) + ".json"), encoding="utf-8-sig").read())
     for rid, fields in ru.items():
         if not isinstance(fields, dict):
             continue
@@ -77,6 +83,8 @@ if "--tsv" in sys.argv:
             for r in hits[k]:
                 fh.write("\t".join([k] + [str(x) for x in r]) + "\n")
     print("подробно:", os.path.abspath(out))
+print("категорий проверено: %d, из них с '/' в имени: %d"
+      % (len(cats), sum(1 for c in cats if "/" in c)))
 print("A финитная форма после [is]: %d" % len(hits["A"]))
 print("B причастие без рода:        %d" % len(hits["B"]))
 print("C предлог + голое подлежащее: %d  (однозначных %d, спорных в/на/за/под %d)"
