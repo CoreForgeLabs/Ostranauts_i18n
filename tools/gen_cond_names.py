@@ -122,9 +122,24 @@ def main():
     if check:
         return 0
 
+    # Ручные правки поверх автогенерации: файл tools/cond_names_overrides.json (не в поставке).
+    # Он существует потому, что часть имён в интерфейсе отполирована вручную (форматы
+    # «Завершено:», «Найдено улик», склонения, ё) и автогенерация снесла бы их.
+    # Порядок: сначала карта из данных игры, затем overrides перекрывают её.
+    over_path = os.path.join(ROOT, "tools", "cond_names_overrides.json")
+    if os.path.isfile(over_path):
+        over = load_json(over_path).get("overrides") or {}
+        if isinstance(over, dict) and over:
+            result.update(dict((k, v) for k, v in over.items() if isinstance(v, str) and v))
+            print("наложено ручных правок (overrides): %d" % len(over))
+    if check:
+        return 0
+
+    # Формат файла в репозитории: UTF-8 без BOM, LF, indent=2, ключи в порядке
+    # генерации, без завершающего перевода строки. Держим его байт-в-байт, чтобы
+    # перегенерация не раздувала diff на весь файл.
     with open(out_path, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(result, f, ensure_ascii=False, indent=1, sort_keys=True)
-        f.write("\n")
+        json.dump(result, f, ensure_ascii=False, indent=2)
     print("записано: %s (%d байт)" % (out_path, os.path.getsize(out_path)))
     return 0
 
