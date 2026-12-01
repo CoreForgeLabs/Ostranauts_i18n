@@ -515,7 +515,20 @@ namespace OstraI18n
                     "[us-shouts] [us-subj], указывая на дверь.",
                     "[us-offers] [them-dat] обязанности на борту.",
                     "[3rd-has] ли [3rd-subj] доступ к рынку.",
-                    "[them-subj] [them-needs] в помощи с ремонтом."
+                    "[them-subj] [them-needs] в помощи с ремонтом.",
+                    // Возвратные ПАДЕЖНЫЕ категории (pack.json -> pronounCategories):
+                    // «сам/сами» (reflexive) — усилительное, а объекта/падежа требует
+                    // objrefl/datrefl/genrefl/insrefl/preprefl («себя/себе/собой»).
+                    "[us] [considers] [us-objrefl] кем-то вроде сироты.",
+                    "[us] [is] уверен[us-endsadj] в [us-preprefl].",
+                    "[us] [says], сколько энергии у [us-genrefl].",
+                    "[us] [says] что-то о проблемах у [us-genrefl] на работе.",
+                    "Зачем так поступать с [us-insrefl]?",
+                    // Регистр аббревиатуры в ГОТОВОЙ строке (TextCase.RestoreAcronymCase):
+                    // игровой SetCase опускает первую букву, «ТВ» -> «тВ». Ожидаем «ТВ»
+                    // в середине фразы и нетронутый «iPhone».
+                    "Он смотрит на тВ и молчит.",
+                    "iPhone лежит рядом с кПК."
                 };
                 foreach (var t in templates)
                 {

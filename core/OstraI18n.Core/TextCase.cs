@@ -36,5 +36,42 @@ namespace OstraI18n.Core
             }
             return letters >= 2;
         }
+
+        /// Починка уже испорченного регистра в ГОТОВОЙ строке: игровой SetCase
+        /// опускает первую букву слова в середине фразы, и аббревиатура из данных
+        /// («ТВ», «КПК», «РИТЭГ») превращается в «тВ», «кПК», «рИТЭГ». Меняем
+        /// регистр только там, где ошибка доказуема: первая буква строчная, а ВСЕ
+        /// остальные буквы слова — заглавные. «iPhone», «eBay» и обычные слова под
+        /// правило не попадают, поэтому текст не портится.
+        public static string RestoreAcronymCase(string text)
+        {
+            if (string.IsNullOrEmpty(text) || text.Length < 2) return text;
+            char[] buf = null;
+            var i = 0;
+            while (i < text.Length)
+            {
+                if (!char.IsLetter(text[i])) { i++; continue; }
+                var start = i;
+                while (i < text.Length && (char.IsLetter(text[i]) || text[i] == '-' || text[i] == '.')) i++;
+                var end = i;
+                if (end - start < 2) continue;
+                if (!char.IsLower(text[start])) continue;
+                var upper = 0;
+                var letters = 0;
+                var bad = false;
+                for (var k = start + 1; k < end; k++)
+                {
+                    var c = text[k];
+                    if (!char.IsLetter(c)) continue;
+                    letters++;
+                    if (char.IsUpper(c)) upper++;
+                    else { bad = true; break; }
+                }
+                if (bad || letters == 0 || upper != letters) continue;
+                if (buf == null) buf = text.ToCharArray();
+                buf[start] = char.ToUpperInvariant(text[start]);
+            }
+            return buf == null ? text : new string(buf);
+        }
     }
 }

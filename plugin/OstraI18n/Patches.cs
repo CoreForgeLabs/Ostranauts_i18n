@@ -71,6 +71,9 @@ namespace OstraI18n
                 __result = CollapseDoubleNegation(__result);
                 __result = OstraI18n.Core.NumeralAgreement.Agree(__result, LangPack.NumeralNouns);
                 __result = OstraI18n.Core.TextNormalizer.Normalize(__result, LangPack.Variants);
+                // Аббревиатура из данных, испорченная игровым SetCase в середине фразы:
+                // «переключать тВ» -> «переключать ТВ». Правило — в ядре, под тестами.
+                __result = OstraI18n.Core.TextCase.RestoreAcronymCase(__result);
             }
             catch (Exception ex) { WarnOnce("normalize", "[i18n] TextNormalizer: " + ex.Message); }
         }

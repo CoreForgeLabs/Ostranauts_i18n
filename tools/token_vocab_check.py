@@ -141,8 +141,8 @@ print("алиасов игры:", len(vanilla_aliases), sorted(vanilla_aliases),
 print("опечаток в алиасах:", len(alias_typos))
 
 # 6) Склейка "[<алиас>-<глагол>]": лицо глагола движок выводит ТОЛЬКО из трёх
-# алиасов (Patches.cs, поле fusedVerbAlias: "us" -> 2-е лицо, "them"/"3rd" ->
-# 3-е лицо по роду владельца). Для остальных алиасов (например racing_icon-ends)
+# алиасов (Patches.cs, метод FusedVerbAlias(TokenData): "us" -> 2-е лицо,
+# "them"/"3rd" -> 3-е лицо по роду владельца). Для остальных алиасов (например racing_icon-ends)
 # форма берётся по лицу ПРЕДЫДУЩЕГО субъекта -- это лотерея, поэтому warning.
 FUSED_OK = {"us", "them", "3rd"}
 fused_risky = []
@@ -156,6 +156,57 @@ for t, cnt_ in used.items():
     print("  ПРЕДУПРЕЖДЕНИЕ: склейка [%s] с алиасом '%s' -- лицо не выводится, "
           "форма пойдёт по лицу предыдущего субъекта (%d шт.)" % (t, a, cnt_))
 print("рискованных склеек [<алиас>-глагол]:", len(fused_risky))
+
+# 7) КИРИЛЛИЦА ВНУТРИ ТОКЕНА. Движок такой токен не распознаёт (он не алиас, не
+# категория и не ключ verbs.json) и печатает содержимое БУКВАЛЬНО, без согласования
+# по роду и лицу: именно так в игре выходило «Ванесса Васкуез успокаивает вы
+# логикой» из шаблона «[us] [успокаивает] [them] логикой.». Проверка жёсткая:
+# дефектный токен не должен попадать в поставку. Исключения -- не токены, а
+# литеральные скобки в тексте: UI-строки strings.json, custom-токены с '|',
+# @-сахар предлогов ("[us@у]").
+CYR_TOKEN_WHITELIST = {
+    "Открепить", "Закрепить",
+    " Нажмите в любом месте, чтобы продолжить ",
+}
+cyr_tokens = collections.defaultdict(list)
+import glob as _glob
+
+
+def _strings(o):
+    """Все строковые значения JSON: скобки JSON-синтаксиса не должны попадать в разбор."""
+    if isinstance(o, dict):
+        for v in o.values():
+            for s in _strings(v):
+                yield s
+    elif isinstance(o, list):
+        for v in o:
+            for s in _strings(v):
+                yield s
+    elif isinstance(o, str):
+        yield o
+
+
+for _p in sorted(_glob.glob(os.path.join(BASE, "data", "*.json"))) + [os.path.join(BASE, "strings.json")]:
+    try:
+        _doc = json.loads(io.open(_p, encoding="utf-8-sig").read(), strict=False)
+    except Exception:
+        continue
+    for _txt in _strings(_doc):
+      for _m in TOK.finditer(_txt):
+        _t = _m.group(1)
+        if not re.search(r"[а-яёА-ЯЁ]", _t):
+            continue
+        if "|" in _t or "@" in _t or _t in CYR_TOKEN_WHITELIST:
+            continue
+        if _t.startswith(("us-custom", "them-custom", "3rd-custom")):
+            continue
+        cyr_tokens[os.path.basename(_p)].append(_t)
+        bad["cyr-token:" + _t].append(os.path.basename(_p))
+        bad_note["cyr-token:" + _t] = ("русский текст внутри токена: движок напечатает его "
+                                       "буквально, без лица и падежа")
+_cyr_total = sum(len(v) for v in cyr_tokens.values())
+print("кириллических токенов:", _cyr_total,
+      {k: len(v) for k, v in cyr_tokens.items()} if _cyr_total else "")
 print("\nаномалий:", len(bad))
 for t, fs_ in sorted(bad.items(), key=lambda kv: -used[kv[0]])[:15]:
     note = bad_note.get(t)

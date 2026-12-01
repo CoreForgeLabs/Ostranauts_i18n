@@ -57,6 +57,15 @@ namespace OstraI18n.Core
         /// «Мл.» и «мл» были одним словом.
         private HashSet<string> _nameParticles;
 
+        /// Пословный индекс таблицы named_forms.json: слово -> запись. Нужен в двух
+        /// местах. (1) Полное имя «Ванесса Васкуез» записи по целому strName не имеет,
+        /// но ПЕРВОЕ слово -- имя человека с признаком animate; это доказательство,
+        /// что фразу надо склонять пословно, даже когда живые состояния CondOwner
+        /// одушевлённость не подтвердили (тогда имя молча оставалось в именительном:
+        /// «перед Ванесса Васкуез»). (2) Пословное склонение берёт из таблицы готовые
+        /// падежи вместо суффиксного правила: «Мариа» -> «Марии», а не «Мариы».
+        private Dictionary<string, NamedFormEntry> _wordIndex;
+
         /// Встроенный дефолт частиц/титулов. Ключ pack.json -> "nameParticles"
         /// перекрывает его целиком; если ключа нет (так сейчас и есть), деплой
         /// работает как прежде -- тот же принцип, что у прочих необязательных
@@ -101,6 +110,25 @@ namespace OstraI18n.Core
             var table = LoadNamedForms(Path.Combine(dir, "named_forms.json"));
             var rules = MorphRules.Load(Path.Combine(dir, "morph_rules.json"));
             return new TokenResolver(table, rules);
+        }
+
+        /// Ленивый пословный индекс: только записи с признаками имени (gender задан --
+        /// у категорий вида Crew01 его нет) и только кириллические односложные ключи.
+        /// Ленивый, потому что нужен не каждому вызову, а строится из всей таблицы.
+        private Dictionary<string, NamedFormEntry> WordIndex()
+        {
+            if (_wordIndex != null) return _wordIndex;
+            var idx = new Dictionary<string, NamedFormEntry>(StringComparer.Ordinal);
+            foreach (var kv in _table)
+            {
+                var e = kv.Value;
+                if (e == null || string.IsNullOrEmpty(e.Gender)) continue;
+                if (kv.Key.IndexOf(' ') >= 0) continue;
+                if (!IsCyrillic(kv.Key)) continue;
+                if (!idx.ContainsKey(kv.Key)) idx[kv.Key] = e;
+            }
+            _wordIndex = idx;
+            return idx;
         }
 
         private static Dictionary<string, NamedFormEntry> LoadNamedForms(string path)
@@ -184,6 +212,23 @@ namespace OstraI18n.Core
             {
                 animate = animate || entry.Animate;
                 if (entityGender == null) entityGender = entry.Gender;
+            }
+
+            // Полное имя человека: первое слово есть в таблице с признаком animate.
+            // См. WordIndex() -- это единственный доступный признак, когда CondOwner
+            // одушевлённость не отдал.
+            if (!properName && text.IndexOf(' ') >= 0)
+            {
+                int firstSpace = text.IndexOf(' ');
+                if (WordIndex().TryGetValue(text.Substring(0, firstSpace), out var nameEntry))
+                {
+                    properName = true;
+                    animate = true;
+                    // Пол имени-слова главнее подсказки вызывающего: «Мариа» в таблице
+                    // женская, и фамилия должна склоняться по женскому роду, даже если
+                    // CondOwner в этот момент отдал «IsMale» (или не отдал ничего).
+                    if (!string.IsNullOrEmpty(nameEntry.Gender)) entityGender = nameEntry.Gender;
+                }
             }
 
             // Многословное название. Пословное склонение адъективного
@@ -305,6 +350,14 @@ namespace OstraI18n.Core
                 // слово, которому можно сменить падеж. Проверяем ДО отсечения
                 // хвостовой пунктуации: там точка смысловая, а не конец фразы.
                 if (IsAbbreviation(words[w])) continue;
+                // Готовая форма из таблицы точнее правила: «Мариа» -> «Марии»,
+                // «Ангелика» -> «Ангеликой» (правило дало бы «Мариы»/«Ангеликей»).
+                if (WordIndex().TryGetValue(word, out var wordEntry)
+                    && wordEntry.Forms.TryGetValue(caseCode ?? "nom", out var tableWord))
+                {
+                    words[w] = tableWord + tail;
+                    continue;
+                }
                 if (TryDeclineWord(word, caseCode, animate, entityGender, true, out var form) == WordOutcome.Form)
                     words[w] = form + tail;
             }
@@ -323,7 +376,24 @@ namespace OstraI18n.Core
 
             if (IsAdjectivePhrase(strName)) return strName;
 
-            return DeclinePhrase(strName, caseCode, false, null);
+            // Признаки берём из таблицы тем же правилом, что в Resolve: точная запись
+            // по целому strName, иначе пословный индекс. Иначе склонение шло с
+            // animate=false и пол=null, и женское имя получало мужские формы фамилии
+            // («Ванессой Васкуезом»).
+            NamedFormEntry entry = null;
+            if (strName != null) _table.TryGetValue(strName, out entry);
+            bool animate = entry != null && entry.Animate;
+            string gender = entry != null ? entry.Gender : null;
+            if (entry == null)
+            {
+                int firstSpace = strName.IndexOf(' ');
+                if (WordIndex().TryGetValue(strName.Substring(0, firstSpace), out var we))
+                {
+                    animate = we.Animate;
+                    gender = we.Gender;
+                }
+            }
+            return DeclinePhrase(strName, caseCode, animate, gender);
         }
 
         /// Частица/титул: слово не склоняется никогда (миссис, фон, Мл.).

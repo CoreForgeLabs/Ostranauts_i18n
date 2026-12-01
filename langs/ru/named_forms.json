@@ -15689,5 +15689,7142 @@
     "gender": "m",
     "animate": false,
     "plural": false
+  },
+  "Ёнг": {
+    "forms": {
+      "nom": "Ёнг",
+      "gen": "Ёнга",
+      "dat": "Ёнгу",
+      "acc": "Ёнга",
+      "ins": "Ёнгом",
+      "prep": "Ёнге"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Аалиях": {
+    "forms": {
+      "nom": "Аалиях",
+      "gen": "Аалиях",
+      "dat": "Аалиях",
+      "acc": "Аалиях",
+      "ins": "Аалиях",
+      "prep": "Аалиях"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Аарон": {
+    "forms": {
+      "nom": "Аарон",
+      "gen": "Аарона",
+      "dat": "Аарону",
+      "acc": "Аарона",
+      "ins": "Аароном",
+      "prep": "Аароне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Абби": {
+    "forms": {
+      "nom": "Абби",
+      "gen": "Абби",
+      "dat": "Абби",
+      "acc": "Абби",
+      "ins": "Абби",
+      "prep": "Абби"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Абисойе": {
+    "forms": {
+      "nom": "Абисойе",
+      "gen": "Абисойе",
+      "dat": "Абисойе",
+      "acc": "Абисойе",
+      "ins": "Абисойе",
+      "prep": "Абисойе"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Абрахам": {
+    "forms": {
+      "nom": "Абрахам",
+      "gen": "Абрахама",
+      "dat": "Абрахаму",
+      "acc": "Абрахама",
+      "ins": "Абрахамом",
+      "prep": "Абрахаме"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Ава": {
+    "forms": {
+      "nom": "Ава",
+      "gen": "Авы",
+      "dat": "Аве",
+      "acc": "Аву",
+      "ins": "Авой",
+      "prep": "Аве"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Авери": {
+    "forms": {
+      "nom": "Авери",
+      "gen": "Авери",
+      "dat": "Авери",
+      "acc": "Авери",
+      "ins": "Авери",
+      "prep": "Авери"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Адам": {
+    "forms": {
+      "nom": "Адам",
+      "gen": "Адама",
+      "dat": "Адаму",
+      "acc": "Адама",
+      "ins": "Адамом",
+      "prep": "Адаме"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Адах": {
+    "forms": {
+      "nom": "Адах",
+      "gen": "Адах",
+      "dat": "Адах",
+      "acc": "Адах",
+      "ins": "Адах",
+      "prep": "Адах"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Аддисон": {
+    "forms": {
+      "nom": "Аддисон",
+      "gen": "Аддисон",
+      "dat": "Аддисон",
+      "acc": "Аддисон",
+      "ins": "Аддисон",
+      "prep": "Аддисон"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Адевале": {
+    "forms": {
+      "nom": "Адевале",
+      "gen": "Адевале",
+      "dat": "Адевале",
+      "acc": "Адевале",
+      "ins": "Адевале",
+      "prep": "Адевале"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Аденира": {
+    "forms": {
+      "nom": "Аденира",
+      "gen": "Аденира",
+      "dat": "Аденира",
+      "acc": "Аденира",
+      "ins": "Аденира",
+      "prep": "Аденира"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Адетунджи": {
+    "forms": {
+      "nom": "Адетунджи",
+      "gen": "Адетунджи",
+      "dat": "Адетунджи",
+      "acc": "Адетунджи",
+      "ins": "Адетунджи",
+      "prep": "Адетунджи"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Аджигботосо": {
+    "forms": {
+      "nom": "Аджигботосо",
+      "gen": "Аджигботосо",
+      "dat": "Аджигботосо",
+      "acc": "Аджигботосо",
+      "ins": "Аджигботосо",
+      "prep": "Аджигботосо"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Адриан": {
+    "forms": {
+      "nom": "Адриан",
+      "gen": "Адриана",
+      "dat": "Адриану",
+      "acc": "Адриана",
+      "ins": "Адрианом",
+      "prep": "Адриане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Адриана": {
+    "forms": {
+      "nom": "Адриана",
+      "gen": "Адрианы",
+      "dat": "Адриане",
+      "acc": "Адриану",
+      "ins": "Адрианой",
+      "prep": "Адриане"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Адрианна": {
+    "forms": {
+      "nom": "Адрианна",
+      "gen": "Адрианны",
+      "dat": "Адрианне",
+      "acc": "Адрианну",
+      "ins": "Адрианной",
+      "prep": "Адрианне"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Азиз": {
+    "forms": {
+      "nom": "Азиз",
+      "gen": "Азиза",
+      "dat": "Азизу",
+      "acc": "Азиза",
+      "ins": "Азизом",
+      "prep": "Азизе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Аи": {
+    "forms": {
+      "nom": "Аи",
+      "gen": "Аи",
+      "dat": "Аи",
+      "acc": "Аи",
+      "ins": "Аи",
+      "prep": "Аи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Аидан": {
+    "forms": {
+      "nom": "Аидан",
+      "gen": "Аидана",
+      "dat": "Аидану",
+      "acc": "Аидана",
+      "ins": "Аиданом",
+      "prep": "Аидане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Аиден": {
+    "forms": {
+      "nom": "Аиден",
+      "gen": "Аидена",
+      "dat": "Аидену",
+      "acc": "Аидена",
+      "ins": "Аиденом",
+      "prep": "Аидене"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Айзек": {
+    "forms": {
+      "nom": "Айзек",
+      "gen": "Айзека",
+      "dat": "Айзеку",
+      "acc": "Айзека",
+      "ins": "Айзеком",
+      "prep": "Айзеке"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Акон": {
+    "forms": {
+      "nom": "Акон",
+      "gen": "Акона",
+      "dat": "Акону",
+      "acc": "Акона",
+      "ins": "Аконом",
+      "prep": "Аконе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Алан": {
+    "forms": {
+      "nom": "Алан",
+      "gen": "Алана",
+      "dat": "Алану",
+      "acc": "Алана",
+      "ins": "Аланом",
+      "prep": "Алане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Алана": {
+    "forms": {
+      "nom": "Алана",
+      "gen": "Аланы",
+      "dat": "Алане",
+      "acc": "Алану",
+      "ins": "Аланой",
+      "prep": "Алане"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Алвин": {
+    "forms": {
+      "nom": "Алвин",
+      "gen": "Алвина",
+      "dat": "Алвину",
+      "acc": "Алвина",
+      "ins": "Алвином",
+      "prep": "Алвине"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Аледжандро": {
+    "forms": {
+      "nom": "Аледжандро",
+      "gen": "Аледжандро",
+      "dat": "Аледжандро",
+      "acc": "Аледжандро",
+      "ins": "Аледжандро",
+      "prep": "Аледжандро"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Алекс": {
+    "forms": {
+      "nom": "Алекс",
+      "gen": "Алекса",
+      "dat": "Алексу",
+      "acc": "Алекса",
+      "ins": "Алексом",
+      "prep": "Алексе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Алекса": {
+    "forms": {
+      "nom": "Алекса",
+      "gen": "Алексы",
+      "dat": "Алексе",
+      "acc": "Алексу",
+      "ins": "Алексой",
+      "prep": "Алексе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Александр": {
+    "forms": {
+      "nom": "Александр",
+      "gen": "Александра",
+      "dat": "Александру",
+      "acc": "Александра",
+      "ins": "Александром",
+      "prep": "Александре"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Александра": {
+    "forms": {
+      "nom": "Александра",
+      "gen": "Александры",
+      "dat": "Александре",
+      "acc": "Александру",
+      "ins": "Александрой",
+      "prep": "Александре"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Александриа": {
+    "forms": {
+      "nom": "Александриа",
+      "gen": "Александрии",
+      "dat": "Александрии",
+      "acc": "Александрию",
+      "ins": "Александрией",
+      "prep": "Александрии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Алексиа": {
+    "forms": {
+      "nom": "Алексиа",
+      "gen": "Алексии",
+      "dat": "Алексии",
+      "acc": "Алексию",
+      "ins": "Алексией",
+      "prep": "Алексии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Алексис": {
+    "forms": {
+      "nom": "Алексис",
+      "gen": "Алексиса",
+      "dat": "Алексису",
+      "acc": "Алексиса",
+      "ins": "Алексисом",
+      "prep": "Алексисе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Аликиа": {
+    "forms": {
+      "nom": "Аликиа",
+      "gen": "Аликии",
+      "dat": "Аликии",
+      "acc": "Аликию",
+      "ins": "Аликией",
+      "prep": "Аликии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Алиса": {
+    "forms": {
+      "nom": "Алиса",
+      "gen": "Алисы",
+      "dat": "Алисе",
+      "acc": "Алису",
+      "ins": "Алисой",
+      "prep": "Алисе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Алисса": {
+    "forms": {
+      "nom": "Алисса",
+      "gen": "Алиссы",
+      "dat": "Алиссе",
+      "acc": "Алиссу",
+      "ins": "Алиссой",
+      "prep": "Алиссе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Алондра": {
+    "forms": {
+      "nom": "Алондра",
+      "gen": "Алондры",
+      "dat": "Алондре",
+      "acc": "Алондру",
+      "ins": "Алондрой",
+      "prep": "Алондре"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Аманда": {
+    "forms": {
+      "nom": "Аманда",
+      "gen": "Аманды",
+      "dat": "Аманде",
+      "acc": "Аманду",
+      "ins": "Амандой",
+      "prep": "Аманде"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Амелиа": {
+    "forms": {
+      "nom": "Амелиа",
+      "gen": "Амелии",
+      "dat": "Амелии",
+      "acc": "Амелию",
+      "ins": "Амелией",
+      "prep": "Амелии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ан": {
+    "forms": {
+      "nom": "Ан",
+      "gen": "Ана",
+      "dat": "Ану",
+      "acc": "Ана",
+      "ins": "Аном",
+      "prep": "Ане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Ана": {
+    "forms": {
+      "nom": "Ана",
+      "gen": "Аны",
+      "dat": "Ане",
+      "acc": "Ану",
+      "ins": "Аной",
+      "prep": "Ане"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ангел": {
+    "forms": {
+      "nom": "Ангел",
+      "gen": "Ангела",
+      "dat": "Ангелу",
+      "acc": "Ангела",
+      "ins": "Ангелом",
+      "prep": "Ангеле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Ангелика": {
+    "forms": {
+      "nom": "Ангелика",
+      "gen": "Ангелики",
+      "dat": "Ангелике",
+      "acc": "Ангелику",
+      "ins": "Ангеликой",
+      "prep": "Ангелике"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ангелина": {
+    "forms": {
+      "nom": "Ангелина",
+      "gen": "Ангелины",
+      "dat": "Ангелине",
+      "acc": "Ангелину",
+      "ins": "Ангелиной",
+      "prep": "Ангелине"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Анджела": {
+    "forms": {
+      "nom": "Анджела",
+      "gen": "Анджелы",
+      "dat": "Анджеле",
+      "acc": "Анджелу",
+      "ins": "Анджелой",
+      "prep": "Анджеле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Андреа": {
+    "forms": {
+      "nom": "Андреа",
+      "gen": "Андреы",
+      "dat": "Андрее",
+      "acc": "Андреу",
+      "ins": "Андреой",
+      "prep": "Андрее"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Андрелла": {
+    "forms": {
+      "nom": "Андрелла",
+      "gen": "Андреллы",
+      "dat": "Андрелле",
+      "acc": "Андреллу",
+      "ins": "Андреллой",
+      "prep": "Андрелле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Андрес": {
+    "forms": {
+      "nom": "Андрес",
+      "gen": "Андреса",
+      "dat": "Андресу",
+      "acc": "Андреса",
+      "ins": "Андресом",
+      "prep": "Андресе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Ани": {
+    "forms": {
+      "nom": "Ани",
+      "gen": "Ани",
+      "dat": "Ани",
+      "acc": "Ани",
+      "ins": "Ани",
+      "prep": "Ани"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Анна": {
+    "forms": {
+      "nom": "Анна",
+      "gen": "Анны",
+      "dat": "Анне",
+      "acc": "Анну",
+      "ins": "Анной",
+      "prep": "Анне"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Антонио": {
+    "forms": {
+      "nom": "Антонио",
+      "gen": "Антонио",
+      "dat": "Антонио",
+      "acc": "Антонио",
+      "ins": "Антонио",
+      "prep": "Антонио"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Ариана": {
+    "forms": {
+      "nom": "Ариана",
+      "gen": "Арианы",
+      "dat": "Ариане",
+      "acc": "Ариану",
+      "ins": "Арианой",
+      "prep": "Ариане"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Арианна": {
+    "forms": {
+      "nom": "Арианна",
+      "gen": "Арианны",
+      "dat": "Арианне",
+      "acc": "Арианну",
+      "ins": "Арианной",
+      "prep": "Арианне"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Артур": {
+    "forms": {
+      "nom": "Артур",
+      "gen": "Артура",
+      "dat": "Артуру",
+      "acc": "Артура",
+      "ins": "Артуром",
+      "prep": "Артуре"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Аубреи": {
+    "forms": {
+      "nom": "Аубреи",
+      "gen": "Аубреи",
+      "dat": "Аубреи",
+      "acc": "Аубреи",
+      "ins": "Аубреи",
+      "prep": "Аубреи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Аудреи": {
+    "forms": {
+      "nom": "Аудреи",
+      "gen": "Аудреи",
+      "dat": "Аудреи",
+      "acc": "Аудреи",
+      "ins": "Аудреи",
+      "prep": "Аудреи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Аутумн": {
+    "forms": {
+      "nom": "Аутумн",
+      "gen": "Аутумн",
+      "dat": "Аутумн",
+      "acc": "Аутумн",
+      "ins": "Аутумн",
+      "prep": "Аутумн"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ашлеи": {
+    "forms": {
+      "nom": "Ашлеи",
+      "gen": "Ашлеи",
+      "dat": "Ашлеи",
+      "acc": "Ашлеи",
+      "ins": "Ашлеи",
+      "prep": "Ашлеи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ашлин": {
+    "forms": {
+      "nom": "Ашлин",
+      "gen": "Ашлин",
+      "dat": "Ашлин",
+      "acc": "Ашлин",
+      "ins": "Ашлин",
+      "prep": "Ашлин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Аштон": {
+    "forms": {
+      "nom": "Аштон",
+      "gen": "Аштона",
+      "dat": "Аштону",
+      "acc": "Аштона",
+      "ins": "Аштоном",
+      "prep": "Аштоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Аёмиде": {
+    "forms": {
+      "nom": "Аёмиде",
+      "gen": "Аёмиде",
+      "dat": "Аёмиде",
+      "acc": "Аёмиде",
+      "ins": "Аёмиде",
+      "prep": "Аёмиде"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Баилеи": {
+    "forms": {
+      "nom": "Баилеи",
+      "gen": "Баилеи",
+      "dat": "Баилеи",
+      "acc": "Баилеи",
+      "ins": "Баилеи",
+      "prep": "Баилеи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Барбра": {
+    "forms": {
+      "nom": "Барбра",
+      "gen": "Барбры",
+      "dat": "Барбре",
+      "acc": "Барбру",
+      "ins": "Барброй",
+      "prep": "Барбре"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Безалил": {
+    "forms": {
+      "nom": "Безалил",
+      "gen": "Безалила",
+      "dat": "Безалилу",
+      "acc": "Безалила",
+      "ins": "Безалилом",
+      "prep": "Безалиле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Белло": {
+    "forms": {
+      "nom": "Белло",
+      "gen": "Белло",
+      "dat": "Белло",
+      "acc": "Белло",
+      "ins": "Белло",
+      "prep": "Белло"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Бенита": {
+    "forms": {
+      "nom": "Бенита",
+      "gen": "Бениты",
+      "dat": "Бените",
+      "acc": "Бениту",
+      "ins": "Бенитой",
+      "prep": "Бените"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Бернардо": {
+    "forms": {
+      "nom": "Бернардо",
+      "gen": "Бернардо",
+      "dat": "Бернардо",
+      "acc": "Бернардо",
+      "ins": "Бернардо",
+      "prep": "Бернардо"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Би": {
+    "forms": {
+      "nom": "Би",
+      "gen": "Би",
+      "dat": "Би",
+      "acc": "Би",
+      "ins": "Би",
+      "prep": "Би"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Бианка": {
+    "forms": {
+      "nom": "Бианка",
+      "gen": "Бианки",
+      "dat": "Бианке",
+      "acc": "Бианку",
+      "ins": "Бианкой",
+      "prep": "Бианке"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Бин": {
+    "forms": {
+      "nom": "Бин",
+      "gen": "Бина",
+      "dat": "Бину",
+      "acc": "Бина",
+      "ins": "Бином",
+      "prep": "Бине"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Блессинг": {
+    "forms": {
+      "nom": "Блессинг",
+      "gen": "Блессинг",
+      "dat": "Блессинг",
+      "acc": "Блессинг",
+      "ins": "Блессинг",
+      "prep": "Блессинг"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Бо": {
+    "forms": {
+      "nom": "Бо",
+      "gen": "Бо",
+      "dat": "Бо",
+      "acc": "Бо",
+      "ins": "Бо",
+      "prep": "Бо"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Бола": {
+    "forms": {
+      "nom": "Бола",
+      "gen": "Болы",
+      "dat": "Боле",
+      "acc": "Болу",
+      "ins": "Болой",
+      "prep": "Боле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Бончанс": {
+    "forms": {
+      "nom": "Бончанс",
+      "gen": "Бончанса",
+      "dat": "Бончансу",
+      "acc": "Бончанса",
+      "ins": "Бончансом",
+      "prep": "Бончансе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Браден": {
+    "forms": {
+      "nom": "Браден",
+      "gen": "Брадена",
+      "dat": "Брадену",
+      "acc": "Брадена",
+      "ins": "Браденом",
+      "prep": "Брадене"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Бради": {
+    "forms": {
+      "nom": "Бради",
+      "gen": "Бради",
+      "dat": "Бради",
+      "acc": "Бради",
+      "ins": "Бради",
+      "prep": "Бради"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Брадлеи": {
+    "forms": {
+      "nom": "Брадлеи",
+      "gen": "Брадлеи",
+      "dat": "Брадлеи",
+      "acc": "Брадлеи",
+      "ins": "Брадлеи",
+      "prep": "Брадлеи"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Браиден": {
+    "forms": {
+      "nom": "Браиден",
+      "gen": "Браидена",
+      "dat": "Браидену",
+      "acc": "Браидена",
+      "ins": "Браиденом",
+      "prep": "Браидене"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Брайс": {
+    "forms": {
+      "nom": "Брайс",
+      "gen": "Брайса",
+      "dat": "Брайсу",
+      "acc": "Брайса",
+      "ins": "Брайсом",
+      "prep": "Брайсе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Бреанна": {
+    "forms": {
+      "nom": "Бреанна",
+      "gen": "Бреанны",
+      "dat": "Бреанне",
+      "acc": "Бреанну",
+      "ins": "Бреанной",
+      "prep": "Бреанне"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Брендан": {
+    "forms": {
+      "nom": "Брендан",
+      "gen": "Брендана",
+      "dat": "Брендану",
+      "acc": "Брендана",
+      "ins": "Бренданом",
+      "prep": "Брендане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Бриана": {
+    "forms": {
+      "nom": "Бриана",
+      "gen": "Брианы",
+      "dat": "Бриане",
+      "acc": "Бриану",
+      "ins": "Брианой",
+      "prep": "Бриане"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Брианна": {
+    "forms": {
+      "nom": "Брианна",
+      "gen": "Брианны",
+      "dat": "Брианне",
+      "acc": "Брианну",
+      "ins": "Брианной",
+      "prep": "Брианне"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Брисон": {
+    "forms": {
+      "nom": "Брисон",
+      "gen": "Брисона",
+      "dat": "Брисону",
+      "acc": "Брисона",
+      "ins": "Брисоном",
+      "prep": "Брисоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Бриттани": {
+    "forms": {
+      "nom": "Бриттани",
+      "gen": "Бриттани",
+      "dat": "Бриттани",
+      "acc": "Бриттани",
+      "ins": "Бриттани",
+      "prep": "Бриттани"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Броди": {
+    "forms": {
+      "nom": "Броди",
+      "gen": "Броди",
+      "dat": "Броди",
+      "acc": "Броди",
+      "ins": "Броди",
+      "prep": "Броди"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Брук": {
+    "forms": {
+      "nom": "Брук",
+      "gen": "Брук",
+      "dat": "Брук",
+      "acc": "Брук",
+      "ins": "Брук",
+      "prep": "Брук"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Бруклин": {
+    "forms": {
+      "nom": "Бруклин",
+      "gen": "Бруклин",
+      "dat": "Бруклин",
+      "acc": "Бруклин",
+      "ins": "Бруклин",
+      "prep": "Бруклин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Брэндон": {
+    "forms": {
+      "nom": "Брэндон",
+      "gen": "Брэндона",
+      "dat": "Брэндону",
+      "acc": "Брэндона",
+      "ins": "Брэндоном",
+      "prep": "Брэндоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Букас": {
+    "forms": {
+      "nom": "Букас",
+      "gen": "Букаса",
+      "dat": "Букасу",
+      "acc": "Букаса",
+      "ins": "Букасом",
+      "prep": "Букасе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Валентина": {
+    "forms": {
+      "nom": "Валентина",
+      "gen": "Валентины",
+      "dat": "Валентине",
+      "acc": "Валентину",
+      "ins": "Валентиной",
+      "prep": "Валентине"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Валери": {
+    "forms": {
+      "nom": "Валери",
+      "gen": "Валери",
+      "dat": "Валери",
+      "acc": "Валери",
+      "ins": "Валери",
+      "prep": "Валери"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Валериа": {
+    "forms": {
+      "nom": "Валериа",
+      "gen": "Валерии",
+      "dat": "Валерии",
+      "acc": "Валерию",
+      "ins": "Валерией",
+      "prep": "Валерии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ванесса": {
+    "forms": {
+      "nom": "Ванесса",
+      "gen": "Ванессы",
+      "dat": "Ванессе",
+      "acc": "Ванессу",
+      "ins": "Ванессой",
+      "prep": "Ванессе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Веи": {
+    "forms": {
+      "nom": "Веи",
+      "gen": "Веи",
+      "dat": "Веи",
+      "acc": "Веи",
+      "ins": "Веи",
+      "prep": "Веи"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Вен": {
+    "forms": {
+      "nom": "Вен",
+      "gen": "Вена",
+      "dat": "Вену",
+      "acc": "Вена",
+      "ins": "Веном",
+      "prep": "Вене"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Вера": {
+    "forms": {
+      "nom": "Вера",
+      "gen": "Веры",
+      "dat": "Вере",
+      "acc": "Веру",
+      "ins": "Верой",
+      "prep": "Вере"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Вероника": {
+    "forms": {
+      "nom": "Вероника",
+      "gen": "Вероники",
+      "dat": "Веронике",
+      "acc": "Веронику",
+      "ins": "Вероникой",
+      "prep": "Веронике"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Версе": {
+    "forms": {
+      "nom": "Версе",
+      "gen": "Версе",
+      "dat": "Версе",
+      "acc": "Версе",
+      "ins": "Версе",
+      "prep": "Версе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Веслеи": {
+    "forms": {
+      "nom": "Веслеи",
+      "gen": "Веслеи",
+      "dat": "Веслеи",
+      "acc": "Веслеи",
+      "ins": "Веслеи",
+      "prep": "Веслеи"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Вивиан": {
+    "forms": {
+      "nom": "Вивиан",
+      "gen": "Вивиан",
+      "dat": "Вивиан",
+      "acc": "Вивиан",
+      "ins": "Вивиан",
+      "prep": "Вивиан"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Виктор": {
+    "forms": {
+      "nom": "Виктор",
+      "gen": "Виктора",
+      "dat": "Виктору",
+      "acc": "Виктора",
+      "ins": "Виктором",
+      "prep": "Викторе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Виктория": {
+    "forms": {
+      "nom": "Виктория",
+      "gen": "Виктории",
+      "dat": "Виктории",
+      "acc": "Викторию",
+      "ins": "Викторией",
+      "prep": "Виктории"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Габриела": {
+    "forms": {
+      "nom": "Габриела",
+      "gen": "Габриелы",
+      "dat": "Габриеле",
+      "acc": "Габриелу",
+      "ins": "Габриелой",
+      "prep": "Габриеле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Габриелла": {
+    "forms": {
+      "nom": "Габриелла",
+      "gen": "Габриеллы",
+      "dat": "Габриелле",
+      "acc": "Габриеллу",
+      "ins": "Габриеллой",
+      "prep": "Габриелле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Габриелле": {
+    "forms": {
+      "nom": "Габриелле",
+      "gen": "Габриелле",
+      "dat": "Габриелле",
+      "acc": "Габриелле",
+      "ins": "Габриелле",
+      "prep": "Габриелле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Габриэль": {
+    "forms": {
+      "nom": "Габриэль",
+      "gen": "Габриэля",
+      "dat": "Габриэлю",
+      "acc": "Габриэля",
+      "ins": "Габриэлем",
+      "prep": "Габриэле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Гавин": {
+    "forms": {
+      "nom": "Гавин",
+      "gen": "Гавина",
+      "dat": "Гавину",
+      "acc": "Гавина",
+      "ins": "Гавином",
+      "prep": "Гавине"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Гаге": {
+    "forms": {
+      "nom": "Гаге",
+      "gen": "Гаге",
+      "dat": "Гаге",
+      "acc": "Гаге",
+      "ins": "Гаге",
+      "prep": "Гаге"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Ганг": {
+    "forms": {
+      "nom": "Ганг",
+      "gen": "Ганга",
+      "dat": "Гангу",
+      "acc": "Ганга",
+      "ins": "Гангом",
+      "prep": "Ганге"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Генесис": {
+    "forms": {
+      "nom": "Генесис",
+      "gen": "Генесис",
+      "dat": "Генесис",
+      "acc": "Генесис",
+      "ins": "Генесис",
+      "prep": "Генесис"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Генри": {
+    "forms": {
+      "nom": "Генри",
+      "gen": "Генри",
+      "dat": "Генри",
+      "acc": "Генри",
+      "ins": "Генри",
+      "prep": "Генри"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Гианна": {
+    "forms": {
+      "nom": "Гианна",
+      "gen": "Гианны",
+      "dat": "Гианне",
+      "acc": "Гианну",
+      "ins": "Гианной",
+      "prep": "Гианне"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Гидеон": {
+    "forms": {
+      "nom": "Гидеон",
+      "gen": "Гидеона",
+      "dat": "Гидеону",
+      "acc": "Гидеона",
+      "ins": "Гидеоном",
+      "prep": "Гидеоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Гиованни": {
+    "forms": {
+      "nom": "Гиованни",
+      "gen": "Гиованни",
+      "dat": "Гиованни",
+      "acc": "Гиованни",
+      "ins": "Гиованни",
+      "prep": "Гиованни"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Гиселле": {
+    "forms": {
+      "nom": "Гиселле",
+      "gen": "Гиселле",
+      "dat": "Гиселле",
+      "acc": "Гиселле",
+      "ins": "Гиселле",
+      "prep": "Гиселле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Глориа": {
+    "forms": {
+      "nom": "Глориа",
+      "gen": "Глории",
+      "dat": "Глории",
+      "acc": "Глорию",
+      "ins": "Глорией",
+      "prep": "Глории"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Годвин": {
+    "forms": {
+      "nom": "Годвин",
+      "gen": "Годвина",
+      "dat": "Годвину",
+      "acc": "Годвина",
+      "ins": "Годвином",
+      "prep": "Годвине"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Грегори": {
+    "forms": {
+      "nom": "Грегори",
+      "gen": "Грегори",
+      "dat": "Грегори",
+      "acc": "Грегори",
+      "ins": "Грегори",
+      "prep": "Грегори"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Грейс": {
+    "forms": {
+      "nom": "Грейс",
+      "gen": "Грейс",
+      "dat": "Грейс",
+      "acc": "Грейс",
+      "ins": "Грейс",
+      "prep": "Грейс"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Грейси": {
+    "forms": {
+      "nom": "Грейси",
+      "gen": "Грейси",
+      "dat": "Грейси",
+      "acc": "Грейси",
+      "ins": "Грейси",
+      "prep": "Грейси"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Гудлак": {
+    "forms": {
+      "nom": "Гудлак",
+      "gen": "Гудлака",
+      "dat": "Гудлаку",
+      "acc": "Гудлака",
+      "ins": "Гудлаком",
+      "prep": "Гудлаке"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Гуо": {
+    "forms": {
+      "nom": "Гуо",
+      "gen": "Гуо",
+      "dat": "Гуо",
+      "acc": "Гуо",
+      "ins": "Гуо",
+      "prep": "Гуо"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Дави": {
+    "forms": {
+      "nom": "Дави",
+      "gen": "Дави",
+      "dat": "Дави",
+      "acc": "Дави",
+      "ins": "Дави",
+      "prep": "Дави"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Даиси": {
+    "forms": {
+      "nom": "Даиси",
+      "gen": "Даиси",
+      "dat": "Даиси",
+      "acc": "Даиси",
+      "ins": "Даиси",
+      "prep": "Даиси"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Дакота": {
+    "forms": {
+      "nom": "Дакота",
+      "gen": "Дакота",
+      "dat": "Дакота",
+      "acc": "Дакота",
+      "ins": "Дакота",
+      "prep": "Дакота"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Дами": {
+    "forms": {
+      "nom": "Дами",
+      "gen": "Дами",
+      "dat": "Дами",
+      "acc": "Дами",
+      "ins": "Дами",
+      "prep": "Дами"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Дамиан": {
+    "forms": {
+      "nom": "Дамиан",
+      "gen": "Дамиана",
+      "dat": "Дамиану",
+      "acc": "Дамиана",
+      "ins": "Дамианом",
+      "prep": "Дамиане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Дамилола": {
+    "forms": {
+      "nom": "Дамилола",
+      "gen": "Дамилолы",
+      "dat": "Дамилоле",
+      "acc": "Дамилолу",
+      "ins": "Дамилолой",
+      "prep": "Дамилоле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Дан": {
+    "forms": {
+      "nom": "Дан",
+      "gen": "Дан",
+      "dat": "Дан",
+      "acc": "Дан",
+      "ins": "Дан",
+      "prep": "Дан"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Даниела": {
+    "forms": {
+      "nom": "Даниела",
+      "gen": "Даниелы",
+      "dat": "Даниеле",
+      "acc": "Даниелу",
+      "ins": "Даниелой",
+      "prep": "Даниеле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Даниелле": {
+    "forms": {
+      "nom": "Даниелле",
+      "gen": "Даниелле",
+      "dat": "Даниелле",
+      "acc": "Даниелле",
+      "ins": "Даниелле",
+      "prep": "Даниелле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Де": {
+    "forms": {
+      "nom": "Де",
+      "gen": "Де",
+      "dat": "Де",
+      "acc": "Де",
+      "ins": "Де",
+      "prep": "Де"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Деан": {
+    "forms": {
+      "nom": "Деан",
+      "gen": "Деана",
+      "dat": "Деану",
+      "acc": "Деана",
+      "ins": "Деаном",
+      "prep": "Деане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Девин": {
+    "forms": {
+      "nom": "Девин",
+      "gen": "Девина",
+      "dat": "Девину",
+      "acc": "Девина",
+      "ins": "Девином",
+      "prep": "Девине"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Девине": {
+    "forms": {
+      "nom": "Девине",
+      "gen": "Девине",
+      "dat": "Девине",
+      "acc": "Девине",
+      "ins": "Девине",
+      "prep": "Девине"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Девон": {
+    "forms": {
+      "nom": "Девон",
+      "gen": "Девона",
+      "dat": "Девону",
+      "acc": "Девона",
+      "ins": "Девоном",
+      "prep": "Девоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Деланеи": {
+    "forms": {
+      "nom": "Деланеи",
+      "gen": "Деланеи",
+      "dat": "Деланеи",
+      "acc": "Деланеи",
+      "ins": "Деланеи",
+      "prep": "Деланеи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Деон": {
+    "forms": {
+      "nom": "Деон",
+      "gen": "Деона",
+      "dat": "Деону",
+      "acc": "Деона",
+      "ins": "Деоном",
+      "prep": "Деоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Дерек": {
+    "forms": {
+      "nom": "Дерек",
+      "gen": "Дерека",
+      "dat": "Дереку",
+      "acc": "Дерека",
+      "ins": "Дереком",
+      "prep": "Дереке"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Дескартес": {
+    "forms": {
+      "nom": "Дескартес",
+      "gen": "Дескартеса",
+      "dat": "Дескартесу",
+      "acc": "Дескартеса",
+      "ins": "Дескартесом",
+      "prep": "Дескартесе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Десмонд": {
+    "forms": {
+      "nom": "Десмонд",
+      "gen": "Десмонда",
+      "dat": "Десмонду",
+      "acc": "Десмонда",
+      "ins": "Десмондом",
+      "prep": "Десмонде"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Дестини": {
+    "forms": {
+      "nom": "Дестини",
+      "gen": "Дестини",
+      "dat": "Дестини",
+      "acc": "Дестини",
+      "ins": "Дестини",
+      "prep": "Дестини"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джúлиа": {
+    "forms": {
+      "nom": "Джúлиа",
+      "gen": "Джúлии",
+      "dat": "Джúлии",
+      "acc": "Джúлию",
+      "ins": "Джúлией",
+      "prep": "Джúлии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джавиер": {
+    "forms": {
+      "nom": "Джавиер",
+      "gen": "Джавиера",
+      "dat": "Джавиеру",
+      "acc": "Джавиера",
+      "ins": "Джавиером",
+      "prep": "Джавиере"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джада": {
+    "forms": {
+      "nom": "Джада",
+      "gen": "Джады",
+      "dat": "Джаде",
+      "acc": "Джаду",
+      "ins": "Джадой",
+      "prep": "Джаде"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джаде": {
+    "forms": {
+      "nom": "Джаде",
+      "gen": "Джаде",
+      "dat": "Джаде",
+      "acc": "Джаде",
+      "ins": "Джаде",
+      "prep": "Джаде"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джаден": {
+    "forms": {
+      "nom": "Джаден",
+      "gen": "Джадена",
+      "dat": "Джадену",
+      "acc": "Джадена",
+      "ins": "Джаденом",
+      "prep": "Джадене"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джазмин": {
+    "forms": {
+      "nom": "Джазмин",
+      "gen": "Джазмин",
+      "dat": "Джазмин",
+      "acc": "Джазмин",
+      "ins": "Джазмин",
+      "prep": "Джазмин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джаи": {
+    "forms": {
+      "nom": "Джаи",
+      "gen": "Джаи",
+      "dat": "Джаи",
+      "acc": "Джаи",
+      "ins": "Джаи",
+      "prep": "Джаи"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джаиден": {
+    "forms": {
+      "nom": "Джаиден",
+      "gen": "Джаидена",
+      "dat": "Джаидену",
+      "acc": "Джаидена",
+      "ins": "Джаиденом",
+      "prep": "Джаидене"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джаила": {
+    "forms": {
+      "nom": "Джаила",
+      "gen": "Джаилы",
+      "dat": "Джаиле",
+      "acc": "Джаилу",
+      "ins": "Джаилой",
+      "prep": "Джаиле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джален": {
+    "forms": {
+      "nom": "Джален",
+      "gen": "Джалена",
+      "dat": "Джалену",
+      "acc": "Джалена",
+      "ins": "Джаленом",
+      "prep": "Джалене"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джанниблисс": {
+    "forms": {
+      "nom": "Джанниблисс",
+      "gen": "Джанниблисс",
+      "dat": "Джанниблисс",
+      "acc": "Джанниблисс",
+      "ins": "Джанниблисс",
+      "prep": "Джанниблисс"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джаред": {
+    "forms": {
+      "nom": "Джаред",
+      "gen": "Джареда",
+      "dat": "Джареду",
+      "acc": "Джареда",
+      "ins": "Джаредом",
+      "prep": "Джареде"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джасмин": {
+    "forms": {
+      "nom": "Джасмин",
+      "gen": "Джасмин",
+      "dat": "Джасмин",
+      "acc": "Джасмин",
+      "ins": "Джасмин",
+      "prep": "Джасмин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джасмине": {
+    "forms": {
+      "nom": "Джасмине",
+      "gen": "Джасмине",
+      "dat": "Джасмине",
+      "acc": "Джасмине",
+      "ins": "Джасмине",
+      "prep": "Джасмине"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джастин": {
+    "forms": {
+      "nom": "Джастин",
+      "gen": "Джастина",
+      "dat": "Джастину",
+      "acc": "Джастина",
+      "ins": "Джастином",
+      "prep": "Джастине"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джеан-Клауде": {
+    "forms": {
+      "nom": "Джеан-Клауде",
+      "gen": "Джеан-Клауде",
+      "dat": "Джеан-Клауде",
+      "acc": "Джеан-Клауде",
+      "ins": "Джеан-Клауде",
+      "prep": "Джеан-Клауде"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джейк": {
+    "forms": {
+      "nom": "Джейк",
+      "gen": "Джейка",
+      "dat": "Джейку",
+      "acc": "Джейка",
+      "ins": "Джейком",
+      "prep": "Джейке"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джейкоб": {
+    "forms": {
+      "nom": "Джейкоб",
+      "gen": "Джейкоба",
+      "dat": "Джейкобу",
+      "acc": "Джейкоба",
+      "ins": "Джейкобом",
+      "prep": "Джейкобе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джейсон": {
+    "forms": {
+      "nom": "Джейсон",
+      "gen": "Джейсона",
+      "dat": "Джейсону",
+      "acc": "Джейсона",
+      "ins": "Джейсоном",
+      "prep": "Джейсоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джек": {
+    "forms": {
+      "nom": "Джек",
+      "gen": "Джека",
+      "dat": "Джеку",
+      "acc": "Джека",
+      "ins": "Джеком",
+      "prep": "Джеке"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Дженна": {
+    "forms": {
+      "nom": "Дженна",
+      "gen": "Дженны",
+      "dat": "Дженне",
+      "acc": "Дженну",
+      "ins": "Дженной",
+      "prep": "Дженне"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Дженнифер": {
+    "forms": {
+      "nom": "Дженнифер",
+      "gen": "Дженнифер",
+      "dat": "Дженнифер",
+      "acc": "Дженнифер",
+      "ins": "Дженнифер",
+      "prep": "Дженнифер"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джереми": {
+    "forms": {
+      "nom": "Джереми",
+      "gen": "Джереми",
+      "dat": "Джереми",
+      "acc": "Джереми",
+      "ins": "Джереми",
+      "prep": "Джереми"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джеремиах": {
+    "forms": {
+      "nom": "Джеремиах",
+      "gen": "Джеремиаха",
+      "dat": "Джеремиаху",
+      "acc": "Джеремиаха",
+      "ins": "Джеремиахом",
+      "prep": "Джеремиахе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джессе": {
+    "forms": {
+      "nom": "Джессе",
+      "gen": "Джессе",
+      "dat": "Джессе",
+      "acc": "Джессе",
+      "ins": "Джессе",
+      "prep": "Джессе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джессика": {
+    "forms": {
+      "nom": "Джессика",
+      "gen": "Джессики",
+      "dat": "Джессике",
+      "acc": "Джессику",
+      "ins": "Джессикой",
+      "prep": "Джессике"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джесус": {
+    "forms": {
+      "nom": "Джесус",
+      "gen": "Джесуса",
+      "dat": "Джесусу",
+      "acc": "Джесуса",
+      "ins": "Джесусом",
+      "prep": "Джесусе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джеффреи": {
+    "forms": {
+      "nom": "Джеффреи",
+      "gen": "Джеффреи",
+      "dat": "Джеффреи",
+      "acc": "Джеффреи",
+      "ins": "Джеффреи",
+      "prep": "Джеффреи"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джиан": {
+    "forms": {
+      "nom": "Джиан",
+      "gen": "Джиана",
+      "dat": "Джиану",
+      "acc": "Джиана",
+      "ins": "Джианом",
+      "prep": "Джиане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джиллиан": {
+    "forms": {
+      "nom": "Джиллиан",
+      "gen": "Джиллиан",
+      "dat": "Джиллиан",
+      "acc": "Джиллиан",
+      "ins": "Джиллиан",
+      "prep": "Джиллиан"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джинг": {
+    "forms": {
+      "nom": "Джинг",
+      "gen": "Джинг",
+      "dat": "Джинг",
+      "acc": "Джинг",
+      "ins": "Джинг",
+      "prep": "Джинг"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джоãо": {
+    "forms": {
+      "nom": "Джоãо",
+      "gen": "Джоãо",
+      "dat": "Джоãо",
+      "acc": "Джоãо",
+      "ins": "Джоãо",
+      "prep": "Джоãо"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джови": {
+    "forms": {
+      "nom": "Джови",
+      "gen": "Джови",
+      "dat": "Джови",
+      "acc": "Джови",
+      "ins": "Джови",
+      "prep": "Джови"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джоел": {
+    "forms": {
+      "nom": "Джоел",
+      "gen": "Джоела",
+      "dat": "Джоелу",
+      "acc": "Джоела",
+      "ins": "Джоелом",
+      "prep": "Джоеле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джозеф": {
+    "forms": {
+      "nom": "Джозеф",
+      "gen": "Джозефа",
+      "dat": "Джозефу",
+      "acc": "Джозефа",
+      "ins": "Джозефом",
+      "prep": "Джозефе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джои": {
+    "forms": {
+      "nom": "Джои",
+      "gen": "Джои",
+      "dat": "Джои",
+      "acc": "Джои",
+      "ins": "Джои",
+      "prep": "Джои"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джоики": {
+    "forms": {
+      "nom": "Джоики",
+      "gen": "Джоики",
+      "dat": "Джоики",
+      "acc": "Джоики",
+      "ins": "Джоики",
+      "prep": "Джоики"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джокелин": {
+    "forms": {
+      "nom": "Джокелин",
+      "gen": "Джокелин",
+      "dat": "Джокелин",
+      "acc": "Джокелин",
+      "ins": "Джокелин",
+      "prep": "Джокелин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джон": {
+    "forms": {
+      "nom": "Джон",
+      "gen": "Джона",
+      "dat": "Джону",
+      "acc": "Джона",
+      "ins": "Джоном",
+      "prep": "Джоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джонатан": {
+    "forms": {
+      "nom": "Джонатан",
+      "gen": "Джонатана",
+      "dat": "Джонатану",
+      "acc": "Джонатана",
+      "ins": "Джонатаном",
+      "prep": "Джонатане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джонах": {
+    "forms": {
+      "nom": "Джонах",
+      "gen": "Джонаха",
+      "dat": "Джонаху",
+      "acc": "Джонаха",
+      "ins": "Джонахом",
+      "prep": "Джонахе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джорге": {
+    "forms": {
+      "nom": "Джорге",
+      "gen": "Джорге",
+      "dat": "Джорге",
+      "acc": "Джорге",
+      "ins": "Джорге",
+      "prep": "Джорге"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джордин": {
+    "forms": {
+      "nom": "Джордин",
+      "gen": "Джордин",
+      "dat": "Джордин",
+      "acc": "Джордин",
+      "ins": "Джордин",
+      "prep": "Джордин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джосе": {
+    "forms": {
+      "nom": "Джосе",
+      "gen": "Джосе",
+      "dat": "Джосе",
+      "acc": "Джосе",
+      "ins": "Джосе",
+      "prep": "Джосе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джосиах": {
+    "forms": {
+      "nom": "Джосиах",
+      "gen": "Джосиаха",
+      "dat": "Джосиаху",
+      "acc": "Джосиаха",
+      "ins": "Джосиахом",
+      "prep": "Джосиахе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джошуа": {
+    "forms": {
+      "nom": "Джошуа",
+      "gen": "Джошуа",
+      "dat": "Джошуа",
+      "acc": "Джошуа",
+      "ins": "Джошуа",
+      "prep": "Джошуа"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джуан": {
+    "forms": {
+      "nom": "Джуан",
+      "gen": "Джуана",
+      "dat": "Джуану",
+      "acc": "Джуана",
+      "ins": "Джуаном",
+      "prep": "Джуане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джуде": {
+    "forms": {
+      "nom": "Джуде",
+      "gen": "Джуде",
+      "dat": "Джуде",
+      "acc": "Джуде",
+      "ins": "Джуде",
+      "prep": "Джуде"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джулиан": {
+    "forms": {
+      "nom": "Джулиан",
+      "gen": "Джулиана",
+      "dat": "Джулиану",
+      "acc": "Джулиана",
+      "ins": "Джулианом",
+      "prep": "Джулиане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джулиана": {
+    "forms": {
+      "nom": "Джулиана",
+      "gen": "Джулианы",
+      "dat": "Джулиане",
+      "acc": "Джулиану",
+      "ins": "Джулианой",
+      "prep": "Джулиане"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джулиус": {
+    "forms": {
+      "nom": "Джулиус",
+      "gen": "Джулиуса",
+      "dat": "Джулиусу",
+      "acc": "Джулиуса",
+      "ins": "Джулиусом",
+      "prep": "Джулиусе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Джулия": {
+    "forms": {
+      "nom": "Джулия",
+      "gen": "Джулии",
+      "dat": "Джулии",
+      "acc": "Джулию",
+      "ins": "Джулией",
+      "prep": "Джулии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Джун": {
+    "forms": {
+      "nom": "Джун",
+      "gen": "Джуна",
+      "dat": "Джуну",
+      "acc": "Джуна",
+      "ins": "Джуном",
+      "prep": "Джуне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Диана": {
+    "forms": {
+      "nom": "Диана",
+      "gen": "Дианы",
+      "dat": "Диане",
+      "acc": "Диану",
+      "ins": "Дианой",
+      "prep": "Диане"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Диего": {
+    "forms": {
+      "nom": "Диего",
+      "gen": "Диего",
+      "dat": "Диего",
+      "acc": "Диего",
+      "ins": "Диего",
+      "prep": "Диего"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Диепрейе": {
+    "forms": {
+      "nom": "Диепрейе",
+      "gen": "Диепрейе",
+      "dat": "Диепрейе",
+      "acc": "Диепрейе",
+      "ins": "Диепрейе",
+      "prep": "Диепрейе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Дилан": {
+    "forms": {
+      "nom": "Дилан",
+      "gen": "Дилана",
+      "dat": "Дилану",
+      "acc": "Дилана",
+      "ins": "Диланом",
+      "prep": "Дилане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Доминик": {
+    "forms": {
+      "nom": "Доминик",
+      "gen": "Доминика",
+      "dat": "Доминику",
+      "acc": "Доминика",
+      "ins": "Домиником",
+      "prep": "Доминике"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Донг": {
+    "forms": {
+      "nom": "Донг",
+      "gen": "Донга",
+      "dat": "Донгу",
+      "acc": "Донга",
+      "ins": "Донгом",
+      "prep": "Донге"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Доркас": {
+    "forms": {
+      "nom": "Доркас",
+      "gen": "Доркас",
+      "dat": "Доркас",
+      "acc": "Доркас",
+      "ins": "Доркас",
+      "prep": "Доркас"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Дотун": {
+    "forms": {
+      "nom": "Дотун",
+      "gen": "Дотуна",
+      "dat": "Дотуну",
+      "acc": "Дотуна",
+      "ins": "Дотуном",
+      "prep": "Дотуне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Дэвид": {
+    "forms": {
+      "nom": "Дэвид",
+      "gen": "Дэвида",
+      "dat": "Дэвиду",
+      "acc": "Дэвида",
+      "ins": "Дэвидом",
+      "prep": "Дэвиде"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Дэниел": {
+    "forms": {
+      "nom": "Дэниел",
+      "gen": "Дэниела",
+      "dat": "Дэниелу",
+      "acc": "Дэниела",
+      "ins": "Дэниелом",
+      "prep": "Дэниеле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Дэниэл Симан": {
+    "forms": {
+      "nom": "Дэниэл Симан",
+      "gen": "Дэниэла Симана",
+      "dat": "Дэниэлу Симану",
+      "acc": "Дэниэла Симана",
+      "ins": "Дэниэлом Симаном",
+      "prep": "Дэниэле Симане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Ева": {
+    "forms": {
+      "nom": "Ева",
+      "gen": "Евы",
+      "dat": "Еве",
+      "acc": "Еву",
+      "ins": "Евой",
+      "prep": "Еве"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Едуарда": {
+    "forms": {
+      "nom": "Едуарда",
+      "gen": "Едуарды",
+      "dat": "Едуарде",
+      "acc": "Едуарду",
+      "ins": "Едуардой",
+      "prep": "Едуарде"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Жаклин": {
+    "forms": {
+      "nom": "Жаклин",
+      "gen": "Жаклин",
+      "dat": "Жаклин",
+      "acc": "Жаклин",
+      "ins": "Жаклин",
+      "prep": "Жаклин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Жен": {
+    "forms": {
+      "nom": "Жен",
+      "gen": "Жен",
+      "dat": "Жен",
+      "acc": "Жен",
+      "ins": "Жен",
+      "prep": "Жен"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Закари": {
+    "forms": {
+      "nom": "Закари",
+      "gen": "Закари",
+      "dat": "Закари",
+      "acc": "Закари",
+      "ins": "Закари",
+      "prep": "Закари"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Зое": {
+    "forms": {
+      "nom": "Зое",
+      "gen": "Зое",
+      "dat": "Зое",
+      "acc": "Зое",
+      "ins": "Зое",
+      "prep": "Зое"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Зоеи": {
+    "forms": {
+      "nom": "Зоеи",
+      "gen": "Зоеи",
+      "dat": "Зоеи",
+      "acc": "Зоеи",
+      "ins": "Зоеи",
+      "prep": "Зоеи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Иан": {
+    "forms": {
+      "nom": "Иан",
+      "gen": "Иана",
+      "dat": "Иану",
+      "acc": "Иана",
+      "ins": "Ианом",
+      "prep": "Иане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Иван": {
+    "forms": {
+      "nom": "Иван",
+      "gen": "Ивана",
+      "dat": "Ивану",
+      "acc": "Ивана",
+      "ins": "Иваном",
+      "prep": "Иване"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Иджеамака": {
+    "forms": {
+      "nom": "Иджеамака",
+      "gen": "Иджеамаки",
+      "dat": "Иджеамаке",
+      "acc": "Иджеамаку",
+      "ins": "Иджеамакой",
+      "prep": "Иджеамаке"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Иджеома": {
+    "forms": {
+      "nom": "Иджеома",
+      "gen": "Иджеомы",
+      "dat": "Иджеоме",
+      "acc": "Иджеому",
+      "ins": "Иджеомой",
+      "prep": "Иджеоме"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Идову": {
+    "forms": {
+      "nom": "Идову",
+      "gen": "Идову",
+      "dat": "Идову",
+      "acc": "Идову",
+      "ins": "Идову",
+      "prep": "Идову"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Идрис": {
+    "forms": {
+      "nom": "Идрис",
+      "gen": "Идриса",
+      "dat": "Идрису",
+      "acc": "Идриса",
+      "ins": "Идрисом",
+      "prep": "Идрисе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Изабелла": {
+    "forms": {
+      "nom": "Изабелла",
+      "gen": "Изабеллы",
+      "dat": "Изабелле",
+      "acc": "Изабеллу",
+      "ins": "Изабеллой",
+      "prep": "Изабелле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ии": {
+    "forms": {
+      "nom": "Ии",
+      "gen": "Ии",
+      "dat": "Ии",
+      "acc": "Ии",
+      "ins": "Ии",
+      "prep": "Ии"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Иинг": {
+    "forms": {
+      "nom": "Иинг",
+      "gen": "Иинг",
+      "dat": "Иинг",
+      "acc": "Иинг",
+      "ins": "Иинг",
+      "prep": "Иинг"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Исабел": {
+    "forms": {
+      "nom": "Исабел",
+      "gen": "Исабел",
+      "dat": "Исабел",
+      "acc": "Исабел",
+      "ins": "Исабел",
+      "prep": "Исабел"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Исабелле": {
+    "forms": {
+      "nom": "Исабелле",
+      "gen": "Исабелле",
+      "dat": "Исабелле",
+      "acc": "Исабелле",
+      "ins": "Исабелле",
+      "prep": "Исабелле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Исаиах": {
+    "forms": {
+      "nom": "Исаиах",
+      "gen": "Исаиаха",
+      "dat": "Исаиаху",
+      "acc": "Исаиаха",
+      "ins": "Исаиахом",
+      "prep": "Исаиахе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Исраел": {
+    "forms": {
+      "nom": "Исраел",
+      "gen": "Исраела",
+      "dat": "Исраелу",
+      "acc": "Исраела",
+      "ins": "Исраелом",
+      "prep": "Исраеле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Итан": {
+    "forms": {
+      "nom": "Итан",
+      "gen": "Итана",
+      "dat": "Итану",
+      "acc": "Итана",
+      "ins": "Итаном",
+      "prep": "Итане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Каден": {
+    "forms": {
+      "nom": "Каден",
+      "gen": "Кадена",
+      "dat": "Кадену",
+      "acc": "Кадена",
+      "ins": "Каденом",
+      "prep": "Кадене"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Каи": {
+    "forms": {
+      "nom": "Каи",
+      "gen": "Каи",
+      "dat": "Каи",
+      "acc": "Каи",
+      "ins": "Каи",
+      "prep": "Каи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Каила": {
+    "forms": {
+      "nom": "Каила",
+      "gen": "Каилы",
+      "dat": "Каиле",
+      "acc": "Каилу",
+      "ins": "Каилой",
+      "prep": "Каиле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Каили": {
+    "forms": {
+      "nom": "Каили",
+      "gen": "Каили",
+      "dat": "Каили",
+      "acc": "Каили",
+      "ins": "Каили",
+      "prep": "Каили"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Каитлин": {
+    "forms": {
+      "nom": "Каитлин",
+      "gen": "Каитлин",
+      "dat": "Каитлин",
+      "acc": "Каитлин",
+      "ins": "Каитлин",
+      "prep": "Каитлин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кайли": {
+    "forms": {
+      "nom": "Кайли",
+      "gen": "Кайли",
+      "dat": "Кайли",
+      "acc": "Кайли",
+      "ins": "Кайли",
+      "prep": "Кайли"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Калеб": {
+    "forms": {
+      "nom": "Калеб",
+      "gen": "Калеба",
+      "dat": "Калебу",
+      "acc": "Калеба",
+      "ins": "Калебом",
+      "prep": "Калебе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Камила": {
+    "forms": {
+      "nom": "Камила",
+      "gen": "Камилы",
+      "dat": "Камиле",
+      "acc": "Камилу",
+      "ins": "Камилой",
+      "prep": "Камиле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Канг": {
+    "forms": {
+      "nom": "Канг",
+      "gen": "Канга",
+      "dat": "Кангу",
+      "acc": "Канга",
+      "ins": "Кангом",
+      "prep": "Канге"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Карен": {
+    "forms": {
+      "nom": "Карен",
+      "gen": "Карен",
+      "dat": "Карен",
+      "acc": "Карен",
+      "ins": "Карен",
+      "prep": "Карен"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Карес": {
+    "forms": {
+      "nom": "Карес",
+      "gen": "Карес",
+      "dat": "Карес",
+      "acc": "Карес",
+      "ins": "Карес",
+      "prep": "Карес"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Карина": {
+    "forms": {
+      "nom": "Карина",
+      "gen": "Карины",
+      "dat": "Карине",
+      "acc": "Карину",
+      "ins": "Кариной",
+      "prep": "Карине"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Карлос": {
+    "forms": {
+      "nom": "Карлос",
+      "gen": "Карлоса",
+      "dat": "Карлосу",
+      "acc": "Карлоса",
+      "ins": "Карлосом",
+      "prep": "Карлосе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Каролине": {
+    "forms": {
+      "nom": "Каролине",
+      "gen": "Каролине",
+      "dat": "Каролине",
+      "acc": "Каролине",
+      "ins": "Каролине",
+      "prep": "Каролине"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кассандра": {
+    "forms": {
+      "nom": "Кассандра",
+      "gen": "Кассандры",
+      "dat": "Кассандре",
+      "acc": "Кассандру",
+      "ins": "Кассандрой",
+      "prep": "Кассандре"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кассиди": {
+    "forms": {
+      "nom": "Кассиди",
+      "gen": "Кассиди",
+      "dat": "Кассиди",
+      "acc": "Кассиди",
+      "ins": "Кассиди",
+      "prep": "Кассиди"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кате": {
+    "forms": {
+      "nom": "Кате",
+      "gen": "Кате",
+      "dat": "Кате",
+      "acc": "Кате",
+      "ins": "Кате",
+      "prep": "Кате"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кателин": {
+    "forms": {
+      "nom": "Кателин",
+      "gen": "Кателин",
+      "dat": "Кателин",
+      "acc": "Кателин",
+      "ins": "Кателин",
+      "prep": "Кателин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Катерине": {
+    "forms": {
+      "nom": "Катерине",
+      "gen": "Катерине",
+      "dat": "Катерине",
+      "acc": "Катерине",
+      "ins": "Катерине",
+      "prep": "Катерине"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Катрин": {
+    "forms": {
+      "nom": "Катрин",
+      "gen": "Катрин",
+      "dat": "Катрин",
+      "acc": "Катрин",
+      "ins": "Катрин",
+      "prep": "Катрин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кевин": {
+    "forms": {
+      "nom": "Кевин",
+      "gen": "Кевина",
+      "dat": "Кевину",
+      "acc": "Кевина",
+      "ins": "Кевином",
+      "prep": "Кевине"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Кей Джеймс": {
+    "forms": {
+      "nom": "Кей Джеймс",
+      "gen": "Кея Джеймса",
+      "dat": "Кею Джеймсу",
+      "acc": "Кея Джеймса",
+      "ins": "Кеем Джеймсом",
+      "prep": "Кее Джеймсе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Кейти": {
+    "forms": {
+      "nom": "Кейти",
+      "gen": "Кейти",
+      "dat": "Кейти",
+      "acc": "Кейти",
+      "ins": "Кейти",
+      "prep": "Кейти"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кел": {
+    "forms": {
+      "nom": "Кел",
+      "gen": "Кел",
+      "dat": "Кел",
+      "acc": "Кел",
+      "ins": "Кел",
+      "prep": "Кел"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Келечи": {
+    "forms": {
+      "nom": "Келечи",
+      "gen": "Келечи",
+      "dat": "Келечи",
+      "acc": "Келечи",
+      "ins": "Келечи",
+      "prep": "Келечи"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Келли": {
+    "forms": {
+      "nom": "Келли",
+      "gen": "Келли",
+      "dat": "Келли",
+      "acc": "Келли",
+      "ins": "Келли",
+      "prep": "Келли"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Келсеи": {
+    "forms": {
+      "nom": "Келсеи",
+      "gen": "Келсеи",
+      "dat": "Келсеи",
+      "acc": "Келсеи",
+      "ins": "Келсеи",
+      "prep": "Келсеи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кеми": {
+    "forms": {
+      "nom": "Кеми",
+      "gen": "Кеми",
+      "dat": "Кеми",
+      "acc": "Кеми",
+      "ins": "Кеми",
+      "prep": "Кеми"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кендалл": {
+    "forms": {
+      "nom": "Кендалл",
+      "gen": "Кендалл",
+      "dat": "Кендалл",
+      "acc": "Кендалл",
+      "ins": "Кендалл",
+      "prep": "Кендалл"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кеннеди": {
+    "forms": {
+      "nom": "Кеннеди",
+      "gen": "Кеннеди",
+      "dat": "Кеннеди",
+      "acc": "Кеннеди",
+      "ins": "Кеннеди",
+      "prep": "Кеннеди"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кеннет": {
+    "forms": {
+      "nom": "Кеннет",
+      "gen": "Кеннета",
+      "dat": "Кеннету",
+      "acc": "Кеннета",
+      "ins": "Кеннетом",
+      "prep": "Кеннете"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Кесар": {
+    "forms": {
+      "nom": "Кесар",
+      "gen": "Кесара",
+      "dat": "Кесару",
+      "acc": "Кесара",
+      "ins": "Кесаром",
+      "prep": "Кесаре"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Киан": {
+    "forms": {
+      "nom": "Киан",
+      "gen": "Киан",
+      "dat": "Киан",
+      "acc": "Киан",
+      "ins": "Киан",
+      "prep": "Киан"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Киара": {
+    "forms": {
+      "nom": "Киара",
+      "gen": "Киары",
+      "dat": "Киаре",
+      "acc": "Киару",
+      "ins": "Киарой",
+      "prep": "Киаре"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Киле": {
+    "forms": {
+      "nom": "Киле",
+      "gen": "Киле",
+      "dat": "Киле",
+      "acc": "Киле",
+      "ins": "Киле",
+      "prep": "Киле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Кили": {
+    "forms": {
+      "nom": "Кили",
+      "gen": "Кили",
+      "dat": "Кили",
+      "acc": "Кили",
+      "ins": "Кили",
+      "prep": "Кили"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кимберли": {
+    "forms": {
+      "nom": "Кимберли",
+      "gen": "Кимберли",
+      "dat": "Кимберли",
+      "acc": "Кимберли",
+      "ins": "Кимберли",
+      "prep": "Кимберли"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кионг": {
+    "forms": {
+      "nom": "Кионг",
+      "gen": "Кионг",
+      "dat": "Кионг",
+      "acc": "Кионг",
+      "ins": "Кионг",
+      "prep": "Кионг"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Клинтон": {
+    "forms": {
+      "nom": "Клинтон",
+      "gen": "Клинтона",
+      "dat": "Клинтону",
+      "acc": "Клинтона",
+      "ins": "Клинтоном",
+      "prep": "Клинтоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Клэр": {
+    "forms": {
+      "nom": "Клэр",
+      "gen": "Клэр",
+      "dat": "Клэр",
+      "acc": "Клэр",
+      "ins": "Клэр",
+      "prep": "Клэр"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Коди": {
+    "forms": {
+      "nom": "Коди",
+      "gen": "Коди",
+      "dat": "Коди",
+      "acc": "Коди",
+      "ins": "Коди",
+      "prep": "Коди"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Колби": {
+    "forms": {
+      "nom": "Колби",
+      "gen": "Колби",
+      "dat": "Колби",
+      "acc": "Колби",
+      "ins": "Колби",
+      "prep": "Колби"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Коле": {
+    "forms": {
+      "nom": "Коле",
+      "gen": "Коле",
+      "dat": "Коле",
+      "acc": "Коле",
+      "ins": "Коле",
+      "prep": "Коле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Колин": {
+    "forms": {
+      "nom": "Колин",
+      "gen": "Колина",
+      "dat": "Колину",
+      "acc": "Колина",
+      "ins": "Колином",
+      "prep": "Колине"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Коллин": {
+    "forms": {
+      "nom": "Коллин",
+      "gen": "Коллина",
+      "dat": "Коллину",
+      "acc": "Коллина",
+      "ins": "Коллином",
+      "prep": "Коллине"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Колтон": {
+    "forms": {
+      "nom": "Колтон",
+      "gen": "Колтона",
+      "dat": "Колтону",
+      "acc": "Колтона",
+      "ins": "Колтоном",
+      "prep": "Колтоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Коннор": {
+    "forms": {
+      "nom": "Коннор",
+      "gen": "Коннора",
+      "dat": "Коннору",
+      "acc": "Коннора",
+      "ins": "Коннором",
+      "prep": "Конноре"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Коуртнеи": {
+    "forms": {
+      "nom": "Коуртнеи",
+      "gen": "Коуртнеи",
+      "dat": "Коуртнеи",
+      "acc": "Коуртнеи",
+      "ins": "Коуртнеи",
+      "prep": "Коуртнеи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кристал": {
+    "forms": {
+      "nom": "Кристал",
+      "gen": "Кристал",
+      "dat": "Кристал",
+      "acc": "Кристал",
+      "ins": "Кристал",
+      "prep": "Кристал"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кристина": {
+    "forms": {
+      "nom": "Кристина",
+      "gen": "Кристины",
+      "dat": "Кристине",
+      "acc": "Кристину",
+      "ins": "Кристиной",
+      "prep": "Кристине"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кристофер": {
+    "forms": {
+      "nom": "Кристофер",
+      "gen": "Кристофера",
+      "dat": "Кристоферу",
+      "acc": "Кристофера",
+      "ins": "Кристофером",
+      "prep": "Кристофере"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Ксавиер": {
+    "forms": {
+      "nom": "Ксавиер",
+      "gen": "Ксавиера",
+      "dat": "Ксавиеру",
+      "acc": "Ксавиера",
+      "ins": "Ксавиером",
+      "prep": "Ксавиере"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Ксиа": {
+    "forms": {
+      "nom": "Ксиа",
+      "gen": "Ксии",
+      "dat": "Ксии",
+      "acc": "Ксию",
+      "ins": "Ксией",
+      "prep": "Ксии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ксиан": {
+    "forms": {
+      "nom": "Ксиан",
+      "gen": "Ксиан",
+      "dat": "Ксиан",
+      "acc": "Ксиан",
+      "ins": "Ксиан",
+      "prep": "Ксиан"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ксиаомеи": {
+    "forms": {
+      "nom": "Ксиаомеи",
+      "gen": "Ксиаомеи",
+      "dat": "Ксиаомеи",
+      "acc": "Ксиаомеи",
+      "ins": "Ксиаомеи",
+      "prep": "Ксиаомеи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ксиаоян": {
+    "forms": {
+      "nom": "Ксиаоян",
+      "gen": "Ксиаоян",
+      "dat": "Ксиаоян",
+      "acc": "Ксиаоян",
+      "ins": "Ксиаоян",
+      "prep": "Ксиаоян"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ксинии": {
+    "forms": {
+      "nom": "Ксинии",
+      "gen": "Ксинии",
+      "dat": "Ксинии",
+      "acc": "Ксинии",
+      "ins": "Ксинии",
+      "prep": "Ксинии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Куин": {
+    "forms": {
+      "nom": "Куин",
+      "gen": "Куин",
+      "dat": "Куин",
+      "acc": "Куин",
+      "ins": "Куин",
+      "prep": "Куин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Кэмерон": {
+    "forms": {
+      "nom": "Кэмерон",
+      "gen": "Кэмерона",
+      "dat": "Кэмерону",
+      "acc": "Кэмерона",
+      "ins": "Кэмероном",
+      "prep": "Кэмероне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Кэтрин": {
+    "forms": {
+      "nom": "Кэтрин",
+      "gen": "Кэтрин",
+      "dat": "Кэтрин",
+      "acc": "Кэтрин",
+      "ins": "Кэтрин",
+      "prep": "Кэтрин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лíвиа": {
+    "forms": {
+      "nom": "Лíвиа",
+      "gen": "Лíвии",
+      "dat": "Лíвии",
+      "acc": "Лíвию",
+      "ins": "Лíвией",
+      "prep": "Лíвии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лаила": {
+    "forms": {
+      "nom": "Лаила",
+      "gen": "Лаилы",
+      "dat": "Лаиле",
+      "acc": "Лаилу",
+      "ins": "Лаилой",
+      "prep": "Лаиле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лан": {
+    "forms": {
+      "nom": "Лан",
+      "gen": "Лан",
+      "dat": "Лан",
+      "acc": "Лан",
+      "ins": "Лан",
+      "prep": "Лан"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ландон": {
+    "forms": {
+      "nom": "Ландон",
+      "gen": "Ландона",
+      "dat": "Ландону",
+      "acc": "Ландона",
+      "ins": "Ландоном",
+      "prep": "Ландоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Латиф": {
+    "forms": {
+      "nom": "Латиф",
+      "gen": "Латифа",
+      "dat": "Латифу",
+      "acc": "Латифа",
+      "ins": "Латифом",
+      "prep": "Латифе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Леах": {
+    "forms": {
+      "nom": "Леах",
+      "gen": "Леах",
+      "dat": "Леах",
+      "acc": "Леах",
+      "ins": "Леах",
+      "prep": "Леах"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Леви": {
+    "forms": {
+      "nom": "Леви",
+      "gen": "Леви",
+      "dat": "Леви",
+      "acc": "Леви",
+      "ins": "Леви",
+      "prep": "Леви"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Леи": {
+    "forms": {
+      "nom": "Леи",
+      "gen": "Леи",
+      "dat": "Леи",
+      "acc": "Леи",
+      "ins": "Леи",
+      "prep": "Леи"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Леонардо": {
+    "forms": {
+      "nom": "Леонардо",
+      "gen": "Леонардо",
+      "dat": "Леонардо",
+      "acc": "Леонардо",
+      "ins": "Леонардо",
+      "prep": "Леонардо"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Лесли": {
+    "forms": {
+      "nom": "Лесли",
+      "gen": "Лесли",
+      "dat": "Лесли",
+      "acc": "Лесли",
+      "ins": "Лесли",
+      "prep": "Лесли"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ли": {
+    "forms": {
+      "nom": "Ли",
+      "gen": "Ли",
+      "dat": "Ли",
+      "acc": "Ли",
+      "ins": "Ли",
+      "prep": "Ли"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лиам": {
+    "forms": {
+      "nom": "Лиам",
+      "gen": "Лиама",
+      "dat": "Лиаму",
+      "acc": "Лиама",
+      "ins": "Лиамом",
+      "prep": "Лиаме"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Лиан": {
+    "forms": {
+      "nom": "Лиан",
+      "gen": "Лиан",
+      "dat": "Лиан",
+      "acc": "Лиан",
+      "ins": "Лиан",
+      "prep": "Лиан"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лианг": {
+    "forms": {
+      "nom": "Лианг",
+      "gen": "Лианга",
+      "dat": "Лиангу",
+      "acc": "Лианга",
+      "ins": "Лиангом",
+      "prep": "Лианге"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Лидиа": {
+    "forms": {
+      "nom": "Лидиа",
+      "gen": "Лидии",
+      "dat": "Лидии",
+      "acc": "Лидию",
+      "ins": "Лидией",
+      "prep": "Лидии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лили": {
+    "forms": {
+      "nom": "Лили",
+      "gen": "Лили",
+      "dat": "Лили",
+      "acc": "Лили",
+      "ins": "Лили",
+      "prep": "Лили"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лилиан": {
+    "forms": {
+      "nom": "Лилиан",
+      "gen": "Лилиан",
+      "dat": "Лилиан",
+      "acc": "Лилиан",
+      "ins": "Лилиан",
+      "prep": "Лилиан"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лилиана": {
+    "forms": {
+      "nom": "Лилиана",
+      "gen": "Лилианы",
+      "dat": "Лилиане",
+      "acc": "Лилиану",
+      "ins": "Лилианой",
+      "prep": "Лилиане"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лилли": {
+    "forms": {
+      "nom": "Лилли",
+      "gen": "Лилли",
+      "dat": "Лилли",
+      "acc": "Лилли",
+      "ins": "Лилли",
+      "prep": "Лилли"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лиллиан": {
+    "forms": {
+      "nom": "Лиллиан",
+      "gen": "Лиллиан",
+      "dat": "Лиллиан",
+      "acc": "Лиллиан",
+      "ins": "Лиллиан",
+      "prep": "Лиллиан"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Линда": {
+    "forms": {
+      "nom": "Линда",
+      "gen": "Линды",
+      "dat": "Линде",
+      "acc": "Линду",
+      "ins": "Линдой",
+      "prep": "Линде"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Линдсеи": {
+    "forms": {
+      "nom": "Линдсеи",
+      "gen": "Линдсеи",
+      "dat": "Линдсеи",
+      "acc": "Линдсеи",
+      "ins": "Линдсеи",
+      "prep": "Линдсеи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ловет": {
+    "forms": {
+      "nom": "Ловет",
+      "gen": "Ловет",
+      "dat": "Ловет",
+      "acc": "Ловет",
+      "ins": "Ловет",
+      "prep": "Ловет"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лора": {
+    "forms": {
+      "nom": "Лора",
+      "gen": "Лоры",
+      "dat": "Лоре",
+      "acc": "Лору",
+      "ins": "Лорой",
+      "prep": "Лоре"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лорен": {
+    "forms": {
+      "nom": "Лорен",
+      "gen": "Лорен",
+      "dat": "Лорен",
+      "acc": "Лорен",
+      "ins": "Лорен",
+      "prep": "Лорен"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лорена": {
+    "forms": {
+      "nom": "Лорена",
+      "gen": "Лорены",
+      "dat": "Лорене",
+      "acc": "Лорену",
+      "ins": "Лореной",
+      "prep": "Лорене"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лорензо": {
+    "forms": {
+      "nom": "Лорензо",
+      "gen": "Лорензо",
+      "dat": "Лорензо",
+      "acc": "Лорензо",
+      "ins": "Лорензо",
+      "prep": "Лорензо"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Луис": {
+    "forms": {
+      "nom": "Луис",
+      "gen": "Луиса",
+      "dat": "Луису",
+      "acc": "Луиса",
+      "ins": "Луисом",
+      "prep": "Луисе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Луки": {
+    "forms": {
+      "nom": "Луки",
+      "gen": "Луки",
+      "dat": "Луки",
+      "acc": "Луки",
+      "ins": "Луки",
+      "prep": "Луки"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Лукинда": {
+    "forms": {
+      "nom": "Лукинда",
+      "gen": "Лукинды",
+      "dat": "Лукинде",
+      "acc": "Лукинду",
+      "ins": "Лукиндой",
+      "prep": "Лукинде"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Люк": {
+    "forms": {
+      "nom": "Люк",
+      "gen": "Люка",
+      "dat": "Люку",
+      "acc": "Люка",
+      "ins": "Люком",
+      "prep": "Люке"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Маделин": {
+    "forms": {
+      "nom": "Маделин",
+      "gen": "Маделин",
+      "dat": "Маделин",
+      "acc": "Маделин",
+      "ins": "Маделин",
+      "prep": "Маделин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Маделине": {
+    "forms": {
+      "nom": "Маделине",
+      "gen": "Маделине",
+      "dat": "Маделине",
+      "acc": "Маделине",
+      "ins": "Маделине",
+      "prep": "Маделине"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мадисон": {
+    "forms": {
+      "nom": "Мадисон",
+      "gen": "Мадисон",
+      "dat": "Мадисон",
+      "acc": "Мадисон",
+      "ins": "Мадисон",
+      "prep": "Мадисон"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Майкл ЛеНобл": {
+    "forms": {
+      "nom": "Майкл ЛеНобл",
+      "gen": "Майкла ЛеНобла",
+      "dat": "Майклу ЛеНоблу",
+      "acc": "Майкла ЛеНобла",
+      "ins": "Майклом ЛеНоблом",
+      "prep": "Майкле ЛеНобле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Майкл Мэджи": {
+    "forms": {
+      "nom": "Майкл Мэджи",
+      "gen": "Майкла Мэджи",
+      "dat": "Майклу Мэджи",
+      "acc": "Майкла Мэджи",
+      "ins": "Майклом Мэджи",
+      "prep": "Майкле Мэджи"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Макаила": {
+    "forms": {
+      "nom": "Макаила",
+      "gen": "Макаилы",
+      "dat": "Макаиле",
+      "acc": "Макаилу",
+      "ins": "Макаилой",
+      "prep": "Макаиле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Макензи": {
+    "forms": {
+      "nom": "Макензи",
+      "gen": "Макензи",
+      "dat": "Макензи",
+      "acc": "Макензи",
+      "ins": "Макензи",
+      "prep": "Макензи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Маккензи": {
+    "forms": {
+      "nom": "Маккензи",
+      "gen": "Маккензи",
+      "dat": "Маккензи",
+      "acc": "Маккензи",
+      "ins": "Маккензи",
+      "prep": "Маккензи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Макс": {
+    "forms": {
+      "nom": "Макс",
+      "gen": "Макса",
+      "dat": "Максу",
+      "acc": "Макса",
+      "ins": "Максом",
+      "prep": "Максе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Максимилиан Трамбле": {
+    "forms": {
+      "nom": "Максимилиан Трамбле",
+      "gen": "Максимилиана Трамбле",
+      "dat": "Максимилиану Трамбле",
+      "acc": "Максимилиана Трамбле",
+      "ins": "Максимилианом Трамбле",
+      "prep": "Максимилиане Трамбле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Малачи": {
+    "forms": {
+      "nom": "Малачи",
+      "gen": "Малачи",
+      "dat": "Малачи",
+      "acc": "Малачи",
+      "ins": "Малачи",
+      "prep": "Малачи"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Мануел": {
+    "forms": {
+      "nom": "Мануел",
+      "gen": "Мануела",
+      "dat": "Мануелу",
+      "acc": "Мануела",
+      "ins": "Мануелом",
+      "prep": "Мануеле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Маргарет": {
+    "forms": {
+      "nom": "Маргарет",
+      "gen": "Маргарет",
+      "dat": "Маргарет",
+      "acc": "Маргарет",
+      "ins": "Маргарет",
+      "prep": "Маргарет"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мари": {
+    "forms": {
+      "nom": "Мари",
+      "gen": "Мари",
+      "dat": "Мари",
+      "acc": "Мари",
+      "ins": "Мари",
+      "prep": "Мари"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мариа": {
+    "forms": {
+      "nom": "Мариа",
+      "gen": "Марии",
+      "dat": "Марии",
+      "acc": "Марию",
+      "ins": "Марией",
+      "prep": "Марии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мариам": {
+    "forms": {
+      "nom": "Мариам",
+      "gen": "Мариам",
+      "dat": "Мариам",
+      "acc": "Мариам",
+      "ins": "Мариам",
+      "prep": "Мариам"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мариах": {
+    "forms": {
+      "nom": "Мариах",
+      "gen": "Мариах",
+      "dat": "Мариах",
+      "acc": "Мариах",
+      "ins": "Мариах",
+      "prep": "Мариах"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мариджане": {
+    "forms": {
+      "nom": "Мариджане",
+      "gen": "Мариджане",
+      "dat": "Мариджане",
+      "acc": "Мариджане",
+      "ins": "Мариджане",
+      "prep": "Мариджане"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Марио": {
+    "forms": {
+      "nom": "Марио",
+      "gen": "Марио",
+      "dat": "Марио",
+      "acc": "Марио",
+      "ins": "Марио",
+      "prep": "Марио"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Марис": {
+    "forms": {
+      "nom": "Марис",
+      "gen": "Марис",
+      "dat": "Марис",
+      "acc": "Марис",
+      "ins": "Марис",
+      "prep": "Марис"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Марисса": {
+    "forms": {
+      "nom": "Марисса",
+      "gen": "Мариссы",
+      "dat": "Мариссе",
+      "acc": "Мариссу",
+      "ins": "Мариссой",
+      "prep": "Мариссе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мария": {
+    "forms": {
+      "nom": "Мария",
+      "gen": "Марии",
+      "dat": "Марии",
+      "acc": "Марию",
+      "ins": "Марией",
+      "prep": "Марии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Марк": {
+    "forms": {
+      "nom": "Марк",
+      "gen": "Марка",
+      "dat": "Марку",
+      "acc": "Марка",
+      "ins": "Марком",
+      "prep": "Марке"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Марко": {
+    "forms": {
+      "nom": "Марко",
+      "gen": "Марко",
+      "dat": "Марко",
+      "acc": "Марко",
+      "ins": "Марко",
+      "prep": "Марко"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Маркус": {
+    "forms": {
+      "nom": "Маркус",
+      "gen": "Маркуса",
+      "dat": "Маркусу",
+      "acc": "Маркуса",
+      "ins": "Маркусом",
+      "prep": "Маркусе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Мая": {
+    "forms": {
+      "nom": "Мая",
+      "gen": "Маи",
+      "dat": "Мае",
+      "acc": "Маю",
+      "ins": "Маей",
+      "prep": "Мае"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Меган": {
+    "forms": {
+      "nom": "Меган",
+      "gen": "Меган",
+      "dat": "Меган",
+      "acc": "Меган",
+      "ins": "Меган",
+      "prep": "Меган"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мелани": {
+    "forms": {
+      "nom": "Мелани",
+      "gen": "Мелани",
+      "dat": "Мелани",
+      "acc": "Мелани",
+      "ins": "Мелани",
+      "prep": "Мелани"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мелисса": {
+    "forms": {
+      "nom": "Мелисса",
+      "gen": "Мелиссы",
+      "dat": "Мелиссе",
+      "acc": "Мелиссу",
+      "ins": "Мелиссой",
+      "prep": "Мелиссе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мелоди": {
+    "forms": {
+      "nom": "Мелоди",
+      "gen": "Мелоди",
+      "dat": "Мелоди",
+      "acc": "Мелоди",
+      "ins": "Мелоди",
+      "prep": "Мелоди"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мерки": {
+    "forms": {
+      "nom": "Мерки",
+      "gen": "Мерки",
+      "dat": "Мерки",
+      "acc": "Мерки",
+      "ins": "Мерки",
+      "prep": "Мерки"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Миа": {
+    "forms": {
+      "nom": "Миа",
+      "gen": "Мии",
+      "dat": "Мии",
+      "acc": "Мию",
+      "ins": "Мией",
+      "prep": "Мии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мигуел": {
+    "forms": {
+      "nom": "Мигуел",
+      "gen": "Мигуела",
+      "dat": "Мигуелу",
+      "acc": "Мигуела",
+      "ins": "Мигуелом",
+      "prep": "Мигуеле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Микаила": {
+    "forms": {
+      "nom": "Микаила",
+      "gen": "Микаилы",
+      "dat": "Микаиле",
+      "acc": "Микаилу",
+      "ins": "Микаилой",
+      "prep": "Микаиле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Миках": {
+    "forms": {
+      "nom": "Миках",
+      "gen": "Микаха",
+      "dat": "Микаху",
+      "acc": "Микаха",
+      "ins": "Микахом",
+      "prep": "Микахе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Милках": {
+    "forms": {
+      "nom": "Милках",
+      "gen": "Милках",
+      "dat": "Милках",
+      "acc": "Милках",
+      "ins": "Милках",
+      "prep": "Милках"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Миракле": {
+    "forms": {
+      "nom": "Миракле",
+      "gen": "Миракле",
+      "dat": "Миракле",
+      "acc": "Миракле",
+      "ins": "Миракле",
+      "prep": "Миракле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Мишель": {
+    "forms": {
+      "nom": "Мишель",
+      "gen": "Мишель",
+      "dat": "Мишель",
+      "acc": "Мишель",
+      "ins": "Мишель",
+      "prep": "Мишель"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Молли": {
+    "forms": {
+      "nom": "Молли",
+      "gen": "Молли",
+      "dat": "Молли",
+      "acc": "Молли",
+      "ins": "Молли",
+      "prep": "Молли"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Мэттью": {
+    "forms": {
+      "nom": "Мэттью",
+      "gen": "Мэттью",
+      "dat": "Мэттью",
+      "acc": "Мэттью",
+      "ins": "Мэттью",
+      "prep": "Мэттью"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Мя": {
+    "forms": {
+      "nom": "Мя",
+      "gen": "Ми",
+      "dat": "Ме",
+      "acc": "Мю",
+      "ins": "Мей",
+      "prep": "Ме"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "На": {
+    "forms": {
+      "nom": "На",
+      "gen": "Ны",
+      "dat": "Не",
+      "acc": "Ну",
+      "ins": "Ной",
+      "prep": "Не"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Наоми": {
+    "forms": {
+      "nom": "Наоми",
+      "gen": "Наоми",
+      "dat": "Наоми",
+      "acc": "Наоми",
+      "ins": "Наоми",
+      "prep": "Наоми"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Натали": {
+    "forms": {
+      "nom": "Натали",
+      "gen": "Натали",
+      "dat": "Натали",
+      "acc": "Натали",
+      "ins": "Натали",
+      "prep": "Натали"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Наталиа": {
+    "forms": {
+      "nom": "Наталиа",
+      "gen": "Наталии",
+      "dat": "Наталии",
+      "acc": "Наталию",
+      "ins": "Наталией",
+      "prep": "Наталии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Натаниел": {
+    "forms": {
+      "nom": "Натаниел",
+      "gen": "Натаниела",
+      "dat": "Натаниелу",
+      "acc": "Натаниела",
+      "ins": "Натаниелом",
+      "prep": "Натаниеле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Неваех": {
+    "forms": {
+      "nom": "Неваех",
+      "gen": "Неваех",
+      "dat": "Неваех",
+      "acc": "Неваех",
+      "ins": "Неваех",
+      "prep": "Неваех"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Нейтан": {
+    "forms": {
+      "nom": "Нейтан",
+      "gen": "Нейтана",
+      "dat": "Нейтану",
+      "acc": "Нейтана",
+      "ins": "Нейтаном",
+      "prep": "Нейтане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Нелсон": {
+    "forms": {
+      "nom": "Нелсон",
+      "gen": "Нелсона",
+      "dat": "Нелсону",
+      "acc": "Нелсона",
+      "ins": "Нелсоном",
+      "prep": "Нелсоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Нзубе": {
+    "forms": {
+      "nom": "Нзубе",
+      "gen": "Нзубе",
+      "dat": "Нзубе",
+      "acc": "Нзубе",
+      "ins": "Нзубе",
+      "prep": "Нзубе"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Ни": {
+    "forms": {
+      "nom": "Ни",
+      "gen": "Ни",
+      "dat": "Ни",
+      "acc": "Ни",
+      "ins": "Ни",
+      "prep": "Ни"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Николас": {
+    "forms": {
+      "nom": "Николас",
+      "gen": "Николаса",
+      "dat": "Николасу",
+      "acc": "Николаса",
+      "ins": "Николасом",
+      "prep": "Николасе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Николе": {
+    "forms": {
+      "nom": "Николе",
+      "gen": "Николе",
+      "dat": "Николе",
+      "acc": "Николе",
+      "ins": "Николе",
+      "prep": "Николе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Нинг": {
+    "forms": {
+      "nom": "Нинг",
+      "gen": "Нинга",
+      "dat": "Нингу",
+      "acc": "Нинга",
+      "ins": "Нингом",
+      "prep": "Нинге"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Ноа": {
+    "forms": {
+      "nom": "Ноа",
+      "gen": "Ноа",
+      "dat": "Ноа",
+      "acc": "Ноа",
+      "ins": "Ноа",
+      "prep": "Ноа"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Нуми": {
+    "forms": {
+      "nom": "Нуми",
+      "gen": "Нуми",
+      "dat": "Нуми",
+      "acc": "Нуми",
+      "ins": "Нуми",
+      "prep": "Нуми"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Оквучукву": {
+    "forms": {
+      "nom": "Оквучукву",
+      "gen": "Оквучукву",
+      "dat": "Оквучукву",
+      "acc": "Оквучукву",
+      "ins": "Оквучукву",
+      "prep": "Оквучукву"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Олабиси": {
+    "forms": {
+      "nom": "Олабиси",
+      "gen": "Олабиси",
+      "dat": "Олабиси",
+      "acc": "Олабиси",
+      "ins": "Олабиси",
+      "prep": "Олабиси"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Олаиеми": {
+    "forms": {
+      "nom": "Олаиеми",
+      "gen": "Олаиеми",
+      "dat": "Олаиеми",
+      "acc": "Олаиеми",
+      "ins": "Олаиеми",
+      "prep": "Олаиеми"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Олаиинка": {
+    "forms": {
+      "nom": "Олаиинка",
+      "gen": "Олаиинки",
+      "dat": "Олаиинке",
+      "acc": "Олаиинку",
+      "ins": "Олаиинкой",
+      "prep": "Олаиинке"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Оливе": {
+    "forms": {
+      "nom": "Оливе",
+      "gen": "Оливе",
+      "dat": "Оливе",
+      "acc": "Оливе",
+      "ins": "Оливе",
+      "prep": "Оливе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Оливиа": {
+    "forms": {
+      "nom": "Оливиа",
+      "gen": "Оливии",
+      "dat": "Оливии",
+      "acc": "Оливию",
+      "ins": "Оливией",
+      "prep": "Оливии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Олувакеми": {
+    "forms": {
+      "nom": "Олувакеми",
+      "gen": "Олувакеми",
+      "dat": "Олувакеми",
+      "acc": "Олувакеми",
+      "ins": "Олувакеми",
+      "prep": "Олувакеми"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Омар": {
+    "forms": {
+      "nom": "Омар",
+      "gen": "Омара",
+      "dat": "Омару",
+      "acc": "Омара",
+      "ins": "Омаром",
+      "prep": "Омаре"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Омотелеола": {
+    "forms": {
+      "nom": "Омотелеола",
+      "gen": "Омотелеолы",
+      "dat": "Омотелеоле",
+      "acc": "Омотелеолу",
+      "ins": "Омотелеолой",
+      "prep": "Омотелеоле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Омотоке": {
+    "forms": {
+      "nom": "Омотоке",
+      "gen": "Омотоке",
+      "dat": "Омотоке",
+      "acc": "Омотоке",
+      "ins": "Омотоке",
+      "prep": "Омотоке"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ониедикачи": {
+    "forms": {
+      "nom": "Ониедикачи",
+      "gen": "Ониедикачи",
+      "dat": "Ониедикачи",
+      "acc": "Ониедикачи",
+      "ins": "Ониедикачи",
+      "prep": "Ониедикачи"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Опеиеми": {
+    "forms": {
+      "nom": "Опеиеми",
+      "gen": "Опеиеми",
+      "dat": "Опеиеми",
+      "acc": "Опеиеми",
+      "ins": "Опеиеми",
+      "prep": "Опеиеми"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Орианна": {
+    "forms": {
+      "nom": "Орианна",
+      "gen": "Орианны",
+      "dat": "Орианне",
+      "acc": "Орианну",
+      "ins": "Орианной",
+      "prep": "Орианне"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Оскар": {
+    "forms": {
+      "nom": "Оскар",
+      "gen": "Оскара",
+      "dat": "Оскару",
+      "acc": "Оскара",
+      "ins": "Оскаром",
+      "prep": "Оскаре"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Остенфош": {
+    "forms": {
+      "nom": "Остенфош",
+      "gen": "Остенфоша",
+      "dat": "Остенфошу",
+      "acc": "Остенфоша",
+      "ins": "Остенфошем",
+      "prep": "Остенфоше"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Остин": {
+    "forms": {
+      "nom": "Остин",
+      "gen": "Остина",
+      "dat": "Остину",
+      "acc": "Остина",
+      "ins": "Остином",
+      "prep": "Остине"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Паиге": {
+    "forms": {
+      "nom": "Паиге",
+      "gen": "Паиге",
+      "dat": "Паиге",
+      "acc": "Паиге",
+      "ins": "Паиге",
+      "prep": "Паиге"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Паитон": {
+    "forms": {
+      "nom": "Паитон",
+      "gen": "Паитон",
+      "dat": "Паитон",
+      "acc": "Паитон",
+      "ins": "Паитон",
+      "prep": "Паитон"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Педро": {
+    "forms": {
+      "nom": "Педро",
+      "gen": "Педро",
+      "dat": "Педро",
+      "acc": "Педро",
+      "ins": "Педро",
+      "prep": "Педро"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Пеитон": {
+    "forms": {
+      "nom": "Пеитон",
+      "gen": "Пеитона",
+      "dat": "Пеитону",
+      "acc": "Пеитона",
+      "ins": "Пеитоном",
+      "prep": "Пеитоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Пелуми": {
+    "forms": {
+      "nom": "Пелуми",
+      "gen": "Пелуми",
+      "dat": "Пелуми",
+      "acc": "Пелуми",
+      "ins": "Пелуми",
+      "prep": "Пелуми"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Пенг": {
+    "forms": {
+      "nom": "Пенг",
+      "gen": "Пенга",
+      "dat": "Пенгу",
+      "acc": "Пенга",
+      "ins": "Пенгом",
+      "prep": "Пенге"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Перфект": {
+    "forms": {
+      "nom": "Перфект",
+      "gen": "Перфект",
+      "dat": "Перфект",
+      "acc": "Перфект",
+      "ins": "Перфект",
+      "prep": "Перфект"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Питер": {
+    "forms": {
+      "nom": "Питер",
+      "gen": "Питера",
+      "dat": "Питеру",
+      "acc": "Питера",
+      "ins": "Питером",
+      "prep": "Питере"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Пол": {
+    "forms": {
+      "nom": "Пол",
+      "gen": "Пола",
+      "dat": "Полу",
+      "acc": "Пола",
+      "ins": "Полом",
+      "prep": "Поле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Поллянна": {
+    "forms": {
+      "nom": "Поллянна",
+      "gen": "Поллянны",
+      "dat": "Поллянне",
+      "acc": "Поллянну",
+      "ins": "Поллянной",
+      "prep": "Поллянне"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Промисе": {
+    "forms": {
+      "nom": "Промисе",
+      "gen": "Промисе",
+      "dat": "Промисе",
+      "acc": "Промисе",
+      "ins": "Промисе",
+      "prep": "Промисе"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Раи": {
+    "forms": {
+      "nom": "Раи",
+      "gen": "Раи",
+      "dat": "Раи",
+      "acc": "Раи",
+      "ins": "Раи",
+      "prep": "Раи"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Раимонд": {
+    "forms": {
+      "nom": "Раимонд",
+      "gen": "Раимонда",
+      "dat": "Раимонду",
+      "acc": "Раимонда",
+      "ins": "Раимондом",
+      "prep": "Раимонде"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Раккуна": {
+    "forms": {
+      "nom": "Раккуна",
+      "gen": "Раккуны",
+      "dat": "Раккуне",
+      "acc": "Раккуну",
+      "ins": "Раккуной",
+      "prep": "Раккуне"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ралиа": {
+    "forms": {
+      "nom": "Ралиа",
+      "gen": "Ралии",
+      "dat": "Ралии",
+      "acc": "Ралию",
+      "ins": "Ралией",
+      "prep": "Ралии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Рамат": {
+    "forms": {
+      "nom": "Рамат",
+      "gen": "Рамат",
+      "dat": "Рамат",
+      "acc": "Рамат",
+      "ins": "Рамат",
+      "prep": "Рамат"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Рафаел": {
+    "forms": {
+      "nom": "Рафаел",
+      "gen": "Рафаела",
+      "dat": "Рафаелу",
+      "acc": "Рафаела",
+      "ins": "Рафаелом",
+      "prep": "Рафаеле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Реаган": {
+    "forms": {
+      "nom": "Реаган",
+      "gen": "Реаган",
+      "dat": "Реаган",
+      "acc": "Реаган",
+      "ins": "Реаган",
+      "prep": "Реаган"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ребекка": {
+    "forms": {
+      "nom": "Ребекка",
+      "gen": "Ребекки",
+      "dat": "Ребекке",
+      "acc": "Ребекку",
+      "ins": "Ребеккой",
+      "prep": "Ребекке"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Редим": {
+    "forms": {
+      "nom": "Редим",
+      "gen": "Редим",
+      "dat": "Редим",
+      "acc": "Редим",
+      "ins": "Редим",
+      "prep": "Редим"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Рикардо": {
+    "forms": {
+      "nom": "Рикардо",
+      "gen": "Рикардо",
+      "dat": "Рикардо",
+      "acc": "Рикардо",
+      "ins": "Рикардо",
+      "prep": "Рикардо"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Рилеи": {
+    "forms": {
+      "nom": "Рилеи",
+      "gen": "Рилеи",
+      "dat": "Рилеи",
+      "acc": "Рилеи",
+      "ins": "Рилеи",
+      "prep": "Рилеи"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Рили": {
+    "forms": {
+      "nom": "Рили",
+      "gen": "Рили",
+      "dat": "Рили",
+      "acc": "Рили",
+      "ins": "Рили",
+      "prep": "Рили"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Рита": {
+    "forms": {
+      "nom": "Рита",
+      "gen": "Риты",
+      "dat": "Рите",
+      "acc": "Риту",
+      "ins": "Ритой",
+      "prep": "Рите"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Роберт": {
+    "forms": {
+      "nom": "Роберт",
+      "gen": "Роберта",
+      "dat": "Роберту",
+      "acc": "Роберта",
+      "ins": "Робертом",
+      "prep": "Роберте"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Росе": {
+    "forms": {
+      "nom": "Росе",
+      "gen": "Росе",
+      "dat": "Росе",
+      "acc": "Росе",
+      "ins": "Росе",
+      "prep": "Росе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Росемари": {
+    "forms": {
+      "nom": "Росемари",
+      "gen": "Росемари",
+      "dat": "Росемари",
+      "acc": "Росемари",
+      "ins": "Росемари",
+      "prep": "Росемари"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Россеуф": {
+    "forms": {
+      "nom": "Россеуф",
+      "gen": "Россеуф",
+      "dat": "Россеуф",
+      "acc": "Россеуф",
+      "ins": "Россеуф",
+      "prep": "Россеуф"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Рубен": {
+    "forms": {
+      "nom": "Рубен",
+      "gen": "Рубена",
+      "dat": "Рубену",
+      "acc": "Рубена",
+      "ins": "Рубеном",
+      "prep": "Рубене"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Руби": {
+    "forms": {
+      "nom": "Руби",
+      "gen": "Руби",
+      "dat": "Руби",
+      "acc": "Руби",
+      "ins": "Руби",
+      "prep": "Руби"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Рэйчел": {
+    "forms": {
+      "nom": "Рэйчел",
+      "gen": "Рэйчел",
+      "dat": "Рэйчел",
+      "acc": "Рэйчел",
+      "ins": "Рэйчел",
+      "prep": "Рэйчел"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Сабрина": {
+    "forms": {
+      "nom": "Сабрина",
+      "gen": "Сабрины",
+      "dat": "Сабрине",
+      "acc": "Сабрину",
+      "ins": "Сабриной",
+      "prep": "Сабрине"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Саваннах": {
+    "forms": {
+      "nom": "Саваннах",
+      "gen": "Саваннах",
+      "dat": "Саваннах",
+      "acc": "Саваннах",
+      "ins": "Саваннах",
+      "prep": "Саваннах"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Сам": {
+    "forms": {
+      "nom": "Сам",
+      "gen": "Сама",
+      "dat": "Саму",
+      "acc": "Сама",
+      "ins": "Самом",
+      "prep": "Саме"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Саманта": {
+    "forms": {
+      "nom": "Саманта",
+      "gen": "Саманты",
+      "dat": "Саманте",
+      "acc": "Саманту",
+      "ins": "Самантой",
+      "prep": "Саманте"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Сара": {
+    "forms": {
+      "nom": "Сара",
+      "gen": "Сары",
+      "dat": "Саре",
+      "acc": "Сару",
+      "ins": "Сарой",
+      "prep": "Саре"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Себастьян": {
+    "forms": {
+      "nom": "Себастьян",
+      "gen": "Себастьяна",
+      "dat": "Себастьяну",
+      "acc": "Себастьяна",
+      "ins": "Себастьяном",
+      "prep": "Себастьяне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Сегс": {
+    "forms": {
+      "nom": "Сегс",
+      "gen": "Сегса",
+      "dat": "Сегсу",
+      "acc": "Сегса",
+      "ins": "Сегсом",
+      "prep": "Сегсе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Сейди": {
+    "forms": {
+      "nom": "Сейди",
+      "gen": "Сейди",
+      "dat": "Сейди",
+      "acc": "Сейди",
+      "ins": "Сейди",
+      "prep": "Сейди"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Сергио": {
+    "forms": {
+      "nom": "Сергио",
+      "gen": "Сергио",
+      "dat": "Сергио",
+      "acc": "Сергио",
+      "ins": "Сергио",
+      "prep": "Сергио"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Серенити": {
+    "forms": {
+      "nom": "Серенити",
+      "gen": "Серенити",
+      "dat": "Серенити",
+      "acc": "Серенити",
+      "ins": "Серенити",
+      "prep": "Серенити"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Сет": {
+    "forms": {
+      "nom": "Сет",
+      "gen": "Сета",
+      "dat": "Сету",
+      "acc": "Сета",
+      "ins": "Сетом",
+      "prep": "Сете"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Сиднеи": {
+    "forms": {
+      "nom": "Сиднеи",
+      "gen": "Сиднеи",
+      "dat": "Сиднеи",
+      "acc": "Сиднеи",
+      "ins": "Сиднеи",
+      "prep": "Сиднеи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Силвестер": {
+    "forms": {
+      "nom": "Силвестер",
+      "gen": "Силвестера",
+      "dat": "Силвестеру",
+      "acc": "Силвестера",
+      "ins": "Силвестером",
+      "prep": "Силвестере"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Скилар": {
+    "forms": {
+      "nom": "Скилар",
+      "gen": "Скилар",
+      "dat": "Скилар",
+      "acc": "Скилар",
+      "ins": "Скилар",
+      "prep": "Скилар"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Смарт": {
+    "forms": {
+      "nom": "Смарт",
+      "gen": "Смарта",
+      "dat": "Смарту",
+      "acc": "Смарта",
+      "ins": "Смартом",
+      "prep": "Смарте"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Содик": {
+    "forms": {
+      "nom": "Содик",
+      "gen": "Содика",
+      "dat": "Содику",
+      "acc": "Содика",
+      "ins": "Содиком",
+      "prep": "Содике"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Сониа": {
+    "forms": {
+      "nom": "Сониа",
+      "gen": "Сонии",
+      "dat": "Сонии",
+      "acc": "Сонию",
+      "ins": "Сонией",
+      "prep": "Сонии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Софи": {
+    "forms": {
+      "nom": "Софи",
+      "gen": "Софи",
+      "dat": "Софи",
+      "acc": "Софи",
+      "ins": "Софи",
+      "prep": "Софи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Софиа": {
+    "forms": {
+      "nom": "Софиа",
+      "gen": "Софии",
+      "dat": "Софии",
+      "acc": "Софию",
+      "ins": "Софией",
+      "prep": "Софии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "София": {
+    "forms": {
+      "nom": "София",
+      "gen": "Софии",
+      "dat": "Софии",
+      "acc": "Софию",
+      "ins": "Софией",
+      "prep": "Софии"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Стелла": {
+    "forms": {
+      "nom": "Стелла",
+      "gen": "Стеллы",
+      "dat": "Стелле",
+      "acc": "Стеллу",
+      "ins": "Стеллой",
+      "prep": "Стелле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Стефани": {
+    "forms": {
+      "nom": "Стефани",
+      "gen": "Стефани",
+      "dat": "Стефани",
+      "acc": "Стефани",
+      "ins": "Стефани",
+      "prep": "Стефани"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Стивен": {
+    "forms": {
+      "nom": "Стивен",
+      "gen": "Стивена",
+      "dat": "Стивену",
+      "acc": "Стивена",
+      "ins": "Стивеном",
+      "prep": "Стивене"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Суммер": {
+    "forms": {
+      "nom": "Суммер",
+      "gen": "Суммер",
+      "dat": "Суммер",
+      "acc": "Суммер",
+      "ins": "Суммер",
+      "prep": "Суммер"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Сэмми": {
+    "forms": {
+      "nom": "Сэмми",
+      "gen": "Сэмми",
+      "dat": "Сэмми",
+      "acc": "Сэмми",
+      "ins": "Сэмми",
+      "prep": "Сэмми"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Сэмюэл": {
+    "forms": {
+      "nom": "Сэмюэл",
+      "gen": "Сэмюэла",
+      "dat": "Сэмюэлу",
+      "acc": "Сэмюэла",
+      "ins": "Сэмюэлом",
+      "prep": "Сэмюэле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Таилор": {
+    "forms": {
+      "nom": "Таилор",
+      "gen": "Таилор",
+      "dat": "Таилор",
+      "acc": "Таилор",
+      "ins": "Таилор",
+      "prep": "Таилор"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Тао": {
+    "forms": {
+      "nom": "Тао",
+      "gen": "Тао",
+      "dat": "Тао",
+      "acc": "Тао",
+      "ins": "Тао",
+      "prep": "Тао"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Темитопе": {
+    "forms": {
+      "nom": "Темитопе",
+      "gen": "Темитопе",
+      "dat": "Темитопе",
+      "acc": "Темитопе",
+      "ins": "Темитопе",
+      "prep": "Темитопе"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Тимоти": {
+    "forms": {
+      "nom": "Тимоти",
+      "gen": "Тимоти",
+      "dat": "Тимоти",
+      "acc": "Тимоти",
+      "ins": "Тимоти",
+      "prep": "Тимоти"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Тинах": {
+    "forms": {
+      "nom": "Тинах",
+      "gen": "Тинах",
+      "dat": "Тинах",
+      "acc": "Тинах",
+      "ins": "Тинах",
+      "prep": "Тинах"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Тинг": {
+    "forms": {
+      "nom": "Тинг",
+      "gen": "Тинг",
+      "dat": "Тинг",
+      "acc": "Тинг",
+      "ins": "Тинг",
+      "prep": "Тинг"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Тингтинг": {
+    "forms": {
+      "nom": "Тингтинг",
+      "gen": "Тингтинг",
+      "dat": "Тингтинг",
+      "acc": "Тингтинг",
+      "ins": "Тингтинг",
+      "prep": "Тингтинг"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Тиффани": {
+    "forms": {
+      "nom": "Тиффани",
+      "gen": "Тиффани",
+      "dat": "Тиффани",
+      "acc": "Тиффани",
+      "ins": "Тиффани",
+      "prep": "Тиффани"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Тобеи": {
+    "forms": {
+      "nom": "Тобеи",
+      "gen": "Тобеи",
+      "dat": "Тобеи",
+      "acc": "Тобеи",
+      "ins": "Тобеи",
+      "prep": "Тобеи"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Томива": {
+    "forms": {
+      "nom": "Томива",
+      "gen": "Томива",
+      "dat": "Томива",
+      "acc": "Томива",
+      "ins": "Томива",
+      "prep": "Томива"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Топе": {
+    "forms": {
+      "nom": "Топе",
+      "gen": "Топе",
+      "dat": "Топе",
+      "acc": "Топе",
+      "ins": "Топе",
+      "prep": "Топе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Тревор": {
+    "forms": {
+      "nom": "Тревор",
+      "gen": "Тревора",
+      "dat": "Тревору",
+      "acc": "Тревора",
+      "ins": "Тревором",
+      "prep": "Треворе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Трентон": {
+    "forms": {
+      "nom": "Трентон",
+      "gen": "Трентона",
+      "dat": "Трентону",
+      "acc": "Трентона",
+      "ins": "Трентоном",
+      "prep": "Трентоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Тринити": {
+    "forms": {
+      "nom": "Тринити",
+      "gen": "Тринити",
+      "dat": "Тринити",
+      "acc": "Тринити",
+      "ins": "Тринити",
+      "prep": "Тринити"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Тристан": {
+    "forms": {
+      "nom": "Тристан",
+      "gen": "Тристана",
+      "dat": "Тристану",
+      "acc": "Тристана",
+      "ins": "Тристаном",
+      "prep": "Тристане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Уильям": {
+    "forms": {
+      "nom": "Уильям",
+      "gen": "Уильяма",
+      "dat": "Уильяму",
+      "acc": "Уильяма",
+      "ins": "Уильямом",
+      "prep": "Уильяме"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Умму": {
+    "forms": {
+      "nom": "Умму",
+      "gen": "Умму",
+      "dat": "Умму",
+      "acc": "Умму",
+      "ins": "Умму",
+      "prep": "Умму"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Фавоур": {
+    "forms": {
+      "nom": "Фавоур",
+      "gen": "Фавоур",
+      "dat": "Фавоур",
+      "acc": "Фавоур",
+      "ins": "Фавоур",
+      "prep": "Фавоур"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Фаит": {
+    "forms": {
+      "nom": "Фаит",
+      "gen": "Фаит",
+      "dat": "Фаит",
+      "acc": "Фаит",
+      "ins": "Фаит",
+      "prep": "Фаит"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Фанг": {
+    "forms": {
+      "nom": "Фанг",
+      "gen": "Фанг",
+      "dat": "Фанг",
+      "acc": "Фанг",
+      "ins": "Фанг",
+      "prep": "Фанг"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Фенг": {
+    "forms": {
+      "nom": "Фенг",
+      "gen": "Фенга",
+      "dat": "Фенгу",
+      "acc": "Фенга",
+      "ins": "Фенгом",
+      "prep": "Фенге"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Фернандо": {
+    "forms": {
+      "nom": "Фернандо",
+      "gen": "Фернандо",
+      "dat": "Фернандо",
+      "acc": "Фернандо",
+      "ins": "Фернандо",
+      "prep": "Фернандо"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Финбарр": {
+    "forms": {
+      "nom": "Финбарр",
+      "gen": "Финбарра",
+      "dat": "Финбарру",
+      "acc": "Финбарра",
+      "ins": "Финбарром",
+      "prep": "Финбарре"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Фоебе": {
+    "forms": {
+      "nom": "Фоебе",
+      "gen": "Фоебе",
+      "dat": "Фоебе",
+      "acc": "Фоебе",
+      "ins": "Фоебе",
+      "prep": "Фоебе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Франкиско": {
+    "forms": {
+      "nom": "Франкиско",
+      "gen": "Франкиско",
+      "dat": "Франкиско",
+      "acc": "Франкиско",
+      "ins": "Франкиско",
+      "prep": "Франкиско"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Хадассах": {
+    "forms": {
+      "nom": "Хадассах",
+      "gen": "Хадассах",
+      "dat": "Хадассах",
+      "acc": "Хадассах",
+      "ins": "Хадассах",
+      "prep": "Хадассах"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Хаиден": {
+    "forms": {
+      "nom": "Хаиден",
+      "gen": "Хаидена",
+      "dat": "Хаидену",
+      "acc": "Хаидена",
+      "ins": "Хаиденом",
+      "prep": "Хаидене"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Хаилеи": {
+    "forms": {
+      "nom": "Хаилеи",
+      "gen": "Хаилеи",
+      "dat": "Хаилеи",
+      "acc": "Хаилеи",
+      "ins": "Хаилеи",
+      "prep": "Хаилеи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Халеи": {
+    "forms": {
+      "nom": "Халеи",
+      "gen": "Халеи",
+      "dat": "Халеи",
+      "acc": "Халеи",
+      "ins": "Халеи",
+      "prep": "Халеи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Хандсоме": {
+    "forms": {
+      "nom": "Хандсоме",
+      "gen": "Хандсоме",
+      "dat": "Хандсоме",
+      "acc": "Хандсоме",
+      "ins": "Хандсоме",
+      "prep": "Хандсоме"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Хао": {
+    "forms": {
+      "nom": "Хао",
+      "gen": "Хао",
+      "dat": "Хао",
+      "acc": "Хао",
+      "ins": "Хао",
+      "prep": "Хао"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Хармони": {
+    "forms": {
+      "nom": "Хармони",
+      "gen": "Хармони",
+      "dat": "Хармони",
+      "acc": "Хармони",
+      "ins": "Хармони",
+      "prep": "Хармони"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Хассан": {
+    "forms": {
+      "nom": "Хассан",
+      "gen": "Хассана",
+      "dat": "Хассану",
+      "acc": "Хассана",
+      "ins": "Хассаном",
+      "prep": "Хассане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Хеитор": {
+    "forms": {
+      "nom": "Хеитор",
+      "gen": "Хеитора",
+      "dat": "Хеитору",
+      "acc": "Хеитора",
+      "ins": "Хеитором",
+      "prep": "Хеиторе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Хектор": {
+    "forms": {
+      "nom": "Хектор",
+      "gen": "Хектора",
+      "dat": "Хектору",
+      "acc": "Хектора",
+      "ins": "Хектором",
+      "prep": "Хекторе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Хелена": {
+    "forms": {
+      "nom": "Хелена",
+      "gen": "Хелены",
+      "dat": "Хелене",
+      "acc": "Хелену",
+      "ins": "Хеленой",
+      "prep": "Хелене"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Хеллен": {
+    "forms": {
+      "nom": "Хеллен",
+      "gen": "Хеллен",
+      "dat": "Хеллен",
+      "acc": "Хеллен",
+      "ins": "Хеллен",
+      "prep": "Хеллен"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Хелоíса": {
+    "forms": {
+      "nom": "Хелоíса",
+      "gen": "Хелоíсы",
+      "dat": "Хелоíсе",
+      "acc": "Хелоíсу",
+      "ins": "Хелоíсой",
+      "prep": "Хелоíсе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Хенрикуе": {
+    "forms": {
+      "nom": "Хенрикуе",
+      "gen": "Хенрикуе",
+      "dat": "Хенрикуе",
+      "acc": "Хенрикуе",
+      "ins": "Хенрикуе",
+      "prep": "Хенрикуе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Хлоя": {
+    "forms": {
+      "nom": "Хлоя",
+      "gen": "Хлои",
+      "dat": "Хлое",
+      "acc": "Хлою",
+      "ins": "Хлоей",
+      "prep": "Хлое"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Хонг": {
+    "forms": {
+      "nom": "Хонг",
+      "gen": "Хонг",
+      "dat": "Хонг",
+      "acc": "Хонг",
+      "ins": "Хонг",
+      "prep": "Хонг"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Хопе": {
+    "forms": {
+      "nom": "Хопе",
+      "gen": "Хопе",
+      "dat": "Хопе",
+      "acc": "Хопе",
+      "ins": "Хопе",
+      "prep": "Хопе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Хуи": {
+    "forms": {
+      "nom": "Хуи",
+      "gen": "Хуи",
+      "dat": "Хуи",
+      "acc": "Хуи",
+      "ins": "Хуи",
+      "prep": "Хуи"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Хунтер": {
+    "forms": {
+      "nom": "Хунтер",
+      "gen": "Хунтера",
+      "dat": "Хунтеру",
+      "acc": "Хунтера",
+      "ins": "Хунтером",
+      "prep": "Хунтере"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Цзе": {
+    "forms": {
+      "nom": "Цзе",
+      "gen": "Цзе",
+      "dat": "Цзе",
+      "acc": "Цзе",
+      "ins": "Цзе",
+      "prep": "Цзе"
+    },
+    "gender": "n",
+    "animate": true,
+    "plural": false
+  },
+  "Чарис": {
+    "forms": {
+      "nom": "Чарис",
+      "gen": "Чариса",
+      "dat": "Чарису",
+      "acc": "Чариса",
+      "ins": "Чарисом",
+      "prep": "Чарисе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Чарльз": {
+    "forms": {
+      "nom": "Чарльз",
+      "gen": "Чарльза",
+      "dat": "Чарльзу",
+      "acc": "Чарльза",
+      "ins": "Чарльзом",
+      "prep": "Чарльзе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Часе": {
+    "forms": {
+      "nom": "Часе",
+      "gen": "Часе",
+      "dat": "Часе",
+      "acc": "Часе",
+      "ins": "Часе",
+      "prep": "Часе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Чеиенне": {
+    "forms": {
+      "nom": "Чеиенне",
+      "gen": "Чеиенне",
+      "dat": "Чеиенне",
+      "acc": "Чеиенне",
+      "ins": "Чеиенне",
+      "prep": "Чеиенне"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Челсеа": {
+    "forms": {
+      "nom": "Челсеа",
+      "gen": "Челсеы",
+      "dat": "Челсее",
+      "acc": "Челсеу",
+      "ins": "Челсеой",
+      "prep": "Челсее"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ченг": {
+    "forms": {
+      "nom": "Ченг",
+      "gen": "Ченга",
+      "dat": "Ченгу",
+      "acc": "Ченга",
+      "ins": "Ченгом",
+      "prep": "Ченге"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Чиди": {
+    "forms": {
+      "nom": "Чиди",
+      "gen": "Чиди",
+      "dat": "Чиди",
+      "acc": "Чиди",
+      "ins": "Чиди",
+      "prep": "Чиди"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Чинаса": {
+    "forms": {
+      "nom": "Чинаса",
+      "gen": "Чинасы",
+      "dat": "Чинасе",
+      "acc": "Чинасу",
+      "ins": "Чинасой",
+      "prep": "Чинасе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Чинве": {
+    "forms": {
+      "nom": "Чинве",
+      "gen": "Чинве",
+      "dat": "Чинве",
+      "acc": "Чинве",
+      "ins": "Чинве",
+      "prep": "Чинве"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Чинело": {
+    "forms": {
+      "nom": "Чинело",
+      "gen": "Чинело",
+      "dat": "Чинело",
+      "acc": "Чинело",
+      "ins": "Чинело",
+      "prep": "Чинело"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Чуквуненье": {
+    "forms": {
+      "nom": "Чуквуненье",
+      "gen": "Чуквуненье",
+      "dat": "Чуквуненье",
+      "acc": "Чуквуненье",
+      "ins": "Чуквуненье",
+      "prep": "Чуквуненье"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Шавн": {
+    "forms": {
+      "nom": "Шавн",
+      "gen": "Шавна",
+      "dat": "Шавну",
+      "acc": "Шавна",
+      "ins": "Шавном",
+      "prep": "Шавне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Шан": {
+    "forms": {
+      "nom": "Шан",
+      "gen": "Шан",
+      "dat": "Шан",
+      "acc": "Шан",
+      "ins": "Шан",
+      "prep": "Шан"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Шане": {
+    "forms": {
+      "nom": "Шане",
+      "gen": "Шане",
+      "dat": "Шане",
+      "acc": "Шане",
+      "ins": "Шане",
+      "prep": "Шане"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Шарлотта": {
+    "forms": {
+      "nom": "Шарлотта",
+      "gen": "Шарлотты",
+      "dat": "Шарлотте",
+      "acc": "Шарлотту",
+      "ins": "Шарлоттой",
+      "prep": "Шарлотте"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Шелби": {
+    "forms": {
+      "nom": "Шелби",
+      "gen": "Шелби",
+      "dat": "Шелби",
+      "acc": "Шелби",
+      "ins": "Шелби",
+      "prep": "Шелби"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Шериф": {
+    "forms": {
+      "nom": "Шериф",
+      "gen": "Шерифа",
+      "dat": "Шерифу",
+      "acc": "Шерифа",
+      "ins": "Шерифом",
+      "prep": "Шерифе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Шерифат": {
+    "forms": {
+      "nom": "Шерифат",
+      "gen": "Шерифат",
+      "dat": "Шерифат",
+      "acc": "Шерифат",
+      "ins": "Шерифат",
+      "prep": "Шерифат"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Шон": {
+    "forms": {
+      "nom": "Шон",
+      "gen": "Шона",
+      "dat": "Шону",
+      "acc": "Шона",
+      "ins": "Шоном",
+      "prep": "Шоне"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Шу": {
+    "forms": {
+      "nom": "Шу",
+      "gen": "Шу",
+      "dat": "Шу",
+      "acc": "Шу",
+      "ins": "Шу",
+      "prep": "Шу"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Эбигейл": {
+    "forms": {
+      "nom": "Эбигейл",
+      "gen": "Эбигейл",
+      "dat": "Эбигейл",
+      "acc": "Эбигейл",
+      "ins": "Эбигейл",
+      "prep": "Эбигейл"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Эван": {
+    "forms": {
+      "nom": "Эван",
+      "gen": "Эвана",
+      "dat": "Эвану",
+      "acc": "Эвана",
+      "ins": "Эваном",
+      "prep": "Эване"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Эвелин": {
+    "forms": {
+      "nom": "Эвелин",
+      "gen": "Эвелин",
+      "dat": "Эвелин",
+      "acc": "Эвелин",
+      "ins": "Эвелин",
+      "prep": "Эвелин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Эдвард": {
+    "forms": {
+      "nom": "Эдвард",
+      "gen": "Эдварда",
+      "dat": "Эдварду",
+      "acc": "Эдварда",
+      "ins": "Эдвардом",
+      "prep": "Эдварде"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Эдвин": {
+    "forms": {
+      "nom": "Эдвин",
+      "gen": "Эдвина",
+      "dat": "Эдвину",
+      "acc": "Эдвина",
+      "ins": "Эдвином",
+      "prep": "Эдвине"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Эдгар": {
+    "forms": {
+      "nom": "Эдгар",
+      "gen": "Эдгара",
+      "dat": "Эдгару",
+      "acc": "Эдгара",
+      "ins": "Эдгаром",
+      "prep": "Эдгаре"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Эдуардо": {
+    "forms": {
+      "nom": "Эдуардо",
+      "gen": "Эдуардо",
+      "dat": "Эдуардо",
+      "acc": "Эдуардо",
+      "ins": "Эдуардо",
+      "prep": "Эдуардо"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Элайджа": {
+    "forms": {
+      "nom": "Элайджа",
+      "gen": "Элайджа",
+      "dat": "Элайджа",
+      "acc": "Элайджа",
+      "ins": "Элайджа",
+      "prep": "Элайджа"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Эли": {
+    "forms": {
+      "nom": "Эли",
+      "gen": "Эли",
+      "dat": "Эли",
+      "acc": "Эли",
+      "ins": "Эли",
+      "prep": "Эли"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Элиас": {
+    "forms": {
+      "nom": "Элиас",
+      "gen": "Элиаса",
+      "dat": "Элиасу",
+      "acc": "Элиаса",
+      "ins": "Элиасом",
+      "prep": "Элиасе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Элизабет": {
+    "forms": {
+      "nom": "Элизабет",
+      "gen": "Элизабет",
+      "dat": "Элизабет",
+      "acc": "Элизабет",
+      "ins": "Элизабет",
+      "prep": "Элизабет"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Элла": {
+    "forms": {
+      "nom": "Элла",
+      "gen": "Эллы",
+      "dat": "Элле",
+      "acc": "Эллу",
+      "ins": "Эллой",
+      "prep": "Элле"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Элли": {
+    "forms": {
+      "nom": "Элли",
+      "gen": "Элли",
+      "dat": "Элли",
+      "acc": "Элли",
+      "ins": "Элли",
+      "prep": "Элли"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Эмбер": {
+    "forms": {
+      "nom": "Эмбер",
+      "gen": "Эмбер",
+      "dat": "Эмбер",
+      "acc": "Эмбер",
+      "ins": "Эмбер",
+      "prep": "Эмбер"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Эми": {
+    "forms": {
+      "nom": "Эми",
+      "gen": "Эми",
+      "dat": "Эми",
+      "acc": "Эми",
+      "ins": "Эми",
+      "prep": "Эми"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Эмили": {
+    "forms": {
+      "nom": "Эмили",
+      "gen": "Эмили",
+      "dat": "Эмили",
+      "acc": "Эмили",
+      "ins": "Эмили",
+      "prep": "Эмили"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Эмма": {
+    "forms": {
+      "nom": "Эмма",
+      "gen": "Эммы",
+      "dat": "Эмме",
+      "acc": "Эмму",
+      "ins": "Эммой",
+      "prep": "Эмме"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Эммануэль": {
+    "forms": {
+      "nom": "Эммануэль",
+      "gen": "Эммануэля",
+      "dat": "Эммануэлю",
+      "acc": "Эммануэля",
+      "ins": "Эммануэлем",
+      "prep": "Эммануэле"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Эндрю": {
+    "forms": {
+      "nom": "Эндрю",
+      "gen": "Эндрю",
+      "dat": "Эндрю",
+      "acc": "Эндрю",
+      "ins": "Эндрю",
+      "prep": "Эндрю"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Энзо": {
+    "forms": {
+      "nom": "Энзо",
+      "gen": "Энзо",
+      "dat": "Энзо",
+      "acc": "Энзо",
+      "ins": "Энзо",
+      "prep": "Энзо"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Энтони": {
+    "forms": {
+      "nom": "Энтони",
+      "gen": "Энтони",
+      "dat": "Энтони",
+      "acc": "Энтони",
+      "ins": "Энтони",
+      "prep": "Энтони"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Эрик": {
+    "forms": {
+      "nom": "Эрик",
+      "gen": "Эрика",
+      "dat": "Эрику",
+      "acc": "Эрика",
+      "ins": "Эриком",
+      "prep": "Эрике"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "Эрика": {
+    "forms": {
+      "nom": "Эрика",
+      "gen": "Эрики",
+      "dat": "Эрике",
+      "acc": "Эрику",
+      "ins": "Эрикой",
+      "prep": "Эрике"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Эрин": {
+    "forms": {
+      "nom": "Эрин",
+      "gen": "Эрин",
+      "dat": "Эрин",
+      "acc": "Эрин",
+      "ins": "Эрин",
+      "prep": "Эрин"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Эстер": {
+    "forms": {
+      "nom": "Эстер",
+      "gen": "Эстер",
+      "dat": "Эстер",
+      "acc": "Эстер",
+      "ins": "Эстер",
+      "prep": "Эстер"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Юн": {
+    "forms": {
+      "nom": "Юн",
+      "gen": "Юн",
+      "dat": "Юн",
+      "acc": "Юн",
+      "ins": "Юн",
+      "prep": "Юн"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Юнис": {
+    "forms": {
+      "nom": "Юнис",
+      "gen": "Юнис",
+      "dat": "Юнис",
+      "acc": "Юнис",
+      "ins": "Юнис",
+      "prep": "Юнис"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "Ян": {
+    "forms": {
+      "nom": "Ян",
+      "gen": "Ян",
+      "dat": "Ян",
+      "acc": "Ян",
+      "ins": "Ян",
+      "prep": "Ян"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "болавиве": {
+    "forms": {
+      "nom": "болавиве",
+      "gen": "болавиве",
+      "dat": "болавиве",
+      "acc": "болавиве",
+      "ins": "болавиве",
+      "prep": "болавиве"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "бритнеи": {
+    "forms": {
+      "nom": "бритнеи",
+      "gen": "бритнеи",
+      "dat": "бритнеи",
+      "acc": "бритнеи",
+      "ins": "бритнеи",
+      "prep": "бритнеи"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "келвин": {
+    "forms": {
+      "nom": "келвин",
+      "gen": "келвина",
+      "dat": "келвину",
+      "acc": "келвина",
+      "ins": "келвином",
+      "prep": "келвине"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "кингслеи": {
+    "forms": {
+      "nom": "кингслеи",
+      "gen": "кингслеи",
+      "dat": "кингслеи",
+      "acc": "кингслеи",
+      "ins": "кингслеи",
+      "prep": "кингслеи"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
+  },
+  "шеба": {
+    "forms": {
+      "nom": "шеба",
+      "gen": "шебы",
+      "dat": "шебе",
+      "acc": "шебу",
+      "ins": "шебой",
+      "prep": "шебе"
+    },
+    "gender": "f",
+    "animate": true,
+    "plural": false
+  },
+  "шерифф": {
+    "forms": {
+      "nom": "шерифф",
+      "gen": "шериффа",
+      "dat": "шериффу",
+      "acc": "шериффа",
+      "ins": "шериффом",
+      "prep": "шериффе"
+    },
+    "gender": "m",
+    "animate": true,
+    "plural": false
   }
 }
