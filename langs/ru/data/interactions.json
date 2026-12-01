@@ -7639,7 +7639,7 @@
   },
   "SHIPDataRequestStatusDerelictDeny": {
     "strTitle": "Запрос к брошенному кораблю отклонен",
-    "strDesc": "Ответ: …<static>…"
+    "strDesc": "Ответ: …"
   },
   "SHIPDataRequestMarket": {
     "strTitle": "Запросить рыночные данные",
