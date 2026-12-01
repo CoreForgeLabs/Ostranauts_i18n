@@ -76,7 +76,7 @@
     "strNameFriendly": "Пилотирование: Ас"
   },
   "DcPlacesVisited00": {
-    "strDesc": "[us] не посетил ни одной локации в Системе за пределами К-Лег.",
+    "strDesc": "[us] не посетил[us-ends] ни одной локации в Системе за пределами К-Лег.",
     "strNameFriendly": "Путешественник по Системе: 0"
   },
   "DcPlacesVisited01": {
@@ -7954,7 +7954,7 @@
   },
   "RELLoverEx": {
     "strNameFriendly": "Бывший предмет обожания",
-    "strDesc": "[us] был чьим-то предметом обожания."
+    "strDesc": "[us] был[us-ends] чьим-то предметом обожания."
   },
   "RELNemesis": {
     "strNameFriendly": "Заклятый враг",
@@ -7966,7 +7966,7 @@
   },
   "RELPartnerEx": {
     "strNameFriendly": "Бывший напарник по петле",
-    "strDesc": "[us] был чьим-то напарником по петле."
+    "strDesc": "[us] был[us-ends] чьим-то напарником по петле."
   },
   "RELStranger": {
     "strNameFriendly": "Незнакомец",
@@ -8641,7 +8641,7 @@
     "strNameFriendly": "Недавний найм"
   },
   "IsRecentMaintenanceRequestCooldown": {
-    "strDesc": "[us] недавно был невыполнимой целью для техобслуживания.",
+    "strDesc": "[us] недавно [was] невыполнимой целью для техобслуживания.",
     "strNameFriendly": "Перезарядка недавнего техобслуживания"
   },
   "IsDecorCooldown": {
@@ -11334,7 +11334,7 @@
     "strNameFriendly": "Сюжет_ОКЛГ-посольство_01Завершён"
   },
   "Plot_OKLGEmbassy_01Them": {
-    "strDesc": "Сюжет ОКЛГ-посольство: [us] был спонсором посольства для визы игрока.",
+    "strDesc": "Сюжет ОКЛГ-посольство: [us] был[us-ends] спонсором посольства для визы игрока.",
     "strNameFriendly": "Сюжет_ОКЛГ-посольство_01Они"
   },
   "Plot_OKLGEmbassy_Pre02Triggered": {
