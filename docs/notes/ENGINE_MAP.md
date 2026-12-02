@@ -265,7 +265,7 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 верно); три и более слова с главным прилагательным («Титановый белый») не согласуются;
 имя, у которого последнее слово уже в родительном («Оракул Ориона»), склоняется по нему.
 
-Данные: `strings.json` (3137 ключей), `verbs.json` (538 парадигм + служебный `_comment`), `named_forms.json` (1756), `morph_rules.json` (10 правил), `cond_names.json` (1981), `pack.json` (`pronounCategories` 26, `cases` 6, `prepCases` 28, `you`, `adjStems`, `animateConds`, `numeralNouns`, `motionVerbs`, `prepVariants`, `dualPrepCases`, `nameParticles`).
+Данные: `strings.json` (3137 ключей), `verbs.json` (541 парадигм + служебный `_comment`), `named_forms.json` (1756), `morph_rules.json` (10 правил), `cond_names.json` (1981), `pack.json` (`pronounCategories` 26, `cases` 6, `prepCases` 28, `you`, `adjStems`, `animateConds`, `numeralNouns`, `motionVerbs`, `prepVariants`, `dualPrepCases`, `nameParticles`).
 
 Карта подписей состояний (`cond_names.json`, 1981 пара «английское имя → русское»)
 генерируется `tools/gen_cond_names.py`: берётся ванильное `data/conditions/*.json`,

@@ -172,7 +172,16 @@ def known_token(t):
         # Лицо движок выводит из самого алиаса (Patches.FusedVerbAlias), поэтому
         # такой токен валиден, если ключ есть в verbs.json. Без этой ветки сканер
         # объявлял BAD_TOKEN'ом рабочий синтаксис мода -- [them-agrees] ли [them].
-        if base in FUSED_ALIASES and (suffix in VERB_KEYS or suffix.split(".")[0] in VERB_KEYS):
+        # Пометка вида/наклонения после ключа: [us-buys@pf], [them-goes@imp].
+        # Движок снимает её в VerbModifiers.SplitKey до поиска парадигмы, поэтому
+        # склейка с пометкой -- рабочий синтаксис (проверено рендером: [us-buys@pf]
+        # -> «купят всё золото»). Без этой ветки сканер давал BAD_TOKEN.
+        fused_key = suffix
+        if "@" in fused_key:
+            fused_key, fused_mod = fused_key.split("@", 1)
+            if fused_mod not in ("pf", "ipf", "imp"):
+                fused_key = suffix
+        if base in FUSED_ALIASES and (fused_key in VERB_KEYS or fused_key.split(".")[0] in VERB_KEYS):
             return True
         if suffix in MOD_SUFFIXES and (base in EN_TOKENS or any(
                 x == base or x.startswith(base + "-") for x in EN_TOKENS)):

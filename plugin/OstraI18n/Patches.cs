@@ -329,9 +329,20 @@ namespace OstraI18n
                 // в 3-е лицо с родом владельца (как для любого не-"us" алиаса).
                 var fusedAlias = FusedVerbAlias(tokenData);
                 if (fusedAlias != null)
+                {
+                    // "[us-hacks]": лицо обязано совпадать с тем, как отрисуется сам
+                    // "[us]" в этой же строке, иначе получается «Спенсер Лове
+                    // использует и взламываете». Правило ровно как у местоимения
+                    // (см. ветку "subj" ниже): «вы» -- только когда владельца нет.
+                    // Алиасы "them"/"3rd" ваниль оставляет в First (значение по
+                    // умолчанию, а не «я»), ThirdPersonFallback ниже сделает из него
+                    // третье лицо с родом владельца.
                     idx = string.Equals(fusedAlias, "us", StringComparison.Ordinal)
-                        ? (int)GrammarUtils.PronounInflection.Second
+                        ? ((ent.CondOwner == null)
+                            ? (int)GrammarUtils.PronounInflection.Second
+                            : (int)ent.InflectionIndex)
                         : (int)GrammarUtils.PronounInflection.First;
+                }
                 idx = ThirdPersonFallback(subjectAlias, ent, idx);
 
                 var form = "";

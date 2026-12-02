@@ -466,6 +466,7 @@ def build_release(version=None, only=None):
     gate_must_pass("qa_check_coverage.py", head=3)
     gate_must_pass("qa_check_ends.py", tail=4)
     gate_must_pass("qa_check_terms.py", tail=3)
+    gate_must_pass("qa_check_person.py", tail=4)
     gate_must_pass("grammar_audit.py", tail=3)
 
     # 2b. Оверлей контента: сироты (записи без строки-оригинала в текущих данных

@@ -238,6 +238,14 @@ def _classify_part(part):
     """Возвращает один из: 'alias', 'category', 'verb_ru', 'verb_en_only',
     'functional', или None если часть токена (после split('-')) не резолвится
     ни во что известное движку."""
+    # Пометка вида/наклонения "[us-buys@pf]", "[us-goes@imp]": движок снимает её
+    # в VerbModifiers.SplitKey ДО поиска парадигмы, поэтому для проверки части
+    # токена её надо отбросить -- иначе рабочий синтаксис объявляется опечаткой
+    # (проверено рендером: "[us-buys@pf]" -> «купят всё золото»).
+    if "@" in part:
+        stem, mod = part.split("@", 1)
+        if mod in ("pf", "ipf", "imp"):
+            part = stem
     if part in ALIASES:
         return "alias"
     if part in CATEGORIES:

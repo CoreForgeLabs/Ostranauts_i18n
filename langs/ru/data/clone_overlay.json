@@ -95,7 +95,7 @@
   },
   "PLOTChoiceFanBreakoutTeam01": {
     "strTitle": "Болтовня о спорте",
-    "strDesc": "[us] [smiles] в сторону [them-gen] и поддерживаете болтовню о спорте."
+    "strDesc": "[us] [smiles] в сторону [them-gen] и [continues] болтовню о спорте."
   },
   "PLOTChoiceFanBreakoutTeam01Reply": {
     "strTitle": "Обсудить команды «Прорыва»",
@@ -123,7 +123,7 @@
   },
   "PLOTChoiceFanSmokes01": {
     "strTitle": "Болтовня о сигаретах",
-    "strDesc": "[us] [gives] [them] [us-pos] внимание и поддерживаете болтовню о марках сигарет."
+    "strDesc": "[us] [gives] [them] [us-pos] внимание и [continues] болтовню о марках сигарет."
   },
   "PLOTChoiceFanSmokes01Reply": {
     "strTitle": "Обсудить марки сигарет",
