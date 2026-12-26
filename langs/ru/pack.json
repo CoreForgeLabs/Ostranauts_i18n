@@ -1198,12 +1198,12 @@
     "Cont'd": "Продолжение",
     "Unknown": "Неизвестно",
     "Target too far away": "Цель слишком далеко",
-    "Target does not meet bounty requirements": "Цель не соответствует требованиям для получения награды",
+    "Target does not meet bounty requirements": "Цель не соответствует требованиям для награды за поимку",
     "Target rejected. Incorrect drop-off location": "Цель отклонена. Неверное место сдачи",
     "Reward granted!": "Награда выдана!",
     "No valid target found": "Подходящая цель не найдена",
-    "Bounty Reward Payout": "Выплата награды за розыск",
-    "Bounty for: ": "Награда за: "
+    "Bounty Reward Payout": "Выплата награды за поимку",
+    "Bounty for: ": "Награда за поимку: "
   },
   "uiTemplates": {
     "_notes": "Строки интерфейса, куда игра подставляет обозначение клавиши или другую рантайм-часть: {G} в ключе -- одна группа, {0},{1} в переводе -- подстановка по порядку.",

@@ -417,11 +417,10 @@ def build_release(version=None, only=None):
     if not version:
         version = get_plugin_version()
 
-    # Отображаемая версия = major.minor из полной версии плагина ("2.3.0" -> "2.3"),
-    # чтобы номер не приходилось править в двух местах при каждом релизе.
-    import re as _re
-    m = _re.match(r"^(\d+)\.(\d+)", version or "")
-    display_ver = f"{m.group(1)}.{m.group(2)}" if m else version
+    # Артефакт и справка используют полную версию плагина, включая патч
+    # ("2.4.1" -> "2.4.1"). Иначе выпуск исправления молча перезаписывает
+    # прошлый архив того же major.minor.
+    display_ver = (version or "").strip() or get_plugin_version()
     targets = [only] if only in VARIANTS else ["6", "5"]
 
     print("=" * 65)
