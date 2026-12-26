@@ -6146,7 +6146,8 @@
     "strDesc": "Скорость восстановления иммунной системы."
   },
   "StatMass": {
-    "strDesc": "Ваша масса в кг."
+    "strDesc": "Ваша масса в кг.",
+    "strNameFriendly": "Масса"
   },
   "StatCO2Poison": {
     "strDesc": "Ваше текущее состояние гиперкапнии (отравления CO2)."
@@ -15229,5 +15230,17 @@
   "IsDebug1-1-0-1Fixed": {
     "strNameFriendly": "Исправление 1.1.0.1",
     "strDesc": "Это сохранение получило исправление карты станций до версии 1.1.0.1."
+  },
+  "IsBatteryPortable01": {
+    "strNameFriendly": "Портативная корабельная батарея",
+    "strDesc": "[us] [is] портативная корабельная батарея."
+  },
+  "IsPowerPortable": {
+    "strNameFriendly": "Портативное питание",
+    "strDesc": "[us] [can] подавать питание без установки."
+  },
+  "IsShortTank": {
+    "strNameFriendly": "Малый бак",
+    "strDesc": "[us] [is] малый бак."
   }
 }

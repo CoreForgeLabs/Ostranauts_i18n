@@ -22826,5 +22826,278 @@
     "gender": "m",
     "animate": true,
     "plural": false
+  },
+  "ItmCargoPod": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodLoose": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodDmg": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodDmgLoose": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodClimate": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodClimateLoose": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodClimateDmg": {
+    "forms": {
+      "nom": "Грузовая рама",
+      "gen": "Грузовой рамы",
+      "dat": "Грузовой раме",
+      "acc": "Грузовую раму",
+      "ins": "Грузовой рамой",
+      "prep": "Грузовой раме"
+    },
+    "gender": "f",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodClimateDmgLoose": {
+    "forms": {
+      "nom": "Грузовая рама",
+      "gen": "Грузовой рамы",
+      "dat": "Грузовой раме",
+      "acc": "Грузовую раму",
+      "ins": "Грузовой рамой",
+      "prep": "Грузовой раме"
+    },
+    "gender": "f",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodRad": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodRadLoose": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodRadDmg": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodRadDmgLoose": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodSpec": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodSpecLoose": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodSpecDmg": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCargoPodSpecDmgLoose": {
+    "forms": {
+      "nom": "Грузовой контейнер",
+      "gen": "Грузового контейнера",
+      "dat": "Грузовому контейнеру",
+      "acc": "Грузовой контейнер",
+      "ins": "Грузовым контейнером",
+      "prep": "Грузовом контейнере"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmBatteryPortable01": {
+    "forms": {
+      "nom": "Батарея",
+      "gen": "Батареи",
+      "dat": "Батарее",
+      "acc": "Батарею",
+      "ins": "Батареей",
+      "prep": "Батарее"
+    },
+    "gender": "f",
+    "animate": false,
+    "plural": false
+  },
+  "ItmBatteryPortable01On": {
+    "forms": {
+      "nom": "Батарея",
+      "gen": "Батареи",
+      "dat": "Батарее",
+      "acc": "Батарею",
+      "ins": "Батареей",
+      "prep": "Батарее"
+    },
+    "gender": "f",
+    "animate": false,
+    "plural": false
+  },
+  "ItmBatteryPortable01Dmg": {
+    "forms": {
+      "nom": "Батарея",
+      "gen": "Батареи",
+      "dat": "Батарее",
+      "acc": "Батарею",
+      "ins": "Батареей",
+      "prep": "Батарее"
+    },
+    "gender": "f",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCanisterLH03": {
+    "forms": {
+      "nom": "Малый бак D2O",
+      "gen": "Малого бака D2O",
+      "dat": "Малому баку D2O",
+      "acc": "Малый бак D2O",
+      "ins": "Малым баком D2O",
+      "prep": "Малом баке D2O"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
+  },
+  "ItmCanisterLH03Loose": {
+    "forms": {
+      "nom": "Малый бак D2O",
+      "gen": "Малого бака D2O",
+      "dat": "Малому баку D2O",
+      "acc": "Малый бак D2O",
+      "ins": "Малым баком D2O",
+      "prep": "Малом баке D2O"
+    },
+    "gender": "m",
+    "animate": false,
+    "plural": false
   }
 }

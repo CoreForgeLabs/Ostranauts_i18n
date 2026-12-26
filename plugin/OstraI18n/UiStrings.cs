@@ -64,6 +64,50 @@ namespace OstraI18n
             {
                 Plugin.Log.LogWarning("[i18n] ui text patch failed: " + ex.Message);
             }
+            // Сроки в киосках заданий, ETA, время в пути и питание игра собирает
+            // MathUtils.GetDurationFromS в виде "2h 15m 4s". Буквы единиц в коде
+            // зашиты по-английски и в длинную карточку заказа идут уже готовыми,
+            // поэтому переводим результат здесь, до того как его увидит UI.
+            try
+            {
+                var duration = AccessTools.Method(typeof(MathUtils), "GetDurationFromS");
+                if (duration != null)
+                {
+                    var durationPostfix = new HarmonyMethod(typeof(UiStrings).GetMethod(nameof(DurationPostfix), BindingFlags.Static | BindingFlags.NonPublic));
+                    harmony.Patch(duration, postfix: durationPostfix);
+                }
+                Plugin.Log.LogInfo("[i18n] duration patch: " + (duration != null));
+            }
+            catch (Exception ex)
+            {
+                Plugin.Log.LogWarning("[i18n] duration patch failed: " + ex.Message);
+            }
+        }
+
+        private static readonly Regex DurationPart = new Regex(@"([0-9]+)([ydhms])", RegexOptions.Compiled);
+
+        // Завершающий пробел в исходнике остаётся снаружи совпадения: сохраняем
+        // и его, и пробелы после последней единицы, на которые опирается GUIJobs.
+        private static void DurationPostfix(ref string __result)
+        {
+            try
+            {
+                if (string.IsNullOrEmpty(__result)) return;
+                __result = DurationPart.Replace(__result, delegate(Match m)
+                {
+                    string unit;
+                    switch (m.Groups[2].Value)
+                    {
+                        case "y": unit = "г"; break;
+                        case "d": unit = "дн"; break;
+                        case "h": unit = "ч"; break;
+                        case "m": unit = "мин"; break;
+                        default: unit = "с"; break;
+                    }
+                    return m.Groups[1].Value + " " + unit;
+                });
+            }
+            catch { }
         }
 
         // Третья дверь: текст, ЗАШИТЫЙ В ПРЕФАБ. Такие подписи не проходят ни
@@ -180,6 +224,16 @@ namespace OstraI18n
             {
                 string key = frags[i].Key;
                 if (s.Length <= key.Length) continue;
+                // Ключ с пробелами с ОБОИХ краёв (" Rep ", " total Mass: ") --
+                // это вставка в середину готовой склейки, например "+4 Rep Titan".
+                // Раньше для неё проверялись только начало и конец, и такая запись
+                // из словаря не срабатывала никогда.
+                if (char.IsWhiteSpace(key[0]) && char.IsWhiteSpace(key[key.Length - 1]))
+                {
+                    int at = s.IndexOf(key, StringComparison.Ordinal);
+                    if (at > 0 && at + key.Length < s.Length)
+                        return s.Substring(0, at) + frags[i].Value + s.Substring(at + key.Length);
+                }
                 if (s.StartsWith(key, StringComparison.Ordinal)) return frags[i].Value + s.Substring(key.Length);
                 if (s.EndsWith(key, StringComparison.Ordinal)) return s.Substring(0, s.Length - key.Length) + frags[i].Value;
             }

@@ -12,7 +12,7 @@
 | --- | --- |
 | игра | Unity **6000.3.27**, сборка логики — `Assembly-CSharp.dll` |
 | загрузчик | BepInEx **5.4.23.5** (`Release_v5`) и **6** (`Release_v6`) — две сборки из одного исходника (DLL не побайтово идентичны: 233 472 и 233 984 Б) |
-| патчи | HarmonyX (`new Harmony(GUID)`, 47 патчей основной таблицы + 26 точечных хуков в 12 классах — `.Patch(` вне `Plugin.cs`) |
+| патчи | HarmonyX (`new Harmony(GUID)`, 47 патчей основной таблицы + 27 точечных хуков в 12 классах — `.Patch(` вне `Plugin.cs`) |
 | мод | `plugin/OstraI18n` (netstandard2.1) + `core/OstraI18n.Core` (чистая логика, тестируется без Unity) |
 
 Исходники: `plugin/OstraI18n/*.cs` (28 файлов), `core/OstraI18n.Core/*.cs` (20).
@@ -80,6 +80,7 @@
 | `GUIManual.Init`, `GUIManual.SetPage(string)`, `SetPage(int)`, `Application.OpenURL` | `ManualAssets.cs` | страницы мануалов и ссылки внутри них |
 | `JsonTransitConnection.get_strLabelNameOptional`, `GUITransitOKLG.SetData`, `GUITransit.SetData` | `TransitLabels.cs` | подписи транзитных соединений |
 | `TMP_Text.SetText`, `set_text`, `TMP_Text.OnEnable`, `UI.Text.OnEnable` | `UiStrings.cs` | перевод текста, который игра пишет кодом (`uiText`/`uiTemplates`) |
+| `MathUtils.GetDurationFromS` | `UiStrings.cs` | postfix `DurationPostfix`: готовые сроки `2m 40s`, `7d 19h 47m` → `2 мин 40 с`, `7 дн 19 ч 47 мин` (киоски заказов, ETA, время рейса, питание, наработка) |
 | то же (`SetText`/`set_text`) | `FontCoverage.cs` | шрифт целиком, если глифы отсутствуют |
 | `MaskableGraphic.OnEnable` | `PrefabBinder.cs` | привязка префабов из `catalog/prefabs.json` |
 | методы из `catalog/literals.json` | `LiteralPatcher.cs` | IL-транспайлер: `ldstr` → `I18n.Get(ключ)` |
@@ -111,12 +112,12 @@
 
 | категория игры | словарь `DataHandler` | файл данных | записей в `langs/ru/data/` |
 | --- | --- | --- | --- |
-| `interactions` | `dictInteractions` | `interactions.json` | 6279 |
+| `interactions` | `dictInteractions` | `interactions.json` | 6283 |
 | `careers` | `dictCareers` | `careers.json` | 12 |
-| `conditions` | `dictConds` | `conditions.json` | 3859 |
+| `conditions` | `dictConds` | `conditions.json` | 3862 |
 | `pda_apps` | `dictPDAAppIcons` | `pda_apps.json` | 20 |
 | `cooverlays` | `dictCOOverlays` | `cooverlays.json` | 1303 |
-| `condowners` | `dictCOs` | `condowners.json` | 1148 |
+| `condowners` | `dictCOs` | `condowners.json` | 1153 |
 | `ledgerdefs` | `dictLedgerDefs` | `ledgerdefs.json` | 151 |
 | `pledges` | `dictPledges` | `pledges.json` | 146 |
 | `slots` | `dictSlots` | `slots.json` | 107 |
@@ -134,7 +135,7 @@
 | `tips` | `dictTips` | `tips.json` | 23 |
 | `attackmodes/coAttacks` | `dictAModes` | `attackmodes_coAttacks.json` | 97 |
 | `attackmodes/shipAttacks` | `dictShipAttacks` | **файла нет** — категория объявлена, но пуста | — |
-| `ships` | `dictShips` | `ships.json` | 214 |
+| `ships` | `dictShips` | `ships.json` | 219 |
 | `homeworlds` | `dictHomeworlds` | `homeworlds.json` | 21 |
 
 Встроенный дефолт кода (`DefaultCategoryToField`) содержит ещё `installables → dictInstallables`;
@@ -265,7 +266,7 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 верно); три и более слова с главным прилагательным («Титановый белый») не согласуются;
 имя, у которого последнее слово уже в родительном («Оракул Ориона»), склоняется по нему.
 
-Данные: `strings.json` (3137 ключей), `verbs.json` (541 парадигм + служебный `_comment`), `named_forms.json` (1756), `morph_rules.json` (10 правил), `cond_names.json` (1981), `pack.json` (`pronounCategories` 26, `cases` 6, `prepCases` 28, `you`, `adjStems`, `animateConds`, `numeralNouns`, `motionVerbs`, `prepVariants`, `dualPrepCases`, `nameParticles`).
+Данные: `strings.json` (3137 ключей), `verbs.json` (541 парадигм + служебный `_comment`), `named_forms.json` (1777), `morph_rules.json` (10 правил), `cond_names.json` (1981), `pack.json` (`pronounCategories` 26, `cases` 6, `prepCases` 28, `you`, `adjStems`, `animateConds`, `numeralNouns`, `motionVerbs`, `prepVariants`, `dualPrepCases`, `nameParticles`).
 
 Карта подписей состояний (`cond_names.json`, 1981 пара «английское имя → русское»)
 генерируется `tools/gen_cond_names.py`: берётся ванильное `data/conditions/*.json`,
@@ -426,9 +427,37 @@ AttemptProperName (prefix) → named_forms.json → morph_rules.json → NounFal
 
 ## 6. Текст, который игра пишет кодом
 
-- `uiText` (446 записей) и `uiTemplates` (28) в `pack.json`; ловятся в
-  `TMP_Text.SetText`/`text` (`UiStrings.Prefix`): точное совпадение → край строки →
-  регулярка-шаблон. Непереведённое уходит в `untranslated_dump.txt` с меткой `UI_TEXT:`.
+- `uiText` (454 записи) и `uiTemplates` (32) в `pack.json`; ловятся в
+  `TMP_Text.SetText`/`text` (`UiStrings.Prefix`). `UiStrings.Resolve` пробует по порядку:
+  точное совпадение `uiText` → шаблон `uiTemplates` → регулярка-шаблон → `Frags`
+  (края строки и вставки в середину). Непереведённое уходит в `untranslated_dump.txt`
+  с меткой `UI_TEXT:`.
+- `uiTemplates` понимает несколько `{G}` в одном ключе: они становятся `{0}`, `{1}`…
+  (`string.Format`). Этим переведены склеенные системой суммы розыска:
+  `Dead: {G} Alive: {G}`, `Dead: {G}`, `Alive: {G}` → `Мёртв: {0} / Жив: {1}`,
+  `Мёртв: {0}`, `Жив: {0}` (`GUIBountyDetail`, `GUIBountyHandIn`). Шаблон
+  `"{G}-Region"` → `"Регион {0}"` закрывает `OKLG-Region` в строке региона розыска.
+  В `uiText` добавлены точные статусы `GUIBountyHandIn`/`BountyManager` (`Unknown`,
+  `Target too far away`, `Target does not meet bounty requirements`,
+  `Target rejected. Incorrect drop-off location`, `Reward granted!`,
+  `No valid target found`) и проводки (`Bounty Reward Payout`, `Bounty for: `).
+- `Frags` теперь понимает ключ с пробелами **с обоих краёв** как вставку в
+  середину: `" Rep "` → `" реп. "` превращает `+6 Rep GalCon Peacekeepers` в
+  `+6 реп. GalCon Peacekeepers`, а `" total Mass: "` работает в любом месте
+  склейки. Раньше проверялись только `StartsWith`/`EndsWith`, поэтому такие
+  записи словаря не срабатывали никогда.
+- `MathUtils.GetDurationFromS(double, int)` возвращает **готовую строку** с
+  зашитыми английскими `y d h m s`; в шаблоны заказов она не попадает, поэтому
+  переводится Harmony-postfix’ом `UiStrings.DurationPostfix` по месту вызова.
+  Он сохраняет исходные пробелы и меняет только пары `число+буква`:
+  `y→г`, `d→дн`, `h→ч`, `m→мин`, `s→с`. Каждый срок в киоске заказов
+  (основной, срочный, обычный, неограниченный) приходит из этого метода.
+- Курьерские описания `JOBMVPCourierTestSetupClient00` и
+  `…ClientLocker` переписаны так, что `[itm]` стоит в именительном падеже:
+  `GUIJobs.GetDisplayGigText` подставляет туда `jobItems.strFriendlyName`
+  **после** грамматического рендера, простой строковой заменой без склонения.
+  Формулировки «доставку. Предмет — [itm].» согласуются с любым предметом;
+  менять `strFriendlyName` на винительный нельзя — те же названия видны отдельно
 - `catalog/literals.json` — 2731 запись, **204 approved**: IL-замена `ldstr` на
   `I18n.Get(ключ)` в конкретном методе игры (`methodKey`), по порядковому номеру литерала.
   Это последний резерв для строк, у которых нет ни ключа, ни `uiText`.
@@ -662,6 +691,10 @@ CJK-глифов в паке нет: их закрывают ванильные 
 
 **Новая строка интерфейса.** Сначала `uiText` (точно), потом `uiTemplates` (шаблон),
 потом `catalog/literals.json` (IL), в крайнем случае — префикс на конкретный метод игры.
+Если английские единицы или подписи склеивает сам метод игры и строка уже готова,
+искать точку склейки (`GetDurationFromS`, `"+… Rep "` в `GUIBountyHandIn`) и ставить
+postfix/расширять `Frags`; в `[itm]`-описаниях помнить, что прямое имя приходит без
+склонения и формулировка должна допускать именительный падеж.
 
 **Строка лога.** Точное совпадение в `strings.json`; если в строке переменная часть —
 шаблон в `_logSentencePatterns` (`Patches.cs`) с токенами, потому что фрагменты токены не раскрывают.

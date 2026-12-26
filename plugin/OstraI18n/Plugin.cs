@@ -20,7 +20,7 @@ namespace OstraI18n
     {
         public const string GUID = "com.coreforge.ostra.i18n";
         public const string Name = "OstraI18n";
-        public const string Version = "2.3.0";
+        public const string Version = "2.4.0";
 
         internal static Plugin Instance;
         internal static ManualLogSource Log;

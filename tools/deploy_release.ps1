@@ -1,6 +1,6 @@
 ﻿$ErrorActionPreference="Stop"
 $G="C:\Game\steamapps\steamapps\common\Ostranauts"
-$pay="F:\DEV2\ostra_i18n\Релиз\OstraI18n_v2.3\BepInEx_5"
+$pay="F:\DEV2\ostra_i18n\Релиз\OstraI18n_v2.4\BepInEx_5"
 $P="$G\BepInEx\plugins\OstraI18n"
 $src="$pay\BepInEx\plugins\OstraI18n"
 $bak="$G\BepInEx\i18n_backups\OstraI18n.bak_" + (Get-Date -Format "yyyyMMdd_HHmm")

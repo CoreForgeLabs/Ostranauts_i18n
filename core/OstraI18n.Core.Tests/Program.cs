@@ -927,7 +927,7 @@ static class Program
                             { shipPinyin++; break; }
                     }
                 }
-                True(shipCount == 229, "ships.json: ровно 229 записей (сейчас " + shipCount + ")");
+                True(shipCount == 234, "ships.json: ровно 234 записей (сейчас " + shipCount + ")");
                 True(shipCjk == 0, "ships.json: ни в designation/make/model/description нет иероглифов");
                 True(shipDouble == 0, "ships.json: в названиях нет двойных пробелов");
                 True(shipSameMake == 0, "ships.json: model не повторяет make");
@@ -944,14 +944,22 @@ static class Program
                      "ships.json: в description/origin нет латинских названий моделей (нарушений " + shipLatinDesc + ")");
 
                 // Правка 2: make = "Custom" -- это не верфь, а «собрано на месте»,
-                // у шести кораблей переведено. Станция COHO не тронута: в данных
+                // у пяти кораблей переведено. Станция COHO не тронута: в данных
                 // игры у неё make и model -- одно и то же слово.
+                // 26.12.2026: в v1.1.0.13 ванильная Station Tug получила make "MSS"
+                // (реальную верфь вместо "Custom"), а пять кораблей добавились в ваниль
+                // (Annulet, Meander, Whorl, Whorl 2, Yoke): записей в RU стало 234.
                 True(shipCustomMake == 0, "ships.json: make \"Custom\" больше нет");
-                foreach (var customId in new[] { "SCI Retrofit", "SalvageCustom", "SalvageCustom2", "Station Tug", "Station_JFTS", "Station_VCBR" })
+                foreach (var customId in new[] { "SCI Retrofit", "SalvageCustom", "SalvageCustom2", "Station_JFTS", "Station_VCBR" })
                 {
                     string customMake;
                     if (!shipMakeById.TryGetValue(customId, out customMake)) customMake = "<нет записи>";
                     Eq(customMake, "Индивидуальная сборка", "ships.json: «" + customId + "» make = «Индивидуальная сборка»");
+                }
+                {
+                    string tugMake;
+                    if (!shipMakeById.TryGetValue("Station Tug", out tugMake)) tugMake = "<нет записи>";
+                    Eq(tugMake, "MSS", "ships.json: Station Tug make = MSS (ванильная верфь v1.1.0.13)");
                 }
                 {
                     string cohoMake;
@@ -1484,6 +1492,12 @@ static class Program
                     "ItmCanisterO2SmallRefill", "ItmCanisterO2SmallInject", "Halberd Empty",
                     // "plots": заглушки вида TEMP*/ChoiceXYZ живут только в en-зеркале.
                     "TEMPChoices", "TEMPChoicesDialogue", "ChoiceXYZ",
+                    // 26.12.2026, v1.1.0.13: игра переименовала грузовые капсулы и их
+                    // взаимодействия, убрав "01" из ID. RU уже на новых ID (переводы
+                    // перенесены и сверены с новым EN), а замороженное en-зеркало
+                    // по-прежнему хранит старые ключи. Это сироты зеркала, не дыры RU.
+                    "ItmCargoPod01", "ItmCargoPod01Loose", "ItmCargoPod01Dmg", "ItmCargoPod01DmgLoose", "ItmCargoPodClimate01", "ItmCargoPodClimate01Loose", "ItmCargoPodClimate01Dmg", "ItmCargoPodClimate01DmgLoose", "ItmCargoPodRad01", "ItmCargoPodRad01Loose", "ItmCargoPodRad01Dmg", "ItmCargoPodRad01DmgLoose", "ItmCargoPodSpec01", "ItmCargoPodSpec01Loose", "ItmCargoPodSpec01Dmg", "ItmCargoPodSpec01DmgLoose",
+                    "MSCargoPod01Damage", "MSCargoPod01Destroy", "MSCargoPod01LooseDamage", "MSCargoPodClimate01Damage", "MSCargoPodClimate01Destroy", "MSCargoPodClimate01LooseDamage", "MSCargoPodRad01Damage", "MSCargoPodRad01Destroy", "MSCargoPodRad01LooseDamage", "MSCargoPodSpec01Damage", "MSCargoPodSpec01Destroy", "MSCargoPodSpec01LooseDamage",
                 };
                 var real = new List<string>();
                 foreach (var m in miss) if (!stale.Contains(m)) real.Add(m);
