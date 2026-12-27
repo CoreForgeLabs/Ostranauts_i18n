@@ -2,11 +2,11 @@
   <img src="readme/preview.png" alt="OstraI18n Logo" width="280"/>
 </p>
 
-# OstraI18n — Локализация Ostranauts (v2.3)
+# OstraI18n — Локализация Ostranauts (v2.4)
 
 [![Game: Ostranauts](https://img.shields.io/badge/Game-Ostranauts-00e5ff?style=flat-square)](https://store.steampowered.com/app/1020210/Ostranauts/)
 [![Framework: BepInEx 5 / 6](https://img.shields.io/badge/Framework-BepInEx_5_%2F_6-green?style=flat-square)](https://github.com/BepInEx/BepInEx)
-[![Version: 2.3](https://img.shields.io/badge/Version-v2.3-orange?style=flat-square)](https://github.com/CoreForgeLabs/Ostranauts_i18n/releases)
+[![Version: 2.4](https://img.shields.io/badge/Version-v2.4-orange?style=flat-square)](https://github.com/CoreForgeLabs/Ostranauts_i18n/releases)
 [![Boosty](https://img.shields.io/badge/Поддержка-Boosty-red?style=flat-square)](https://boosty.to/coreforgelabs)
 
 Комплексный русификатор и система локализации для космического симулятора **Ostranauts**.  
@@ -48,10 +48,10 @@
 
 Огромное спасибо парням за поддержку проекта:
 
-- **Шейх:** Сергей Коршунов
-- **Адмиралы:** Миша Аверин, Towland, Игорь Мирошниченко, Nevermid
-- **Капитаны:** Gundyar, Сергей Примаков, Zurics Game, Sergei Mikhaylevskii
-- **Юнга:** GreyViS, Pavel Bezik, LunarGoat, jard, languin, Анна Плагиатор, Kscipii, Alisser, Красноармеец, Максим Шарыгин
+- **Шейхи:** Сергей Коршунов, Xxzw-21
+- **Адмиралы:** Миша Аверин, Nevermid, Игорь Мирошниченко, Towland
+- **Капитаны:** Gundyar, Sergei Mikhaylevskii, Сергей Примаков, Zurics Game
+- **Юнги:** A K, Alisser, GreyViS, Kscipii, LunarGoat, Анна Плагиатор, Pavel Beźik, Richer, Romzes Games, jard, languin, Красноармеец, Максим Шарыгин
 
 ---
 
@@ -87,7 +87,7 @@
 
 ## 📦 Установка
 
-1. Скачайте архив **`OstraI18n_v2.3.zip`** (на [Boosty](https://boosty.to/coreforgelabs) или в [Releases](https://github.com/CoreForgeLabs/Ostranauts_i18n/releases)).
+1. Скачайте архив **`OstraI18n_v2.4.zip`** (на [Boosty](https://boosty.to/coreforgelabs) или в [Releases](https://github.com/CoreForgeLabs/Ostranauts_i18n/releases)).
 2. Внутри две папки — нужна **только одна**:
 
    | Папка | Когда брать |

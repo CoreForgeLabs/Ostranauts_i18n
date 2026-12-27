@@ -7,6 +7,9 @@
   docs/notes/workshop_description.bbcode  (bbcode "[*] [b]Тир:[/b] имена")
   tools/prepare_workshop.py               (тот же bbcode внутри строкового литерала)
   langs/ru/data/credits.json              (экран благодарностей в игре, aModCredits)
+  readme/Инструкция.txt                   (бортовой манифест в инструкции)
+  build_release.py                        (запасной текст инструкции, если файла нет)
+  plugin/OstraI18n/MenuLanguageAstronaut.cs (запасной манифест, если credits.json не прочитан)
 
 Правится только JSON. Скрипт идемпотентен: повторный запуск ничего не меняет.
 Уровень давно записанных не пересчитывается -- имена только добавляются.
@@ -116,6 +119,69 @@ def sync_credits(tiers):
     report(CREDITS, changed)
 
 
+def manifest_items(tiers):
+    """Строки бортового манифеста для текстовых инструкций."""
+    items = []
+    for t in tiers:
+        items.append("• %s:" % (t.get("label_credits") or t["label"].upper()))
+        items.append("  " + ", ".join(t["members"]))
+        items.append("")
+    return items
+
+
+def sync_manifest(path, tiers):
+    """Manifest is the block between its heading and the closing thanks line."""
+    with io.open(path, encoding="utf-8-sig", newline="") as f:
+        lines = f.readlines()
+    header_at = next((i for i, line in enumerate(lines) if "БОРТОВОЙ МАНИФЕСТ" in line), None)
+    if header_at is None:
+        raise SystemExit("в %s нет заголовка бортового манифеста" % path)
+    start = header_at + 1
+    end = next((i for i in range(start, len(lines)) if lines[i].startswith("Сердечная благодарность")), None)
+    if end is None:
+        raise SystemExit("в %s не найден конец бортового манифеста" % path)
+    nl = "\r\n" if lines[header_at].endswith("\r\n") else "\n"
+    new_block = [item + nl for item in manifest_items(tiers)]
+    changed = lines[start:end] != new_block
+    if changed and not CHECK:
+        with io.open(path, "w", encoding="utf-8", newline="") as f:
+            f.writelines(lines[:start] + new_block + lines[end:])
+    report(path, changed)
+
+
+def render_fallback_cs(tiers):
+    colors = ["#ffd700", "#00e5ff", "#ffaa33", "#88c0d0", "#ffcc00", "#ffffff"]
+    out = []
+    for idx, t in enumerate(tiers):
+        label = (t.get("label_credits") or t["label"].upper()).replace("\\", "\\\\").replace(chr(34), "\\" + chr(34))
+        names = ", ".join(t["members"]).replace("\\", "\\\\").replace(chr(34), "\\" + chr(34))
+        color = colors[idx % len(colors)]
+        ending = ";" if idx == len(tiers) - 1 else " +"
+        out.append("                    " + chr(34) + "<color=" + color + "><b>• " + label + ":</b></color> <color=#ffffff>" + names + "</color>" + chr(92) + "n" + chr(92) + "n" + chr(34) + ending)
+    return out
+
+
+def sync_fallback_cs(path, tiers):
+    """Update the fallback used only when credits.json cannot be read."""
+    with io.open(path, encoding="utf-8-sig", newline="") as f:
+        lines = f.readlines()
+    guard_at = next((i for i, line in enumerate(lines) if "if (string.IsNullOrEmpty(creditsBody))" in line), None)
+    if guard_at is None:
+        raise SystemExit("в %s не найден запасной блок благодарностей" % path)
+    assign_at = next((i for i in range(guard_at + 1, len(lines)) if lines[i].strip() == "creditsBody ="), None)
+    if assign_at is None:
+        raise SystemExit("в %s не найдено присваивание creditsBody" % path)
+    end = next((i for i in range(assign_at + 1, len(lines)) if lines[i].rstrip().endswith(chr(34) + ";")), None)
+    if end is None:
+        raise SystemExit("в %s не найден конец запасного блока благодарностей" % path)
+    nl = "\r\n" if lines[assign_at].endswith("\r\n") else "\n"
+    new_block = [lines[assign_at].rstrip("\r\n") + nl] + [line + nl for line in render_fallback_cs(tiers)]
+    changed = lines[assign_at:end + 1] != new_block
+    if changed and not CHECK:
+        with io.open(path, "w", encoding="utf-8", newline="") as f:
+            f.writelines(lines[:assign_at] + new_block + lines[end + 1:])
+    report(path, changed)
+
 def main():
     tiers = load_tiers()
     print("источник: %s (%d тира, %d имён)" % (
@@ -131,11 +197,13 @@ def main():
             continue
         sync(path, is_item, items)
     sync_credits(tiers)
+    sync_manifest(os.path.join(SCRIPT_DIR, "readme", "Инструкция.txt"), tiers)
+    sync_manifest(os.path.join(SCRIPT_DIR, "build_release.py"), tiers)
+    sync_fallback_cs(os.path.join(SCRIPT_DIR, "plugin", "OstraI18n", "MenuLanguageAstronaut.cs"), tiers)
     if DRIFT:
         print("РАСХОЖДЕНИЕ в %d файл(ах): запусти python sync_supporters.py" % len(DRIFT))
         return 1
     return 0
-
 
 if __name__ == "__main__":
     sys.exit(main())

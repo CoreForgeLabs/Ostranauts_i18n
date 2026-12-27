@@ -764,10 +764,10 @@ namespace OstraI18n
             if (string.IsNullOrEmpty(creditsBody))
             {
                 creditsBody =
-                    "<color=#ffd700><b>• ШЕЙХ:</b></color> <color=#ffffff>Сергей Коршунов</color>\n\n" +
-                    "<color=#00e5ff><b>• АДМИРАЛЫ:</b></color> <color=#ffffff>Миша Аверин, Towland, Игорь Мирошниченко</color>\n\n" +
-                    "<color=#ffaa33><b>• КАПИТАНЫ:</b></color> <color=#ffffff>Gundyar, Сергей Примаков, Zurics Game</color>\n\n" +
-                    "<color=#88c0d0><b>• ЮНГИ:</b></color> <color=#ffffff>GreyViS, Pavel Bezik, LunarGoat, jard, languin, Анна Плагиатор</color>\n\n";
+                    "<color=#ffd700><b>• ШЕЙХИ:</b></color> <color=#ffffff>Сергей Коршунов, Xxzw-21</color>\n\n" +
+                    "<color=#00e5ff><b>• АДМИРАЛЫ:</b></color> <color=#ffffff>Миша Аверин, Nevermid, Игорь Мирошниченко, Towland</color>\n\n" +
+                    "<color=#ffaa33><b>• КАПИТАНЫ:</b></color> <color=#ffffff>Gundyar, Sergei Mikhaylevskii, Сергей Примаков, Zurics Game</color>\n\n" +
+                    "<color=#88c0d0><b>• ЮНГИ:</b></color> <color=#ffffff>A K, Alisser, GreyViS, Kscipii, LunarGoat, Анна Плагиатор, Pavel Beźik, Richer, Romzes Games, jard, languin, Красноармеец, Максим Шарыгин</color>\n\n";
             }
 
             _txtBody.text =

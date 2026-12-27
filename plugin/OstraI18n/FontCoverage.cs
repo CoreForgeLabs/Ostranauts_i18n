@@ -35,6 +35,20 @@ namespace OstraI18n
                 if (setText != null) harmony.Patch(setText, postfix: postfix);
                 var textSetter = AccessTools.PropertySetter(typeof(TMP_Text), "text");
                 if (textSetter != null) harmony.Patch(textSetter, postfix: postfix);
+
+                // Острака рисует статью в два шага: SetText переводит заголовок и
+                // тело на шрифт пака, а затем Info.DrawMainWindow возвращает им
+                // ЗАКЭШИРОВАННЫЙ материал старого шрифта. Геометрия глифов новая,
+                // атлас старый -- вместо русского текста получаются обрывки. После
+                // отрисовки возвращаем материал, соответствующий текущему шрифту,
+                // и обновляем кэш самого Info, иначе он снова запишет старый.
+                var infoDraw = AccessTools.Method(typeof(Info), "DrawMainWindow");
+                if (infoDraw != null)
+                {
+                    harmony.Patch(infoDraw, postfix: new HarmonyMethod(typeof(FontCoverage).GetMethod(nameof(InfoDrawPostfix), BindingFlags.Static | BindingFlags.NonPublic)));
+                    Plugin.Log.LogInfo("[i18n] Острака: синхронизация материала шрифта с заголовком и текстом статьи включена");
+                }
+                else Plugin.Log.LogWarning("[i18n] Острака: Info.DrawMainWindow не найден, материал шрифта не синхронизируется");
                 Plugin.Log.LogInfo("[i18n] font coverage patch: SetText=" + (setText != null) + ", text=" + (textSetter != null));
             }
             catch (Exception ex)
@@ -212,6 +226,44 @@ namespace OstraI18n
             _busy = true;
             try { t.font = target; Swapped++; }
             finally { _busy = false; }
+        }
+
+        private static bool _infoMaterialLogged;
+
+        // Info.DrawMainWindow кэширует fontSharedMaterial в bodyReferenceMaterial /
+        // titleReferenceMaterial при Awake и в конце каждого Draw возвращает именно его.
+        // Если FontCoverage уже перевёл TMP-текст на наш динамический шрифт, старый
+        // материал не подходит: его текстура-атлас не содержит UV новых глифов.
+        private static void InfoDrawPostfix(Info __instance)
+        {
+            if (__instance == null) return;
+            try
+            {
+                SyncInfoMaterial(__instance.mainWindowTitle, ref __instance.titleReferenceMaterial);
+                SyncInfoMaterial(__instance.mainWindowBodyText, ref __instance.bodyReferenceMaterial);
+            }
+            catch (Exception ex) { Plugin.Log.LogWarning("[i18n] Острака: синхронизация материала: " + ex.Message); }
+        }
+
+        private static void SyncInfoMaterial(TMP_Text text, ref Material reference)
+        {
+            if (text == null) return;
+            var current = text.font;
+            // Только наши динамические шрифты. Штатные шрифты с их вариантами
+            // материалов (обводки, свечение) не трогаем.
+            if (current == null || (current != FontManager.ActiveFontAsset && current != FontManager.BoldFontAsset)) return;
+            Material actual = current.material;
+            if (actual == null) return;
+            if (reference != actual)
+            {
+                reference = actual;
+                if (!_infoMaterialLogged)
+                {
+                    _infoMaterialLogged = true;
+                    Plugin.Log.LogInfo("[i18n] Острака: материал заголовка/статьи синхронизирован со шрифтом пака");
+                }
+            }
+            if (text.fontSharedMaterial != actual) text.fontSharedMaterial = actual;
         }
 
         private static readonly HashSet<char> _reportedMissing = new HashSet<char>();

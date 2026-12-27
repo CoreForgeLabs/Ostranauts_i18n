@@ -2815,6 +2815,21 @@ namespace OstraI18n
             { " takes ", "take" }, { " loses ", "lose" },
         };
 
+        // Имена предметов движок хранит с заглавной («Обогреватель», «Баллон N2»), а в
+        // середине русского предложения это обычные нарицательные. Опускаем только
+        // начальную заглавную кириллическую букву обычного слова; аббревиатуры («КПК»),
+        // бренды латиницей и имена людей не трогаем.
+        private static string LowerLogName(string name)
+        {
+            if (string.IsNullOrEmpty(name)) return name ?? "";
+            name = name.Trim();
+            if (name.Length < 2 || !char.IsUpper(name[0]) || !char.IsLower(name[1])) return name;
+            char first = name[0];
+            if (first == 'Ё' || (first >= 'А' && first <= 'Я'))
+                return char.ToLowerInvariant(first) + name.Substring(1);
+            return name;
+        }
+
         private static string ReplaceLogVerbFragments(string msg, CondOwner subj)
         {
             if (string.IsNullOrEmpty(msg)) return msg;
@@ -3044,7 +3059,7 @@ namespace OstraI18n
                     else if (strMsg.Contains(" gives "))
                     {
                         templateKey = "InteractionLog_Gives";
-                        defaultTemplate = "{0} <verb:give> <acc>{1}</acc> to <dat>{2}</dat>.";
+                        defaultTemplate = "{0} <verb:give> <acc>{1}</acc> <dat>{2}</dat>.";
                         subject = (ia != null ? ia.objUs : null) ?? __instance;
                         target = ia != null ? ia.objThem : null;
                         if (ia != null) items = ia.aLootItemGiveContract;
@@ -3052,7 +3067,7 @@ namespace OstraI18n
                     else if (strMsg.Contains(" takes "))
                     {
                         templateKey = "InteractionLog_Takes";
-                        defaultTemplate = "{0} <verb:take> <acc>{1}</acc> from <gen>{2}</gen>.";
+                        defaultTemplate = "{0} <verb:take> <acc>{1}</acc> у <gen>{2}</gen>.";
                         subject = (ia != null ? ia.objUs : null) ?? __instance;
                         target = ia != null ? ia.objThem : null;
                         if (ia != null) items = ia.aLootItemTakeContract;
@@ -3088,18 +3103,33 @@ namespace OstraI18n
 
                         string itemsStr = "";
                         if (items != null && items.Count > 0)
-                            itemsStr = string.Join(", ", items.Select(i => (i.strName ?? "") + "|" + (i.ShortName ?? "")));
-                        if (itemsStr.Length == 0) itemsStr = rxItem ?? "";
+                            itemsStr = string.Join(", ", items.Select(i => string.IsNullOrEmpty(i.ShortName) ? ((i.strName ?? "") + "|") : LowerLogName(i.ShortName)));
+                        if (itemsStr.Length == 0) itemsStr = LowerLogName(rxItem);
 
                         string targetStr = "";
-                        if (target != null) targetStr = (target.strName ?? "") + "|" + (target.ShortName ?? "");
-                        if (targetStr.Length == 0) targetStr = rxTgt ?? "";
+                        bool targetIsHuman = false;
+                        bool targetIsInstallPlaceholder = false;
+                        if (target != null)
+                        {
+                            try { targetIsHuman = target.HasCond("IsHuman"); } catch { }
+                            // В установке цель -- не человек, а объект-заполнитель. Ему нельзя «дать» деталь:
+                            // это звучало бы как «даёт обогреватель обогревателю».
+                            targetIsInstallPlaceholder = !targetIsHuman && !string.IsNullOrEmpty(target.strPlaceholderInstallFinish);
+                            targetStr = string.IsNullOrEmpty(target.ShortName)
+                                ? ((target.strName ?? "") + "|")
+                                : (targetIsHuman ? target.ShortName : LowerLogName(target.ShortName));
+                        }
+                        if (targetStr.Length == 0 && !string.IsNullOrEmpty(rxTgt))
+                        {
+                            // Без контекста интеракции цель из одного имени с предметом — вещь, а не имя человека.
+                            targetStr = (target == null && string.Equals(rxTgt, rxItem, StringComparison.Ordinal)) ? LowerLogName(rxTgt) : rxTgt;
+                        }
 
                         string subjStr = (subject != null && !string.IsNullOrEmpty(subject.ShortName))
                             ? subject.ShortName : (rxSubj ?? "");
                         var subjCO = subject ?? __instance;
 
-                        bool needsTarget = templateKey == "InteractionLog_Gives" || templateKey == "InteractionLog_Takes";
+                        bool needsTarget = targetIsHuman && (templateKey == "InteractionLog_Gives" || templateKey == "InteractionLog_Takes");
                         if (subjStr.Length == 0 || itemsStr.Length == 0 || (needsTarget && targetStr.Length == 0))
                         {
                             // Детали восстановить не удалось: не сочиняем обрубок, а
@@ -3110,7 +3140,29 @@ namespace OstraI18n
                             return true;
                         }
 
-                        string template = LangPack.Strings.TryGetValue(templateKey, out var t) ? t : defaultTemplate;
+                        // Дательный адресата уместен только для человека. Вещь переходит «для установки»
+                        // в объект-заполнитель либо просто передаётся без бессмысленного «вещь вещи».
+                        // Тот же принцип для takes: у нечеловеческой цели не пишем «у обогревателя».
+                        bool givesToNonHuman = templateKey == "InteractionLog_Gives" && !targetIsHuman;
+                        bool takesFromNonHuman = templateKey == "InteractionLog_Takes" && !targetIsHuman;
+                        string renderKey = templateKey;
+                        string fallbackTemplate = defaultTemplate;
+                        if (givesToNonHuman && targetIsInstallPlaceholder)
+                        {
+                            renderKey = "InteractionLog_GivesForInstall";
+                            fallbackTemplate = "{0} <verb:hands> <acc>{1}</acc> для установки.";
+                        }
+                        else if (givesToNonHuman)
+                        {
+                            renderKey = "InteractionLog_GivesToObject";
+                            fallbackTemplate = "{0} <verb:hands> <acc>{1}</acc>.";
+                        }
+                        else if (takesFromNonHuman)
+                        {
+                            renderKey = "InteractionLog_TakesFromObject";
+                            fallbackTemplate = "{0} <verb:take> <acc>{1}</acc>.";
+                        }
+                        string template = LangPack.Strings.TryGetValue(renderKey, out var t) ? t : fallbackTemplate;
                         string formatted = string.Format(template, subjStr, itemsStr, targetStr);
 
                         strMsg = ProcessI18nTags(formatted, subjCO);

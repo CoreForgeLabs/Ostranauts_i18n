@@ -19,7 +19,9 @@
   3) мануалы (images/manuals/**) -- документы, размер вольный, проверяется
      только пропорция: она должна попадать в разброс ванильных страниц;
   4) UI-кнопки с исключением из белого списка -- размер задаёт лэйаут, спрайт
-     тянется, пропорция не критична.
+     тянется, пропорция не критична;
+  5) парный emission-спрайт ItmLitKiosk*.png из LIGHT_COMPANIONS -- ровно того
+     же размера, что локализованная основа: плагин кладёт его на ту же вывеску.
 Остальное -- ошибка с точными числами.
 """
 import io, json, os, struct, sys
@@ -34,6 +36,16 @@ TILE = 16
 UI_WHITELIST = {
     "GUIBtnCredits.png": "кнопка меню: размер задаёт лэйаут",
     "GUIBtnCreditsIn.png": "кнопка меню: размер задаёт лэйаут",
+}
+# Ванильные light-спрайты (80x16) нарисованы под ванильную основу 80x16. У пака
+# основа плотная, 320x64 (ItemFootprintPatch сажает её на футпринт 5x1 тайлов).
+# Русские неоновые оверлеи делает tools/make_kiosk_lights.py из тех же букв; они
+# обязаны совпадать с основой по размеру, иначе не лягут на неё пиксель в пиксель.
+# basename(light) -> basename(локализованная основа, которую он подсвечивает).
+LIGHT_COMPANIONS = {
+    "ItmLitKiosk02.png": "ItmKioskSupplies02.png",
+    "ItmLitKioskScrap01VORB.png": "ItmKioskScrap01VORB.png",
+    "ItmLitKioskSupplies03.png": "ItmKioskSupplies03.png",
 }
 
 
@@ -102,7 +114,7 @@ def main():
                 files.append(os.path.join(root, n))
     doc_range = manual_aspect_range(vanilla)
     errors, warnings = [], []
-    ok_vanilla = ok_law = ok_dense = ok_doc = ok_ui = 0
+    ok_vanilla = ok_law = ok_dense = ok_light = ok_doc = ok_ui = 0
     for path in sorted(files):
         rel = os.path.relpath(path, IMG).replace("\\", "/")
         size = png_size(path)
@@ -136,6 +148,10 @@ def main():
         if dense:
             ok_dense += 1
             continue
+        master = LIGHT_COMPANIONS.get(os.path.basename(path))
+        if master and os.path.exists(os.path.join(IMG, master)) and size == png_size(os.path.join(IMG, master)):
+            ok_light += 1
+            continue
         if os.path.basename(path) in UI_WHITELIST:
             ok_ui += 1
             continue
@@ -161,6 +177,7 @@ def main():
     print("  как в ванили: %d" % ok_vanilla)
     print("  по закону 16 px/тайл: %d" % ok_law)
     print("  плотные (32+ px/тайл, патч футпринта): %d" % ok_dense)
+    print("  парные неоновые оверлеи (в размер русской основы): %d" % ok_light)
     print("  мануалы (пропорция в ванильном разбросе): %d" % ok_doc)
     print("  UI из белого списка: %d" % ok_ui)
     print("ошибок: %d, предупреждений: %d" % (len(errors), len(warnings)))

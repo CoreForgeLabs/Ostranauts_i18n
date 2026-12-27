@@ -20,7 +20,7 @@ namespace OstraI18n
     {
         public const string GUID = "com.coreforge.ostra.i18n";
         public const string Name = "OstraI18n";
-        public const string Version = "2.4.1";
+        public const string Version = "2.4";
 
         internal static Plugin Instance;
         internal static ManualLogSource Log;
@@ -106,6 +106,8 @@ namespace OstraI18n
             catch (Exception ex) { Log.LogWarning("[i18n] шаблоны из кода: " + ex.Message); }
             try { PossessiveOrderPatch.Init(new Harmony(GUID + ".posorder")); }
             catch (Exception ex) { Log.LogWarning("[i18n] порядок притяжательных: " + ex.Message); }
+            try { RuntimeTextPatch.Init(new Harmony(GUID + ".runtimetext")); }
+            catch (Exception ex) { Log.LogWarning("[i18n] текст движка: " + ex.Message); }
             try { TransitLabels.Init(DataDir.Value, LangPack.Code, new Harmony(GUID + ".transit")); }
             catch (Exception ex) { Log.LogWarning("[i18n] метро: " + ex.Message); }
             try { MenuLanguageAstronaut.Init(DataDir.Value); }

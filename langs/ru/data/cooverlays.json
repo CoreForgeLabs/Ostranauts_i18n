@@ -1546,10 +1546,10 @@
     "strNameFriendly": "Кабель-канал (повреждён): Collective Electric «Albrite» EMT"
   },
   "ItmConduit01Loose": {
-    "strNameFriendly": "Кабель-канал (не закреплён): Collective Electric «Albrite» EMT"
+    "strNameFriendly": "Кабель-канал (отсоединён): Collective Electric «Albrite» EMT"
   },
   "ItmConduit01DmgLoose": {
-    "strNameFriendly": "Кабель-канал (не закреплён, повреждён): Collective Electric «Albrite» EMT"
+    "strNameFriendly": "Кабель-канал (отсоединён, повреждён): Collective Electric «Albrite» EMT"
   },
   "ItmConduit04": {
     "strNameFriendly": "Кабель-канал: Аварийный кабель Jumper-Jack"
@@ -1558,10 +1558,10 @@
     "strNameFriendly": "Кабель-канал (повреждён): Аварийный кабель Jumper-Jack"
   },
   "ItmConduit04Loose": {
-    "strNameFriendly": "Кабель-канал (не закреплён): Аварийный кабель Jumper-Jack"
+    "strNameFriendly": "Кабель-канал (отсоединён): Аварийный кабель Jumper-Jack"
   },
   "ItmConduit04DmgLoose": {
-    "strNameFriendly": "Кабель-канал (не закреплён): Аварийный кабель Jumper-Jack"
+    "strNameFriendly": "Кабель-канал (отсоединён): Аварийный кабель Jumper-Jack"
   },
   "ItmDecorPoster02": {
     "strDesc": "Туристический плакат PASS с изображением Тарсис-Лэндинг на Марсе.",

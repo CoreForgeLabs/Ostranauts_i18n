@@ -1869,8 +1869,8 @@
     "strDesc": "[us] [works] на администрацию порта станции."
   },
   "IsPowerConduit": {
-    "strNameFriendly": "Силовой кабель",
-    "strDesc": "[us] — кабель питания."
+    "strNameFriendly": "Силовой кабель-канал",
+    "strDesc": "[us] — силовой кабель-канал."
   },
   "IsPowerPath": {
     "strNameFriendly": "Энергопуть",

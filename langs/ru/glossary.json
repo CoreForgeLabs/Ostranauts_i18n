@@ -14,5 +14,8 @@
   "DuraWal": "DuraWal",
   "PSNC": "PSNC",
   "BCRS": "BCRS",
-  "BCRS (Bureau of Crew and Registration Services)": "BCRS (Бюро кадров и регистрации судов)"
+  "BCRS (Bureau of Crew and Registration Services)": "BCRS (Бюро кадров и регистрации судов)",
+  "Conduit": "кабель-канал",
+  "Loose Conduit": "отсоединённый кабель-канал",
+  "Power Conduit": "силовой кабель-канал"
 }

@@ -53,6 +53,43 @@ namespace OstraI18n
                     mat.SetVector("_Aspect", new Vector4(cols, rows, cols * 16f, rows * 16f));
                 }
 
+                // Item.ResetTransforms уже поделил дочерние light-спрайты (aLights,
+                // ItmLitKiosk*) на СТАРЫЙ vScale, вычисленный по размеру ОСНОВНОЙ
+                // текстуры (у плотной 320x64 это 20x4). После уменьшения родителя
+                // до 5x1 они получали localScale 0.25: подсветка рисовалась вчетверо
+                // меньше и не попадала на весь текст (английский крошечный неон
+                // поверх русской вывески). Пересчитываем масштаб относительно
+                // нового vScale, чтобы спрайт занял предназначенное ему место.
+                if (__instance.dictLightSprites != null)
+                {
+                    float parentZ = __instance.transform.localScale.z;
+                    foreach (KeyValuePair<Transform, Vector2> lightSprite in __instance.dictLightSprites)
+                    {
+                        Transform sprite = lightSprite.Key;
+                        if (sprite == null) continue;
+                        float x = lightSprite.Value.x / vScale.x;
+                        float y = lightSprite.Value.y / vScale.y;
+                        // Парный неоновый оверлей из пака (langs/ru/images/ItmLit*.png:
+                        // три русских файла 320x64) имеет плотность основы 64 px/тайл
+                        // и рассчитан на всю вывеску. Он должен лечь ровно на 5x1
+                        // тайлов родителя, а не на 20x4. Ванильные light-текстуры
+                        // сюда не попадают: им нужен масштаб от исходного размера.
+                        Renderer lightRend = sprite.GetComponent<Renderer>();
+                        Material lightMat = lightRend != null ? lightRend.sharedMaterial : null;
+                        Texture2D lightTex = lightMat != null ? lightMat.GetTexture("_MainTex") as Texture2D : null;
+                        if (lightTex != null && ImagePatcher.IsPackTexture(lightTex))
+                        {
+                            x = 1f;
+                            y = 1f;
+                        }
+                        sprite.localScale = new Vector3(x, y, 1f / parentZ);
+                    }
+                }
+
+                // Точечные Visibility рассчитывают локальный масштаб от vScale.
+                // Пересчитываем их той же игровой функцией, что и ResetTransforms.
+                __instance.SetLocalVis();
+
                 string itemName = tr.Field("strName").GetValue<string>() ?? __instance.name;
                 Bounds bounds = rend.bounds;
                 string key = itemName + "/" + tex.width + "x" + tex.height;

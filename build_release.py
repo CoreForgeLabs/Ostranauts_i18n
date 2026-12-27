@@ -248,17 +248,17 @@ def make_install_guide(display_ver):
 
 ----------------------------------------------------------------------
 БОРТОВОЙ МАНИФЕСТ - ТЕ, БЛАГОДАРЯ КОМУ МОД ВООБЩЕ СУЩЕСТВУЕТ:
-• ШЕЙХ:
-  Сергей Коршунов
+• ШЕЙХИ:
+  Сергей Коршунов, Xxzw-21
 
 • АДМИРАЛЫ:
-  Миша Аверин, Towland
+  Миша Аверин, Nevermid, Игорь Мирошниченко, Towland
 
 • КАПИТАНЫ:
-  Gundyar, Сергей Примаков, Zurics Game
+  Gundyar, Sergei Mikhaylevskii, Сергей Примаков, Zurics Game
 
 • ЮНГИ:
-  GreyViS, Pavel Bezik, LunarGoat, jard, languin, Анна Плагиатор
+  A K, Alisser, GreyViS, Kscipii, LunarGoat, Анна Плагиатор, Pavel Beźik, Richer, Romzes Games, jard, languin, Красноармеец, Максим Шарыгин
 
 Сердечная благодарность каждому члену экипажа за поддержку и веру в проект!
 

@@ -1,12 +1,13 @@
 {
-  "note": "Единственный источник списка благодарностей. Правится руками, затем python sync_supporters.py раскладывает его в README.md, docs/notes/workshop_description.bbcode, tools/prepare_workshop.py и langs/ru/data/credits.json (экран благодарностей в игре).",
+  "note": "Единственный источник списка благодарностей. Правится руками, затем python sync_supporters.py раскладывает его в README.md, docs/notes/workshop_description.bbcode, tools/prepare_workshop.py, langs/ru/data/credits.json, readme/Инструкция.txt, build_release.py и плашку-резерв в MenuLanguageAstronaut.cs. Уровень давно записанных не пересчитывается -- имена только добавляются.",
   "rule": "В списке остаются все, кто когда-либо поддержал проект, включая отписавшихся: благодарность не отменяется отпиской. Уровень — тот, на котором человек записан (исторический), текущий платёж его не понижает.",
   "tiers": [
     {
-      "label": "Шейх",
-      "label_credits": "ШЕЙХ",
+      "label": "Шейхи",
+      "label_credits": "ШЕЙХИ",
       "members": [
-        "Сергей Коршунов"
+        "Сергей Коршунов",
+        "Xxzw-21"
       ]
     },
     {
@@ -14,9 +15,9 @@
       "label_credits": "АДМИРАЛЫ",
       "members": [
         "Миша Аверин",
-        "Towland",
+        "Nevermid",
         "Игорь Мирошниченко",
-        "Nevermid"
+        "Towland"
       ]
     },
     {
@@ -24,24 +25,26 @@
       "label_credits": "КАПИТАНЫ",
       "members": [
         "Gundyar",
+        "Sergei Mikhaylevskii",
         "Сергей Примаков",
-        "Zurics Game",
-        "Sergei Mikhaylevskii"
+        "Zurics Game"
       ]
     },
     {
-      "label": "Юнга",
-      "label_bbcode": "Юнги",
+      "label": "Юнги",
       "label_credits": "ЮНГИ",
       "members": [
+        "A K",
+        "Alisser",
         "GreyViS",
-        "Pavel Bezik",
+        "Kscipii",
         "LunarGoat",
+        "Анна Плагиатор",
+        "Pavel Beźik",
+        "Richer",
+        "Romzes Games",
         "jard",
         "languin",
-        "Анна Плагиатор",
-        "Kscipii",
-        "Alisser",
         "Красноармеец",
         "Максим Шарыгин"
       ]

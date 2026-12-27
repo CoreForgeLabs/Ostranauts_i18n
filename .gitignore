@@ -59,6 +59,8 @@ tools/*
 !tools/live_desc_scan.py
 !tools/gen_cond_names.py
 !tools/deploy_release.ps1
+# генератор русских неоновых оверлеев для вывесок киосков:
+!tools/make_kiosk_lights.py
 tools_cs/
 docs/*
 !docs/notes/
